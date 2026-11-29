@@ -2228,13 +2228,13 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 75
           }
         ],
         "modifiers": [
           {
             "type": "set",
-            "value": 155,
+            "value": 150,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -4352,7 +4352,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 130
           },
           {
             "name": "Crusade Points",
@@ -5842,7 +5842,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           }
         ],
         "infoLinks": [
@@ -7410,7 +7410,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 135
           },
           {
             "name": "Crusade Points",
@@ -8050,7 +8050,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 80
           }
         ],
         "infoLinks": [
@@ -8604,20 +8604,63 @@
         "import": true,
         "name": "Tyrannocyte",
         "hidden": false,
-        "id": "fada-677a-f6a4-cd12"
+        "id": "fada-677a-f6a4-cd12",
+        "modifiers": [
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 3,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "fada-677a-f6a4-cd12",
+                        "shared": true,
+                        "childName": "Tyrannocyte"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 60
+            "value": 55
           }
         ],
         "modifiers": [
           {
             "type": "set",
-            "value": 120,
+            "value": 105,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -13682,7 +13725,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -16830,7 +16873,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 30
                   },
                   {
                     "name": "Crusade Points",
@@ -28217,6 +28260,13 @@
                 "id": "f261-3139-c966-359c",
                 "includeChildSelections": false
               }
+            ],
+            "costs": [
+              {
+                "name": "Detachment Points",
+                "typeId": "82ae-1066-5107-6ae0",
+                "value": 2
+              }
             ]
           },
           {
@@ -28266,6 +28316,13 @@
                 "shared": true,
                 "id": "3201-d9d1-fa04-2f0b",
                 "includeChildSelections": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "Detachment Points",
+                "typeId": "82ae-1066-5107-6ae0",
+                "value": 2
               }
             ]
           },
@@ -28449,6 +28506,13 @@
                 "id": "3585-2492-71d4-1870",
                 "includeChildSelections": false
               }
+            ],
+            "costs": [
+              {
+                "name": "Detachment Points",
+                "typeId": "82ae-1066-5107-6ae0",
+                "value": 1
+              }
             ]
           },
           {
@@ -28502,6 +28566,13 @@
                 "id": "8f9b-2111-6a83-6744",
                 "includeChildSelections": false
               }
+            ],
+            "costs": [
+              {
+                "name": "Detachment Points",
+                "typeId": "82ae-1066-5107-6ae0",
+                "value": 1
+              }
             ]
           },
           {
@@ -28554,6 +28625,13 @@
                 "shared": true,
                 "id": "3184-31ec-3dc2-21cf",
                 "includeChildSelections": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "Detachment Points",
+                "typeId": "82ae-1066-5107-6ae0",
+                "value": 1
               }
             ]
           }
@@ -32809,7 +32887,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 30
                   },
                   {
                     "name": "Crusade Points",
@@ -33054,7 +33132,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 15
                   },
                   {
                     "name": "Crusade Points",
@@ -33438,7 +33516,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 15
                   },
                   {
                     "name": "Crusade Points",
@@ -33809,7 +33887,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 30
                   },
                   {
                     "name": "Crusade Points",

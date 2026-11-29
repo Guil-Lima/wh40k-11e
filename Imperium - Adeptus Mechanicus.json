@@ -3420,6 +3420,23 @@
         "modifiers": [
           {
             "type": "set",
+            "value": 120,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "fd5a-f7a3-833c-85b",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
             "value": 2,
             "field": "9505-8625-4492-4269",
             "conditions": [
@@ -3432,23 +3449,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "set",
-            "value": 130,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 6,
-                "field": "selections",
-                "scope": "fd5a-f7a3-833c-85b",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
               }
             ]
           }
@@ -3835,7 +3835,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -4113,6 +4113,23 @@
         "modifiers": [
           {
             "type": "set",
+            "value": 130,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "841-f339-8086-efe2",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
             "value": 2,
             "field": "0924-26b6-395f-0ef3",
             "conditions": [
@@ -4125,23 +4142,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "set",
-            "value": 140,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 6,
-                "field": "selections",
-                "scope": "841-f339-8086-efe2",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
               }
             ]
           }
@@ -4411,7 +4411,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -4820,7 +4820,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 80
+                    "value": 0
                   },
                   {
                     "name": "Crusade Points",
@@ -5004,14 +5004,15 @@
                     "name": "Ironstrider Ballistarii",
                     "hidden": false
                   }
-                ]
+                ],
+                "modifiers": []
               },
               {
                 "costs": [
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 85
+                    "value": 0
                   },
                   {
                     "name": "Crusade Points",
@@ -5211,7 +5212,8 @@
                     "targetId": "f181-707a-dc52-9800",
                     "type": "profile"
                   }
-                ]
+                ],
+                "modifiers": []
               }
             ],
             "id": "d70d-05b4-8e6a-36bc",
@@ -5227,7 +5229,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 0
+            "value": 80
           }
         ],
         "constraints": [
@@ -5483,18 +5485,35 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 2,
-            "field": "ca3d-b946-0cdf-5cae",
+            "value": 160,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
-                "value": 1,
+                "value": 2,
                 "field": "selections",
-                "scope": "force",
-                "childId": "d62d-db22-4893-4bc0",
+                "scope": "7efb-de37-79c4-cccb",
+                "childId": "model",
                 "shared": true,
                 "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 250,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 3,
+                "field": "selections",
+                "scope": "7efb-de37-79c4-cccb",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
             ]
           },
@@ -5538,15 +5557,11 @@
                 ]
               }
             ]
-          }
-        ]
-      },
-      {
-        "modifiers": [
+          },
           {
             "type": "set",
             "value": 2,
-            "field": "eeb8-d467-ca1f-527c",
+            "field": "ca3d-b946-0cdf-5cae",
             "conditions": [
               {
                 "type": "atLeast",
@@ -5559,10 +5574,14 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
-          },
+          }
+        ]
+      },
+      {
+        "modifiers": [
           {
             "type": "set",
-            "value": 320,
+            "value": 300,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -5579,7 +5598,7 @@
           },
           {
             "type": "increment",
-            "value": 20,
+            "value": 30,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -5587,7 +5606,7 @@
                 "localConditionGroups": [
                   {
                     "type": "atLeast",
-                    "value": 1,
+                    "value": 2,
                     "scope": "parent",
                     "field": "selections",
                     "includeChildSelections": true,
@@ -5615,6 +5634,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "eeb8-d467-ca1f-527c",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -6550,7 +6586,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -6828,6 +6864,23 @@
         "modifiers": [
           {
             "type": "set",
+            "value": 290,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 4,
+                "field": "selections",
+                "scope": "a46f-848-b87d-4484",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
             "value": 2,
             "field": "ae34-dbfe-47f1-28fa",
             "conditions": [
@@ -6840,23 +6893,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "set",
-            "value": 320,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 4,
-                "field": "selections",
-                "scope": "a46f-848-b87d-4484",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
               }
             ]
           }
@@ -7269,7 +7305,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 140
           }
         ],
         "infoLinks": [
@@ -7536,6 +7572,23 @@
         "modifiers": [
           {
             "type": "set",
+            "value": 200,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 4,
+                "field": "selections",
+                "scope": "7bee-a476-2167-76e7",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
             "value": 2,
             "field": "b537-191a-cc49-a1e8",
             "conditions": [
@@ -7548,23 +7601,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "set",
-            "value": 210,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 4,
-                "field": "selections",
-                "scope": "7bee-a476-2167-76e7",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
               }
             ]
           }
@@ -9354,7 +9390,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 155
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -9667,23 +9703,6 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 2,
-            "field": "77ec-d25a-5415-7135",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "set",
             "value": 150,
             "field": "51b2-306e-1021-d207",
             "conditions": [
@@ -9737,6 +9756,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "77ec-d25a-5415-7135",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -10348,7 +10384,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -10631,24 +10667,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 2,
-            "field": "1038-bc55-efc0-5f6a",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "set",
-            "value": 160,
+            "value": 150,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -10701,6 +10720,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "1038-bc55-efc0-5f6a",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -11395,7 +11431,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -11689,6 +11725,23 @@
         "modifiers": [
           {
             "type": "set",
+            "value": 105,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 4,
+                "field": "selections",
+                "scope": "5797-adb8-930-e832",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
             "value": 2,
             "field": "3295-dc10-9c8e-511d",
             "conditions": [
@@ -11701,23 +11754,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "set",
-            "value": 120,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 4,
-                "field": "selections",
-                "scope": "5797-adb8-930-e832",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
               }
             ]
           }
@@ -12870,6 +12906,23 @@
         "modifiers": [
           {
             "type": "set",
+            "value": 95,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 4,
+                "field": "selections",
+                "scope": "e775-4fe1-832b-95ca",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
             "value": 2,
             "field": "df8f-e48d-bef7-cc66",
             "conditions": [
@@ -12882,23 +12935,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "set",
-            "value": 110,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 4,
-                "field": "selections",
-                "scope": "e775-4fe1-832b-95ca",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
               }
             ]
           }
@@ -14126,23 +14162,6 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 2,
-            "field": "c9b8-2f74-c928-b065",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "set",
             "value": 155,
             "field": "51b2-306e-1021-d207",
             "conditions": [
@@ -14196,6 +14215,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "c9b8-2f74-c928-b065",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -15426,23 +15462,6 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 2,
-            "field": "485e-2bf2-c908-c8f8",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "set",
             "value": 160,
             "field": "51b2-306e-1021-d207",
             "conditions": [
@@ -15496,6 +15515,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "485e-2bf2-c908-c8f8",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -20063,7 +20099,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -21420,7 +21456,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           }
         ],
         "infoLinks": [
@@ -21758,6 +21794,47 @@
         "type": "model",
         "modifiers": [
           {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 3,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2b9c-3982-701d-f8fd",
+                        "shared": true,
+                        "childName": "Skorpius Dunerider"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "type": "set",
             "value": 4,
             "field": "361b-fed6-aead-ad7f",
@@ -21894,7 +21971,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 60
+                    "value": 0
                   },
                   {
                     "name": "Crusade Points",
@@ -22205,7 +22282,8 @@
                 "hidden": false,
                 "collective": false,
                 "import": true,
-                "type": "model"
+                "type": "model",
+                "modifiers": []
               }
             ],
             "id": "9c98-e325-d13f-bc0c",
@@ -22221,7 +22299,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 0
+            "value": 60
           }
         ],
         "infoLinks": [
@@ -22505,6 +22583,40 @@
         "import": true,
         "type": "unit",
         "modifiers": [
+          {
+            "type": "set",
+            "value": 120,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "3053-c0c1-aedd-b211",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 170,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 3,
+                "field": "selections",
+                "scope": "3053-c0c1-aedd-b211",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
           {
             "type": "set",
             "value": 2,
@@ -23401,7 +23513,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -26269,7 +26381,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 25
+            "value": 20
           }
         ],
         "constraints": [
@@ -26731,22 +26843,21 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 130,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
+                "type": "atLeast",
+                "value": 6,
                 "field": "selections",
                 "scope": "705b-2635-fcab-48f9",
-                "value": 6,
-                "percentValue": false,
+                "childId": "model",
                 "shared": true,
                 "includeChildSelections": true,
-                "includeChildForces": false,
-                "childId": "model",
-                "type": "atLeast"
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "field": "51b2-306e-1021-d207",
-            "value": 130
+            ]
           },
           {
             "conditions": [
@@ -28116,22 +28227,21 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 100,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
+                "type": "atLeast",
+                "value": 6,
                 "field": "selections",
                 "scope": "7774-a50b-cb1e-8372",
-                "value": 6,
-                "percentValue": false,
+                "childId": "model",
                 "shared": true,
                 "includeChildSelections": true,
-                "includeChildForces": false,
-                "childId": "model",
-                "type": "atLeast"
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "field": "51b2-306e-1021-d207",
-            "value": 100
+            ]
           },
           {
             "conditions": [
@@ -32407,7 +32517,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 50
+            "value": 45
           },
           {
             "name": "Crusade Points",
@@ -33803,6 +33913,9 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 95,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -33811,14 +33924,15 @@
                 "scope": "d99a-6563-8c08-23c",
                 "childId": "model",
                 "shared": true,
-                "includeChildSelections": false
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 100,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
+            "type": "set",
+            "value": 140,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -33827,12 +33941,10 @@
                 "scope": "d99a-6563-8c08-23c",
                 "childId": "model",
                 "shared": true,
-                "includeChildSelections": false
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 150,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
             "type": "set",
@@ -35424,7 +35536,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -36798,6 +36910,47 @@
         "hidden": false,
         "id": "a523-606f-b05c-851e",
         "modifiers": [
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "a523-606f-b05c-851e",
+                        "shared": true,
+                        "childName": "Servitor Battleclade"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "type": "set",
             "value": 2,
@@ -39894,7 +40047,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -40174,23 +40327,6 @@
         "type": "unit",
         "modifiers": [
           {
-            "type": "set",
-            "value": 2,
-            "field": "ca74-32c1-2453-9f7d",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
             "type": "increment",
             "value": 15,
             "field": "51b2-306e-1021-d207",
@@ -40228,6 +40364,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "ca74-32c1-2453-9f7d",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -40952,7 +41105,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -41232,23 +41385,6 @@
         "type": "unit",
         "modifiers": [
           {
-            "type": "set",
-            "value": 2,
-            "field": "41f7-2f04-3097-045c",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
             "type": "increment",
             "value": 15,
             "field": "51b2-306e-1021-d207",
@@ -41286,6 +41422,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "41f7-2f04-3097-045c",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -41682,7 +41835,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 0
+            "value": 40
           }
         ],
         "selectionEntries": [
@@ -44325,7 +44478,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 10
+                "value": 5
               },
               {
                 "name": "Crusade Points",
@@ -45679,6 +45832,13 @@
                         "$text": "The wild voltagheists said to inhabit this holy casket are more aggressive and intrusive than those that guard the Electro-Priests, and surge in interfering pulses that scramble the foe's sensors.\n\nTECH-PRIEST model only. Enemy units cannot target this unit with snap shooting attacks."
                       }
                     ]
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 15
                   }
                 ]
               },
@@ -54445,7 +54605,7 @@
               {
                 "name": "Detachment Points",
                 "typeId": "82ae-1066-5107-6ae0",
-                "value": 2
+                "value": 1
               },
               {
                 "name": "Enhancements",
@@ -54581,7 +54741,7 @@
               {
                 "name": "Detachment Points",
                 "typeId": "82ae-1066-5107-6ae0",
-                "value": 3
+                "value": 2
               },
               {
                 "name": "Enhancements",
@@ -54720,7 +54880,7 @@
               {
                 "name": "Detachment Points",
                 "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
+                "value": 2
               },
               {
                 "name": "Enhancements",

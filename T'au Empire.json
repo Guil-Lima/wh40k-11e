@@ -1313,7 +1313,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -9704,7 +9704,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -12334,22 +12334,6 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "notInstanceOf",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true,
-                "includeChildSelections": true
-              }
-            ],
-            "type": "set",
-            "value": 3,
-            "field": "50d7-8a49-d850-e856"
-          },
-          {
             "type": "set",
             "value": 60,
             "field": "51b2-306e-1021-d207",
@@ -12382,6 +12366,22 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "notInstanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ],
+            "type": "set",
+            "value": 3,
+            "field": "50d7-8a49-d850-e856"
           }
         ],
         "entryLinks": [
@@ -13272,20 +13272,21 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 400,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
-                "type": "greaterThan",
-                "value": 3,
+                "type": "atLeast",
+                "value": 4,
                 "field": "selections",
                 "scope": "de16-2476-9749-b603",
                 "childId": "model",
                 "shared": true,
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 400,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
             "conditionGroups": [
@@ -16197,7 +16198,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 10
+                        "value": 15
                       }
                     ]
                   }
@@ -16674,24 +16675,8 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "self",
-                "childId": "a8a0-dacd-a0e-55fb",
-                "shared": true,
-                "includeChildSelections": true
-              }
-            ],
-            "type": "remove",
-            "value": "6df-937-16bc-8c1a",
-            "field": "category"
-          },
-          {
             "type": "increment",
-            "value": 10,
+            "value": 15,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -16729,6 +16714,22 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "self",
+                "childId": "a8a0-dacd-a0e-55fb",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ],
+            "type": "remove",
+            "value": "6df-937-16bc-8c1a",
+            "field": "category"
           }
         ],
         "type": "model",
@@ -19123,7 +19124,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 85
           }
         ],
         "entryLinks": [
@@ -19394,6 +19395,47 @@
           }
         ],
         "modifiers": [
+          {
+            "type": "increment",
+            "value": 15,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2598-d700-9952-e439",
+                        "shared": true,
+                        "childName": "Pathfinder Team"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "conditionGroups": [
               {
@@ -19967,7 +20009,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 65
+                "value": 0
               },
               {
                 "name": "Crusade Points",
@@ -20087,7 +20129,8 @@
             "name": "Piranhas",
             "hidden": false,
             "id": "fe61-6f7e-e7e8-f6ce",
-            "sortIndex": 2
+            "sortIndex": 2,
+            "modifiers": []
           }
         ],
         "constraints": [
@@ -20466,6 +20509,40 @@
         "id": "ad2-6549-8a19-d745",
         "modifiers": [
           {
+            "type": "set",
+            "value": 110,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "ad2-6549-8a19-d745",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 165,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 3,
+                "field": "selections",
+                "scope": "ad2-6549-8a19-d745",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "type": "increment",
             "value": 10,
             "field": "51b2-306e-1021-d207",
@@ -20505,6 +20582,13 @@
                 ]
               }
             ]
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 65
           }
         ]
       },
@@ -22296,22 +22380,6 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "notInstanceOf",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true,
-                "includeChildSelections": true
-              }
-            ],
-            "type": "set",
-            "value": 3,
-            "field": "77cc-c844-3bf3-c836"
-          },
-          {
             "type": "set",
             "value": 65,
             "field": "51b2-306e-1021-d207",
@@ -22327,6 +22395,22 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "notInstanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ],
+            "type": "set",
+            "value": 3,
+            "field": "77cc-c844-3bf3-c836"
           }
         ],
         "constraints": [
@@ -23436,7 +23520,7 @@
           },
           {
             "type": "set",
-            "value": 240,
+            "value": 255,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -24189,7 +24273,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 20
+                        "value": 25
                       }
                     ]
                   }
@@ -24426,7 +24510,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 180
+            "value": 190
           },
           {
             "name": "Crusade Points",
@@ -25575,7 +25659,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 150
           }
         ],
         "modifierGroups": [
@@ -27262,7 +27346,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           }
         ],
         "modifierGroups": [
@@ -27461,6 +27545,47 @@
           }
         ],
         "modifiers": [
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 3,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "14f3-9aa6-21af-7fe3",
+                        "shared": true,
+                        "childName": "Devilfish"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "conditions": [
               {
@@ -29390,7 +29515,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 20
           }
         ],
         "modifiers": [
@@ -31071,7 +31196,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 360
+            "value": 375
           },
           {
             "name": "Crusade Points",
@@ -33583,22 +33708,6 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "notInstanceOf",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true,
-                "includeChildSelections": true
-              }
-            ],
-            "type": "set",
-            "value": 3,
-            "field": "69df-ed38-2bef-60d6"
-          },
-          {
             "type": "increment",
             "value": 10,
             "field": "51b2-306e-1021-d207",
@@ -33638,6 +33747,22 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "notInstanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ],
+            "type": "set",
+            "value": 3,
+            "field": "69df-ed38-2bef-60d6"
           }
         ],
         "type": "unit",
@@ -35937,19 +36062,21 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 160,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
-                "type": "greaterThan",
-                "value": 2,
+                "type": "atLeast",
+                "value": 3,
                 "field": "selections",
                 "scope": "388f-478b-18f5-aee7",
                 "childId": "model",
-                "shared": true
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 160,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
             "conditions": [
@@ -38172,23 +38299,6 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "instanceOf",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": false
-              }
-            ],
-            "type": "set",
-            "value": true,
-            "field": "hidden"
-          },
-          {
             "type": "increment",
             "value": 100,
             "field": "51b2-306e-1021-d207",
@@ -38228,6 +38338,23 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": false
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "type": "model",
@@ -40222,7 +40349,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 325
+            "value": 395
           },
           {
             "name": "Crusade Points",
@@ -47497,7 +47624,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 55
+                    "value": 0
                   }
                 ],
                 "profiles": [
@@ -47598,7 +47725,8 @@
                 "import": true,
                 "name": "XV9 Hazard Battlesuit",
                 "hidden": false,
-                "id": "9a6b-c7be-b8fd-28"
+                "id": "9a6b-c7be-b8fd-28",
+                "modifiers": []
               }
             ],
             "modifierGroups": [
@@ -47634,6 +47762,23 @@
           }
         ],
         "modifiers": [
+          {
+            "type": "set",
+            "value": 110,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "9b21-52b7-6d8b-3e51",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
           {
             "conditions": [
               {
@@ -47988,7 +48133,14 @@
         "import": true,
         "name": "XV9 Hazard Battlesuits [Legends]",
         "hidden": false,
-        "id": "9b21-52b7-6d8b-3e51"
+        "id": "9b21-52b7-6d8b-3e51",
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 55
+          }
+        ]
       },
       {
         "constraints": [
@@ -50963,7 +51115,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           }
         ],
         "selectionEntryGroups": [
@@ -54993,37 +55145,21 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 170,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
                 "value": 4,
                 "field": "selections",
-                "scope": "self",
+                "scope": "7f73-6728-df6f-1446",
                 "childId": "model",
                 "shared": true,
-                "includeChildSelections": true
-              }
-            ],
-            "type": "set",
-            "value": 170,
-            "field": "51b2-306e-1021-d207"
-          },
-          {
-            "conditions": [
-              {
-                "type": "instanceOf",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true,
                 "includeChildSelections": true,
-                "includeChildForces": false
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": true,
-            "field": "hidden"
+            ]
           },
           {
             "type": "increment",
@@ -55065,6 +55201,23 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": false
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "entryLinks": [
@@ -61790,7 +61943,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 205
+            "value": 240
           },
           {
             "name": "Crusade Points",
@@ -63667,7 +63820,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 35
+                    "value": 45
                   },
                   {
                     "name": "Crusade Points",
@@ -67286,7 +67439,7 @@
               {
                 "name": "Detachment Points",
                 "typeId": "82ae-1066-5107-6ae0",
-                "value": 2
+                "value": 3
               }
             ]
           },
@@ -81313,7 +81466,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 15
                   },
                   {
                     "name": "Crusade Points",
@@ -81457,7 +81610,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 15
                   },
                   {
                     "name": "Crusade Points",

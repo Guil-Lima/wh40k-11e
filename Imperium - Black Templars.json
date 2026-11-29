@@ -755,7 +755,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -812,7 +812,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 125
           },
           {
             "name": "Crusade Points",
@@ -1273,7 +1273,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -2576,20 +2576,21 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 305,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
                 "value": 11,
                 "field": "selections",
                 "scope": "8bbe-e7fc-44b7-ed94",
-                "childId": "6fc8-d787-7895-ec66",
+                "childId": "model",
                 "shared": true,
-                "id": "f8f1-a0a-81ed-680b"
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 300,
-            "field": "51b2-306e-1021-d207"
+            ]
           }
         ],
         "profiles": [
@@ -3079,7 +3080,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 115
           },
           {
             "name": "Crusade Points",
@@ -3898,7 +3899,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 130,
+            "value": 140,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -3915,7 +3916,7 @@
           },
           {
             "type": "set",
-            "value": 235,
+            "value": 250,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -3932,7 +3933,7 @@
           },
           {
             "type": "set",
-            "value": 260,
+            "value": 275,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -3949,7 +3950,7 @@
           },
           {
             "type": "increment",
-            "value": 15,
+            "value": 20,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -7585,7 +7586,14 @@
                     "hidden": false,
                     "id": "8d43-c098-fbb7-40a2",
                     "type": "selectionEntry",
-                    "targetId": "395-4b75-b9b2-7a5c"
+                    "targetId": "395-4b75-b9b2-7a5c",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 10
+                      }
+                    ]
                   }
                 ],
                 "constraints": [
@@ -7733,7 +7741,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 165
           },
           {
             "name": "Crusade Points",
@@ -7958,44 +7966,8 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "cf4f-5c50-4a22-6960",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true,
-                "childName": "Headhunter Task Force"
-              }
-            ],
-            "type": "add",
-            "value": "b6a1-a3f9-16eb-2d31",
-            "field": "category"
-          },
-          {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "childId": "8810-ebe3-94f2-8eab",
-                "shared": true,
-                "childName": "Tank Ace Character",
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ],
-            "type": "add",
-            "value": "9cfd-1c32-585f-7d5c",
-            "field": "category"
-          },
-          {
             "type": "increment",
-            "value": 10,
+            "value": 20,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -8033,6 +8005,42 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cf4f-5c50-4a22-6960",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true,
+                "childName": "Headhunter Task Force"
+              }
+            ],
+            "type": "add",
+            "value": "b6a1-a3f9-16eb-2d31",
+            "field": "category"
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "childId": "8810-ebe3-94f2-8eab",
+                "shared": true,
+                "childName": "Tank Ace Character",
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "add",
+            "value": "9cfd-1c32-585f-7d5c",
+            "field": "category"
           }
         ],
         "type": "model",
@@ -8178,7 +8186,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 165
           },
           {
             "name": "Crusade Points",
@@ -8567,7 +8575,14 @@
                     "hidden": false,
                     "id": "5e93-9c5b-d950-d88d",
                     "type": "selectionEntry",
-                    "targetId": "395-4b75-b9b2-7a5c"
+                    "targetId": "395-4b75-b9b2-7a5c",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 10
+                      }
+                    ]
                   }
                 ],
                 "constraints": [
@@ -8788,44 +8803,8 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "cf4f-5c50-4a22-6960",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true,
-                "childName": "Headhunter Task Force"
-              }
-            ],
-            "type": "add",
-            "value": "b6a1-a3f9-16eb-2d31",
-            "field": "category"
-          },
-          {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "childId": "8810-ebe3-94f2-8eab",
-                "shared": true,
-                "childName": "Tank Ace Character",
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ],
-            "type": "add",
-            "value": "9cfd-1c32-585f-7d5c",
-            "field": "category"
-          },
-          {
             "type": "increment",
-            "value": 10,
+            "value": 20,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -8863,6 +8842,42 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cf4f-5c50-4a22-6960",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true,
+                "childName": "Headhunter Task Force"
+              }
+            ],
+            "type": "add",
+            "value": "b6a1-a3f9-16eb-2d31",
+            "field": "category"
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "childId": "8810-ebe3-94f2-8eab",
+                "shared": true,
+                "childName": "Tank Ace Character",
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "add",
+            "value": "9cfd-1c32-585f-7d5c",
+            "field": "category"
           }
         ],
         "type": "model",
@@ -8876,7 +8891,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 145
           },
           {
             "name": "Crusade Points",
@@ -9339,7 +9354,14 @@
                     "hidden": false,
                     "id": "3144-17de-9e9c-18fe",
                     "type": "selectionEntry",
-                    "targetId": "395-4b75-b9b2-7a5c"
+                    "targetId": "395-4b75-b9b2-7a5c",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 10
+                      }
+                    ]
                   }
                 ],
                 "constraints": [
@@ -9561,44 +9583,8 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "cf4f-5c50-4a22-6960",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true,
-                "childName": "Headhunter Task Force"
-              }
-            ],
-            "type": "add",
-            "value": "b6a1-a3f9-16eb-2d31",
-            "field": "category"
-          },
-          {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "childId": "8810-ebe3-94f2-8eab",
-                "shared": true,
-                "childName": "Tank Ace Character",
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ],
-            "type": "add",
-            "value": "9cfd-1c32-585f-7d5c",
-            "field": "category"
-          },
-          {
             "type": "increment",
-            "value": 10,
+            "value": 20,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -9636,6 +9622,42 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cf4f-5c50-4a22-6960",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true,
+                "childName": "Headhunter Task Force"
+              }
+            ],
+            "type": "add",
+            "value": "b6a1-a3f9-16eb-2d31",
+            "field": "category"
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "childId": "8810-ebe3-94f2-8eab",
+                "shared": true,
+                "childName": "Tank Ace Character",
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "add",
+            "value": "9cfd-1c32-585f-7d5c",
+            "field": "category"
           }
         ],
         "type": "model",
@@ -9649,7 +9671,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -9930,7 +9952,14 @@
                     "import": true,
                     "name": "Orbital Comms Array",
                     "hidden": false,
-                    "id": "188a-9bc2-59f5-727d"
+                    "id": "188a-9bc2-59f5-727d",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 10
+                      }
+                    ]
                   },
                   {
                     "profiles": [
@@ -10105,7 +10134,14 @@
                     "hidden": false,
                     "id": "ec25-89a7-5d6d-1176",
                     "type": "selectionEntry",
-                    "targetId": "395-4b75-b9b2-7a5c"
+                    "targetId": "395-4b75-b9b2-7a5c",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 10
+                      }
+                    ]
                   }
                 ],
                 "constraints": [
@@ -10483,6 +10519,47 @@
         ],
         "modifiers": [
           {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 3,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "fa27-4bc1-72c9-894f",
+                        "shared": true,
+                        "childName": "Impulsor"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -10512,7 +10589,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 190
           },
           {
             "name": "Crusade Points",
@@ -10824,7 +10901,14 @@
                 "hidden": false,
                 "id": "23fc-deab-77f8-f2d9",
                 "type": "selectionEntry",
-                "targetId": "395-4b75-b9b2-7a5c"
+                "targetId": "395-4b75-b9b2-7a5c",
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 10
+                  }
+                ]
               },
               {
                 "entryLinks": [
@@ -11285,42 +11369,6 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "cf4f-5c50-4a22-6960",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true,
-                "childName": "Headhunter Task Force"
-              }
-            ],
-            "type": "add",
-            "value": "b6a1-a3f9-16eb-2d31",
-            "field": "category"
-          },
-          {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "childId": "8810-ebe3-94f2-8eab",
-                "shared": true,
-                "childName": "Tank Ace Character",
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ],
-            "type": "add",
-            "value": "9cfd-1c32-585f-7d5c",
-            "field": "category"
-          },
-          {
             "type": "increment",
             "value": 20,
             "field": "51b2-306e-1021-d207",
@@ -11360,6 +11408,42 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cf4f-5c50-4a22-6960",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true,
+                "childName": "Headhunter Task Force"
+              }
+            ],
+            "type": "add",
+            "value": "b6a1-a3f9-16eb-2d31",
+            "field": "category"
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "childId": "8810-ebe3-94f2-8eab",
+                "shared": true,
+                "childName": "Tank Ace Character",
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "add",
+            "value": "9cfd-1c32-585f-7d5c",
+            "field": "category"
           }
         ],
         "type": "model",
@@ -11373,7 +11457,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 245
+            "value": 265
           },
           {
             "name": "Crusade Points",
@@ -11882,7 +11966,14 @@
                     "hidden": false,
                     "id": "e1ee-27d5-2c7b-e88c",
                     "type": "selectionEntry",
-                    "targetId": "395-4b75-b9b2-7a5c"
+                    "targetId": "395-4b75-b9b2-7a5c",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 10
+                      }
+                    ]
                   }
                 ],
                 "constraints": [
@@ -12265,42 +12356,6 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "cf4f-5c50-4a22-6960",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true,
-                "childName": "Headhunter Task Force"
-              }
-            ],
-            "type": "add",
-            "value": "b6a1-a3f9-16eb-2d31",
-            "field": "category"
-          },
-          {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "childId": "8810-ebe3-94f2-8eab",
-                "shared": true,
-                "childName": "Tank Ace Character",
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ],
-            "type": "add",
-            "value": "9cfd-1c32-585f-7d5c",
-            "field": "category"
-          },
-          {
             "type": "increment",
             "value": 20,
             "field": "51b2-306e-1021-d207",
@@ -12340,6 +12395,42 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cf4f-5c50-4a22-6960",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true,
+                "childName": "Headhunter Task Force"
+              }
+            ],
+            "type": "add",
+            "value": "b6a1-a3f9-16eb-2d31",
+            "field": "category"
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "childId": "8810-ebe3-94f2-8eab",
+                "shared": true,
+                "childName": "Tank Ace Character",
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "add",
+            "value": "9cfd-1c32-585f-7d5c",
+            "field": "category"
           }
         ],
         "type": "model",
@@ -12353,7 +12444,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -13820,50 +13911,7 @@
         "import": true,
         "name": "Marshal",
         "hidden": false,
-        "id": "68dd-5f49-4f17-cd84",
-        "modifiers": [
-          {
-            "type": "increment",
-            "value": 10,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "self",
-                        "shared": true,
-                        "childName": "self"
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "68dd-5f49-4f17-cd84",
-                        "shared": true,
-                        "childName": "Marshal"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        ]
+        "id": "68dd-5f49-4f17-cd84"
       },
       {
         "infoLinks": [
@@ -14170,7 +14218,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 60
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -15360,7 +15408,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 220
+            "value": 230
           }
         ],
         "constraints": [
@@ -16007,6 +16055,47 @@
         ],
         "modifiers": [
           {
+            "type": "increment",
+            "value": 20,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "8525-2de1-14fd-c1f5",
+                        "shared": true,
+                        "childName": "Land Raider Crusader"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -16041,47 +16130,6 @@
             "type": "add",
             "value": "9cfd-1c32-585f-7d5c",
             "field": "category"
-          },
-          {
-            "type": "increment",
-            "value": 20,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "self",
-                        "shared": true,
-                        "childName": "self"
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "8525-2de1-14fd-c1f5",
-                        "shared": true,
-                        "childName": "Land Raider Crusader"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
           }
         ],
         "type": "model",
@@ -16132,7 +16180,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -17045,7 +17093,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 160,
+            "value": 210,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -17057,6 +17105,47 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "increment",
+            "value": 15,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "a499-86fa-4d0c-b06d",
+                        "shared": true,
+                        "childName": "Sternguard Veteran Squad"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -17479,7 +17568,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 190
           },
           {
             "name": "Crusade Points",
@@ -18027,7 +18116,14 @@
                             "hidden": false,
                             "id": "6061-f4ec-6214-8cd6",
                             "type": "selectionEntry",
-                            "targetId": "19af-a336-8adb-60e7"
+                            "targetId": "19af-a336-8adb-60e7",
+                            "costs": [
+                              {
+                                "name": "pts",
+                                "typeId": "51b2-306e-1021-d207",
+                                "value": 10
+                              }
+                            ]
                           }
                         ],
                         "type": "upgrade",
@@ -18248,7 +18344,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 320,
+            "value": 380,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -18260,6 +18356,47 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "increment",
+            "value": 40,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "80ad-6e62-65e3-e667",
+                        "shared": true,
+                        "childName": "Terminator Squad"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }

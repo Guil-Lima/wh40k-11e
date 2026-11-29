@@ -2952,6 +2952,22 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 330,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "d265-877b-e03d-30ca",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "lessThan",
@@ -4103,6 +4119,47 @@
         ],
         "modifiers": [
           {
+            "type": "increment",
+            "value": 15,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "a018-ca33-afd0-be83",
+                        "shared": true,
+                        "childName": "Bloodthirster"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "lessThan",
@@ -4167,46 +4224,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 15,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "a018-ca33-afd0-be83",
-                        "shared": true,
-                        "childName": "Bloodthirster"
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           }
@@ -6488,7 +6505,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -6527,6 +6544,47 @@
           }
         ],
         "modifiers": [
+          {
+            "type": "increment",
+            "value": 20,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "d1cc-e17a-f1a1-4349",
+                        "shared": true,
+                        "childName": "Rendmaster on Blood Throne"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "conditions": [
               {
@@ -6576,46 +6634,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 20,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "d1cc-e17a-f1a1-4349",
-                        "shared": true,
-                        "childName": "Rendmaster on Blood Throne"
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           }
@@ -7972,6 +7990,22 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 90,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "df9a-59b2-f464-59ad",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "lessThan",
@@ -8411,22 +8445,167 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 190,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
+                "type": "atLeast",
+                "value": 4,
                 "field": "selections",
                 "scope": "2f31-9132-b703-5fd8",
-                "value": 4,
-                "percentValue": false,
+                "childId": "model",
                 "shared": true,
                 "includeChildSelections": true,
-                "includeChildForces": false,
-                "childId": "model",
-                "type": "atLeast"
+                "includeChildForces": true
               }
-            ],
+            ]
+          },
+          {
             "type": "set",
+            "value": 95,
             "field": "51b2-306e-1021-d207",
-            "value": 180
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "d265-877b-e03d-30ca",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 210,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "d265-877b-e03d-30ca",
+                "shared": true,
+                "includeChildSelections": true
+              },
+              {
+                "type": "atLeast",
+                "value": 4,
+                "field": "selections",
+                "scope": "2f31-9132-b703-5fd8",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "increment",
+            "value": 20,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2f31-9132-b703-5fd8",
+                        "shared": true,
+                        "childName": "Bloodcrushers"
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "type": "notInstanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "primary-catalogue",
+                    "childId": "d265-877b-e03d-30ca",
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "increment",
+            "value": 40,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2f31-9132-b703-5fd8",
+                        "shared": true,
+                        "childName": "Bloodcrushers"
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "primary-catalogue",
+                    "childId": "d265-877b-e03d-30ca",
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
           },
           {
             "conditions": [
@@ -8477,46 +8656,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 10,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "2f31-9132-b703-5fd8",
-                        "shared": true,
-                        "childName": "Bloodcrushers"
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           }
@@ -9166,22 +9305,63 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 150,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
+                "type": "atLeast",
+                "value": 6,
                 "field": "selections",
                 "scope": "fd31-64a2-b20f-f0bc",
-                "value": 6,
-                "percentValue": false,
+                "childId": "model",
                 "shared": true,
                 "includeChildSelections": true,
-                "includeChildForces": false,
-                "childId": "model",
-                "type": "atLeast"
+                "includeChildForces": true
               }
-            ],
+            ]
+          },
+          {
             "type": "set",
+            "value": 80,
             "field": "51b2-306e-1021-d207",
-            "value": 150
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "d265-877b-e03d-30ca",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 150,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "d265-877b-e03d-30ca",
+                "shared": true,
+                "includeChildSelections": true
+              },
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "fd31-64a2-b20f-f0bc",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
           },
           {
             "conditions": [
@@ -10251,7 +10431,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -12154,6 +12334,47 @@
         ],
         "modifiers": [
           {
+            "type": "increment",
+            "value": 15,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "8e9f-aa9-17f5-e2d3",
+                        "shared": true,
+                        "childName": "Khorne Soul Grinder"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "lessThan",
@@ -12202,46 +12423,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 15,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "76fd-2f64-2ec0-e4b1",
-                        "shared": true,
-                        "childName": "Soul Grinder"
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           }
@@ -12816,6 +12997,47 @@
         ],
         "modifiers": [
           {
+            "type": "increment",
+            "value": 15,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "e1b1-146f-6f77-3a15",
+                        "shared": true,
+                        "childName": "Tzeentch Soul Grinder"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "lessThan",
@@ -12864,46 +13086,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 15,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "76fd-2f64-2ec0-e4b1",
-                        "shared": true,
-                        "childName": "Soul Grinder"
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           }
@@ -13471,6 +13653,47 @@
         ],
         "modifiers": [
           {
+            "type": "increment",
+            "value": 15,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "137e-d9b8-e764-c7cd",
+                        "shared": true,
+                        "childName": "Nurgle Soul Grinder"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "lessThan",
@@ -13519,46 +13742,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 15,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "76fd-2f64-2ec0-e4b1",
-                        "shared": true,
-                        "childName": "Soul Grinder"
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           }
@@ -14138,6 +14321,47 @@
         ],
         "modifiers": [
           {
+            "type": "increment",
+            "value": 15,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "5df-73b6-d758-14fc",
+                        "shared": true,
+                        "childName": "Slaanesh Soul Grinder"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "lessThan",
@@ -14186,46 +14410,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 15,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "76fd-2f64-2ec0-e4b1",
-                        "shared": true,
-                        "childName": "Soul Grinder"
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           }
@@ -17674,7 +17858,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 295
+            "value": 305
           },
           {
             "name": "Crusade Points",
@@ -18643,7 +18827,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 300
+            "value": 320
           },
           {
             "name": "Crusade Points",
@@ -18682,6 +18866,47 @@
           }
         ],
         "modifiers": [
+          {
+            "type": "increment",
+            "value": 20,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "3600-9f92-933-bf54",
+                        "shared": true,
+                        "childName": "Lord of Change"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "conditions": [
               {
@@ -18731,46 +18956,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 15,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "3600-9f92-933-bf54",
-                        "shared": true,
-                        "childName": "Lord of Change"
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           }
@@ -20678,7 +20863,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -22911,6 +23096,22 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 90,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "1069-10ff-3ba9-873b",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "lessThan",
@@ -23897,7 +24098,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 115
           },
           {
             "name": "Crusade Points",
@@ -23936,6 +24137,22 @@
           }
         ],
         "modifiers": [
+          {
+            "type": "set",
+            "value": 150,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "d265-877b-e03d-30ca",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
           {
             "conditions": [
               {
@@ -24261,22 +24478,21 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 130,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
+                "type": "atLeast",
+                "value": 4,
                 "field": "selections",
                 "scope": "5f23-4d6-f2f9-5973",
-                "value": 4,
-                "percentValue": false,
+                "childId": "model",
                 "shared": true,
                 "includeChildSelections": true,
-                "includeChildForces": false,
-                "childId": "model",
-                "type": "atLeast"
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "field": "51b2-306e-1021-d207",
-            "value": 130
+            ]
           },
           {
             "conditions": [
@@ -25965,22 +26181,21 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 160,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
+                "type": "atLeast",
+                "value": 4,
                 "field": "selections",
                 "scope": "550b-c5ab-5e27-f59b",
-                "value": 4,
-                "percentValue": false,
+                "childId": "model",
                 "shared": true,
                 "includeChildSelections": true,
-                "includeChildForces": false,
-                "childId": "model",
-                "type": "atLeast"
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "field": "51b2-306e-1021-d207",
-            "value": 160
+            ]
           },
           {
             "conditions": [
@@ -29209,6 +29424,47 @@
         ],
         "modifiers": [
           {
+            "type": "increment",
+            "value": 15,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "d490-6c4d-e83b-b183",
+                        "shared": true,
+                        "childName": "Great Unclean One"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "lessThan",
@@ -29257,47 +29513,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 15,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "self",
-                        "shared": true,
-                        "childName": "self"
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "d490-6c4d-e83b-b183",
-                        "shared": true,
-                        "childName": "Great Unclean One"
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           }
@@ -29790,10 +30005,51 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 60
           }
         ],
         "modifiers": [
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "7b06-189d-b11e-c189",
+                        "shared": true,
+                        "childName": "Poxbringer"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "conditions": [
               {
@@ -33406,22 +33662,21 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 90,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
+                "type": "atLeast",
+                "value": 4,
                 "field": "selections",
                 "scope": "e403-3a9-279e-41b7",
-                "value": 4,
-                "percentValue": false,
+                "childId": "model",
                 "shared": true,
                 "includeChildSelections": true,
-                "includeChildForces": false,
-                "childId": "model",
-                "type": "atLeast"
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "field": "51b2-306e-1021-d207",
-            "value": 90
+            ]
           },
           {
             "conditions": [
@@ -34406,7 +34661,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 70
+                "value": 0
               },
               {
                 "name": "Crusade Points",
@@ -34496,17 +34751,77 @@
                   }
                 ]
               }
-            ]
+            ],
+            "modifiers": []
           }
         ],
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 0
+            "value": 70
           }
         ],
         "modifiers": [
+          {
+            "type": "set",
+            "value": 140,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "2de0-5897-f724-a592",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 80,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "d265-877b-e03d-30ca",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 150,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "d265-877b-e03d-30ca",
+                "shared": true,
+                "includeChildSelections": true
+              },
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "2de0-5897-f724-a592",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
           {
             "conditions": [
               {
@@ -34776,22 +35091,21 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 220,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
+                "type": "atLeast",
+                "value": 4,
                 "field": "selections",
                 "scope": "d620-146a-41cd-f28f",
-                "value": 4,
-                "percentValue": false,
+                "childId": "model",
                 "shared": true,
                 "includeChildSelections": true,
-                "includeChildForces": false,
-                "childId": "model",
-                "type": "atLeast"
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "field": "51b2-306e-1021-d207",
-            "value": 220
+            ]
           },
           {
             "conditions": [
@@ -37028,7 +37342,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 340
+            "value": 315
           },
           {
             "name": "Crusade Points",
@@ -38173,7 +38487,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 255
+            "value": 265
           },
           {
             "name": "Crusade Points",
@@ -38212,6 +38526,47 @@
           }
         ],
         "modifiers": [
+          {
+            "type": "increment",
+            "value": 15,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "a903-dd97-339d-6899",
+                        "shared": true,
+                        "childName": "Keeper of Secrets"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "conditions": [
               {
@@ -38261,46 +38616,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 15,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "a903-dd97-339d-6899",
-                        "shared": true,
-                        "childName": "Keeper of Secrets"
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           }
@@ -40800,7 +41115,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 115
           },
           {
             "name": "Crusade Points",
@@ -40824,6 +41139,47 @@
           }
         ],
         "modifiers": [
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "36df-8f40-8a6b-7d4c",
+                        "shared": true,
+                        "childName": "Contorted Epitome"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "conditions": [
               {
@@ -43588,7 +43944,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -43969,22 +44325,115 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 190,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
+                "type": "atLeast",
+                "value": 4,
                 "field": "selections",
                 "scope": "d1ee-8d05-4fae-1727",
-                "value": 4,
-                "percentValue": false,
+                "childId": "model",
                 "shared": true,
                 "includeChildSelections": true,
-                "includeChildForces": false,
-                "childId": "model",
-                "type": "atLeast"
+                "includeChildForces": true
               }
-            ],
+            ]
+          },
+          {
             "type": "set",
+            "value": 90,
             "field": "51b2-306e-1021-d207",
-            "value": 180
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "03fe-a162-4c02-f07b",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 190,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "03fe-a162-4c02-f07b",
+                "shared": true,
+                "includeChildSelections": true
+              },
+              {
+                "type": "atLeast",
+                "value": 4,
+                "field": "selections",
+                "scope": "d1ee-8d05-4fae-1727",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "increment",
+            "value": 25,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "d1ee-8d05-4fae-1727",
+                        "shared": true,
+                        "childName": "Fiends"
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "type": "notInstanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "primary-catalogue",
+                    "childId": "03fe-a162-4c02-f07b",
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
           },
           {
             "conditions": [
@@ -44641,22 +45090,21 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 155,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
+                "type": "atLeast",
+                "value": 6,
                 "field": "selections",
                 "scope": "112d-8078-777f-76a5",
-                "value": 6,
-                "percentValue": false,
+                "childId": "model",
                 "shared": true,
                 "includeChildSelections": true,
-                "includeChildForces": false,
-                "childId": "model",
-                "type": "atLeast"
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "field": "51b2-306e-1021-d207",
-            "value": 155
+            ]
           },
           {
             "conditions": [
@@ -45550,7 +45998,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 85
           }
         ],
         "modifierGroups": [
@@ -46384,7 +46832,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 80
+                "value": 0
               },
               {
                 "name": "Crusade Points",
@@ -46413,17 +46861,35 @@
             "collective": false,
             "import": true,
             "type": "model",
-            "sortIndex": 3
+            "sortIndex": 3,
+            "modifiers": []
           }
         ],
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 0
+            "value": 80
           }
         ],
         "modifiers": [
+          {
+            "type": "set",
+            "value": 160,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "e8d-bf22-b29-d20e",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
           {
             "conditions": [
               {
@@ -59604,7 +60070,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 0
+                    "value": 25
                   }
                 ],
                 "modifiers": [
@@ -60085,7 +60551,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 10
+                    "value": 15
                   },
                   {
                     "name": "Crusade Points",
@@ -60207,7 +60673,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 25
+                    "value": 20
                   },
                   {
                     "name": "Crusade Points",
@@ -60339,7 +60805,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 25
                   },
                   {
                     "name": "Crusade Points",

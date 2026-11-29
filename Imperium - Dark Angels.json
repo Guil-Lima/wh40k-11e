@@ -532,7 +532,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -969,7 +969,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 100
           }
         ],
         "infoLinks": [
@@ -1684,7 +1684,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -2285,7 +2285,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 110
           }
         ],
         "selectionEntryGroups": [
@@ -2713,7 +2713,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 80
           }
         ],
         "infoLinks": [
@@ -3280,7 +3280,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 285
+            "value": 415
           },
           {
             "name": "Crusade Points",
@@ -3665,7 +3665,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 80
           }
         ],
         "infoLinks": [
@@ -4429,7 +4429,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 195
+            "value": 200
           }
         ],
         "constraints": [
@@ -4860,7 +4860,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 200
+            "value": 190
           }
         ],
         "constraints": [
@@ -5410,7 +5410,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -7045,7 +7045,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -8292,7 +8292,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 150,
+            "value": 170,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -10629,7 +10629,7 @@
         "modifiers": [
           {
             "type": "increment",
-            "value": 10,
+            "value": 20,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -10831,7 +10831,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 240
+            "value": 255
           },
           {
             "name": "Crusade Points",
@@ -11606,7 +11606,7 @@
                 "localConditionGroups": [
                   {
                     "type": "atLeast",
-                    "value": 1,
+                    "value": 2,
                     "scope": "parent",
                     "field": "selections",
                     "includeChildSelections": true,
@@ -11750,13 +11750,13 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 190
           }
         ],
         "modifiers": [
           {
             "type": "set",
-            "value": 330,
+            "value": 380,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -11768,6 +11768,47 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "increment",
+            "value": 40,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "6135-d842-8e61-889d",
+                        "shared": true,
+                        "childName": "Deathwing Terminator Squad"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -12598,7 +12639,14 @@
                             "hidden": false,
                             "id": "f0e7-14d3-ba48-d28c",
                             "type": "selectionEntry",
-                            "targetId": "da0b-ae86-a275-13f1"
+                            "targetId": "da0b-ae86-a275-13f1",
+                            "costs": [
+                              {
+                                "name": "pts",
+                                "typeId": "51b2-306e-1021-d207",
+                                "value": 10
+                              }
+                            ]
                           },
                           {
                             "constraints": [
@@ -13303,13 +13351,13 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 90
           }
         ],
         "modifiers": [
           {
             "type": "set",
-            "value": 170,
+            "value": 180,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -13326,7 +13374,7 @@
           },
           {
             "type": "increment",
-            "value": 10,
+            "value": 15,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {

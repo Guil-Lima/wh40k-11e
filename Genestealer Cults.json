@@ -109,7 +109,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 140
           },
           {
             "name": "Crusade Points",
@@ -174,7 +174,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 300,
+            "value": 280,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -3325,7 +3325,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 150,
+            "value": 140,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -5399,7 +5399,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -5485,6 +5485,23 @@
               {
                 "type": "atLeast",
                 "value": 6,
+                "field": "selections",
+                "scope": "3a81-2b84-bf4c-4f85",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 150,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 10,
                 "field": "selections",
                 "scope": "3a81-2b84-bf4c-4f85",
                 "childId": "model",
@@ -9113,7 +9130,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 110
           }
         ],
         "constraints": [
@@ -10275,7 +10292,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           }
         ],
         "constraints": [
@@ -11134,7 +11151,50 @@
         "import": true,
         "name": "Goliath Truck",
         "hidden": false,
-        "id": "1d1-f0d2-b810-12fe"
+        "id": "1d1-f0d2-b810-12fe",
+        "modifiers": [
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 3,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "1d1-f0d2-b810-12fe",
+                        "shared": true,
+                        "childName": "Goliath Truck"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -11253,7 +11313,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 150,
+            "value": 140,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -15566,7 +15626,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 145,
+            "value": 135,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -18160,7 +18220,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 60
+            "value": 50
           }
         ],
         "constraints": [
@@ -19454,7 +19514,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -20236,7 +20296,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 75
           }
         ],
         "constraints": [
@@ -21703,7 +21763,50 @@
         "import": true,
         "name": "Reductus Saboteur",
         "hidden": false,
-        "id": "4565-bd65-9e8b-284d"
+        "id": "4565-bd65-9e8b-284d",
+        "modifiers": [
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "4565-bd65-9e8b-284d",
+                        "shared": true,
+                        "childName": "Reductus Saboteur"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -21742,7 +21845,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 60
           }
         ],
         "constraints": [
@@ -25015,7 +25118,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -25080,7 +25183,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 130,
+            "value": 120,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {

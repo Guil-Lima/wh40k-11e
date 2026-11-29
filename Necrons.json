@@ -2650,7 +2650,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 0
+                    "value": 30
                   }
                 ],
                 "modifiers": [
@@ -12670,7 +12670,7 @@
                   {
                     "name": "Detachment Points",
                     "typeId": "82ae-1066-5107-6ae0",
-                    "value": 3
+                    "value": 2
                   }
                 ],
                 "constraints": [
@@ -15558,7 +15558,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -16531,7 +16531,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -17282,14 +17282,57 @@
         "import": true,
         "name": "Skorpekh Lord",
         "hidden": false,
-        "id": "c401-d95f-c5ce-7738"
+        "id": "c401-d95f-c5ce-7738",
+        "modifiers": [
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "c401-d95f-c5ce-7738",
+                        "shared": true,
+                        "childName": "Skorpekh Lord"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -21477,8 +21520,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -21502,7 +21546,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 65
           }
         ],
         "categoryLinks": [
@@ -22092,7 +22136,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -22750,23 +22794,6 @@
         "id": "5b7d-54ea-f7a8-9688",
         "modifiers": [
           {
-            "type": "set",
-            "value": 2,
-            "field": "4363-bd37-61aa-e46c",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
             "type": "increment",
             "value": 10,
             "field": "51b2-306e-1021-d207",
@@ -22788,8 +22815,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -22803,6 +22831,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "4363-bd37-61aa-e46c",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -22994,7 +23039,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -23423,7 +23468,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -23966,6 +24011,9 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 190,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -23974,13 +24022,10 @@
                 "scope": "58e9-5212-f5a6-c12d",
                 "childId": "model",
                 "shared": true,
-                "id": "db70-3966-b824-3330",
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 190,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
             "type": "append",
@@ -24330,7 +24375,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -24397,6 +24442,9 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 130,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -24405,13 +24453,10 @@
                 "scope": "f81-b23c-e183-39d7",
                 "childId": "model",
                 "shared": true,
-                "id": "db70-3966-b824-3330",
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 140,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
             "conditionGroups": [
@@ -25146,7 +25191,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -26471,6 +26516,9 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 160,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -26479,13 +26527,10 @@
                 "scope": "c4e3-f6b0-f3aa-9d90",
                 "childId": "model",
                 "shared": true,
-                "id": "db70-3966-b824-3330",
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 160,
-            "field": "51b2-306e-1021-d207"
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -27208,6 +27253,9 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 120,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -27216,13 +27264,10 @@
                 "scope": "b7d7-14c9-63c1-ded5",
                 "childId": "model",
                 "shared": true,
-                "id": "db70-3966-b824-3330",
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 120,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
             "type": "increment",
@@ -27246,8 +27291,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -27937,6 +27983,9 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 100,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -27945,13 +27994,10 @@
                 "scope": "c219-a708-f5b0-f0e7",
                 "childId": "model",
                 "shared": true,
-                "id": "db70-3966-b824-3330",
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 100,
-            "field": "51b2-306e-1021-d207"
+            ]
           }
         ],
         "profiles": [
@@ -29321,6 +29367,9 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 170,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -29329,13 +29378,10 @@
                 "scope": "66e-26f2-7c38-e4d8",
                 "childId": "model",
                 "shared": true,
-                "id": "ef32-2f6b-da53-db48",
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 170,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
             "type": "increment",
@@ -29347,7 +29393,7 @@
                 "localConditionGroups": [
                   {
                     "type": "atLeast",
-                    "value": 1,
+                    "value": 2,
                     "scope": "parent",
                     "field": "selections",
                     "includeChildSelections": true,
@@ -29359,8 +29405,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -30536,8 +30583,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -33166,8 +33214,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -34220,6 +34269,9 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 80,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -34228,13 +34280,10 @@
                 "scope": "259b-a8e3-928f-1d0c",
                 "childId": "model",
                 "shared": true,
-                "id": "a9ae-d3af-8847-b3be",
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 80,
-            "field": "51b2-306e-1021-d207"
+            ]
           }
         ],
         "entryLinks": [
@@ -34566,6 +34615,9 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 150,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -34574,13 +34626,10 @@
                 "scope": "c6db-9736-4d53-3ef6",
                 "childId": "model",
                 "shared": true,
-                "id": "db70-3966-b824-3330",
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 145,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
             "type": "increment",
@@ -35295,6 +35344,9 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 140,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -35303,12 +35355,10 @@
                 "scope": "77d-d442-a3-422c",
                 "childId": "model",
                 "shared": true,
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 140,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
             "type": "increment",
@@ -35332,8 +35382,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -36330,6 +36381,9 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 160,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -36338,12 +36392,10 @@
                 "scope": "6829-6dcb-b342-afe4",
                 "childId": "model",
                 "shared": true,
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 160,
-            "field": "51b2-306e-1021-d207"
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -37349,6 +37401,9 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 220,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -37357,13 +37412,10 @@
                 "scope": "a022-9bf6-f08b-c416",
                 "childId": "model",
                 "shared": true,
-                "id": "f080-bdee-2b3b-843d",
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 220,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
             "type": "increment",
@@ -37387,8 +37439,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -38009,7 +38062,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -39360,7 +39413,7 @@
         "modifiers": [
           {
             "type": "increment",
-            "value": 20,
+            "value": 30,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -39380,8 +39433,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -39533,6 +39587,9 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 55,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -39541,15 +39598,15 @@
                 "scope": "6f72-b8f7-fd8d-5c2c",
                 "childId": "model",
                 "shared": true,
-                "id": "37a3-66bd-b138-9f7f",
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 55,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
+            "type": "set",
+            "value": 80,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -39558,15 +39615,15 @@
                 "scope": "6f72-b8f7-fd8d-5c2c",
                 "childId": "model",
                 "shared": true,
-                "id": "37a3-66bd-b138-9f7f",
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 80,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
+            "type": "set",
+            "value": 190,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -39575,17 +39632,14 @@
                 "scope": "6f72-b8f7-fd8d-5c2c",
                 "childId": "model",
                 "shared": true,
-                "id": "37a3-66bd-b138-9f7f",
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 160,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
             "type": "increment",
-            "value": 10,
+            "value": 30,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -39605,8 +39659,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -40402,7 +40457,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 50
+                    "value": 0
                   },
                   {
                     "name": "Crusade Points",
@@ -40465,7 +40520,8 @@
                 "import": true,
                 "name": "Destroyer w/ enmitic exterminator",
                 "hidden": false,
-                "id": "72a9-5a40-3553-43e6"
+                "id": "72a9-5a40-3553-43e6",
+                "modifiers": []
               },
               {
                 "constraints": [
@@ -40583,7 +40639,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 50
+                    "value": 0
                   },
                   {
                     "name": "Crusade Points",
@@ -40646,7 +40702,8 @@
                 "import": true,
                 "name": "Destroyer w/ gauss destructor",
                 "hidden": false,
-                "id": "a184-1eed-7423-2f21"
+                "id": "a184-1eed-7423-2f21",
+                "modifiers": []
               }
             ],
             "constraints": [
@@ -40994,6 +41051,40 @@
         "id": "d9ea-2965-24-d3a3",
         "modifiers": [
           {
+            "type": "set",
+            "value": 100,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "d9ea-2965-24-d3a3",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 165,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 3,
+                "field": "selections",
+                "scope": "d9ea-2965-24-d3a3",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "type": "increment",
             "value": 10,
             "field": "51b2-306e-1021-d207",
@@ -41015,8 +41106,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -41033,6 +41125,13 @@
               }
             ]
           }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 50
+          }
         ]
       },
       {
@@ -41040,7 +41139,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 130
           },
           {
             "name": "Crusade Points",
@@ -44272,24 +44371,6 @@
         "modifiers": [
           {
             "type": "increment",
-            "value": 6,
-            "field": "e703-ecb6-5ce7-aec1",
-            "affects": "profiles.Unit",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "7e16-552d-f3a9-035f",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "The Phaeron's Armoury"
-              }
-            ]
-          },
-          {
-            "type": "increment",
             "value": 30,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
@@ -44310,8 +44391,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -44327,6 +44409,24 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "increment",
+            "value": 6,
+            "field": "e703-ecb6-5ce7-aec1",
+            "affects": "profiles.Unit",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "7e16-552d-f3a9-035f",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "The Phaeron's Armoury"
+              }
+            ]
           }
         ]
       },
@@ -44335,7 +44435,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 445
+            "value": 465
           },
           {
             "name": "Crusade Points",
@@ -45167,25 +45267,7 @@
         "modifiers": [
           {
             "type": "increment",
-            "value": 6,
-            "field": "e703-ecb6-5ce7-aec1",
-            "affects": "profiles.Unit",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "7e16-552d-f3a9-035f",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "The Phaeron's Armoury"
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 20,
+            "value": 40,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -45205,8 +45287,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -45220,6 +45303,24 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "increment",
+            "value": 6,
+            "field": "e703-ecb6-5ce7-aec1",
+            "affects": "profiles.Unit",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "7e16-552d-f3a9-035f",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "The Phaeron's Armoury"
               }
             ]
           }
@@ -46110,24 +46211,6 @@
         "modifiers": [
           {
             "type": "increment",
-            "value": 6,
-            "field": "e703-ecb6-5ce7-aec1",
-            "affects": "profiles.Unit",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "force",
-                "childId": "7e16-552d-f3a9-035f",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "The Phaeron's Armoury"
-              }
-            ]
-          },
-          {
-            "type": "increment",
             "value": 20,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
@@ -46148,8 +46231,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -46165,6 +46249,24 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "increment",
+            "value": 6,
+            "field": "e703-ecb6-5ce7-aec1",
+            "affects": "profiles.Unit",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "7e16-552d-f3a9-035f",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "The Phaeron's Armoury"
+              }
+            ]
           }
         ]
       },
@@ -46173,7 +46275,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 400
+            "value": 420
           },
           {
             "name": "Crusade Points",
@@ -47204,14 +47306,15 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 60
+                "value": 0
               }
             ],
             "type": "model",
             "import": true,
             "name": "Convergence of Dominion Starstele",
             "hidden": false,
-            "id": "3350-d49-4d4e-2c34"
+            "id": "3350-d49-4d4e-2c34",
+            "modifiers": []
           }
         ],
         "type": "unit",
@@ -47228,6 +47331,49 @@
             "type": "selectionEntryGroup",
             "targetId": "paaa-8856-a358-91fb",
             "sortIndex": 4
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 60
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 120,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "919f-7076-c827-b844",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 180,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 3,
+                "field": "selections",
+                "scope": "919f-7076-c827-b844",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
           }
         ]
       },
@@ -48813,6 +48959,9 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 170,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -48821,13 +48970,10 @@
                 "scope": "a7e1-5b53-1d89-e1e3",
                 "childId": "model",
                 "shared": true,
-                "id": "8f66-a632-ad59-81d4",
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 170,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
             "conditions": [
@@ -50934,8 +51080,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -54270,7 +54417,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 50
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -55895,7 +56042,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 195
           },
           {
             "name": "Crusade Points",
