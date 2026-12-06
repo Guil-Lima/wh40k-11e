@@ -844,7 +844,7 @@
           {
             "characteristics": [
               {
-                "$text": "In your Command phase, you can select one friendly TERMAGANTS unit within 6\" of this model and return up to D3+3 destroyed TERMAGANT models to that unit. A TERMAGANTS unit cannot be selected for this ability more than once per phase.",
+                "$text": "In your Command phase, you can select one friendly TERMAGANTS unit within 6\" of this model and return up to D3+3 destroyed models to that unit. A TERMAGANTS unit cannot be selected for this ability more than once per phase.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -1344,7 +1344,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -1658,7 +1658,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a **stratagem**, you can use this ability. If you do increase the CP cost of that use of that **stratagem** by 1CP."
+                "$text": "If this model is your WARLORD, each time your opponent targets a unit from their army with a Stratagem, if that unit is within 12\" of this model, increase the cost of that use of that Stratagem by 1CP.\nDesigner's Note: This ability takes precedence over the Lord of Deceit ability presented in the Balance Dataslate June 2024."
               }
             ],
             "id": "4b18-f7de-620b-3b73",
@@ -3008,7 +3008,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 130
           }
         ],
         "entryLinks": [
@@ -4404,7 +4404,7 @@
           {
             "characteristics": [
               {
-                "$text": "At the start of the Fight phase, select one of the following:\n- Aggression Imperative: Until the end of the phase, each time a model in this unit makes a melee attack, re-roll a Hit roll of 1.\n- Bioregeneration: Until the end of the phase, each time a saving throw if made for a model in this unit, re-roll a saving throw of 1.",
+                "$text": "In the Fight phase, when this unit is selected to fight or when an enemy unit targets this unit, you can select one of the following:\n■ This unit's melee attacks have +1 S.\n■ Or: This unit has +1 T.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -5446,7 +5446,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 60
+            "value": 55
           }
         ],
         "modifiers": [
@@ -7952,7 +7952,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 120
           }
         ],
         "entryLinks": [
@@ -8450,7 +8450,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 160,
+            "value": 170,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -9165,27 +9165,13 @@
           {
             "characteristics": [
               {
-                "$text": "If one or more Neurotyrants from your army are on the battlefield when you unleash the Shadow in the Warp, subtract 1 from the Battle-shock test each enemy unit on the battlefield must take as a result.",
+                "$text": "If one or more models from your army with this ability are on the battlefield when you unleash the Shadow in the Warp, subtract 1 from the Battle-shock test each enemy unit on the battlefield must take as a result.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
             "id": "0f27-7f4d-4bd3-43f1",
             "name": "Psychic Terror (Psychic)",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "In your Command phase, you can select up to two friendly Tyranids units within 18\" of this model’s unit. Until the start of your next Command phase, the selected units are always considered to be within Synapse Range of your army.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "id": "808e-ed23-9487-8b66",
-            "name": "Synaptic Relays",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -9203,6 +9189,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "f6b2-d409-9b06-a66b"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Command phase, you can select up to two friendly TYRANIDS units within 18\" of this model's unit. Until the start of your next Command phase, the selected units are always considered to be within Synapse Range of your army.\nDesigner's Note: Place a Neuroloid token next to each selected unit to remind you."
+              }
+            ],
+            "name": "Neuroloids",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "7fef-ec15-58d3-8753"
           }
         ],
         "infoLinks": [
@@ -9289,7 +9289,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 120
           }
         ],
         "entryLinks": [
@@ -10399,7 +10399,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 45
+            "value": 40
           },
           {
             "name": "Crusade Points",
@@ -10448,7 +10448,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 65,
+            "value": 70,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -10465,7 +10465,7 @@
           },
           {
             "type": "set",
-            "value": 95,
+            "value": 100,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -11815,7 +11815,7 @@
           {
             "characteristics": [
               {
-                "$text": "While a friendly TYRANIDS unit is within 6\" of this unit, each time a ranged attack targets that unit, models in that unit have the Benefit of Cover against that attack. In addition, while a friendly TYRANIDS unit (excluding MONSTERS) is within 6\" of this unit, models in that unit have the Stealth ability",
+                "$text": "Friendly TYRANIDS units within 6\" of this unit have Stealth.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -12302,7 +12302,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this unit is within Synapse Range of your friendly **^^Tyranids^^** unit (excluding **^^Neurogaunt^^** units), it has the **^^Synapse^^** keyword.",
+                "$text": "While this unit is within Synapse Range of a friendly TYRANIDS unit (excluding NEUROGAUNT units), it has the SYNAPSE keyword.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -13149,13 +13149,13 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           }
         ],
         "modifiers": [
           {
             "type": "set",
-            "value": 200,
+            "value": 190,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -13175,7 +13175,7 @@
           {
             "characteristics": [
               {
-                "$text": "While an enemy unit is within 6\" of this unit, if it contains a Neurothrope, each time that enemy unit fails a Battle-shock test, it suffers D3 mortal wounds and one model in this unit regains up to D3 lost wounds.",
+                "$text": "While an enemy unit is within 6\" of this unit, if this unit contains a Neurothrope, each time that enemy unit fails a Battle-shock test, it suffers D3 mortal wounds and one model in this unit regains up to D3 lost wounds.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -14120,7 +14120,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 135
           },
           {
             "name": "Crusade Points",
@@ -14723,7 +14723,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 60
+                "value": 40
               }
             ],
             "constraints": [
@@ -15241,7 +15241,14 @@
         "import": true,
         "name": "Biovores",
         "hidden": false,
-        "id": "3f2c-85ec-d83c-4a2f"
+        "id": "3f2c-85ec-d83c-4a2f",
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 20
+          }
+        ]
       },
       {
         "constraints": [
@@ -18496,7 +18503,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 180
+            "value": 170
           },
           {
             "name": "Crusade Points",
@@ -19718,7 +19725,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "At the end of your opponent's Fight phase, you can do one of the following: - Select one visible enemy unit (excluding Lone Operative units) within 24\" of this unit and roll six D6 for that unit: for each 3+, that unit suffers 1 mortal wound. - Add a new SPORE MINES unit containing D3 models to your army and set it up anywhere on the battlefield that is within 6\" of this model and more than 8\" horizontally away from all enemy units. You cannot select this option for more than one model per turn."
+                "$text": "At the end of your opponent's Fight phase, you can do one of the following:\n■ Select one visible enemy unit (excluding Lone Operative units) within 24\" of this unit and roll six D6 for that unit: for each 3+, that unit suffers 1 mortal wound.\n■ Add a new SPORE MINES unit containing D3 models to your army and set it up anywhere on the battlefield that is within 6\" of this model and more than 8\" horizontally away from all enemy units. You cannot select this option for more than one model per turn."
               }
             ],
             "name": "Spore Mine Cysts",
@@ -20463,7 +20470,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Once per turn, in your shooting phase, when selected to shoot, one unit with this ability can use it instead of making any attacks with it's ranged weapons. If it does, you can add one new **MUCOLID SPORES** containing 1 model to your army and set it up anywhere on the battlefield that is wholly within 18\" of this model and more than 8\" horizontally away from all enemy units."
+                "$text": "Once per turn, in your Shooting phase, when selected to shoot, one unit with this ability can use it instead of making any attacks with its ranged weapons. If it does, you can add one new MUCOLID SPORES unit containing 1 model to your army and set it up anywhere on the battlefield that is wholly within 18\" of this model and more than 8\" horizontally away from all enemy units."
               }
             ],
             "name": "Seed Mucolids",
@@ -20912,7 +20919,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Hive Defences",
+                        "$text": "-",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -21055,7 +21062,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model makes a melee attack that targets a unit that is below its Starting Strength, add 1 to the Hit roll. If that target is also Below Half strength, add 1 to the Wound roll as well.",
+                "$text": "Each time this model makes a melee attack that targets a unit that is below its Starting Strength, add 1 to the Hit roll. If that target is also Below Half-strength, add 1 to the Wound roll as well.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -21912,13 +21919,13 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 50
           }
         ],
         "modifiers": [
           {
             "type": "set",
-            "value": 110,
+            "value": 100,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -25240,7 +25247,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a model in this unit makes an attack, re-roll a Hit roll of 1. If the target is within range of one or more objective markers, re-roll a Wound roll 1 as well.",
+                "$text": "Each time a model in this unit makes an attack, re-roll a Hit roll of 1. If the target is within range of one or more objective markers, re-roll a Wound roll of 1 as well.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -27405,32 +27412,6 @@
             "hidden": false,
             "targetId": "286e-4c57-b171-2344",
             "type": "profile"
-          },
-          {
-            "name": "Protean Purpose",
-            "id": "89e0-62a6-ab3c-ebc6",
-            "hidden": false,
-            "targetId": "8632-ccbf-8430-3428",
-            "type": "profile",
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "conditions": [
-                  {
-                    "type": "lessThan",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "8d8b-a030-83d5-f4e6",
-                    "shared": true,
-                    "childName": "Talons of the Norn Queen",
-                    "includeChildSelections": true
-                  }
-                ]
-              }
-            ]
           }
         ],
         "profiles": [
@@ -27481,7 +27462,7 @@
           {
             "characteristics": [
               {
-                "$text": "Once per turn, when an enemy unit within Engagement Range of this unit is chosen to Fall Back, roll one D6; on a 2+, that unit suffers D6 mortal wounds.",
+                "$text": "Once per turn, when an enemy unit within Engagement Range of this model is selected to Fall Back, roll one D6: on a 2+, that unit suffers D6 mortal wounds.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -28132,6 +28113,20 @@
             "typeName": "Unit",
             "hidden": false,
             "id": "5942-e5c1-8f5d-b94c"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model has the Feel No Pain 4+ ability against mortal wounds."
+              }
+            ],
+            "name": "Unnatural Resilience",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "f5d5-6746-7f74-7d5a"
           }
         ],
         "infoLinks": [
@@ -28176,32 +28171,6 @@
             "type": "rule",
             "id": "9e03-1d20-f543-514e",
             "targetId": "86aa-437f-260b-5cad"
-          },
-          {
-            "name": "Protean Purpose",
-            "id": "495e-d8a2-095b-b857",
-            "hidden": false,
-            "targetId": "8632-ccbf-8430-3428",
-            "type": "profile",
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "conditions": [
-                  {
-                    "type": "lessThan",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "8d8b-a030-83d5-f4e6",
-                    "shared": true,
-                    "childName": "Talons of the Norn Queen",
-                    "includeChildSelections": true
-                  }
-                ]
-              }
-            ]
           }
         ],
         "categoryLinks": [
@@ -31940,7 +31909,7 @@
       {
         "characteristics": [
           {
-            "$text": "Each time this unit or an enemy unit ends a move, for each model in this unit within 3\" of one or more enemy units, select one of those enemy units. That model in this unit is destroyed, then roll one D6: on a 2-5, that enemy unit suffers D3 mortal wounds; on a 6 that enemy unit suffers D6 mortal wounds.",
+            "$text": "Each time this unit or an enemy unit ends a move, for each model in this unit that is within 3\" of one or more enemy units, select one of those enemy units. That model in this unit is destroyed, then roll one D6: on a 2-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers D6 mortal wounds.",
             "name": "Description",
             "typeId": "9b8f-694b-e5e-b573"
           }
@@ -32056,7 +32025,7 @@
       {
         "characteristics": [
           {
-            "$text": "At the start of the first battle round, select one of the following:\n- Select one enemy unit. Until the end of the battle, each time this model makes an attack that targets that unit you can re-roll the Hit roll and you can re-roll the Wound roll\n- Select one objective marker. Until the end of the battle, while this model is within range of that objective marker, it has the Feel No Pain 5+ ability and an Objective Control characteristic of 15.",
+            "$text": "At the start of the first battle round, select one of the following:\n■ Select one enemy unit. Until the end of the battle, each time this model makes an attack that targets that unit, you can re-roll the Hit roll and you can re-roll the Wound roll.\n■ Select one objective marker. Until the end of the battle, while this model is within range of that objective marker, it has the Feel No Pain 5+ ability and an Objective Control characteristic of 15.",
             "name": "Description",
             "typeId": "9b8f-694b-e5e-b573"
           }

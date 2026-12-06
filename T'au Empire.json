@@ -1041,7 +1041,7 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+                "$text": "Once per battle round, you can target this model's unit with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -1313,7 +1313,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -5546,7 +5546,7 @@
           {
             "characteristics": [
               {
-                "$text": "In your Command phase, roll one D6: on a 4+, you gain 1CP.",
+                "$text": "At the end of your Command phase, roll one D6: on a 4+, you gain 1CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -8259,7 +8259,7 @@
           {
             "characteristics": [
               {
-                "$text": "In your Shooting phase, after this unit has shot, select one enemy INFANTRY unit hit by one or more of those attacks. Until the start of your next turn, while unit is on the battlefield, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                "$text": "In your Shooting phase, after this unit has shot, select one enemy INFANTRY unit hit by one or more of those attacks. Until the start of your next turn, while this unit is on the battlefield, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -9704,7 +9704,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -10400,7 +10400,7 @@
           {
             "characteristics": [
               {
-                "$text": "At the end of the your Command phase, if this unit within range of an objective marker you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.",
+                "$text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent's Level of Control over that objective marker is greater than yours at the end of a phase.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -10465,32 +10465,6 @@
             "type": "rule",
             "id": "6b6f-90d4-8899-2848",
             "targetId": "bec5-4288-34a6-ccfa"
-          },
-          {
-            "name": "Harnessed Alien Instincts",
-            "id": "76f4-5a3b-b431-ffa0",
-            "hidden": false,
-            "targetId": "88ee-544b-f15d-7570",
-            "type": "profile",
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "conditions": [
-                  {
-                    "type": "lessThan",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "97bc-1349-fb9d-c04f",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "childName": "Auxiliary Cadre"
-                  }
-                ]
-              }
-            ]
           }
         ],
         "constraints": [
@@ -11549,32 +11523,6 @@
             "type": "rule",
             "id": "42b5-8b21-35c1-b220",
             "targetId": "ada6-bac1-ffe0-d6f7"
-          },
-          {
-            "name": "Harnessed Alien Instincts",
-            "id": "d348-d99e-eabb-a7e9",
-            "hidden": false,
-            "targetId": "88ee-544b-f15d-7570",
-            "type": "profile",
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "conditions": [
-                  {
-                    "type": "lessThan",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "97bc-1349-fb9d-c04f",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "childName": "Auxiliary Cadre"
-                  }
-                ]
-              }
-            ]
           }
         ],
         "constraints": [
@@ -14341,32 +14289,6 @@
             "type": "rule",
             "id": "551f-7c42-61fa-4bbc",
             "targetId": "eeb6-c42-48f7-cc21"
-          },
-          {
-            "name": "Localised Stealth Projectors (Aura)",
-            "id": "ecd1-ac00-8436-6ba6",
-            "hidden": false,
-            "targetId": "b2d8-1aa1-f125-d1ff",
-            "type": "profile",
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "conditions": [
-                  {
-                    "type": "lessThan",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "97bc-1349-fb9d-c04f",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "childName": "Auxiliary Cadre"
-                  }
-                ]
-              }
-            ]
           }
         ],
         "constraints": [
@@ -15787,32 +15709,6 @@
             "type": "rule",
             "id": "2ba-c7db-ab32-d74e",
             "targetId": "eeb6-c42-48f7-cc21"
-          },
-          {
-            "name": "Localised Stealth Projectors (Aura)",
-            "id": "ca05-51a2-8bb0-c1cd",
-            "hidden": false,
-            "targetId": "b2d8-1aa1-f125-d1ff",
-            "type": "profile",
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "conditions": [
-                  {
-                    "type": "lessThan",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "97bc-1349-fb9d-c04f",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "childName": "Auxiliary Cadre"
-                  }
-                ]
-              }
-            ]
           }
         ],
         "selectionEntryGroups": [
@@ -16197,7 +16093,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 10
+                        "value": 15
                       }
                     ]
                   }
@@ -16691,7 +16587,7 @@
           },
           {
             "type": "increment",
-            "value": 10,
+            "value": 15,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -18646,7 +18542,7 @@
                               {
                                 "characteristics": [
                                   {
-                                    "$text": "Each time an enemy unit selects the bearer's unit as the target of a charge, subtract 2 from the Charge roll (this is not cumulative with any other negative modifiers to that Charge roll).",
+                                    "$text": "Subtract 2 from Charge rolls made for any enemy unit that declares a charge against the bearer's unit (this is not cumulative with any other reductions to that Charge roll).",
                                     "name": "Description",
                                     "id": "44f5-8f25-8381-fa6d",
                                     "hidden": false,
@@ -19123,7 +19019,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 85
           }
         ],
         "entryLinks": [
@@ -19423,6 +19319,46 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "conditionGroups": [
+              {
+                "localConditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "2598-d700-9952-e439",
+                        "childName": "Pathfinder Team",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2
+                  }
+                ],
+                "type": "and"
+              }
+            ],
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 15
           }
         ],
         "type": "unit",
@@ -19560,6 +19496,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "9957-13e2-50a0-163c"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "At the end of your Movement phase, select one enemy unit within 12\" of this unit; that enemy unit must take a Battle-shock test."
+              }
+            ],
+            "name": "Drone Harassment Tactics",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "89f1-ad04-a18b-0112"
           }
         ],
         "categoryLinks": [
@@ -19967,7 +19917,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 65
+                "value": 45
               },
               {
                 "name": "Crusade Points",
@@ -20505,6 +20455,31 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "ad2-6549-8a19-d745",
+                "shared": true,
+                "type": "atLeast",
+                "value": 3
+              }
+            ],
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 20
           }
         ]
       },
@@ -22104,32 +22079,6 @@
             "type": "rule",
             "id": "29f6-40e2-cf9c-b153",
             "targetId": "bec5-4288-34a6-ccfa"
-          },
-          {
-            "name": "Harnessed Alien Instincts",
-            "id": "c924-1c0a-b49e-10b0",
-            "hidden": false,
-            "targetId": "88ee-544b-f15d-7570",
-            "type": "profile",
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "conditions": [
-                  {
-                    "type": "lessThan",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "97bc-1349-fb9d-c04f",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "childName": "Auxiliary Cadre"
-                  }
-                ]
-              }
-            ]
           }
         ],
         "selectionEntryGroups": [
@@ -23436,7 +23385,7 @@
           },
           {
             "type": "set",
-            "value": 240,
+            "value": 255,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -24154,7 +24103,7 @@
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "name": "➤ Ion accelerator - overcharge",
+                        "name": "➤ Ion accelerator - supercharge",
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "hidden": false,
@@ -24189,7 +24138,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 20
+                        "value": 25
                       }
                     ]
                   }
@@ -24426,7 +24375,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 180
+            "value": 190
           },
           {
             "name": "Crusade Points",
@@ -25575,7 +25524,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 150
           }
         ],
         "modifierGroups": [
@@ -26043,7 +25992,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model makes an attack with a ranged weapon that targets a unit that can FLY, you can re-roll the Hit roll.",
+                "$text": "Each time this model makes a ranged attack that targets a unit that can FLY, you can re-roll the Hit roll.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -26863,7 +26812,7 @@
           {
             "characteristics": [
               {
-                "$text": "Units can disembark from this TRANSPORT after it has Advanced. Units that do so count as having made a Normal move that phase, and cannot declare a charge in the same turn, but can otherwise act normally in the remainder of the turn.",
+                "$text": "Units can disembark from this TRANSPORT after it has Advanced. Units that do so make a shock disembark move (Core Rules, 18.07) for that disembarkation.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -27262,7 +27211,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           }
         ],
         "modifierGroups": [
@@ -27477,6 +27426,46 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "conditionGroups": [
+              {
+                "localConditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "14f3-9aa6-21af-7fe3",
+                        "childName": "Devilfish",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 3
+                  }
+                ],
+                "type": "and"
+              }
+            ],
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10
           }
         ],
         "type": "model",
@@ -28527,7 +28516,7 @@
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ],
-                    "name": "➤ Twin ion rifle - overcharged",
+                    "name": "➤ Twin ion rifle - overcharge",
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
                     "hidden": false,
@@ -29467,7 +29456,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this FORTIFICATION is selected to shoot, its drone defenders weapon will target and resolve attacks against every enemy unit that is an eligible target to this FORTIFICATION.",
+                "$text": "Each time this FORTIFICATION is selected to shoot, its drone defender's weapon will target and resolve attacks against every enemy unit that is an eligible target to this FORTIFICATION.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -30057,7 +30046,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model has 1-5 wounds remaining, subtract 3 from this models Objective Control characteristic, and each time this model makes an attack, subtract 1 from the Hit roll.",
+                "$text": "While this model has 1-5 wounds remaining, subtract 3 from this model's Objective Control characteristic, and each time this model makes an attack, subtract 1 from the Hit roll.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -31071,7 +31060,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 360
+            "value": 375
           },
           {
             "name": "Crusade Points",
@@ -32054,7 +32043,7 @@
           {
             "characteristics": [
               {
-                "$text": "12\"",
+                "$text": "7\"",
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
@@ -32079,7 +32068,7 @@
                 "typeId": "58d2-b879-49c7-43bc"
               },
               {
-                "$text": "0",
+                "$text": "1",
                 "name": "OC",
                 "typeId": "bef7-942a-1a23-59f8"
               },
@@ -32147,32 +32136,6 @@
             "type": "rule",
             "id": "fe3c-d815-d4aa-47b1",
             "targetId": "bec5-4288-34a6-ccfa"
-          },
-          {
-            "name": "Harnessed Alien Instincts",
-            "id": "8398-0df6-4d8f-5fbe",
-            "hidden": false,
-            "targetId": "88ee-544b-f15d-7570",
-            "type": "profile",
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "conditions": [
-                  {
-                    "type": "lessThan",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "97bc-1349-fb9d-c04f",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "childName": "Auxiliary Cadre"
-                  }
-                ]
-              }
-            ]
           }
         ],
         "infoGroups": [
@@ -40222,7 +40185,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 325
+            "value": 395
           },
           {
             "name": "Crusade Points",
@@ -50644,7 +50607,7 @@
           {
             "characteristics": [
               {
-                "$text": "The unit is eligible to shoot in a turn in which it Fell Back.",
+                "$text": "This unit is eligible to shoot in a turn in which it Fell Back.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -50963,7 +50926,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           }
         ],
         "selectionEntryGroups": [
@@ -51793,32 +51756,6 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
-          },
-          {
-            "name": "Harnessed Alien Instincts",
-            "id": "0b04-5b5e-76e5-af3c",
-            "hidden": false,
-            "targetId": "88ee-544b-f15d-7570",
-            "type": "profile",
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "conditions": [
-                  {
-                    "type": "lessThan",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "97bc-1349-fb9d-c04f",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "childName": "Auxiliary Cadre"
-                  }
-                ]
-              }
-            ]
           }
         ],
         "entryLinks": [
@@ -52480,32 +52417,6 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
-          },
-          {
-            "name": "Harnessed Alien Instincts",
-            "id": "3aa6-ef4d-4d57-958d",
-            "hidden": false,
-            "targetId": "88ee-544b-f15d-7570",
-            "type": "profile",
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "conditions": [
-                  {
-                    "type": "lessThan",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "97bc-1349-fb9d-c04f",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "childName": "Auxiliary Cadre"
-                  }
-                ]
-              }
-            ]
           }
         ],
         "entryLinks": [
@@ -53178,7 +53089,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, models in that unit have the Feel Not Pain 6+ ability. If that unit destroys one or more enemy units in the Fight phase, until the end of the battle, models in that unit have the Feel No Pain 5+ ability instead.",
+                "$text": "While this model is leading a unit, models in that unit have the Feel No Pain 6+ ability. If that unit destroys one or more enemy units in the Fight phase, until the end of the battle, models in that unit have the Feel No Pain 5+ ability instead.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -53253,32 +53164,6 @@
             "hidden": false,
             "type": "rule",
             "targetId": "1897-c22c-9597-12b1"
-          },
-          {
-            "name": "Harnessed Alien Instincts",
-            "id": "268d-60ff-c8eb-0eba",
-            "hidden": false,
-            "targetId": "88ee-544b-f15d-7570",
-            "type": "profile",
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "conditions": [
-                  {
-                    "type": "lessThan",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "97bc-1349-fb9d-c04f",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "childName": "Auxiliary Cadre"
-                  }
-                ]
-              }
-            ]
           }
         ],
         "entryLinks": [
@@ -53921,32 +53806,6 @@
             "id": "f829-a9d6-75f2-eaeb",
             "type": "rule",
             "targetId": "ada6-bac1-ffe0-d6f7"
-          },
-          {
-            "name": "Harnessed Alien Instincts",
-            "id": "8eeb-3cf3-b342-94c1",
-            "hidden": false,
-            "targetId": "88ee-544b-f15d-7570",
-            "type": "profile",
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "conditions": [
-                  {
-                    "type": "lessThan",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "97bc-1349-fb9d-c04f",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "childName": "Auxiliary Cadre"
-                  }
-                ]
-              }
-            ]
           }
         ],
         "selectionEntryGroups": [
@@ -54749,32 +54608,6 @@
             "id": "3028-d146-d129-19c1",
             "type": "rule",
             "targetId": "ada6-bac1-ffe0-d6f7"
-          },
-          {
-            "name": "Harnessed Alien Instincts",
-            "id": "962a-8a46-fbc0-a613",
-            "hidden": false,
-            "targetId": "88ee-544b-f15d-7570",
-            "type": "profile",
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "conditions": [
-                  {
-                    "type": "lessThan",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "97bc-1349-fb9d-c04f",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "childName": "Auxiliary Cadre"
-                  }
-                ]
-              }
-            ]
           }
         ],
         "selectionEntryGroups": [
@@ -57633,7 +57466,7 @@
                     "typeId": "3bb-c35f-f54-fb08"
                   },
                   {
-                    "$text": "5+",
+                    "$text": "3+",
                     "name": "BS",
                     "typeId": "94d-8a98-cf90-183e"
                   },
@@ -61790,7 +61623,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 205
+            "value": 240
           },
           {
             "name": "Crusade Points",
@@ -67015,7 +66848,7 @@
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
-                        "$text": "5+",
+                        "$text": "4+",
                         "name": "BS",
                         "typeId": "94d-8a98-cf90-183e"
                       },

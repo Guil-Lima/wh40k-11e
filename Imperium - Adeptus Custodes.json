@@ -606,7 +606,7 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "6\""
+                "$text": "7\""
               },
               {
                 "name": "T",
@@ -616,7 +616,7 @@
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "3+"
               },
               {
                 "name": "W",
@@ -648,7 +648,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, models in that unit have the Fights First ability.",
+                "$text": "This unit has Fights First.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -662,7 +662,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, each time a model in that unit makes an attack, add 1 to the Hit roll if that unit is below its Starting Strength, and add 1 to the Wound roll as well if that unit is Below Half-strength.",
+                "$text": "■ While this unit is below starting strength, this unit's attacks have +1 to hit rolls.\n■ While this unit is below half-strength, this unit's attacks have +1 to wound rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -676,7 +676,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model can be attached to the following units:\n■ Prosecutors\n■ Vigilators\n■ Witchseekers",
+                "$text": "This model can be attached to the following units:\n■ Prosecutor Squad\n■ Vigilator Squad\n■ Witchseeker Squad",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -689,13 +689,6 @@
           }
         ],
         "infoLinks": [
-          {
-            "id": "ad97-8692-5902-4ed9",
-            "name": "Daughter of the Abyss",
-            "hidden": false,
-            "targetId": "b95d-04e9-97fd-4125",
-            "type": "profile"
-          },
           {
             "modifiers": [
               {
@@ -737,13 +730,6 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
-          },
-          {
-            "name": "Ceaseless Vigilance",
-            "id": "9009-997d-22c0-bba9",
-            "hidden": false,
-            "targetId": "9f28-4aea-2fe4-4239",
-            "type": "profile"
           }
         ],
         "categoryLinks": [
@@ -1000,7 +986,7 @@
             ],
             "type": "set",
             "field": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 270
           },
           {
             "conditions": [
@@ -1054,33 +1040,59 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "conditionGroups": [
+              {
+                "localConditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c8a6-a4c5-703e-b717",
+                        "childName": "Allarus Custodians",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2
+                  }
+                ],
+                "type": "and"
+              }
+            ],
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 30
           }
         ],
         "profiles": [
           {
             "characteristics": [
               {
-                "$text": "Each time a model in this unit makes an attack that targets a ^^Character, Monster^^ or ^^Vehicle^^ unit, you can re-roll the Wound roll.",
+                "$text": "This unit's melee attacks that target a unit with a T greater than this unit's T have +1 to wound rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
             "id": "d569-61db-406d-1d42",
             "name": "Slayers of Tyrants",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "Once per battle, at the end of your opponent's turn, if this unit is not within Engagement Range of one or more enemy units, you can remove it from the battlefield and place it into Strategic Reserves.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "id": "0a36-c494-baad-91db",
-            "name": "From Golden Light",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -1115,27 +1127,27 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "5\""
+                "$text": "7\""
               },
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "7"
+                "$text": "8"
               },
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "4"
+                "$text": "6"
               },
               {
                 "name": "LD",
                 "typeId": "58d2-b879-49c7-43bc",
-                "$text": "6+"
+                "$text": "5+"
               },
               {
                 "name": "OC",
@@ -1279,7 +1291,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "5",
+                            "$text": "6",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
@@ -1289,7 +1301,7 @@
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "7",
+                            "$text": "8",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
@@ -1333,7 +1345,7 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
@@ -1348,7 +1360,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Assault",
+                            "$text": "Assault, Rapid Fire 2",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -1466,7 +1478,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "4",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
@@ -1476,17 +1488,17 @@
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "9",
+                            "$text": "10",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
                           {
-                            "$text": "-1",
+                            "$text": "-2",
                             "name": "AP",
                             "typeId": "41a0-1301-112a-e2f2"
                           },
                           {
-                            "$text": "3",
+                            "$text": "4",
                             "name": "D",
                             "typeId": "3254-9fe6-d824-513e"
                           },
@@ -1520,7 +1532,7 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
@@ -1535,7 +1547,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Assault",
+                            "$text": "Assault, Rapid Fire 2",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -1825,7 +1837,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 180
           },
           {
             "name": "Crusade Points",
@@ -2174,16 +2186,23 @@
             "hidden": false,
             "typeId": "74f8-5443-9d6d-1f1e",
             "typeName": "Transport"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, when this unit ends an advance move, units embarked within this unit can make a shock disembark move."
+              }
+            ],
+            "name": "Assault Vehicle",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "e596-4ba8-02ac-588c"
           }
         ],
         "infoLinks": [
-          {
-            "id": "cb4b-c594-4858-3b9f",
-            "name": "Daughter of the Abyss",
-            "hidden": false,
-            "targetId": "b95d-04e9-97fd-4125",
-            "type": "profile"
-          },
           {
             "modifiers": [
               {
@@ -2218,13 +2237,6 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
-          },
-          {
-            "name": "Ceaseless Vigilance",
-            "id": "8779-1a2d-6d06-60ee",
-            "hidden": false,
-            "targetId": "9f28-4aea-2fe4-4239",
-            "type": "profile"
           }
         ],
         "categoryLinks": [
@@ -2296,7 +2308,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           }
         ],
         "constraints": [
@@ -2362,12 +2374,12 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "4",
+                        "$text": "5",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "0",
+                        "$text": "-1",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
@@ -2803,6 +2815,46 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "conditionGroups": [
+              {
+                "localConditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d7cb-7d30-715b-50d2",
+                        "childName": "Anathema Psykana Rhino",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 3
+                  }
+                ],
+                "type": "and"
+              }
+            ],
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10
           }
         ]
       },
@@ -2811,7 +2863,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model can be attached to the following units:\n■ Custodian Guard\n■ Custodian Wardens",
+                "$text": "This model can be attached to the following units:\n■ Custodian Guard Sodality\n■ Custodian Wardens\n■ Sentinel Guard Sodality",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -2827,27 +2879,27 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "6\""
+                "$text": "8\""
               },
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "6"
+                "$text": "7"
               },
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "6"
+                "$text": "7"
               },
               {
                 "name": "LD",
                 "typeId": "58d2-b879-49c7-43bc",
-                "$text": "6+"
+                "$text": "5+"
               },
               {
                 "name": "OC",
@@ -2869,23 +2921,7 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle, in your Charge phase, this model's unit is eligible to declare a charge in a turn in which it Advanced.",
-                "name": "Description",
-                "id": "2996-6d07-7497-d08a",
-                "hidden": false,
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "id": "be52-2414-896d-55fc",
-            "name": "Martial Inspiration",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "While this model is leading a unit, you can re-roll Charge rolls made for that unit.",
+                "$text": "This unit can:\n■ Re-roll advance rolls.\n■ Re-roll charge rolls.",
                 "name": "Description",
                 "id": "c5e7-7748-57be-4f0f",
                 "hidden": false,
@@ -2897,6 +2933,20 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "At the start of the first battle round, select one enemy unit to be this model's mark:\n■ This model's attacks that target this model's mark have +1 to wound rolls.\n■ Each time this model's mark is destroyed, select one enemy unit to be this model's mark."
+              }
+            ],
+            "name": "Sword of the Throne",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "04fd-50a8-d22f-9688"
           }
         ],
         "infoLinks": [
@@ -3010,7 +3060,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -3298,7 +3348,7 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "6",
+                        "$text": "5",
                         "name": "A",
                         "typeId": "2337-daa1-6682-b110"
                       },
@@ -3308,22 +3358,22 @@
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "7",
+                        "$text": "10",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
                       {
-                        "$text": "-2",
+                        "$text": "-3",
                         "name": "AP",
                         "typeId": "41a0-1301-112a-e2f2"
                       },
                       {
-                        "$text": "2",
+                        "$text": "3",
                         "name": "D",
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
-                        "$text": "Precision",
+                        "$text": "Devastating Wounds",
                         "name": "Keywords",
                         "typeId": "893f-9000-ccf7-648e"
                       }
@@ -3342,7 +3392,7 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "9",
+                        "$text": "10",
                         "name": "A",
                         "typeId": "2337-daa1-6682-b110"
                       },
@@ -3352,12 +3402,12 @@
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "5",
+                        "$text": "6",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
                       {
-                        "$text": "-1",
+                        "$text": "-2",
                         "name": "AP",
                         "typeId": "41a0-1301-112a-e2f2"
                       },
@@ -3367,7 +3417,7 @@
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
-                        "$text": "Sustained Hits 1",
+                        "$text": "Cleave 1, Sustained Hits 1",
                         "name": "Keywords",
                         "typeId": "893f-9000-ccf7-648e"
                       }
@@ -3386,7 +3436,7 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "5",
+                        "$text": "8",
                         "name": "A",
                         "typeId": "2337-daa1-6682-b110"
                       },
@@ -3396,7 +3446,7 @@
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "6",
+                        "$text": "8",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
@@ -3406,12 +3456,12 @@
                         "typeId": "41a0-1301-112a-e2f2"
                       },
                       {
-                        "$text": "3",
+                        "$text": "2",
                         "name": "D",
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
-                        "$text": "Devastating Wounds",
+                        "$text": "Precision",
                         "name": "Keywords",
                         "typeId": "893f-9000-ccf7-648e"
                       }
@@ -3520,7 +3570,7 @@
           },
           {
             "type": "increment",
-            "value": 15,
+            "value": 20,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -3528,7 +3578,7 @@
                 "localConditionGroups": [
                   {
                     "type": "atLeast",
-                    "value": 1,
+                    "value": 2,
                     "scope": "parent",
                     "field": "selections",
                     "includeChildSelections": true,
@@ -4720,8 +4770,43 @@
             ]
           },
           {
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "9610-b148-8433-93b8",
+                "shared": true,
+                "type": "atLeast",
+                "value": 3
+              }
+            ],
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 295
+          },
+          {
+            "type": "set",
+            "value": 260,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 5,
+                "field": "selections",
+                "scope": "9610-b148-8433-93b8",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "type": "increment",
-            "value": 20,
+            "value": 30,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -4758,44 +4843,13 @@
                 ]
               }
             ]
-          },
-          {
-            "type": "set",
-            "value": 260,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 5,
-                "field": "selections",
-                "scope": "9610-b148-8433-93b8",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
           }
         ],
         "profiles": [
           {
             "characteristics": [
               {
-                "$text": "While a CHARACTER is leading this unit, each time an attack targets this unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of this unit, subtract 1 from the Wound roll.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "id": "8792-7fc7-692e-9a57",
-            "name": "Resolute Will",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "Once per battle, at the start of any phase, this unit can use this ability. If it does, until the end of the phase, models in this unit have the Feel No Pain 4+ ability.",
+                "$text": "Attacks that target this unit have -1 AP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -4831,27 +4885,27 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "6\""
+                "$text": "8\""
               },
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "6"
+                "$text": "7"
               },
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "3"
+                "$text": "6"
               },
               {
                 "name": "LD",
                 "typeId": "58d2-b879-49c7-43bc",
-                "$text": "6+"
+                "$text": "5+"
               },
               {
                 "name": "OC",
@@ -4995,7 +5049,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "5",
+                            "$text": "6",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
@@ -5005,7 +5059,7 @@
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "7",
+                            "$text": "8",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
@@ -5049,7 +5103,7 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
@@ -5064,7 +5118,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Assault",
+                            "$text": "Assault, Rapid Fire 2",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -5143,7 +5197,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "4",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
@@ -5153,17 +5207,17 @@
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "9",
+                            "$text": "10",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
                           {
-                            "$text": "-1",
+                            "$text": "-2",
                             "name": "AP",
                             "typeId": "41a0-1301-112a-e2f2"
                           },
                           {
-                            "$text": "3",
+                            "$text": "4",
                             "name": "D",
                             "typeId": "3254-9fe6-d824-513e"
                           },
@@ -5197,7 +5251,7 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
@@ -5212,7 +5266,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Assault",
+                            "$text": "Assault, Rapid Fire 2",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -5322,7 +5376,7 @@
                                 "typeId": "914c-b413-91e3-a132"
                               },
                               {
-                                "$text": "5",
+                                "$text": "6",
                                 "name": "A",
                                 "typeId": "2337-daa1-6682-b110"
                               },
@@ -5332,7 +5386,7 @@
                                 "typeId": "95d1-95f-45b4-11d6"
                               },
                               {
-                                "$text": "7",
+                                "$text": "8",
                                 "name": "S",
                                 "typeId": "ab33-d393-96ce-ccba"
                               },
@@ -5376,7 +5430,7 @@
                                 "typeId": "94d-8a98-cf90-183e"
                               },
                               {
-                                "$text": "4",
+                                "$text": "5",
                                 "name": "S",
                                 "typeId": "2229-f494-25db-c5d3"
                               },
@@ -5391,7 +5445,7 @@
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
-                                "$text": "Assault",
+                                "$text": "Assault, Rapid Fire 2",
                                 "name": "Keywords",
                                 "typeId": "7f1b-8591-2fcf-d01c"
                               }
@@ -5440,7 +5494,7 @@
                                 "typeId": "914c-b413-91e3-a132"
                               },
                               {
-                                "$text": "4",
+                                "$text": "3",
                                 "name": "A",
                                 "typeId": "2337-daa1-6682-b110"
                               },
@@ -5450,17 +5504,17 @@
                                 "typeId": "95d1-95f-45b4-11d6"
                               },
                               {
-                                "$text": "9",
+                                "$text": "10",
                                 "name": "S",
                                 "typeId": "ab33-d393-96ce-ccba"
                               },
                               {
-                                "$text": "-1",
+                                "$text": "-2",
                                 "name": "AP",
                                 "typeId": "41a0-1301-112a-e2f2"
                               },
                               {
-                                "$text": "3",
+                                "$text": "4",
                                 "name": "D",
                                 "typeId": "3254-9fe6-d824-513e"
                               },
@@ -5494,7 +5548,7 @@
                                 "typeId": "94d-8a98-cf90-183e"
                               },
                               {
-                                "$text": "4",
+                                "$text": "5",
                                 "name": "S",
                                 "typeId": "2229-f494-25db-c5d3"
                               },
@@ -5509,7 +5563,7 @@
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
-                                "$text": "Assault",
+                                "$text": "Assault, Rapid Fire 2",
                                 "name": "Keywords",
                                 "typeId": "7f1b-8591-2fcf-d01c"
                               }
@@ -5589,7 +5643,7 @@
                       {
                         "characteristics": [
                           {
-                            "$text": "Add 1 to the Objective Control characteristic of models in the bearer’s unit.",
+                            "$text": "■ This unit has +1 OC.\n■ This unit can ignore modifiers to this unit's Ld.",
                             "name": "Description",
                             "typeId": "9b8f-694b-e5e-b573"
                           }
@@ -5628,7 +5682,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 210
+            "value": 200
           },
           {
             "name": "Crusade Points",
@@ -5911,7 +5965,7 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "6\""
+                "$text": "7\""
               },
               {
                 "name": "T",
@@ -5921,7 +5975,7 @@
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "3+"
               },
               {
                 "name": "W",
@@ -5967,7 +6021,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, add 2\" to the Move characteristic of models in that unit and add 2 to Advance and Charge rolls made for that unit.",
+                "$text": "■ This unit has +2\" M.\n■ This unit can re-roll advance rolls and charge rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -5981,7 +6035,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time an enemy unit (excluding MONSTERS and VEHICLES) that is within Engagement Range of this model’s unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests.",
+                "$text": "When an enemy unit (excluding MONSTER/VEHICLE units) engaged with this unit makes a fall-back move, that enemy unit must use the desperate escape mode. If that enemy unit is battle-shocked, -1 from those hazard rolls.",
                 "name": "Description",
                 "id": "d1fb-e03f-4f50-6f",
                 "hidden": false,
@@ -5993,16 +6047,23 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model can be attached to the following units:\n■ PROSECUTOR SQUAD\n■ VIGILATOR SQUAD\n■ WITCHSEEKER SQUAD"
+              }
+            ],
+            "name": "Support",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "7cb1-943f-ca9a-e6fd"
           }
         ],
         "infoLinks": [
-          {
-            "id": "d307-1efa-e885-3b5c",
-            "name": "Daughter of the Abyss",
-            "hidden": false,
-            "targetId": "b95d-04e9-97fd-4125",
-            "type": "profile"
-          },
           {
             "id": "cbe3-0a7b-ffd7-5d29",
             "name": "Leader",
@@ -6030,13 +6091,6 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
-          },
-          {
-            "name": "Ceaseless Vigilance",
-            "id": "f1aa-f76d-f8f8-497d",
-            "hidden": false,
-            "targetId": "9f28-4aea-2fe4-4239",
-            "type": "profile"
           }
         ],
         "categoryLinks": [
@@ -6135,7 +6189,7 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "3",
+                        "$text": "4",
                         "name": "A",
                         "id": "a8ed-a22f-46bf-209a",
                         "hidden": false,
@@ -6170,7 +6224,7 @@
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
-                        "$text": "Anti-Psyker 5+, Devastating Wounds",
+                        "$text": "Anti-Psyker 5+, Cleave 1, Devastating Wounds: Psyker",
                         "name": "Keywords",
                         "id": "3179-f5c8-a194-61f4",
                         "hidden": false,
@@ -6619,7 +6673,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "1",
+                            "$text": "2",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -6629,12 +6683,12 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "0",
+                            "$text": "-1",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -6644,7 +6698,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Rapid Fire 1",
+                            "$text": "Anti-Psyker 4+, Assault, Rapid Fire 1",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -8039,27 +8093,27 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "6\""
+                "$text": "8\""
               },
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "6"
+                "$text": "7"
               },
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "6"
+                "$text": "8"
               },
               {
                 "name": "LD",
                 "typeId": "58d2-b879-49c7-43bc",
-                "$text": "6+"
+                "$text": "5+"
               },
               {
                 "name": "OC",
@@ -8081,23 +8135,7 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle, when this model's unit is selected to fight, it can use this ability. If it does, until that fight is resolved, both Ka'tah Stances are active for that unit, instead of only one.",
-                "name": "Description",
-                "id": "1818-cb1f-4015-5684",
-                "hidden": false,
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "id": "e6a6-1d13-3027-3fce",
-            "name": "Master of the Stances",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "This model can be attached to the following units:\n■ Custodian Guard\n■ Custodian Wardens",
+                "$text": "This model can be attached to the following units:\n■ Custodian Guard Sodality\n■ Custodian Guard Sodality with Adrasite Spears\n■ Custodian Guard Sodality with Pyrithite Spears\n■ Custodian Wardens\n■ Sagittarum Custodians Sodality\n■ Sentinel Guard Sodality",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -8107,6 +8145,34 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "If this unit is not readied, you can use this ability. If you do, this unit is readied."
+              }
+            ],
+            "name": "Master of Ka’tahs (Once per battle round, per unit)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "af31-0e63-4a3a-ddd5"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your opponent's Shooting phase, when an enemy unit has shot, if a model in this unit lost a wound as a result of those attacks, this unit can make a surge move of up to D6+2\"."
+              }
+            ],
+            "name": "Vengeful Surge (Once per battle, per unit)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "cb80-855c-2e7c-78f1"
           }
         ],
         "infoLinks": [
@@ -8137,13 +8203,6 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
-          },
-          {
-            "name": "Strategic Mastery",
-            "id": "cf5-1c29-df8a-41b3",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "5a38-d608-89c4-6377"
           }
         ],
         "categoryLinks": [
@@ -8220,7 +8279,7 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "7",
+                        "$text": "8",
                         "name": "A",
                         "typeId": "2337-daa1-6682-b110"
                       },
@@ -8230,7 +8289,7 @@
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "7",
+                        "$text": "8",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
@@ -8245,7 +8304,7 @@
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
-                        "$text": "-",
+                        "$text": "Cleave 1",
                         "name": "Keywords",
                         "typeId": "893f-9000-ccf7-648e"
                       }
@@ -8274,7 +8333,7 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "4",
+                        "$text": "5",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
@@ -8289,7 +8348,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Assault",
+                        "$text": "Assault, Rapid Fire 2",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -8376,7 +8435,7 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "6",
+                        "$text": "5",
                         "name": "A",
                         "typeId": "2337-daa1-6682-b110"
                       },
@@ -8386,17 +8445,17 @@
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "9",
+                        "$text": "10",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
                       {
-                        "$text": "-1",
+                        "$text": "-2",
                         "name": "AP",
                         "typeId": "41a0-1301-112a-e2f2"
                       },
                       {
-                        "$text": "3",
+                        "$text": "4",
                         "name": "D",
                         "typeId": "3254-9fe6-d824-513e"
                       },
@@ -8430,7 +8489,7 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "4",
+                        "$text": "5",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
@@ -8445,7 +8504,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Assault",
+                        "$text": "Assault, Rapid Fire 2",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -8876,7 +8935,7 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "7",
+                        "$text": "8",
                         "name": "A",
                         "id": "c7c5-70f-90b9-162",
                         "hidden": false,
@@ -8890,7 +8949,7 @@
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "7",
+                        "$text": "8",
                         "name": "S",
                         "id": "cfbd-20fe-e29a-53e3",
                         "hidden": false,
@@ -8911,7 +8970,7 @@
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
-                        "$text": "-",
+                        "$text": "Cleave 1",
                         "name": "Keywords",
                         "id": "ab5e-1ca2-52cf-3110",
                         "hidden": false,
@@ -8942,22 +9001,22 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "9",
+                        "$text": "10",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "-4",
+                        "$text": "-3",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "D6",
+                        "$text": "D3+2",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Melta 2",
+                        "$text": "Assault, Melta 2",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -9125,7 +9184,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 180
           },
           {
             "name": "Crusade Points",
@@ -9405,6 +9464,46 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "conditionGroups": [
+              {
+                "localConditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b61c-b815-65c0-b1cc",
+                        "childName": "Shield-Captain",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "type": "and"
+              }
+            ],
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 20
           }
         ]
       },
@@ -9415,27 +9514,27 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "5\""
+                "$text": "7\""
               },
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "7"
+                "$text": "8"
               },
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "7"
+                "$text": "9"
               },
               {
                 "name": "LD",
                 "typeId": "58d2-b879-49c7-43bc",
-                "$text": "6+"
+                "$text": "5+"
               },
               {
                 "name": "OC",
@@ -9457,7 +9556,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model can be attached to the following units:\n■ Allarus Custodians",
+                "$text": "This model can be attached to the following units:\n■ Allarus Custodians\n■ Aquilon Terminators with Solarite Power Gauntlets\n■ Aquilon Terminators with Solarite Power Talons",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -9471,18 +9570,30 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle, at the start of any phase, this model can use this ability. If it does, until the end of the phase, each time an attack is allocated to this model, change the Damage characteristic of that attack to 1.",
                 "name": "Description",
-                "id": "9ab5-b6bd-4057-577d",
-                "hidden": false,
-                "typeId": "9b8f-694b-e5e-b573"
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, if this unit is unengaged and has not been selected to move this phase, you can use this ability. If you do, place this unit in strategic reserves and this unit must make an ingress move this phase."
               }
             ],
-            "id": "ec4f-845a-63a9-62fb",
-            "name": "Auramite and Adamantite",
-            "hidden": false,
+            "name": "Archeotech Teleport-shunter (Once per battle, per unit)",
             "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities"
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "4899-4719-eac8-86cd"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "If this unit is not readied, you can use this ability. If you do, this unit is readied."
+              }
+            ],
+            "name": "Master of Ka’tahs (Once per battle round, per unit)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "b49a-21ce-cedf-71a3"
           }
         ],
         "infoLinks": [
@@ -9513,13 +9624,6 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
-          },
-          {
-            "name": "Strategic Mastery",
-            "id": "59d3-c369-e413-ea92",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "5a38-d608-89c4-6377"
           }
         ],
         "categoryLinks": [
@@ -9605,7 +9709,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "7",
+                            "$text": "8",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
@@ -9615,7 +9719,7 @@
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "7",
+                            "$text": "8",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
@@ -9630,7 +9734,7 @@
                             "typeId": "3254-9fe6-d824-513e"
                           },
                           {
-                            "$text": "-",
+                            "$text": "Cleave 1",
                             "name": "Keywords",
                             "typeId": "893f-9000-ccf7-648e"
                           }
@@ -9659,7 +9763,7 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
@@ -9674,7 +9778,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Assault",
+                            "$text": "Assault, Rapid Fire 2",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -9761,7 +9865,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "6",
+                            "$text": "5",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
@@ -9771,17 +9875,17 @@
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "9",
+                            "$text": "10",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
                           {
-                            "$text": "-1",
+                            "$text": "-2",
                             "name": "AP",
                             "typeId": "41a0-1301-112a-e2f2"
                           },
                           {
-                            "$text": "3",
+                            "$text": "4",
                             "name": "D",
                             "typeId": "3254-9fe6-d824-513e"
                           },
@@ -9815,7 +9919,7 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
@@ -9830,7 +9934,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Assault",
+                            "$text": "Assault, Rapid Fire 2",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -10022,7 +10126,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 185
           },
           {
             "name": "Crusade Points",
@@ -10287,6 +10391,46 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "conditionGroups": [
+              {
+                "localConditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "6319-eeba-b717-bd86",
+                        "childName": "Shield-Captain in Allarus Terminator Armour",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "type": "and"
+              }
+            ],
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 20
           }
         ]
       },
@@ -10295,7 +10439,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model can be attached to the following units:\n■ Vertus Praetors",
+                "$text": "This model can be attached to the following units:\n■ Gyrfalcon Jetbike Sodality\n■ Vertus Praetors",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -10309,7 +10453,7 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle, at the end of the Fight phase, if this model's unit fought this phase, if it is within Engagement Range of one or more enemy units, it can make a Fall Back move or, if it is not within Engagement Range of one or more enemy units, it can make a Normal move.",
+                "$text": "At the end of the Fight phase, if this unit was eligible to fight this phase:\n■ If this unit is unengaged, this unit can make a normal move.\n■ Or: If this unit is engaged, this unit can make a fall-back move.",
                 "name": "Description",
                 "id": "1390-44de-79be-9c9e",
                 "hidden": false,
@@ -10332,22 +10476,22 @@
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "7"
+                "$text": "8"
               },
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "8"
+                "$text": "10"
               },
               {
                 "name": "LD",
                 "typeId": "58d2-b879-49c7-43bc",
-                "$text": "6+"
+                "$text": "5+"
               },
               {
                 "name": "OC",
@@ -10365,6 +10509,20 @@
             "hidden": false,
             "typeId": "c547-1836-d8a-ff4f",
             "typeName": "Unit"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "If this unit is not readied, you can use this ability. If you do, this unit is readied."
+              }
+            ],
+            "name": "Master of Ka’tahs (Once per battle round, per unit)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "8c0e-7674-46b6-2bb7"
           }
         ],
         "infoLinks": [
@@ -10388,13 +10546,6 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
-          },
-          {
-            "name": "Strategic Mastery",
-            "id": "c990-3f60-3433-7108",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "5a38-d608-89c4-6377"
           }
         ],
         "categoryLinks": [
@@ -10468,7 +10619,7 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "6",
+                        "$text": "8",
                         "name": "A",
                         "typeId": "2337-daa1-6682-b110"
                       },
@@ -10478,7 +10629,7 @@
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "7",
+                        "$text": "8",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
@@ -10621,7 +10772,7 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
@@ -10641,7 +10792,7 @@
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "name": "Vertus hurricane bolter",
+                        "name": "Hurricane Bolter",
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "hidden": false,
@@ -10723,7 +10874,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "1",
+                            "$text": "2",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -10738,17 +10889,17 @@
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-3",
+                            "$text": "-2",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
-                            "$text": "D6+1",
+                            "$text": "D3+2",
                             "name": "D",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Twin-linked",
+                            "$text": "-",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -10877,7 +11028,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 205
           },
           {
             "name": "Crusade Points",
@@ -11157,6 +11308,46 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "conditionGroups": [
+              {
+                "localConditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "58fa-4a25-a5af-1144",
+                        "childName": "Shield-Captain on Dawneagle Jetbike",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "type": "and"
+              }
+            ],
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 20
           }
         ]
       },
@@ -11167,22 +11358,22 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "6\""
+                "$text": "8\""
               },
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "6"
+                "$text": "7"
               },
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "7"
+                "$text": "10"
               },
               {
                 "name": "LD",
@@ -11223,7 +11414,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model can be attached to the following units:\n■ Custodian Guard\n■ Custodian Wardens",
+                "$text": "This model can be attached to the following units:\n■ Allarus Custodians\n■ Aquilon Terminators with Solarite Power Gauntlets\n■ Aquilon Terminators with Solarite Power Talons\n■ Custodian Guard Sodality\n■ Custodian Guard Sodality with Adrasite Spears\n■ Custodian Guard Sodality with Pyrithite Spears\n■ Custodian Wardens\n■ Sagittarum Custodians Sodality\n■ Sentinel Guard Sodality",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -11237,7 +11428,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, each time a model in that unit makes an attack, you can ignore any or all modifiers to that attack's Ballistic Skill or Weapon Skill characteristics and/or all modifiers to the Hit roll.",
+                "$text": "Friendly ADEPTUS CUSTODES units (excluding MONSTER/VEHICLE units) within 6\" of this model can:\n■ Re-roll hit rolls of 1.\n■ Re-roll wound rolls of 1.",
                 "name": "Description",
                 "id": "1086-6bc1-a07d-780d",
                 "hidden": false,
@@ -11253,7 +11444,7 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle, at the start of the Fight phase, you can select one of the following to take effect until the end of the phase:\n■ This model's Watcher's Axe melee weapon has an Attacks characteristic of 12.\n■ This model has a 2+ invulnerable save.",
+                "$text": "At the start of any phase, you can select one of the following to take effect until the end of the phase:\n■ This model's Watcher's Axe weapon has +3 A.\n■ This model has 3+ InSv.",
                 "name": "Description",
                 "id": "6ce7-db1f-e8d-7489",
                 "hidden": false,
@@ -11265,6 +11456,20 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "If this model is in your army, it must be your WARLORD."
+              }
+            ],
+            "name": "Supreme Commander",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "17eb-97e4-29eb-8b5b"
           }
         ],
         "infoLinks": [
@@ -11383,7 +11588,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 265
           },
           {
             "name": "Crusade Points",
@@ -11442,22 +11647,22 @@
                     "typeId": "95d1-95f-45b4-11d6"
                   },
                   {
-                    "$text": "10",
+                    "$text": "12",
                     "name": "S",
                     "typeId": "ab33-d393-96ce-ccba"
                   },
                   {
-                    "$text": "-2",
+                    "$text": "-3",
                     "name": "AP",
                     "typeId": "41a0-1301-112a-e2f2"
                   },
                   {
-                    "$text": "3",
+                    "$text": "4",
                     "name": "D",
                     "typeId": "3254-9fe6-d824-513e"
                   },
                   {
-                    "$text": "-",
+                    "$text": "Cleave 1",
                     "name": "Keywords",
                     "typeId": "893f-9000-ccf7-648e"
                   }
@@ -11519,7 +11724,7 @@
                     "typeId": "94d-8a98-cf90-183e"
                   },
                   {
-                    "$text": "5",
+                    "$text": "6",
                     "name": "S",
                     "id": "60f4-11e4-fbf8-bf81",
                     "hidden": false,
@@ -11533,14 +11738,14 @@
                     "typeId": "9ead-8a10-520-de15"
                   },
                   {
-                    "$text": "3",
+                    "$text": "2",
                     "name": "D",
                     "id": "8858-16f2-1f3-edbc",
                     "hidden": false,
                     "typeId": "a354-c1c8-a745-f9e3"
                   },
                   {
-                    "$text": "Assault",
+                    "$text": "Assault, Rapid Fire 2",
                     "name": "Keywords",
                     "id": "73f0-461e-5cbb-546d",
                     "hidden": false,
@@ -11633,27 +11838,27 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "6\""
+                "$text": "8\""
               },
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "6"
+                "$text": "7"
               },
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "6"
+                "$text": "8"
               },
               {
                 "name": "LD",
                 "typeId": "58d2-b879-49c7-43bc",
-                "$text": "6+"
+                "$text": "5+"
               },
               {
                 "name": "OC",
@@ -11675,7 +11880,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model can be attached to the following units:\n■ Custodian Guard\n■ Custodian Wardens",
+                "$text": "This model can be attached to the following units:\n■ Custodian Guard Sodality\n■ Custodian Guard Sodality with Adrasite Spears\n■ Custodian Guard Sodality with Pyrithite Spears\n■ Custodian Wardens\n■ Sagittarum Custodians Sodality\n■ Sentinel Guard Sodality",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -11689,7 +11894,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, each time a melee attack targets that unit, worsen that Armour Penetration characteristic of that attack by 1.",
+                "$text": "Attacks that target this unit have -1 AP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -11703,7 +11908,7 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle, after making a Hit roll, Wound roll or saving throw for this model, you can change the result of that roll to an unmodified 6.",
+                "$text": "After making a hit roll, wound roll or save roll for this model, you can change the result to an unmodified 6.",
                 "name": "Description",
                 "id": "8fcd-a063-298b-6b34",
                 "hidden": false,
@@ -11869,7 +12074,7 @@
                     "typeId": "94d-8a98-cf90-183e"
                   },
                   {
-                    "$text": "4",
+                    "$text": "6",
                     "name": "S",
                     "typeId": "2229-f494-25db-c5d3"
                   },
@@ -11884,7 +12089,7 @@
                     "typeId": "a354-c1c8-a745-f9e3"
                   },
                   {
-                    "$text": "Assault",
+                    "$text": "Assault, Rapid Fire 2",
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c"
                   }
@@ -11923,7 +12128,7 @@
                     "typeId": "41a0-1301-112a-e2f2"
                   },
                   {
-                    "$text": "2",
+                    "$text": "3",
                     "name": "D",
                     "typeId": "3254-9fe6-d824-513e"
                   },
@@ -11999,27 +12204,27 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "6\""
+                "$text": "9\""
               },
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "9"
+                "$text": "10"
               },
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "10"
+                "$text": "12"
               },
               {
                 "name": "LD",
                 "typeId": "58d2-b879-49c7-43bc",
-                "$text": "6+"
+                "$text": "5+"
               },
               {
                 "name": "OC",
@@ -12029,7 +12234,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": "5+"
+                "$text": "4+"
               }
             ],
             "id": "8d83-a6c4-a9ba-0582",
@@ -12041,7 +12246,7 @@
           {
             "characteristics": [
               {
-                "$text": "The first time this model is destroyed, remove it from play without resolving its Deadly Demise ability. Then, at the end of the phase, roll one D6: on a 2+, set this model back up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with D6 wounds remaining.",
+                "$text": "At the end of a phase in which this model is destroyed, roll one D6:\n■ On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged and with 3 wounds remaining.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -12168,12 +12373,12 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "4",
+                        "$text": "5",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "0",
+                        "$text": "-1",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
@@ -12264,12 +12469,12 @@
                         "typeId": "ab33-d393-96ce-ccba"
                       },
                       {
-                        "$text": "-2",
+                        "$text": "-3",
                         "name": "AP",
                         "typeId": "41a0-1301-112a-e2f2"
                       },
                       {
-                        "$text": "3",
+                        "$text": "D3+3",
                         "name": "D",
                         "typeId": "3254-9fe6-d824-513e"
                       },
@@ -12279,7 +12484,7 @@
                         "typeId": "893f-9000-ccf7-648e"
                       }
                     ],
-                    "name": "Contemptor combat weapon",
+                    "name": "Contemptor Fist",
                     "typeId": "8a40-4aaa-c780-9046",
                     "typeName": "Melee Weapons",
                     "hidden": false,
@@ -12351,22 +12556,22 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "9",
+                            "$text": "10",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-4",
+                            "$text": "-3",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
-                            "$text": "D6",
+                            "$text": "D3+2",
                             "name": "D",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Melta 2",
+                            "$text": "Melta 3",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -12446,17 +12651,17 @@
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-1",
+                            "$text": "-2",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
-                            "$text": "1",
+                            "$text": "2",
                             "name": "D",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Devastating Wounds",
+                            "$text": "Sustained Hits 1",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -12923,12 +13128,12 @@
                 "typeId": "750a-a2ec-90d3-21fe"
               },
               {
-                "$text": "6+",
+                "$text": "7+",
                 "name": "LD",
                 "typeId": "58d2-b879-49c7-43bc"
               },
               {
-                "$text": "5",
+                "$text": "1",
                 "name": "OC",
                 "typeId": "bef7-942a-1a23-59f8"
               },
@@ -12947,7 +13152,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                "$text": "In your Movement phase, when this unit ends a normal move, units embarked within this unit can make an assault disembark move.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -13255,7 +13460,7 @@
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "D6+1",
+                        "$text": "D3+3",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
@@ -13340,12 +13545,12 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "4",
+                        "$text": "5",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "0",
+                        "$text": "-1",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
@@ -13454,7 +13659,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Sustained Hits 1, Twin-linked",
+                        "$text": "Rapid Fire 2, Sustained Hits 1, Twin-linked",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -13815,26 +14020,7 @@
       {
         "modifierGroups": [
           {
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "field": "selections",
-                    "scope": "918b-c9ed-7af7-74df",
-                    "value": 3,
-                    "percentValue": false,
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "childId": "model",
-                    "type": "atLeast"
-                  }
-                ],
-                "type": "set",
-                "field": "51b2-306e-1021-d207",
-                "value": 215
-              }
-            ]
+            "modifiers": []
           },
           {
             "modifiers": [
@@ -14041,22 +14227,22 @@
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "7"
+                "$text": "8"
               },
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "5"
+                "$text": "7"
               },
               {
                 "name": "LD",
                 "typeId": "58d2-b879-49c7-43bc",
-                "$text": "6+"
+                "$text": "5+"
               },
               {
                 "name": "OC",
@@ -14078,23 +14264,9 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in this unit.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "id": "1203-8d21-0ebf-b3da",
-            "name": "Turbo Boost",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities"
-          },
-          {
-            "characteristics": [
-              {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Once per battle, after this unit ends a normal or Advance move, you can select one enemy unit (excluding **MONSTERS** and **VEHICLES**) that it moved over during that move, then roll one D6 for each model in this unit; for each 2+, that enemy unit suffers 2 mortal wounds."
+                "$text": "If this unit made a charge move this turn, this unit's melee attacks have [Sustained Hits 1]."
               }
             ],
             "id": "9896-b356-2ad8-2fb9",
@@ -14210,7 +14382,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "5",
+                            "$text": "6",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
@@ -14220,7 +14392,7 @@
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "7",
+                            "$text": "8",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
@@ -14302,7 +14474,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "1",
+                            "$text": "2",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -14317,17 +14489,17 @@
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-3",
+                            "$text": "-2",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
-                            "$text": "D6+1",
+                            "$text": "D3+2",
                             "name": "D",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Twin-linked",
+                            "$text": "-",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -14424,7 +14596,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "5",
+                            "$text": "6",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
@@ -14434,7 +14606,7 @@
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "7",
+                            "$text": "8",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
@@ -14544,7 +14716,7 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
@@ -14565,7 +14737,7 @@
                           }
                         ],
                         "id": "240c-c401-9cab-99eb",
-                        "name": "Vertus hurricane bolter",
+                        "name": "Hurricane Bolter",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons"
@@ -14640,7 +14812,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 145
+            "value": 220
           },
           {
             "name": "Crusade Points",
@@ -14752,6 +14924,64 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "918b-c9ed-7af7-74df",
+                "value": 3,
+                "percentValue": false,
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true,
+                "childId": "model",
+                "type": "atLeast"
+              }
+            ],
+            "type": "set",
+            "field": "51b2-306e-1021-d207",
+            "value": 330
+          },
+          {
+            "conditionGroups": [
+              {
+                "localConditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "918b-c9ed-7af7-74df",
+                        "childName": "Vertus Praetors",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "type": "and"
+              }
+            ],
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 20
           }
         ]
       },
@@ -20762,27 +20992,27 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "6\""
+                "$text": "9\""
               },
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "9"
+                "$text": "10"
               },
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "10"
+                "$text": "12"
               },
               {
                 "name": "LD",
                 "typeId": "58d2-b879-49c7-43bc",
-                "$text": "6+"
+                "$text": "5+"
               },
               {
                 "name": "OC",
@@ -20804,16 +21034,16 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a melee attack targets this model subtract 1 from the Wound roll.",
                 "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls."
               }
             ],
-            "id": "50d4-136a-4e2a-d234",
-            "name": "Galatus Shield",
-            "hidden": false,
+            "name": "Unyielding Ancient",
             "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities"
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "15b7-464e-cd27-cb1f"
           }
         ],
         "infoLinks": [
@@ -20894,7 +21124,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 220
           },
           {
             "name": "Crusade Points",
@@ -21026,7 +21256,7 @@
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
-                        "$text": "D6",
+                        "$text": "4",
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
@@ -21046,12 +21276,12 @@
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "1",
+                        "$text": "2",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Ignores Cover, Torrent, Twin-linked",
+                        "$text": "Blast 2, Torrent, Twin-linked",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -21075,7 +21305,7 @@
                         "join": ""
                       }
                     ],
-                    "name": "Galatus warblade",
+                    "name": "Warblade",
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
                     "hidden": false,
@@ -21099,7 +21329,7 @@
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "8",
+                        "$text": "10",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
@@ -21114,12 +21344,12 @@
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
-                        "$text": "-",
+                        "$text": "Cleave 1, Sustained Hits 1: Non-monster/vehicle",
                         "name": "Keywords",
                         "typeId": "893f-9000-ccf7-648e"
                       }
                     ],
-                    "name": "Galatus warblade",
+                    "name": "Warblade",
                     "typeId": "8a40-4aaa-c780-9046",
                     "typeName": "Melee Weapons",
                     "hidden": false,
@@ -21409,7 +21639,7 @@
           },
           {
             "type": "increment",
-            "value": 15,
+            "value": 30,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -21456,27 +21686,27 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "6\""
+                "$text": "9\""
               },
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "9"
+                "$text": "10"
               },
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "10"
+                "$text": "12"
               },
               {
                 "name": "LD",
                 "typeId": "58d2-b879-49c7-43bc",
-                "$text": "6+"
+                "$text": "5+"
               },
               {
                 "name": "OC",
@@ -21508,6 +21738,20 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls."
+              }
+            ],
+            "name": "Unyielding Ancient",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "f69e-62b8-bbd8-61d8"
           }
         ],
         "infoLinks": [
@@ -21592,12 +21836,12 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "12\"",
+                        "$text": "18\"",
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
-                        "$text": "1",
+                        "$text": "2",
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
@@ -21607,17 +21851,17 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "9",
+                        "$text": "10",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "-2",
+                        "$text": "-3",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "3",
+                        "$text": "D3+2",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
@@ -21627,7 +21871,7 @@
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ],
-                    "name": "Achillus dreadspear",
+                    "name": "Dreadspear",
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
                     "hidden": false,
@@ -21656,12 +21900,12 @@
                         "typeId": "ab33-d393-96ce-ccba"
                       },
                       {
-                        "$text": "-2",
+                        "$text": "-3",
                         "name": "AP",
                         "typeId": "41a0-1301-112a-e2f2"
                       },
                       {
-                        "$text": "D6+1",
+                        "$text": "D3+3",
                         "name": "D",
                         "typeId": "3254-9fe6-d824-513e"
                       },
@@ -21671,7 +21915,7 @@
                         "typeId": "893f-9000-ccf7-648e"
                       }
                     ],
-                    "name": "Achillus dreadspear",
+                    "name": "Dreadspear",
                     "typeId": "8a40-4aaa-c780-9046",
                     "typeName": "Melee Weapons",
                     "hidden": false,
@@ -21760,7 +22004,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "D6",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -21785,12 +22029,12 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Ignores Cover, Torrent",
+                            "$text": "Blast 2, Torrent, Twin-linked",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "name": "Infernus incinerator",
+                        "name": "Twin Infernus Incinerator",
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "hidden": false,
@@ -21870,7 +22114,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "2",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -21895,7 +22139,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Rapid Fire 2",
+                            "$text": "Rapid Fire 3",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -21959,12 +22203,12 @@
                       {
                         "characteristics": [
                           {
-                            "$text": "18\"",
+                            "$text": "12\"",
                             "name": "Range",
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "1",
+                            "$text": "2",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -21974,7 +22218,7 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "6",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
@@ -21989,12 +22233,12 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Twin-linked",
+                            "$text": "-",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "name": "Twin adrathic destructor",
+                        "name": "Adrathic Combi-destructor",
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "hidden": false,
@@ -22067,7 +22311,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 155
+            "value": 230
           },
           {
             "name": "Crusade Points",
@@ -22404,7 +22648,7 @@
           },
           {
             "type": "increment",
-            "value": 15,
+            "value": 30,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -22456,22 +22700,22 @@
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "8"
+                "$text": "9"
               },
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "9"
+                "$text": "10"
               },
               {
                 "name": "LD",
                 "typeId": "58d2-b879-49c7-43bc",
-                "$text": "6+"
+                "$text": "5+"
               },
               {
                 "name": "OC",
@@ -22493,16 +22737,16 @@
           {
             "characteristics": [
               {
-                "$text": "In your Shooting phase, each time this model makes an attack that targets an enemy unit that is Below Half-strength, add 1 to the Wound roll.",
                 "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Shooting phase, when this unit has shot, you can use this ability. If you do:\n■ This unit can make a normal move of up to D6\".\n■ This unit is not eligible to declare a charge until the end of the turn."
               }
             ],
-            "id": "7636-6089-5b7c-d80a",
-            "name": "Merciless Hunter",
-            "hidden": false,
+            "name": "Mobile Hunter",
             "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities"
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "c926-6ed2-9104-864e"
           }
         ],
         "infoLinks": [
@@ -22576,7 +22820,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 135
           },
           {
             "name": "Crusade Points",
@@ -22767,7 +23011,7 @@
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
-                        "$text": "8",
+                        "$text": "2",
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
@@ -22777,22 +23021,22 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "5",
+                        "$text": "10",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "-1",
+                        "$text": "-3",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "1",
+                        "$text": "D3+2",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Devastating Wounds, Twin-linked",
+                        "$text": "Twin-linked",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -23093,7 +23337,7 @@
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
@@ -23103,7 +23347,7 @@
               {
                 "name": "LD",
                 "typeId": "58d2-b879-49c7-43bc",
-                "$text": "6+"
+                "$text": "5+"
               },
               {
                 "name": "OC",
@@ -23149,6 +23393,20 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This unit's ranged attacks that target a unit (excluding MONSTER/VEHICLE units) have +1 AP."
+              }
+            ],
+            "name": "Destructor Optics",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "351c-21ca-0439-9aae"
           }
         ],
         "infoLinks": [
@@ -23289,12 +23547,12 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Rapid Fire 4, Twin-linked",
+                            "$text": "Rapid Fire 4, Sustained Hits 1: Non-monster/vehicle",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "name": "Twin iliastus accelerator cannon",
+                        "name": "Iliastus Accelerator Cannon",
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "hidden": false,
@@ -23593,17 +23851,17 @@
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "-1",
+                        "$text": "-2",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "1",
+                        "$text": "2",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Sustained Hits 1",
+                        "$text": "Sustained Hits 1, Twin-linked",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -23652,7 +23910,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 210
+            "value": 230
           },
           {
             "name": "Crusade Points",
@@ -23962,7 +24220,7 @@
           },
           {
             "type": "increment",
-            "value": 15,
+            "value": 30,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -24009,27 +24267,27 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "8\""
+                "$text": "10\""
               },
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "10"
+                "$text": "11"
               },
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "12"
+                "$text": "14"
               },
               {
                 "name": "LD",
                 "typeId": "58d2-b879-49c7-43bc",
-                "$text": "6+"
+                "$text": "5+"
               },
               {
                 "name": "OC",
@@ -24051,7 +24309,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack.",
+                "$text": "Ranged attacks that target this unit have -1 D.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -24278,7 +24536,7 @@
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
-                        "$text": "D6+3",
+                        "$text": "6",
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
@@ -24293,7 +24551,7 @@
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "0",
+                        "$text": "-1",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
@@ -24303,7 +24561,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Blast",
+                        "$text": "Blast 2",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -24404,7 +24662,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Devastating Wounds",
+                            "$text": "Devastating Wounds, Sustained Hits 1",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -24471,7 +24729,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "4",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -24481,7 +24739,7 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "9",
+                            "$text": "10",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
@@ -24496,7 +24754,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "-",
+                            "$text": "Rapid Fire 3",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -24825,7 +25083,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 225
+            "value": 280
           },
           {
             "name": "Crusade Points",
@@ -25162,7 +25420,7 @@
           },
           {
             "type": "increment",
-            "value": 20,
+            "value": 30,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -25219,7 +25477,7 @@
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
@@ -25229,7 +25487,7 @@
               {
                 "name": "LD",
                 "typeId": "58d2-b879-49c7-43bc",
-                "$text": "6+"
+                "$text": "5+"
               },
               {
                 "name": "OC",
@@ -25289,6 +25547,34 @@
             "typeName": "Transport",
             "hidden": false,
             "id": "7410-50f3-53c6-de60"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, when this unit ends an advance move, units embarked within this unit can make a shock disembark move."
+              }
+            ],
+            "name": "Assault Vehicle",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "dbb1-67b2-ac23-d634"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your opponent's Shooting phase, when an enemy unit has shot, if this unit lost a wound as a result of those attacks and is unengaged, this unit can make a normal move of up to D6\"."
+              }
+            ],
+            "name": "Repulsor Suspensor Technology (Once per phase, per unit)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "e6f8-5a01-f812-3afe"
           }
         ],
         "infoLinks": [
@@ -25376,7 +25662,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 180
+            "value": 225
           },
           {
             "name": "Crusade Points",
@@ -25567,7 +25853,7 @@
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
-                        "$text": "8",
+                        "$text": "2",
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
@@ -25577,22 +25863,22 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "5",
+                        "$text": "10",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "-1",
+                        "$text": "-3",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "1",
+                        "$text": "D3+2",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Devastating Wounds, Twin-linked",
+                        "$text": "Twin-linked",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -25680,17 +25966,17 @@
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "-1",
+                        "$text": "-2",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "1",
+                        "$text": "2",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Sustained Hits 1",
+                        "$text": "Sustained Hits 1, Twin-linked",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -26014,7 +26300,7 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "20+\""
+                "$text": "14\""
               },
               {
                 "name": "T",
@@ -26024,7 +26310,7 @@
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
@@ -26070,7 +26356,7 @@
           {
             "characteristics": [
               {
-                "$text": "If a unit disembarks from this TRANSPORT before it moves, until the end of the turn, that unit is eligibile to charge in a turn in which it Advanced.",
+                "$text": "In your Movement phase, when a friendly ADEPTUS CUSTODES unit is selected to make a tactical disembark move from this unit, if that unit is then selected to make an advance move, that advance move does not prevent that unit from being eligible to declare a charge.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -26289,7 +26575,7 @@
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "D6+1",
+                        "$text": "D3+3",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
@@ -26433,7 +26719,7 @@
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
-                        "$text": "D6+6",
+                        "$text": "8",
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
@@ -26458,7 +26744,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Blast",
+                        "$text": "Blast 2",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -26539,17 +26825,17 @@
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "-1",
+                        "$text": "-2",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "1",
+                        "$text": "2",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Sustained Hits 1",
+                        "$text": "Sustained Hits 1, Twin-linked",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -26873,7 +27159,7 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "20+\""
+                "$text": "-"
               },
               {
                 "name": "T",
@@ -26883,7 +27169,7 @@
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": ""
+                "$text": "2+"
               },
               {
                 "name": "W",
@@ -26898,7 +27184,7 @@
               {
                 "name": "OC",
                 "typeId": "bef7-942a-1a23-59f8",
-                "$text": "0"
+                "$text": "-"
               },
               {
                 "name": "InSv",
@@ -26915,7 +27201,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model ends a Normal move, you can select one enemy unit it moved over during that move. Until the end of the turn, models in that unit cannot have the Benefit of Cover. In addition, roll one D6 for each model in that unit: for each 6, that unit suffers 1 mortal wound.",
+                "$text": "At the end of your opponent's Fight phase, select one visible enemy unit (excluding Lone Operative and AIRCRAFT units) within 24\" of this unit:\n■ Ranged attacks that target that enemy unit have [IGNORES COVER] until the end of your next turn. Roll one D6 for each model in that enemy unit:\n■ On a 6, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -27127,7 +27413,7 @@
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "D6+1",
+                        "$text": "D3+3",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
@@ -27204,7 +27490,7 @@
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "-4",
+                        "$text": "-3",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
@@ -28459,7 +28745,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "D6",
+                "$text": "3",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -28469,7 +28755,7 @@
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "S",
                 "typeId": "2229-f494-25db-c5d3"
               },
@@ -28484,7 +28770,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Blast",
+                "$text": "Assault, Blast 1",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -29032,7 +29318,7 @@
                 "typeId": "9ead-8a10-520-de15"
               },
               {
-                "$text": "D6",
+                "$text": "D3+3",
                 "name": "D",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
@@ -42903,7 +43189,7 @@
       {
         "characteristics": [
           {
-            "$text": "Add 1 to the bearer's Wounds characteristic.",
+            "$text": "Attacks allocated to this model have -1 D.",
             "name": "Description",
             "id": "28bc-ca42-3d02-4d96",
             "hidden": false,
@@ -42919,7 +43205,7 @@
       {
         "characteristics": [
           {
-            "$text": "Add 1 to the Objective Control characteristic of models in the bearer's unit.",
+            "$text": "■ This unit has +1 OC.\n■ This unit can ignore modifiers to this unit's Ld.",
             "name": "Description",
             "typeId": "9b8f-694b-e5e-b573"
           }
