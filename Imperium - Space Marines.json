@@ -722,6 +722,11 @@
         "name": "Eradicator Squad with Heavy Bolters",
         "id": "7827-d81d-4360-441d",
         "hidden": false
+      },
+      {
+        "name": "Champion",
+        "id": "541f-de2c-5c78-1c57",
+        "hidden": false
       }
     ],
     "entryLinks": [
@@ -127506,20 +127511,6 @@
           {
             "characteristics": [
               {
-                "$text": "You must attach one Captain or Chapter Master model to this unit. If this is not possible, this unit does not take part in the battle and counts as having been destroyed.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Company Heroes",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "8a9-4b06-b80-76df"
-          },
-          {
-            "characteristics": [
-              {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
                 "$text": "At the end of your Movement phase, if this unit is controlling an objective, that objective is secured."
@@ -127551,7 +127542,7 @@
         "constraints": [
           {
             "type": "max",
-            "value": 0,
+            "value": 3,
             "field": "selections",
             "scope": "roster",
             "shared": true,
@@ -127628,144 +127619,6 @@
                 ]
               }
             ]
-          },
-          {
-            "conditionGroups": [
-              {
-                "conditions": [
-                  {
-                    "type": "equalTo",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "roster",
-                    "childId": "2d7f-1892-2fd0-e29c",
-                    "shared": true,
-                    "id": "47a4-bf4c-bbfe-20d8",
-                    "includeChildSelections": true,
-                    "includeChildForces": true
-                  },
-                  {
-                    "type": "equalTo",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "roster",
-                    "childId": "5bd8-882d-302b-48f3",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "includeChildForces": true
-                  }
-                ],
-                "type": "or"
-              }
-            ],
-            "type": "set",
-            "value": 1,
-            "field": "1852-2e76-ee7b-15aa",
-            "id": "69a7-b8b4-148-ce2c"
-          },
-          {
-            "conditionGroups": [
-              {
-                "conditionGroups": [
-                  {
-                    "conditions": [
-                      {
-                        "type": "equalTo",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "roster",
-                        "childId": "2d7f-1892-2fd0-e29c",
-                        "shared": true,
-                        "id": "41ed-25a6-41e0-9e69",
-                        "includeChildSelections": true,
-                        "includeChildForces": true
-                      },
-                      {
-                        "type": "equalTo",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "roster",
-                        "childId": "5bd8-882d-302b-48f3",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "includeChildForces": true
-                      }
-                    ],
-                    "type": "and"
-                  }
-                ],
-                "conditions": [
-                  {
-                    "type": "equalTo",
-                    "value": 2,
-                    "field": "selections",
-                    "scope": "roster",
-                    "childId": "2d7f-1892-2fd0-e29c",
-                    "shared": true,
-                    "id": "54d8-847f-8730-d154",
-                    "includeChildSelections": true,
-                    "includeChildForces": true
-                  }
-                ],
-                "type": "or"
-              }
-            ],
-            "type": "set",
-            "value": 2,
-            "field": "1852-2e76-ee7b-15aa",
-            "id": "a410-7775-61b4-d988"
-          },
-          {
-            "conditionGroups": [
-              {
-                "conditions": [
-                  {
-                    "type": "atLeast",
-                    "value": 3,
-                    "field": "selections",
-                    "scope": "roster",
-                    "childId": "2d7f-1892-2fd0-e29c",
-                    "shared": true,
-                    "id": "11c3-5537-ccbd-a278",
-                    "includeChildSelections": true,
-                    "includeChildForces": true
-                  }
-                ],
-                "conditionGroups": [
-                  {
-                    "conditions": [
-                      {
-                        "type": "equalTo",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "roster",
-                        "childId": "5bd8-882d-302b-48f3",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "includeChildForces": true
-                      },
-                      {
-                        "type": "atLeast",
-                        "value": 2,
-                        "field": "selections",
-                        "scope": "roster",
-                        "childId": "2d7f-1892-2fd0-e29c",
-                        "shared": true,
-                        "id": "f03a-caad-9264-94df",
-                        "includeChildSelections": true,
-                        "includeChildForces": true
-                      }
-                    ],
-                    "type": "and"
-                  }
-                ],
-                "type": "or"
-              }
-            ],
-            "type": "set",
-            "value": 3,
-            "field": "1852-2e76-ee7b-15aa",
-            "id": "99c5-a3fc-13a5-c5e7"
           }
         ],
         "categoryLinks": [
@@ -127776,10 +127629,10 @@
             "name": "Infantry"
           },
           {
-            "targetId": "5a61-81ac-eb7c-a87e",
+            "targetId": "e33d-891d-33aa-e9bf",
             "id": "1078-bf77-c6f8-36fb",
             "primary": false,
-            "name": "Grenades"
+            "name": "Explosives"
           },
           {
             "targetId": "aff3-d6a3-2a95-9dc",
@@ -128026,84 +127879,12 @@
               {
                 "entryLinks": [
                   {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "3de3-30b3-b75-e101-min"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "3de3-30b3-b75-e101-max"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "f1be-998a-9bc4-5323",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Bolt pistol",
-                    "hidden": false,
-                    "id": "cc94-34b5-4fab-f266",
-                    "type": "selectionEntry",
-                    "targetId": "18b0-8c2-173f-5"
-                  },
-                  {
                     "import": true,
                     "name": "Terminator Honours upgrade",
                     "hidden": false,
                     "id": "f603-c917-ef6a-384b",
                     "type": "selectionEntry",
                     "targetId": "e7f9-66f5-9b9e-c587"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "a2d5-28d2-3c47-f1c8",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "431e-be6e-b81d-7a13-min"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "431e-be6e-b81d-7a13-max"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Close combat weapon",
-                    "hidden": false,
-                    "id": "fea4-9467-edac-bd2a",
-                    "type": "selectionEntry",
-                    "targetId": "3f91-0cab-f770-21d9"
                   }
                 ],
                 "selectionEntries": [
@@ -128145,7 +127926,7 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
@@ -128155,21 +127936,21 @@
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
-                            "$text": "1",
+                            "$text": "2",
                             "name": "D",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "-",
+                            "$text": "Assault, Rapid Fire 1",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "name": "Bolt Rifle",
+                        "name": "Master-crafted Bolt Rifle",
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "hidden": false,
-                        "id": "8c5d-9e54-5114-7bec"
+                        "id": "c116-106b-5c5d-ba4a"
                       }
                     ],
                     "entryLinks": [
@@ -128184,9 +127965,199 @@
                     ],
                     "type": "upgrade",
                     "import": true,
-                    "name": "Bolt Rifle",
+                    "name": "Master-crafted Bolt Rifle",
                     "hidden": false,
-                    "id": "67f5-4121-ff19-9540"
+                    "id": "67f5-4121-ff19-9540",
+                    "infoLinks": [
+                      {
+                        "name": "Devastating Wounds",
+                        "id": "756b-ad58-db02-8954",
+                        "hidden": false,
+                        "type": "rule",
+                        "targetId": "be1e-ac8e-1e2c-3528"
+                      },
+                      {
+                        "name": "Rapid Fire",
+                        "id": "d2ac-db7c-3f0d-5672",
+                        "hidden": false,
+                        "type": "rule",
+                        "targetId": "c5c8-8b58-b8b6-7786"
+                      }
+                    ]
+                  },
+                  {
+                    "profiles": [
+                      {
+                        "characteristics": [
+                          {
+                            "$text": "12\"",
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "$text": "1",
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "$text": "3+",
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "$text": "5",
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "$text": "-1",
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "$text": "2",
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "$text": "Close-quarters",
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ],
+                        "name": "Master-crafted bolt pistol",
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "hidden": false,
+                        "id": "ceb7-1ae5-c5e9-2e67"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Close-quarters",
+                        "id": "42f2-b0a3-942e-738c",
+                        "hidden": false,
+                        "type": "rule",
+                        "targetId": "5238-5ad4-52f7-6eb4"
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "886b-f309-f45d-9e7e"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "ec9c-59fe-f5e4-0a7f"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "c3cc-3672-e803-8115",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ],
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Master-crafted bolt pistol",
+                    "hidden": false,
+                    "id": "8752-c1ea-3b96-b9fc",
+                    "collective": false
+                  },
+                  {
+                    "profiles": [
+                      {
+                        "characteristics": [
+                          {
+                            "$text": "Melee",
+                            "name": "Range",
+                            "typeId": "914c-b413-91e3-a132"
+                          },
+                          {
+                            "$text": "5",
+                            "name": "A",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "$text": "3+",
+                            "name": "WS",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "$text": "5",
+                            "name": "S",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "$text": "-1",
+                            "name": "AP",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "$text": "1",
+                            "name": "D",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "$text": "-",
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e"
+                          }
+                        ],
+                        "name": "Combat knife",
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "hidden": false,
+                        "id": "2bd5-18a2-abf3-be80"
+                      }
+                    ],
+                    "infoLinks": [],
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "3fdf-f202-7d03-b08e"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "e54c-eb1e-55d5-3242"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "e074-d07c-57ea-2a75",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ],
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Combat knife",
+                    "hidden": false,
+                    "id": "4bdf-96d2-0a06-5da6",
+                    "collective": false
                   }
                 ],
                 "constraints": [
@@ -128270,42 +128241,6 @@
               },
               {
                 "entryLinks": [
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "429c-9fdc-c178-29db-min"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "429c-9fdc-c178-29db-max"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "be40-b194-35e0-3321",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Bolt pistol",
-                    "hidden": false,
-                    "id": "27d-1b00-1f3d-63d3",
-                    "type": "selectionEntry",
-                    "targetId": "18b0-8c2-173f-5"
-                  },
                   {
                     "import": true,
                     "name": "Terminator Honours upgrade",
@@ -128426,6 +128361,97 @@
                     "hidden": false,
                     "id": "b46a-67f2-32cc-fda1",
                     "collective": false
+                  },
+                  {
+                    "profiles": [
+                      {
+                        "characteristics": [
+                          {
+                            "$text": "12\"",
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "$text": "1",
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "$text": "3+",
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "$text": "5",
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "$text": "-1",
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "$text": "2",
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "$text": "Close-quarters",
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ],
+                        "name": "Master-crafted bolt pistol",
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "hidden": false,
+                        "id": "9859-4524-42a8-8a59"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Close-quarters",
+                        "id": "4fcf-61ad-ad3d-0b20",
+                        "hidden": false,
+                        "type": "rule",
+                        "targetId": "5238-5ad4-52f7-6eb4"
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "c4b5-6cab-29fd-6fd8"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "7ed8-64b1-6204-88e5"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "4302-4c92-55e3-fdaa",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ],
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Master-crafted bolt pistol",
+                    "hidden": false,
+                    "id": "4ba0-f6bf-03b4-dbaf",
+                    "collective": false
                   }
                 ],
                 "profiles": [
@@ -128478,46 +128504,19 @@
                 "import": true,
                 "name": "Company Champion",
                 "hidden": false,
-                "id": "b365-b786-8fe6-1293"
+                "id": "b365-b786-8fe6-1293",
+                "categoryLinks": [
+                  {
+                    "name": "Champion",
+                    "hidden": false,
+                    "id": "1d99-9fe4-08f5-976d",
+                    "targetId": "541f-de2c-5c78-1c57",
+                    "primary": false
+                  }
+                ]
               },
               {
                 "entryLinks": [
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "97aa-2b04-4ead-5e8a-min"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "97aa-2b04-4ead-5e8a-max"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "6355-d7da-da93-32d3",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Bolt pistol",
-                    "hidden": false,
-                    "id": "6544-72c6-e92d-aa9",
-                    "type": "selectionEntry",
-                    "targetId": "18b0-8c2-173f-5"
-                  },
                   {
                     "import": true,
                     "name": "Terminator Honours upgrade",
@@ -128525,42 +128524,6 @@
                     "id": "605c-647e-eca6-fad8",
                     "type": "selectionEntry",
                     "targetId": "e7f9-66f5-9b9e-c587"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "9595-0074-c450-c170",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "0de9-aa00-a571-75c4"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "7b3e-99ea-56f2-a96d"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Close combat weapon",
-                    "hidden": false,
-                    "id": "bb9e-ad8f-b6c8-5140",
-                    "type": "selectionEntry",
-                    "targetId": "3f91-0cab-f770-21d9"
                   }
                 ],
                 "selectionEntries": [
@@ -128660,6 +128623,180 @@
                     "name": "Master-crafted Bolt Rifle",
                     "hidden": false,
                     "id": "4c78-3296-b3dd-a01a"
+                  },
+                  {
+                    "profiles": [
+                      {
+                        "characteristics": [
+                          {
+                            "$text": "12\"",
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "$text": "1",
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "$text": "3+",
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "$text": "5",
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "$text": "-1",
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "$text": "2",
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "$text": "Close-quarters",
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ],
+                        "name": "Master-crafted bolt pistol",
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "hidden": false,
+                        "id": "37fc-21bf-5420-52a4"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Close-quarters",
+                        "id": "cf44-d97e-c7fa-6464",
+                        "hidden": false,
+                        "type": "rule",
+                        "targetId": "5238-5ad4-52f7-6eb4"
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "1343-dc7c-1279-b9fd"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "8d5b-93bd-e249-b8e0"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "75e4-5936-ea49-9b70",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ],
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Master-crafted bolt pistol",
+                    "hidden": false,
+                    "id": "b82c-016b-9fd3-4750",
+                    "collective": false
+                  },
+                  {
+                    "profiles": [
+                      {
+                        "characteristics": [
+                          {
+                            "$text": "Melee",
+                            "name": "Range",
+                            "typeId": "914c-b413-91e3-a132"
+                          },
+                          {
+                            "$text": "5",
+                            "name": "A",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "$text": "3+",
+                            "name": "WS",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "$text": "5",
+                            "name": "S",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "$text": "-1",
+                            "name": "AP",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "$text": "1",
+                            "name": "D",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "$text": "-",
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e"
+                          }
+                        ],
+                        "name": "Combat knife",
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "hidden": false,
+                        "id": "6c17-c13e-7dd4-79ee"
+                      }
+                    ],
+                    "infoLinks": [],
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "c998-16f7-c751-66db"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "3299-ef4e-fea3-c0ca"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "78be-509e-ea26-0db3",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ],
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Combat knife",
+                    "hidden": false,
+                    "id": "a468-828f-b6c1-371b",
+                    "collective": false
                   }
                 ],
                 "constraints": [
@@ -128735,84 +128872,12 @@
               {
                 "entryLinks": [
                   {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "4779-6c95-6e1-34d3-min"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "4779-6c95-6e1-34d3-max"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "003a-87a7-a02e-0493",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Bolt pistol",
-                    "hidden": false,
-                    "id": "b186-7687-2dfb-30b6",
-                    "type": "selectionEntry",
-                    "targetId": "18b0-8c2-173f-5"
-                  },
-                  {
                     "import": true,
                     "name": "Terminator Honours upgrade",
                     "hidden": false,
                     "id": "df94-196e-d570-3ebb",
                     "type": "selectionEntry",
                     "targetId": "e7f9-66f5-9b9e-c587"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "9a48-cc83-ee32-0d7f",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "6b5b-7338-4377-4802"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "8842-799a-19c4-a844"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Close combat weapon",
-                    "hidden": false,
-                    "id": "ded9-e7c3-003e-4cd6",
-                    "type": "selectionEntry",
-                    "targetId": "3f91-0cab-f770-21d9"
                   }
                 ],
                 "selectionEntries": [
@@ -128912,6 +128977,180 @@
                     "name": "Master-crafted Heavy Bolter",
                     "hidden": false,
                     "id": "27c3-9e15-fc4b-6060"
+                  },
+                  {
+                    "profiles": [
+                      {
+                        "characteristics": [
+                          {
+                            "$text": "12\"",
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "$text": "1",
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "$text": "3+",
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "$text": "5",
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "$text": "-1",
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "$text": "2",
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "$text": "Close-quarters",
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ],
+                        "name": "Master-crafted bolt pistol",
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "hidden": false,
+                        "id": "4d0f-da89-78df-9f58"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Close-quarters",
+                        "id": "828b-b181-7e02-239e",
+                        "hidden": false,
+                        "type": "rule",
+                        "targetId": "5238-5ad4-52f7-6eb4"
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "07e2-73e3-4384-99fb"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "eec5-cfe6-13aa-4ed1"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "3de7-da64-868f-c1b2",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ],
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Master-crafted bolt pistol",
+                    "hidden": false,
+                    "id": "fc04-43f8-d996-2e09",
+                    "collective": false
+                  },
+                  {
+                    "profiles": [
+                      {
+                        "characteristics": [
+                          {
+                            "$text": "Melee",
+                            "name": "Range",
+                            "typeId": "914c-b413-91e3-a132"
+                          },
+                          {
+                            "$text": "5",
+                            "name": "A",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "$text": "3+",
+                            "name": "WS",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "$text": "5",
+                            "name": "S",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "$text": "-1",
+                            "name": "AP",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "$text": "1",
+                            "name": "D",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "$text": "-",
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e"
+                          }
+                        ],
+                        "name": "Combat knife",
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "hidden": false,
+                        "id": "c565-6468-8870-ea39"
+                      }
+                    ],
+                    "infoLinks": [],
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "74cd-7c6a-3e36-b552"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "b163-f260-4bd1-10cd"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "018d-b032-f895-452b",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ],
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Combat knife",
+                    "hidden": false,
+                    "id": "54d0-f6f6-2261-2a12",
+                    "collective": false
                   }
                 ],
                 "constraints": [
