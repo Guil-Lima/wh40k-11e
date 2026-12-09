@@ -198201,6 +198201,24 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "Upgrades are enhancements: not on Epic Heroes",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "ancestor",
+                "childId": "4f3a-f0f7-6647-348d",
+                "shared": true
+              }
+            ]
+          }
         ]
       }
     ],
