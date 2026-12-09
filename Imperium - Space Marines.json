@@ -25344,11 +25344,11 @@
                       }
                     ],
                     "import": true,
-                    "name": "Close combat weapon",
+                    "name": "Combat knife",
                     "hidden": false,
                     "type": "selectionEntry",
                     "id": "71ce-6b09-a5c-7e53",
-                    "targetId": "b3b-a615-f023-94ef"
+                    "targetId": "a2e8-192c-19cc-042f"
                   },
                   {
                     "constraints": [
@@ -25483,42 +25483,6 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "38f0-2b6d-2cb-8d15"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "275b-c6ab-bda9-93d6"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "4181-d750-0940-0919",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Close combat weapon",
-                    "hidden": false,
-                    "type": "selectionEntry",
-                    "id": "f59e-4d33-c178-807d",
-                    "targetId": "b3b-a615-f023-94ef"
-                  },
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
                         "id": "cb72-939b-4f49-96ec-min"
                       },
                       {
@@ -25583,24 +25547,6 @@
                             "import": true,
                             "name": "Weapon Modifications",
                             "hidden": false,
-                            "id": "da55-3e88-769f-622d",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          }
-                        ],
-                        "import": true,
-                        "name": "Astartes Chainsword",
-                        "hidden": false,
-                        "type": "selectionEntry",
-                        "id": "3372-7d35-b60e-24a9",
-                        "targetId": "efcd-180-d07-b4d6"
-                      },
-                      {
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
                             "id": "dfd9-f6d0-3103-1106",
                             "type": "selectionEntryGroup",
                             "targetId": "f9da-852a-d7f0-92e9"
@@ -25615,70 +25561,6 @@
                       }
                     ],
                     "selectionEntries": [
-                      {
-                        "profiles": [
-                          {
-                            "characteristics": [
-                              {
-                                "$text": "Melee",
-                                "name": "Range",
-                                "typeId": "914c-b413-91e3-a132"
-                              },
-                              {
-                                "$text": "3",
-                                "name": "A",
-                                "typeId": "2337-daa1-6682-b110"
-                              },
-                              {
-                                "$text": "3+",
-                                "name": "WS",
-                                "typeId": "95d1-95f-45b4-11d6"
-                              },
-                              {
-                                "$text": "4",
-                                "name": "S",
-                                "typeId": "ab33-d393-96ce-ccba"
-                              },
-                              {
-                                "$text": "-1",
-                                "name": "AP",
-                                "typeId": "41a0-1301-112a-e2f2"
-                              },
-                              {
-                                "$text": "1",
-                                "name": "D",
-                                "typeId": "3254-9fe6-d824-513e"
-                              },
-                              {
-                                "$text": "-",
-                                "name": "Keywords",
-                                "typeId": "893f-9000-ccf7-648e"
-                              }
-                            ],
-                            "name": "Combat Knife",
-                            "typeId": "8a40-4aaa-c780-9046",
-                            "typeName": "Melee Weapons",
-                            "hidden": false,
-                            "id": "b415-bae0-aaf7-3117"
-                          }
-                        ],
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "ce14-000f-9c39-4913",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          }
-                        ],
-                        "type": "upgrade",
-                        "import": true,
-                        "name": "Combat Knife",
-                        "hidden": false,
-                        "id": "16c0-9ced-c92a-c42f",
-                        "collective": false
-                      },
                       {
                         "profiles": [
                           {
@@ -25753,10 +25635,62 @@
                         "collective": false
                       }
                     ],
-                    "name": "Weapon option",
+                    "name": "Ranged weapon",
                     "hidden": false,
                     "id": "fe9c-f9ed-2182-bd33",
                     "defaultSelectionEntryId": "3a23-5cef-c475-6b59"
+                  },
+                  {
+                    "name": "Melee weapon",
+                    "hidden": false,
+                    "id": "8d68-8bcd-ff5c-5822",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "4a40-b136-12a8-9c5f"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "8c6f-df7a-5c3d-4fac"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Combat knife",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "9c89-1af7-a461-82d7",
+                        "targetId": "a2e8-192c-19cc-042f"
+                      },
+                      {
+                        "entryLinks": [
+                          {
+                            "import": true,
+                            "name": "Weapon Modifications",
+                            "hidden": false,
+                            "id": "da55-3e88-769f-622d",
+                            "type": "selectionEntryGroup",
+                            "targetId": "f9da-852a-d7f0-92e9"
+                          }
+                        ],
+                        "import": true,
+                        "name": "Astartes Chainsword",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "3372-7d35-b60e-24a9",
+                        "targetId": "efcd-180-d07-b4d6"
+                      }
+                    ],
+                    "defaultSelectionEntryId": "9c89-1af7-a461-82d7"
                   }
                 ],
                 "profiles": [
@@ -25859,11 +25793,11 @@
                       }
                     ],
                     "import": true,
-                    "name": "Close combat weapon",
+                    "name": "Combat knife",
                     "hidden": false,
                     "type": "selectionEntry",
                     "id": "1375-4cdc-9ffe-76e8",
-                    "targetId": "b3b-a615-f023-94ef"
+                    "targetId": "a2e8-192c-19cc-042f"
                   }
                 ],
                 "constraints": [
@@ -26059,11 +25993,11 @@
                       }
                     ],
                     "import": true,
-                    "name": "Close combat weapon",
+                    "name": "Combat knife",
                     "hidden": false,
                     "type": "selectionEntry",
                     "id": "7423-b86e-d57a-2568",
-                    "targetId": "b3b-a615-f023-94ef"
+                    "targetId": "a2e8-192c-19cc-042f"
                   }
                 ],
                 "selectionEntries": [
@@ -26199,7 +26133,7 @@
                 "type": "model",
                 "import": true,
                 "name": "Scouts w/ Combat Knife",
-                "hidden": false,
+                "hidden": true,
                 "id": "5173-cc7b-b53a-514"
               },
               {
@@ -26250,11 +26184,11 @@
                       }
                     ],
                     "import": true,
-                    "name": "Close combat weapon",
+                    "name": "Combat knife",
                     "hidden": false,
                     "type": "selectionEntry",
                     "id": "6990-5802-328-1b32",
-                    "targetId": "b3b-a615-f023-94ef"
+                    "targetId": "a2e8-192c-19cc-042f"
                   }
                 ],
                 "selectionEntryGroups": [
@@ -26513,11 +26447,11 @@
                       }
                     ],
                     "import": true,
-                    "name": "Close combat weapon",
+                    "name": "Combat knife",
                     "hidden": false,
                     "type": "selectionEntry",
                     "id": "5183-2014-a66d-dc7b",
-                    "targetId": "b3b-a615-f023-94ef"
+                    "targetId": "a2e8-192c-19cc-042f"
                   },
                   {
                     "constraints": [
@@ -140316,6 +140250,71 @@
         "hidden": false,
         "id": "6451-fc8c-4af5-7d19",
         "collective": true
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "Melee",
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "$text": "3",
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "$text": "3+",
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "$text": "4",
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "$text": "-",
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ],
+            "name": "Combat knife",
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "hidden": false,
+            "id": "f4f2-9766-bc43-e2a5"
+          }
+        ],
+        "entryLinks": [
+          {
+            "import": true,
+            "name": "Weapon Modifications",
+            "hidden": false,
+            "id": "6186-27c8-07cd-e3ca",
+            "type": "selectionEntryGroup",
+            "targetId": "f9da-852a-d7f0-92e9"
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Combat knife",
+        "hidden": false,
+        "id": "a2e8-192c-19cc-042f",
+        "collective": false,
+        "comment": "11e Scout combat knife"
       }
     ],
     "sharedProfiles": [
