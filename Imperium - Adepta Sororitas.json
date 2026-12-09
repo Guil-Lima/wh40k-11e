@@ -10221,7 +10221,7 @@
                     "hidden": false,
                     "type": "selectionEntry",
                     "id": "125f-dab2-cbc1-c42",
-                    "targetId": "9378-6ba3-6811-68a7"
+                    "targetId": "c2b6-4bfb-9fbe-d091"
                   },
                   {
                     "constraints": [
@@ -10347,7 +10347,7 @@
                     "hidden": false,
                     "type": "selectionEntry",
                     "id": "4152-2c6e-3b94-c659",
-                    "targetId": "9378-6ba3-6811-68a7"
+                    "targetId": "c2b6-4bfb-9fbe-d091"
                   },
                   {
                     "import": true,
@@ -29092,7 +29092,7 @@
                     "typeId": "893f-9000-ccf7-648e"
                   }
                 ],
-                "name": "Novitiate melee weapon",
+                "name": "Novitiate melee weapons",
                 "hidden": false,
                 "id": "c106-3ca8-aada-21f7",
                 "typeName": "Melee Weapons",
@@ -38785,6 +38785,120 @@
         "name": "Intranzia Fraye",
         "hidden": false,
         "id": "e59a-2a90-e102-940f"
+      },
+      {
+        "infoLinks": [
+          {
+            "name": "Rapid Fire",
+            "hidden": false,
+            "type": "rule",
+            "id": "d856-63d4-7930-0129",
+            "targetId": "c5c8-8b58-b8b6-7786"
+          },
+          {
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "3024-3404-5bd0-713",
+                    "shared": true
+                  }
+                ],
+                "type": "set",
+                "value": false,
+                "field": "hidden"
+              }
+            ],
+            "name": "Assault",
+            "hidden": true,
+            "type": "rule",
+            "id": "b982-8350-3473-ee93",
+            "targetId": "fc8a-8c24-bae9-cc1c"
+          }
+        ],
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "24\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "1",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "4",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "0",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Assault, Rapid Fire 1",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "3024-3404-5bd0-713",
+                    "shared": true
+                  }
+                ],
+                "type": "set",
+                "value": "Rapid Fire 1, Assault",
+                "field": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "Boltgun",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "895f-4792-34bb-ad49"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Ranged Weapon",
+            "hidden": false,
+            "id": "af0e-5d30-5ef3-ad7d",
+            "targetId": "eeda-8544-a2f3-3fab",
+            "primary": false
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Boltgun",
+        "hidden": false,
+        "id": "c2b6-4bfb-9fbe-d091",
+        "collective": true,
+        "comment": "waha split of 9378-6ba3-6811-68a7"
       }
     ],
     "sharedProfiles": [

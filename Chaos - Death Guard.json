@@ -19660,12 +19660,12 @@
                             "typeId": "3254-9fe6-d824-513e"
                           },
                           {
-                            "$text": "Lethal Hits",
+                            "$text": "lethal hits",
                             "name": "Keywords",
                             "typeId": "893f-9000-ccf7-648e"
                           }
                         ],
-                        "name": "Improvised weapons",
+                        "name": "Improvised weapon",
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
                         "hidden": false,
@@ -44745,7 +44745,7 @@
                 "hidden": false,
                 "id": "c09a-660b-2094-54d4",
                 "type": "selectionEntry",
-                "targetId": "18aa-edc7-646c-296"
+                "targetId": "ba6a-ea79-0e5d-94a3"
               }
             ],
             "name": "Wargear",
@@ -53079,12 +53079,12 @@
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
-                                "$text": "Lethal Hits, Melta 2",
+                                "$text": "lethal hits, melta 2",
                                 "name": "Keywords",
                                 "typeId": "7f1b-8591-2fcf-d01c"
                               }
                             ],
-                            "name": "Magma cutter",
+                            "name": "Magma cutters",
                             "typeId": "f77d-b953-8fa4-b762",
                             "typeName": "Ranged Weapons",
                             "hidden": false,
@@ -53812,6 +53812,157 @@
             "value": 0
           }
         ]
+      },
+      {
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "id": "80f0-cf33-aea1-4c64"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Hazardous",
+            "hidden": false,
+            "type": "rule",
+            "id": "3250-6b10-2e41-e1a9",
+            "targetId": "8367-374c-f87-c627"
+          },
+          {
+            "name": "Pistol",
+            "hidden": false,
+            "type": "rule",
+            "id": "435f-cda7-edf8-3b67",
+            "targetId": "8bf7-8812-923d-29e4"
+          }
+        ],
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "12\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "1",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "2+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "7",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-2",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Pistol",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "➤ Plasma pistol - standard",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "3a56-f1eb-795d-f0e5"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "12\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "1",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "8",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-3",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "2",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Hazardous, Pistol",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "➤ Plasma pistol - supercharge",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "d383-8b35-4a62-b726"
+          }
+        ],
+        "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "ancestor",
+                "childId": "ceb4-54e4-02d8-e84f",
+                "shared": true
+              }
+            ],
+            "type": "set",
+            "value": "2+",
+            "field": "94d-8a98-cf90-183e",
+            "affects": "profiles.Ranged Weapons"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Ranged Weapon",
+            "hidden": false,
+            "id": "0785-8f1b-ad2c-cb69",
+            "targetId": "eeda-8544-a2f3-3fab",
+            "primary": false
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Plasma pistol",
+        "hidden": false,
+        "id": "ba6a-ea79-0e5d-94a3",
+        "comment": "waha split of 18aa-edc7-646c-296"
       }
     ],
     "sharedRules": [
