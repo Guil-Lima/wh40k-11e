@@ -2117,20 +2117,6 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, each time a model in that unit makes a melee attack, add 1 to the Hit roll.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Beastboss",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "785b-cdef-c15a-63bf"
-          },
-          {
-            "characteristics": [
-              {
                 "$text": "This model can be attached to the following unit:\n- **^^Beast Snagga Boyz^^**",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
@@ -6386,8 +6372,9 @@
                     "type": "upgrade",
                     "import": true,
                     "name": "Grot assistant",
-                    "hidden": false,
-                    "id": "fe2a-4df-c13e-f4c9"
+                    "hidden": true,
+                    "id": "fe2a-4df-c13e-f4c9",
+                    "comment": "not in 11e"
                   }
                 ],
                 "name": "Grot Assistant",
@@ -10185,20 +10172,6 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "If this unit has a Starting Strength of 20, you can attach up to two Leader units to it instead of one (but only if one of those is a **WARBOSS** unit). If you do, and this unit is destroyed, the Leader units attached to it become separate units with their original Starting Strengths."
-              }
-            ],
-            "name": "Bodyguard",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "4e0-4f2f-eacc-24a0"
-          },
-          {
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573",
                 "$text": "In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have +1 to hit rolls.\nPlace any number of Ammo Runt tokens next to the unit, removing them when this ability is used."
               }
             ],
@@ -10348,7 +10321,7 @@
                         "$text": ""
                       }
                     ],
-                    "name": "Boss Nob",
+                    "name": "Nob",
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
@@ -15049,20 +15022,6 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, each time a model in that unit makes a melee attack, add 1 to the Hit roll.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Speedboss",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "84d7-7bf4-8f5f-a79c"
-          },
-          {
-            "characteristics": [
-              {
                 "$text": "This unit has +1 to advance rolls.",
                 "name": "Description",
                 "id": "6115-8029-26cc-24",
@@ -16496,8 +16455,9 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Ammo Runt",
-                "hidden": false,
-                "id": "1c80-9a0b-d366-7fa3"
+                "hidden": true,
+                "id": "1c80-9a0b-d366-7fa3",
+                "comment": "not in 11e"
               }
             ],
             "name": "Ammo Runt",
@@ -17281,6 +17241,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "b9f9-2ce8-71b9-b218"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, you can select a number of friendly ^^**ORKS**^^ units equal to or less than the current battle round number. Those units are riled up until the start of your next turn.\n\nPlace one Makari token next to the unit, removing it after this ability is used."
+              }
+            ],
+            "name": "Makari, Hoist Dat Banner! (Once per battle, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "3bb2-c913-56d2-0f97"
           }
         ],
         "categoryLinks": [
@@ -18655,22 +18629,6 @@
           }
         ],
         "profiles": [
-          {
-            "characteristics": [
-              {
-                "$text": "Each time an attack targets this unit, if it contains one or more Gretchin models, until that attack is resolved, Runtherd models in this unit have a Toughness characteristic of 2.",
-                "name": "Description",
-                "id": "29f1-7e02-d0c0-de81",
-                "hidden": false,
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Runtherd",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "5b6f-bd3e-f02-1edd"
-          },
           {
             "characteristics": [
               {
@@ -22616,8 +22574,9 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Distraction Grot",
-                "hidden": false,
-                "id": "cf75-c8a1-84b0-5ce7"
+                "hidden": true,
+                "id": "cf75-c8a1-84b0-5ce7",
+                "comment": "not in 11e"
               },
               {
                 "constraints": [
@@ -22740,7 +22699,7 @@
                         "$text": ""
                       }
                     ],
-                    "name": "Boss Nob",
+                    "name": "Nob",
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
@@ -22919,7 +22878,7 @@
                         "$text": ""
                       }
                     ],
-                    "name": "Kommandos",
+                    "name": "Kommando",
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
@@ -23036,7 +22995,7 @@
                         "$text": ""
                       }
                     ],
-                    "name": "Kommandos",
+                    "name": "Kommando",
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
@@ -23179,7 +23138,7 @@
                         "$text": ""
                       }
                     ],
-                    "name": "Kommandos",
+                    "name": "Kommando",
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
@@ -23322,7 +23281,7 @@
                         "$text": ""
                       }
                     ],
-                    "name": "Kommandos",
+                    "name": "Kommando",
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
@@ -23439,7 +23398,7 @@
                         "$text": ""
                       }
                     ],
-                    "name": "Kommandos",
+                    "name": "Kommando",
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
@@ -28068,20 +28027,6 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is within 3\" of one or more friendly ORKS VEHICLE units, this model has the Lone Operative ability.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Know-wotz",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "7353-c371-3a7e-bb6"
-          },
-          {
-            "characteristics": [
-              {
                 "$text": "6\"",
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1"
@@ -31327,6 +31272,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "5f77-1dc7-5788-c2d4"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have +1 to hit rolls.\n\nPlace any number of Ammo Runt tokens next to the unit, removing them when this ability is used."
+              }
+            ],
+            "name": "Ammo Runts (Once per battle, per unit)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "24b7-9a3b-aa04-fdbc"
           }
         ],
         "infoLinks": [
@@ -31397,8 +31356,9 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Ammo Runt",
-                "hidden": false,
-                "id": "6956-bebe-2afb-dbdc"
+                "hidden": true,
+                "id": "6956-bebe-2afb-dbdc",
+                "comment": "not in 11e"
               }
             ],
             "name": "Ammo Runts",
@@ -32407,20 +32367,6 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, models in that unit have the Feel No Pain 5+ ability.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Dok’s Toolz",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "ca5b-4050-c32a-7fa"
-          },
-          {
-            "characteristics": [
-              {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
                 "$text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls."
@@ -32644,8 +32590,9 @@
                     "type": "upgrade",
                     "import": true,
                     "name": "Grot orderly",
-                    "hidden": false,
-                    "id": "1c4c-796e-7007-a521"
+                    "hidden": true,
+                    "id": "1c4c-796e-7007-a521",
+                    "comment": "not in 11e"
                   }
                 ],
                 "name": "Grot Orderly",
@@ -33418,20 +33365,6 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, models in that unit have the Feel No Pain 5+ ability.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Dok’s Toolz",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "4702-4e9d-f8ee-1826"
-          },
-          {
-            "characteristics": [
-              {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
                 "$text": "When this model uses its Crude Surgery ability, you can add D3 to the number of wounds healed.\nPlace a Grot Orderly token next to the unit, removing it when this ability is used."
@@ -33581,8 +33514,9 @@
                     "type": "upgrade",
                     "import": true,
                     "name": "Grot orderly",
-                    "hidden": false,
-                    "id": "6407-2ded-3285-f3f6"
+                    "hidden": true,
+                    "id": "6407-2ded-3285-f3f6",
+                    "comment": "not in 11e"
                   }
                 ],
                 "name": "Grot Orderly",
@@ -34376,36 +34310,6 @@
             "typeName": "Unit",
             "hidden": false,
             "id": "4a52-94f3-801d-25b2"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "In your Shooting phase, after this model has shot, select one enemy unit (excluding MONSTERS and VEHICLES) hit by one or more of those attacks made with squig-launchas and roll one D6; on a 4+, until the end of your opponent's next turn, that enemy unit is hindered. While a unit is hindered, subtract 2\" from its Move characteristic and subtract 2 from Advance and Charge rolls made for it.",
-                "name": "Description",
-                "id": "1d31-d62-d8d7-531a",
-                "hidden": false,
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Buzzer Squigs",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "515a-c30f-e933-25f0"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "Once per battle, at the start of any phase, select one enemy unit within 3\" of this model and roll one D6: on a 4+, that enemy unit suffers D6 mortal wounds.\nDesigner’s Note: Place a Squig Mine token next to the model, removing it once this ability has been used.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Squig Mine",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "e39a-81fc-953-c1fa"
           },
           {
             "characteristics": [
@@ -35768,6 +35672,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "7dc4-2885-4081-ca2b"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, when this unit ends a normal move, you can select one visible enemy unit within 12\" of this unit and roll one D6:\n\n- On a 3+, that enemy unit suffers D3 mortal wounds.\nPlace one Bomb Squig token next to the unit, removing it after this ability is used."
+              }
+            ],
+            "name": "Bomb Squig (Once per battle, per unit)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "9e2e-a62c-dfef-aff1"
           }
         ],
         "infoLinks": [
@@ -37035,40 +36953,6 @@
           {
             "characteristics": [
               {
-                "$text": "This unit is eligible to declare a charge in a turn in which it Advanced or Fell Back.",
-                "name": "Description",
-                "id": "15a8-6d9b-bb2b-98cc",
-                "hidden": false,
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "instanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "1d6e-2579-8e7f-1ed4",
-                    "shared": true,
-                    "includeChildSelections": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              }
-            ],
-            "name": "Full Throttle",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "3ddd-d93d-d7af-ddb7"
-          },
-          {
-            "characteristics": [
-              {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
                 "$text": "When this unit is selected to fight, if this unit made a charge move this turn, you can use this ability. If you do, this unit's melee attacks have:\n■ +1 A and S.\n■ [Hazardous]."
@@ -37263,7 +37147,7 @@
                         "type": "and"
                       }
                     ],
-                    "name": "Boss Nob",
+                    "name": "Nob",
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
@@ -38075,20 +37959,6 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a model in this unit makes an attack that targets a MONSTER or VEHICLE unit, add 1 to the Hit roll and add 1 to the Wound roll.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Tank Hunters",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "3cc7-9354-9886-729"
-          },
-          {
-            "characteristics": [
-              {
                 "$text": "If a CHARACTER unit from your army with the Leader ability can be attached to a LOOTAS unit, it can be attached to this unit instead.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
@@ -38113,6 +37983,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "07dc-1f54-eb2c-02ba"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, when this unit ends a normal move, you can select one visible enemy unit within 12\" of this unit and roll one D6:\n\n- On a 3+, that enemy unit suffers D3 mortal wounds.\nPlace two Bomb Squig tokens next to the unit, removing one each time this ability is used."
+              }
+            ],
+            "name": "Bomb Squigs (Once per turn, twice per battle, per unit)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "c0e1-67ab-f4b6-92ab"
           }
         ],
         "infoLinks": [
@@ -39920,7 +39804,7 @@
                         "$text": "6+"
                       }
                     ],
-                    "name": "Boss Nob on Warbike",
+                    "name": "Biker Nob",
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
@@ -41582,20 +41466,6 @@
             "typeName": "Unit",
             "hidden": false,
             "id": "deb9-866e-3a15-d239"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "While this model is leading a unit, each time a model in that unit makes a melee attack, add 1 to the Hit roll.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Might is Right",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "2a90-5b01-924f-d72c"
           },
           {
             "name": "Leader",
@@ -48947,20 +48817,6 @@
             "typeName": "Unit",
             "hidden": false,
             "id": "d45c-4c3e-5d2e-145e"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "Each time this model makes a Normal, Advance or Fall Back move, it can move over models (excluding TITANIC models) and terrain features that are 4\" or less in height as if they were not there.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Gargantuan",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "3299-bec9-9729-5206"
           },
           {
             "characteristics": [
@@ -70099,6 +69955,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "2d3e-dffa-7531-6f58"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, when this unit ends a normal move, you can select one visible enemy unit within 12\" of this unit and roll one D6:\n\n- On a 3+, that enemy unit suffers D3 mortal wounds.\nPlace two Bomb Squig tokens next to the unit, removing one each time this ability is used."
+              }
+            ],
+            "name": "Bomb Squigs (Once per turn, twice per battle, per unit)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "fc74-5893-e249-094a"
           }
         ],
         "infoLinks": [
@@ -78269,7 +78139,7 @@
                 "$text": "This unit has +1 to **charge rolls**."
               }
             ],
-            "name": "Somethin’ to Prove",
+            "name": "Sumfin’ to Prove",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -78288,20 +78158,6 @@
                 "$text": "This model can be attached to the following units:\n■ Boyz\n■ Breaka Boyz\n■ Nobz"
               }
             ]
-          },
-          {
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This unit’s melee weapons have **[SUSTAINED HITS 1]**."
-              }
-            ],
-            "name": "Breakin’ Heads",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "6840-37a0-2ff4-fbf8"
           }
         ],
         "infoLinks": [

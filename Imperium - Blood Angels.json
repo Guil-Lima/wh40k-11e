@@ -7060,7 +7060,7 @@
                         "constraints": [
                           {
                             "type": "max",
-                            "value": 2,
+                            "value": 0,
                             "field": "selections",
                             "scope": "unit",
                             "shared": true,
@@ -7070,47 +7070,21 @@
                         ],
                         "modifiers": [
                           {
-                            "conditions": [
-                              {
-                                "type": "atLeast",
-                                "value": 10,
-                                "field": "selections",
-                                "scope": "unit",
-                                "childId": "model",
-                                "shared": true,
-                                "includeChildSelections": true
-                              }
-                            ],
                             "type": "increment",
                             "value": 2,
-                            "field": "1c49-ce71-a3ea-cd31"
-                          },
-                          {
+                            "field": "1c49-ce71-a3ea-cd31",
                             "repeats": [
                               {
-                                "value": 1,
+                                "value": 5,
                                 "repeats": 1,
                                 "field": "selections",
-                                "scope": "unit",
-                                "childId": "9dc6-6ad8-818e-db2e",
-                                "shared": true,
-                                "roundUp": false,
-                                "includeChildSelections": true
-                              },
-                              {
-                                "value": 1,
-                                "repeats": 1,
-                                "field": "selections",
-                                "scope": "unit",
-                                "childId": "d8bf-e17f-d6fa-b7e8",
+                                "scope": "65f6-18df-f6df-7e39",
+                                "childId": "model",
                                 "shared": true,
                                 "roundUp": false,
                                 "includeChildSelections": true
                               }
-                            ],
-                            "type": "decrement",
-                            "value": 1,
-                            "field": "1c49-ce71-a3ea-cd31"
+                            ]
                           }
                         ],
                         "import": true,
@@ -7124,7 +7098,7 @@
                         "constraints": [
                           {
                             "type": "max",
-                            "value": 1,
+                            "value": 0,
                             "field": "selections",
                             "scope": "unit",
                             "shared": true,
@@ -7134,247 +7108,21 @@
                         ],
                         "modifiers": [
                           {
-                            "conditions": [
-                              {
-                                "type": "atLeast",
-                                "value": 10,
-                                "field": "selections",
-                                "scope": "unit",
-                                "childId": "model",
-                                "shared": true,
-                                "includeChildSelections": true
-                              }
-                            ],
                             "type": "increment",
                             "value": 1,
-                            "field": "0d45-3676-5e1b-1b43"
-                          },
-                          {
+                            "field": "0d45-3676-5e1b-1b43",
                             "repeats": [
                               {
-                                "value": 1,
+                                "value": 5,
                                 "repeats": 1,
                                 "field": "selections",
-                                "scope": "unit",
-                                "childId": "d8bf-e17f-d6fa-b7e8",
+                                "scope": "65f6-18df-f6df-7e39",
+                                "childId": "model",
                                 "shared": true,
                                 "roundUp": false,
                                 "includeChildSelections": true
                               }
-                            ],
-                            "type": "decrement",
-                            "value": 1,
-                            "field": "0d45-3676-5e1b-1b43"
-                          },
-                          {
-                            "conditionGroups": [
-                              {
-                                "conditions": [
-                                  {
-                                    "type": "lessThan",
-                                    "value": 1,
-                                    "field": "selections",
-                                    "scope": "model",
-                                    "childId": "f8d8-7e77-4b71-faac",
-                                    "shared": true,
-                                    "includeChildSelections": true
-                                  },
-                                  {
-                                    "type": "lessThan",
-                                    "value": 1,
-                                    "field": "selections",
-                                    "scope": "model",
-                                    "childId": "c4b5-68e-2266-f459",
-                                    "shared": true,
-                                    "includeChildSelections": true
-                                  },
-                                  {
-                                    "type": "atLeast",
-                                    "value": 1,
-                                    "field": "selections",
-                                    "scope": "model",
-                                    "childId": "9dc6-6ad8-818e-db2e",
-                                    "shared": true,
-                                    "includeChildSelections": true
-                                  }
-                                ],
-                                "conditionGroups": [
-                                  {
-                                    "conditions": [
-                                      {
-                                        "type": "atLeast",
-                                        "value": 2,
-                                        "field": "selections",
-                                        "scope": "unit",
-                                        "childId": "f8d8-7e77-4b71-faac",
-                                        "shared": true,
-                                        "includeChildSelections": true
-                                      },
-                                      {
-                                        "type": "atLeast",
-                                        "value": 2,
-                                        "field": "selections",
-                                        "scope": "unit",
-                                        "childId": "c4b5-68e-2266-f459",
-                                        "shared": true,
-                                        "includeChildSelections": true
-                                      }
-                                    ],
-                                    "conditionGroups": [
-                                      {
-                                        "conditions": [
-                                          {
-                                            "type": "atLeast",
-                                            "value": 1,
-                                            "field": "selections",
-                                            "scope": "unit",
-                                            "childId": "f8d8-7e77-4b71-faac",
-                                            "shared": true,
-                                            "includeChildSelections": true
-                                          },
-                                          {
-                                            "type": "atLeast",
-                                            "value": 1,
-                                            "field": "selections",
-                                            "scope": "unit",
-                                            "childId": "c4b5-68e-2266-f459",
-                                            "shared": true,
-                                            "includeChildSelections": true
-                                          }
-                                        ],
-                                        "type": "and"
-                                      }
-                                    ],
-                                    "type": "or"
-                                  }
-                                ],
-                                "type": "and"
-                              }
-                            ],
-                            "type": "decrement",
-                            "value": 1,
-                            "field": "0d45-3676-5e1b-1b43"
-                          },
-                          {
-                            "conditionGroups": [
-                              {
-                                "conditions": [
-                                  {
-                                    "type": "atLeast",
-                                    "value": 10,
-                                    "field": "selections",
-                                    "scope": "unit",
-                                    "childId": "model",
-                                    "shared": true,
-                                    "includeChildSelections": true
-                                  },
-                                  {
-                                    "type": "lessThan",
-                                    "value": 1,
-                                    "field": "selections",
-                                    "scope": "model",
-                                    "childId": "f8d8-7e77-4b71-faac",
-                                    "shared": true,
-                                    "includeChildSelections": true
-                                  },
-                                  {
-                                    "type": "lessThan",
-                                    "value": 1,
-                                    "field": "selections",
-                                    "scope": "model",
-                                    "childId": "c4b5-68e-2266-f459",
-                                    "shared": true,
-                                    "includeChildSelections": true
-                                  },
-                                  {
-                                    "type": "atLeast",
-                                    "value": 1,
-                                    "field": "selections",
-                                    "scope": "model",
-                                    "childId": "9dc6-6ad8-818e-db2e",
-                                    "shared": true,
-                                    "includeChildSelections": true
-                                  }
-                                ],
-                                "conditionGroups": [
-                                  {
-                                    "conditions": [
-                                      {
-                                        "type": "atLeast",
-                                        "value": 3,
-                                        "field": "selections",
-                                        "scope": "unit",
-                                        "childId": "f8d8-7e77-4b71-faac",
-                                        "shared": true,
-                                        "includeChildSelections": true
-                                      },
-                                      {
-                                        "type": "atLeast",
-                                        "value": 3,
-                                        "field": "selections",
-                                        "scope": "unit",
-                                        "childId": "c4b5-68e-2266-f459",
-                                        "shared": true,
-                                        "includeChildSelections": true
-                                      }
-                                    ],
-                                    "conditionGroups": [
-                                      {
-                                        "conditions": [
-                                          {
-                                            "type": "atLeast",
-                                            "value": 2,
-                                            "field": "selections",
-                                            "scope": "unit",
-                                            "childId": "f8d8-7e77-4b71-faac",
-                                            "shared": true,
-                                            "includeChildSelections": true
-                                          },
-                                          {
-                                            "type": "atLeast",
-                                            "value": 1,
-                                            "field": "selections",
-                                            "scope": "unit",
-                                            "childId": "c4b5-68e-2266-f459",
-                                            "shared": true,
-                                            "includeChildSelections": true
-                                          }
-                                        ],
-                                        "type": "and"
-                                      },
-                                      {
-                                        "conditions": [
-                                          {
-                                            "type": "atLeast",
-                                            "value": 1,
-                                            "field": "selections",
-                                            "scope": "unit",
-                                            "childId": "f8d8-7e77-4b71-faac",
-                                            "shared": true,
-                                            "includeChildSelections": true
-                                          },
-                                          {
-                                            "type": "atLeast",
-                                            "value": 2,
-                                            "field": "selections",
-                                            "scope": "unit",
-                                            "childId": "c4b5-68e-2266-f459",
-                                            "shared": true,
-                                            "includeChildSelections": true
-                                          }
-                                        ],
-                                        "type": "and"
-                                      }
-                                    ],
-                                    "type": "or"
-                                  }
-                                ],
-                                "type": "and"
-                              }
-                            ],
-                            "type": "decrement",
-                            "value": 1,
-                            "field": "0d45-3676-5e1b-1b43"
+                            ]
                           }
                         ],
                         "import": true,
@@ -7388,7 +7136,7 @@
                         "constraints": [
                           {
                             "type": "max",
-                            "value": 1,
+                            "value": 0,
                             "field": "selections",
                             "scope": "unit",
                             "shared": true,
@@ -7398,247 +7146,21 @@
                         ],
                         "modifiers": [
                           {
-                            "conditions": [
-                              {
-                                "type": "atLeast",
-                                "value": 10,
-                                "field": "selections",
-                                "scope": "unit",
-                                "childId": "model",
-                                "shared": true,
-                                "includeChildSelections": true
-                              }
-                            ],
                             "type": "increment",
                             "value": 1,
-                            "field": "2247-18a3-4f5c-c6f0"
-                          },
-                          {
+                            "field": "2247-18a3-4f5c-c6f0",
                             "repeats": [
                               {
-                                "value": 1,
+                                "value": 5,
                                 "repeats": 1,
                                 "field": "selections",
-                                "scope": "unit",
-                                "childId": "9dc6-6ad8-818e-db2e",
+                                "scope": "65f6-18df-f6df-7e39",
+                                "childId": "model",
                                 "shared": true,
                                 "roundUp": false,
                                 "includeChildSelections": true
                               }
-                            ],
-                            "type": "decrement",
-                            "value": 1,
-                            "field": "2247-18a3-4f5c-c6f0"
-                          },
-                          {
-                            "conditionGroups": [
-                              {
-                                "conditions": [
-                                  {
-                                    "type": "lessThan",
-                                    "value": 1,
-                                    "field": "selections",
-                                    "scope": "model",
-                                    "childId": "f8d8-7e77-4b71-faac",
-                                    "shared": true,
-                                    "includeChildSelections": true
-                                  },
-                                  {
-                                    "type": "lessThan",
-                                    "value": 1,
-                                    "field": "selections",
-                                    "scope": "model",
-                                    "childId": "c4b5-68e-2266-f459",
-                                    "shared": true,
-                                    "includeChildSelections": true
-                                  },
-                                  {
-                                    "type": "atLeast",
-                                    "value": 1,
-                                    "field": "selections",
-                                    "scope": "model",
-                                    "childId": "c219-5e50-5d8d-4930",
-                                    "shared": true,
-                                    "includeChildSelections": true
-                                  }
-                                ],
-                                "conditionGroups": [
-                                  {
-                                    "conditions": [
-                                      {
-                                        "type": "atLeast",
-                                        "value": 2,
-                                        "field": "selections",
-                                        "scope": "unit",
-                                        "childId": "f8d8-7e77-4b71-faac",
-                                        "shared": true,
-                                        "includeChildSelections": true
-                                      },
-                                      {
-                                        "type": "atLeast",
-                                        "value": 2,
-                                        "field": "selections",
-                                        "scope": "unit",
-                                        "childId": "c4b5-68e-2266-f459",
-                                        "shared": true,
-                                        "includeChildSelections": true
-                                      }
-                                    ],
-                                    "conditionGroups": [
-                                      {
-                                        "conditions": [
-                                          {
-                                            "type": "atLeast",
-                                            "value": 1,
-                                            "field": "selections",
-                                            "scope": "unit",
-                                            "childId": "f8d8-7e77-4b71-faac",
-                                            "shared": true,
-                                            "includeChildSelections": true
-                                          },
-                                          {
-                                            "type": "atLeast",
-                                            "value": 1,
-                                            "field": "selections",
-                                            "scope": "unit",
-                                            "childId": "c4b5-68e-2266-f459",
-                                            "shared": true,
-                                            "includeChildSelections": true
-                                          }
-                                        ],
-                                        "type": "and"
-                                      }
-                                    ],
-                                    "type": "or"
-                                  }
-                                ],
-                                "type": "and"
-                              }
-                            ],
-                            "type": "decrement",
-                            "value": 1,
-                            "field": "2247-18a3-4f5c-c6f0"
-                          },
-                          {
-                            "conditionGroups": [
-                              {
-                                "conditions": [
-                                  {
-                                    "type": "atLeast",
-                                    "value": 10,
-                                    "field": "selections",
-                                    "scope": "unit",
-                                    "childId": "model",
-                                    "shared": true,
-                                    "includeChildSelections": true
-                                  },
-                                  {
-                                    "type": "lessThan",
-                                    "value": 1,
-                                    "field": "selections",
-                                    "scope": "model",
-                                    "childId": "f8d8-7e77-4b71-faac",
-                                    "shared": true,
-                                    "includeChildSelections": true
-                                  },
-                                  {
-                                    "type": "lessThan",
-                                    "value": 1,
-                                    "field": "selections",
-                                    "scope": "model",
-                                    "childId": "c4b5-68e-2266-f459",
-                                    "shared": true,
-                                    "includeChildSelections": true
-                                  },
-                                  {
-                                    "type": "atLeast",
-                                    "value": 1,
-                                    "field": "selections",
-                                    "scope": "model",
-                                    "childId": "c219-5e50-5d8d-4930",
-                                    "shared": true,
-                                    "includeChildSelections": true
-                                  }
-                                ],
-                                "conditionGroups": [
-                                  {
-                                    "conditions": [
-                                      {
-                                        "type": "atLeast",
-                                        "value": 3,
-                                        "field": "selections",
-                                        "scope": "unit",
-                                        "childId": "f8d8-7e77-4b71-faac",
-                                        "shared": true,
-                                        "includeChildSelections": true
-                                      },
-                                      {
-                                        "type": "atLeast",
-                                        "value": 3,
-                                        "field": "selections",
-                                        "scope": "unit",
-                                        "childId": "c4b5-68e-2266-f459",
-                                        "shared": true,
-                                        "includeChildSelections": true
-                                      }
-                                    ],
-                                    "conditionGroups": [
-                                      {
-                                        "conditions": [
-                                          {
-                                            "type": "atLeast",
-                                            "value": 2,
-                                            "field": "selections",
-                                            "scope": "unit",
-                                            "childId": "f8d8-7e77-4b71-faac",
-                                            "shared": true,
-                                            "includeChildSelections": true
-                                          },
-                                          {
-                                            "type": "atLeast",
-                                            "value": 1,
-                                            "field": "selections",
-                                            "scope": "unit",
-                                            "childId": "c4b5-68e-2266-f459",
-                                            "shared": true,
-                                            "includeChildSelections": true
-                                          }
-                                        ],
-                                        "type": "and"
-                                      },
-                                      {
-                                        "conditions": [
-                                          {
-                                            "type": "atLeast",
-                                            "value": 1,
-                                            "field": "selections",
-                                            "scope": "unit",
-                                            "childId": "f8d8-7e77-4b71-faac",
-                                            "shared": true,
-                                            "includeChildSelections": true
-                                          },
-                                          {
-                                            "type": "atLeast",
-                                            "value": 2,
-                                            "field": "selections",
-                                            "scope": "unit",
-                                            "childId": "c4b5-68e-2266-f459",
-                                            "shared": true,
-                                            "includeChildSelections": true
-                                          }
-                                        ],
-                                        "type": "and"
-                                      }
-                                    ],
-                                    "type": "or"
-                                  }
-                                ],
-                                "type": "and"
-                              }
-                            ],
-                            "type": "decrement",
-                            "value": 1,
-                            "field": "2247-18a3-4f5c-c6f0"
+                            ]
                           }
                         ],
                         "import": true,
@@ -7680,7 +7202,7 @@
                         "constraints": [
                           {
                             "type": "max",
-                            "value": 2,
+                            "value": 0,
                             "field": "selections",
                             "scope": "unit",
                             "shared": true,
@@ -7690,37 +7212,21 @@
                         ],
                         "modifiers": [
                           {
-                            "conditions": [
-                              {
-                                "type": "atLeast",
-                                "value": 10,
-                                "field": "selections",
-                                "scope": "unit",
-                                "childId": "model",
-                                "shared": true,
-                                "includeChildSelections": true
-                              }
-                            ],
                             "type": "increment",
-                            "value": 1,
-                            "field": "3631-5441-fc6a-de48"
-                          },
-                          {
+                            "value": 2,
+                            "field": "3631-5441-fc6a-de48",
                             "repeats": [
                               {
-                                "value": 1,
+                                "value": 5,
                                 "repeats": 1,
                                 "field": "selections",
-                                "scope": "unit",
-                                "childId": "f8d8-7e77-4b71-faac",
+                                "scope": "65f6-18df-f6df-7e39",
+                                "childId": "model",
                                 "shared": true,
                                 "roundUp": false,
                                 "includeChildSelections": true
                               }
-                            ],
-                            "type": "decrement",
-                            "value": 1,
-                            "field": "3631-5441-fc6a-de48"
+                            ]
                           }
                         ],
                         "import": true,
@@ -7734,7 +7240,7 @@
                         "constraints": [
                           {
                             "type": "max",
-                            "value": 2,
+                            "value": 0,
                             "field": "selections",
                             "scope": "unit",
                             "shared": true,
@@ -7744,37 +7250,21 @@
                         ],
                         "modifiers": [
                           {
-                            "conditions": [
-                              {
-                                "type": "atLeast",
-                                "value": 10,
-                                "field": "selections",
-                                "scope": "unit",
-                                "childId": "model",
-                                "shared": true,
-                                "includeChildSelections": true
-                              }
-                            ],
                             "type": "increment",
                             "value": 1,
-                            "field": "ebe8-6fbd-85e2-b08d"
-                          },
-                          {
+                            "field": "ebe8-6fbd-85e2-b08d",
                             "repeats": [
                               {
-                                "value": 1,
+                                "value": 5,
                                 "repeats": 1,
                                 "field": "selections",
-                                "scope": "unit",
-                                "childId": "c4b5-68e-2266-f459",
+                                "scope": "65f6-18df-f6df-7e39",
+                                "childId": "model",
                                 "shared": true,
                                 "roundUp": false,
                                 "includeChildSelections": true
                               }
-                            ],
-                            "type": "decrement",
-                            "value": 1,
-                            "field": "ebe8-6fbd-85e2-b08d"
+                            ]
                           }
                         ],
                         "import": true,
@@ -7788,7 +7278,7 @@
                         "constraints": [
                           {
                             "type": "max",
-                            "value": 1,
+                            "value": 0,
                             "field": "selections",
                             "scope": "unit",
                             "shared": true,
@@ -7798,20 +7288,21 @@
                         ],
                         "modifiers": [
                           {
-                            "conditions": [
-                              {
-                                "type": "atLeast",
-                                "value": 10,
-                                "field": "selections",
-                                "scope": "unit",
-                                "childId": "model",
-                                "shared": true,
-                                "includeChildSelections": true
-                              }
-                            ],
                             "type": "increment",
                             "value": 1,
-                            "field": "4351-c5b7-b6fb-97c0"
+                            "field": "4351-c5b7-b6fb-97c0",
+                            "repeats": [
+                              {
+                                "value": 5,
+                                "repeats": 1,
+                                "field": "selections",
+                                "scope": "65f6-18df-f6df-7e39",
+                                "childId": "model",
+                                "shared": true,
+                                "roundUp": false,
+                                "includeChildSelections": true
+                              }
+                            ]
                           }
                         ],
                         "import": true,
@@ -7859,7 +7350,7 @@
                 "constraints": [
                   {
                     "type": "max",
-                    "value": 7,
+                    "value": 10,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -18770,12 +18261,34 @@
         "type": "unit",
         "import": true,
         "name": "Death Company Marines with Bolt Rifles",
-        "hidden": false,
-        "id": "4aab-3ca5-0435-ed5e"
+        "hidden": true,
+        "id": "4aab-3ca5-0435-ed5e",
+        "comment": "not in 11e (MFM v1.7): Bolt Rifle is an option of Death Company Marines"
       },
       {
         "selectionEntryGroups": [
           {
+            "name": "Death Company Marines",
+            "hidden": false,
+            "id": "5e9e-0d11-0c7b-e21e",
+            "constraints": [
+              {
+                "type": "min",
+                "value": 5,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "bec2-65c3-34d5-f650"
+              },
+              {
+                "type": "max",
+                "value": 10,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "56ac-ed68-e311-ed63"
+              }
+            ],
             "selectionEntries": [
               {
                 "entryLinks": [
@@ -18787,7 +18300,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "bf20-8d15-1ef6-b6de",
+                        "id": "3371-6051-ee7d-d9cb",
                         "includeChildSelections": false
                       },
                       {
@@ -18796,90 +18309,14 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "9dc5-5fe5-0383-d9c3",
-                        "includeChildSelections": false
-                      }
-                    ],
-                    "import": true,
-                    "name": "Eviscerator",
-                    "hidden": false,
-                    "id": "a550-8e99-07b0-f03b",
-                    "type": "selectionEntry",
-                    "targetId": "515e-8dca-b455-dc02",
-                    "collective": true
-                  },
-                  {
-                    "import": true,
-                    "name": "Replace Pistol",
-                    "hidden": false,
-                    "id": "064d-c623-58e7-3dd8",
-                    "type": "selectionEntryGroup",
-                    "targetId": "8b60-76dc-a440-ae23"
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 10,
-                        "field": "selections",
-                        "scope": "3825-ac3a-75ec-fa0d",
-                        "childId": "edee-48a2-1e8a-2539",
-                        "shared": true,
-                        "id": "0805-682e-d8b5-d221",
-                        "includeChildSelections": true
-                      }
-                    ],
-                    "type": "increment",
-                    "value": 1,
-                    "field": "d7f2-8219-f995-0bf4"
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "d7f2-8219-f995-0bf4",
-                    "includeChildSelections": false
-                  }
-                ],
-                "type": "model",
-                "import": true,
-                "name": "Death Company Marine w/Eviscerator",
-                "hidden": false,
-                "id": "b62d-bfee-e5d1-fcaf"
-              },
-              {
-                "entryLinks": [
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "1825-9413-d6f0-f588",
-                        "includeChildSelections": false
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "3d7e-1c2c-7ae4-b152",
+                        "id": "2948-43bd-0226-0d84",
                         "includeChildSelections": false
                       }
                     ],
                     "import": true,
                     "name": "Heavy Bolt Pistol",
                     "hidden": false,
-                    "id": "3b33-6f98-d73b-a4f4",
+                    "id": "9fec-dc96-2b6e-d545",
                     "type": "selectionEntry",
                     "targetId": "83a1-feb8-d495-aa28"
                   },
@@ -18891,7 +18328,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "53d6-5b9c-b758-6c3c",
+                        "id": "fd63-3600-fd1c-98ce",
                         "includeChildSelections": false
                       },
                       {
@@ -18900,101 +18337,55 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "34ba-7fcb-f0c8-4447",
+                        "id": "4894-ad27-e51b-e00e",
                         "includeChildSelections": false
                       }
                     ],
                     "import": true,
                     "name": "Astartes Chainsword",
                     "hidden": false,
-                    "id": "272b-a4a3-087d-12a8",
+                    "id": "2c5c-5ddf-1c18-285d",
                     "type": "selectionEntry",
                     "targetId": "da3c-1a1f-60f5-6daf",
                     "collective": true
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 2,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "899a-92e5-9f05-b5b7",
-                    "includeChildSelections": false
                   },
                   {
-                    "type": "max",
-                    "value": 10,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "652f-47ba-c020-047f",
-                    "includeChildSelections": false
+                    "import": true,
+                    "name": "Heavy Bolt Pistol",
+                    "hidden": false,
+                    "type": "selectionEntry",
+                    "id": "d486-35e9-9e2a-5a8f",
+                    "targetId": "83a1-feb8-d495-aa28",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "2fe5-2438-ac30-09c6"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "a0b5-2840-4d40-4131"
+                      }
+                    ]
                   }
                 ],
                 "type": "model",
                 "import": true,
                 "name": "Death Company Marine",
                 "hidden": false,
-                "id": "1fcf-41cb-e457-99e3"
-              },
-              {
+                "id": "155a-cd61-0d9e-dbf9",
                 "selectionEntryGroups": [
                   {
-                    "entryLinks": [
-                      {
-                        "categoryLinks": [
-                          {
-                            "name": "Pistol replacement",
-                            "hidden": false,
-                            "id": "1194-ee45-4c41-dc10",
-                            "targetId": "f06c-dfec-c720-57f1",
-                            "primary": false
-                          }
-                        ],
-                        "import": true,
-                        "name": "Hand flamer",
-                        "hidden": false,
-                        "id": "8520-b102-fa69-aefb",
-                        "type": "selectionEntry",
-                        "targetId": "9dc6-6ad8-818e-db2e"
-                      },
-                      {
-                        "categoryLinks": [
-                          {
-                            "name": "Pistol replacement",
-                            "hidden": false,
-                            "id": "471d-b32a-3937-40b7",
-                            "targetId": "f06c-dfec-c720-57f1",
-                            "primary": false
-                          }
-                        ],
-                        "import": true,
-                        "name": "Inferno Pistol",
-                        "hidden": false,
-                        "id": "2ba5-9580-1492-bdde",
-                        "type": "selectionEntry",
-                        "targetId": "d8bf-e17f-d6fa-b7e8"
-                      },
-                      {
-                        "categoryLinks": [
-                          {
-                            "name": "Pistol replacement",
-                            "hidden": false,
-                            "id": "4dca-64f5-dc6a-9fb4",
-                            "targetId": "f06c-dfec-c720-57f1",
-                            "primary": false
-                          }
-                        ],
-                        "import": true,
-                        "name": "Plasma pistol",
-                        "hidden": false,
-                        "id": "11cb-48d5-14ac-1916",
-                        "type": "selectionEntry",
-                        "targetId": "25c2-104f-fa0c-809e"
-                      }
-                    ],
+                    "name": "Melee weapon",
+                    "hidden": false,
+                    "id": "1572-a7e1-1f23-0b91",
                     "constraints": [
                       {
                         "type": "min",
@@ -19002,8 +18393,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "c664-21c1-db6b-5cbf-min",
-                        "includeChildSelections": false
+                        "id": "3f3a-2a10-a8a9-13df"
                       },
                       {
                         "type": "max",
@@ -19011,243 +18401,830 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "c664-21c1-db6b-5cbf-max",
-                        "includeChildSelections": false
+                        "id": "6748-18a6-02df-8bf7"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Chainsword",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "77d9-3c0d-94a4-55a6",
+                        "targetId": "9bd2-b6fb-c949-f91d",
+                        "constraints": []
                       }
                     ],
                     "selectionEntries": [
                       {
-                        "profiles": [
-                          {
-                            "characteristics": [
-                              {
-                                "$text": "18\"",
-                                "name": "Range",
-                                "typeId": "9896-9419-16a1-92fc"
-                              },
-                              {
-                                "$text": "1",
-                                "name": "A",
-                                "typeId": "3bb-c35f-f54-fb08"
-                              },
-                              {
-                                "$text": "3+",
-                                "name": "BS",
-                                "typeId": "94d-8a98-cf90-183e"
-                              },
-                              {
-                                "$text": "5",
-                                "name": "S",
-                                "typeId": "2229-f494-25db-c5d3"
-                              },
-                              {
-                                "$text": "-1",
-                                "name": "AP",
-                                "typeId": "9ead-8a10-520-de15"
-                              },
-                              {
-                                "$text": "1",
-                                "name": "D",
-                                "typeId": "a354-c1c8-a745-f9e3"
-                              },
-                              {
-                                "$text": "Close-quarters",
-                                "name": "Keywords",
-                                "typeId": "7f1b-8591-2fcf-d01c"
-                              }
-                            ],
-                            "name": "Heavy Bolt Pistol",
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons",
-                            "hidden": false,
-                            "id": "953a-4af0-c692-02ca"
-                          }
-                        ],
-                        "infoLinks": [
-                          {
-                            "name": "Pistol",
-                            "id": "84bb-668e-21e4-d52d",
-                            "hidden": false,
-                            "type": "rule",
-                            "targetId": "8bf7-8812-923d-29e4"
-                          }
-                        ],
                         "type": "upgrade",
                         "import": true,
-                        "name": "Heavy Bolt Pistol",
+                        "name": "Bolt Rifle and Combat Blade",
                         "hidden": false,
-                        "id": "a3b1-a4d1-6857-384c"
+                        "id": "c660-6ffc-37fa-e895",
+                        "entryLinks": [
+                          {
+                            "import": true,
+                            "name": "Bolt Rifle",
+                            "hidden": false,
+                            "type": "selectionEntry",
+                            "id": "e902-b4dc-b20a-c493",
+                            "targetId": "166c-92b5-55a3-67b9",
+                            "constraints": [
+                              {
+                                "type": "min",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "id": "4725-f9b0-93c6-6dd2"
+                              },
+                              {
+                                "type": "max",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "id": "27c2-b7d0-fd19-0d0b"
+                              }
+                            ]
+                          },
+                          {
+                            "import": true,
+                            "name": "Combat Blade",
+                            "hidden": false,
+                            "type": "selectionEntry",
+                            "id": "9b26-888d-9dc2-cc68",
+                            "targetId": "49b6-cf93-6136-6170",
+                            "constraints": [
+                              {
+                                "type": "min",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "id": "fece-a10c-c9b9-b961"
+                              },
+                              {
+                                "type": "max",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "id": "d4a8-b288-bd54-ad91"
+                              }
+                            ]
+                          }
+                        ]
                       }
                     ],
-                    "name": "Replace Pistol",
-                    "id": "8b60-76dc-a440-ae23",
-                    "hidden": false,
-                    "defaultSelectionEntryId": "a3b1-a4d1-6857-384c"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "categoryLinks": [
-                          {
-                            "name": "DCo Weapon Swap",
-                            "hidden": false,
-                            "id": "1205-d6bd-43e1-bfc6",
-                            "targetId": "78e1-92d6-d2d8-0509",
-                            "primary": false
-                          }
-                        ],
-                        "import": true,
-                        "name": "Thunder Hammer",
-                        "hidden": false,
-                        "id": "0750-7bd3-6edf-09d2",
-                        "type": "selectionEntry",
-                        "targetId": "3acf-2a72-a5a2-84a2"
-                      },
-                      {
-                        "categoryLinks": [
-                          {
-                            "name": "DCo Weapon Swap",
-                            "hidden": false,
-                            "id": "d6e8-c4d4-8704-9328",
-                            "targetId": "78e1-92d6-d2d8-0509",
-                            "primary": false
-                          }
-                        ],
-                        "import": true,
-                        "name": "Power weapon",
-                        "hidden": false,
-                        "id": "773e-a671-ad57-aa08",
-                        "type": "selectionEntry",
-                        "targetId": "c4b5-68e-2266-f459"
-                      },
-                      {
-                        "import": true,
-                        "name": "Astartes Chainsword",
-                        "hidden": false,
-                        "id": "8b85-90a0-8aca-7fbe",
-                        "type": "selectionEntry",
-                        "targetId": "da3c-1a1f-60f5-6daf"
-                      },
-                      {
-                        "categoryLinks": [
-                          {
-                            "name": "DCo Weapon Swap",
-                            "hidden": false,
-                            "id": "70b5-7c55-5fbd-8027",
-                            "targetId": "78e1-92d6-d2d8-0509",
-                            "primary": false
-                          }
-                        ],
-                        "import": true,
-                        "name": "Power fist",
-                        "hidden": false,
-                        "id": "9115-74d2-2830-8f27",
-                        "type": "selectionEntry",
-                        "targetId": "f8d8-7e77-4b71-faac"
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "4761-c7fa-10ea-e343",
-                        "includeChildSelections": false
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "ce87-a2bb-c305-f66c",
-                        "includeChildSelections": false
-                      }
-                    ],
-                    "name": "Replace Chainsword",
-                    "id": "fff9-ea18-368c-d4a1",
-                    "hidden": false,
-                    "defaultSelectionEntryId": "c7a8-c7ee-1248-ef35"
+                    "defaultSelectionEntryId": "77d9-3c0d-94a4-55a6"
                   }
                 ],
                 "constraints": [
                   {
                     "type": "max",
-                    "value": 2,
+                    "value": 10,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "3536-7f35-9308-1da4"
+                    "id": "2cbf-1575-a126-d818"
                   }
-                ],
-                "modifiers": [
+                ]
+              },
+              {
+                "entryLinks": [
                   {
-                    "conditions": [
+                    "constraints": [
                       {
-                        "type": "greaterThan",
+                        "type": "min",
                         "value": 1,
                         "field": "selections",
-                        "scope": "3825-ac3a-75ec-fa0d",
-                        "childId": "78e1-92d6-d2d8-0509",
+                        "scope": "parent",
                         "shared": true,
-                        "includeChildSelections": true
+                        "id": "16e9-71ff-7ae5-8d6f",
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "d20d-eea1-0742-012a",
+                        "includeChildSelections": false
                       }
                     ],
-                    "type": "add",
-                    "value": "Max 1 melee weapon swap in squad",
-                    "field": "error"
+                    "import": true,
+                    "name": "Heavy Bolt Pistol",
+                    "hidden": false,
+                    "id": "5591-550a-a62b-1d19",
+                    "type": "selectionEntry",
+                    "targetId": "83a1-feb8-d495-aa28"
                   },
                   {
-                    "conditions": [
+                    "constraints": [
                       {
-                        "type": "atLeast",
-                        "value": 2,
+                        "type": "min",
+                        "value": 1,
                         "field": "selections",
-                        "scope": "3825-ac3a-75ec-fa0d",
-                        "childId": "f06c-dfec-c720-57f1",
+                        "scope": "parent",
                         "shared": true,
-                        "includeChildSelections": true
+                        "id": "b070-7892-3f35-b1bc",
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "71ae-e59e-3221-7d63",
+                        "includeChildSelections": false
                       }
                     ],
-                    "type": "add",
-                    "value": "Max 1 pistol replacement in squad",
-                    "field": "error"
+                    "import": true,
+                    "name": "Astartes Chainsword",
+                    "hidden": false,
+                    "id": "512f-1408-02d4-0105",
+                    "type": "selectionEntry",
+                    "targetId": "da3c-1a1f-60f5-6daf",
+                    "collective": true
+                  },
+                  {
+                    "import": true,
+                    "name": "Heavy Bolt Pistol",
+                    "hidden": false,
+                    "type": "selectionEntry",
+                    "id": "0e24-765c-c502-b937",
+                    "targetId": "83a1-feb8-d495-aa28",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "75ed-2d06-c728-34c6"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "b697-fda3-8aa8-7564"
+                      }
+                    ]
+                  },
+                  {
+                    "import": true,
+                    "name": "Eviscerator",
+                    "hidden": false,
+                    "type": "selectionEntry",
+                    "id": "e0eb-bc40-7b49-d5bb",
+                    "targetId": "515e-8dca-b455-dc02",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "6d4e-05b2-8886-5274"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "9090-5010-b717-c144"
+                      }
+                    ]
                   }
                 ],
                 "type": "model",
                 "import": true,
-                "name": "Death Company Marine w/ alternate weapons",
+                "name": "Death Company Marine w/ Eviscerator",
                 "hidden": false,
-                "id": "ac37-ff8c-03e1-afe1"
-              }
-            ],
-            "constraints": [
-              {
-                "type": "min",
-                "value": 5,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "412e-c8db-504b-3344",
-                "includeChildSelections": false
+                "id": "b3cd-f1b1-3e39-4abb",
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "fd0d-1990-7e05-68c2"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "fd0d-1990-7e05-68c2",
+                    "repeats": [
+                      {
+                        "value": 5,
+                        "repeats": 1,
+                        "field": "selections",
+                        "scope": "3825-ac3a-75ec-fa0d",
+                        "childId": "model",
+                        "shared": true,
+                        "roundUp": false,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               },
               {
-                "type": "max",
-                "value": 10,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "daf1-dffe-5ece-988b",
-                "includeChildSelections": false
+                "entryLinks": [
+                  {
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "aaa7-3e90-0d3a-94cc",
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "00c1-3c19-e59e-c0f5",
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "import": true,
+                    "name": "Heavy Bolt Pistol",
+                    "hidden": false,
+                    "id": "5b8c-d9b6-9ef7-84cc",
+                    "type": "selectionEntry",
+                    "targetId": "83a1-feb8-d495-aa28"
+                  },
+                  {
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "6588-9db3-be08-1cae",
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "94e7-e7ee-c5de-204f",
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "import": true,
+                    "name": "Astartes Chainsword",
+                    "hidden": false,
+                    "id": "38d8-39c9-223f-5609",
+                    "type": "selectionEntry",
+                    "targetId": "da3c-1a1f-60f5-6daf",
+                    "collective": true
+                  },
+                  {
+                    "import": true,
+                    "name": "Heavy Bolt Pistol",
+                    "hidden": false,
+                    "type": "selectionEntry",
+                    "id": "8428-071b-26d3-052d",
+                    "targetId": "83a1-feb8-d495-aa28",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "f4a0-0da3-8a74-6d79"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "d975-2205-581b-d734"
+                      }
+                    ]
+                  },
+                  {
+                    "import": true,
+                    "name": "Bolt Rifle",
+                    "hidden": false,
+                    "type": "selectionEntry",
+                    "id": "ebda-cb91-6d89-0315",
+                    "targetId": "166c-92b5-55a3-67b9",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "b3ab-48e2-c023-63e8"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "e59a-55c3-42a6-3f90"
+                      }
+                    ]
+                  },
+                  {
+                    "import": true,
+                    "name": "Combat Blade",
+                    "hidden": false,
+                    "type": "selectionEntry",
+                    "id": "4902-b8c9-1ccd-c7a9",
+                    "targetId": "49b6-cf93-6136-6170",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "e5c6-6565-83bd-f85e"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "a64e-e47d-d11a-8341"
+                      }
+                    ]
+                  },
+                  {
+                    "import": true,
+                    "name": "Grenade Launcher",
+                    "hidden": false,
+                    "type": "selectionEntry",
+                    "id": "2b8f-89ae-f815-8393",
+                    "targetId": "b83f-5340-7968-4443",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "9593-484b-09d6-8ebe"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "1e22-bca3-5d77-b4de"
+                      }
+                    ]
+                  }
+                ],
+                "type": "model",
+                "import": true,
+                "name": "Death Company Marine w/ Grenade Launcher",
+                "hidden": false,
+                "id": "fc70-abca-0571-0453",
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "0a35-f0a4-2b44-c75b"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "0a35-f0a4-2b44-c75b",
+                    "repeats": [
+                      {
+                        "value": 5,
+                        "repeats": 1,
+                        "field": "selections",
+                        "scope": "3825-ac3a-75ec-fa0d",
+                        "childId": "model",
+                        "shared": true,
+                        "roundUp": false,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "entryLinks": [
+                  {
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "d387-81e0-3ec8-9e86",
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "dc6f-025c-9f83-6373",
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "import": true,
+                    "name": "Heavy Bolt Pistol",
+                    "hidden": false,
+                    "id": "4252-5184-0783-597b",
+                    "type": "selectionEntry",
+                    "targetId": "83a1-feb8-d495-aa28"
+                  },
+                  {
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "b89d-944d-2d86-274e",
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "ad74-55c5-ae4e-4c43",
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "import": true,
+                    "name": "Astartes Chainsword",
+                    "hidden": false,
+                    "id": "a0c8-ef6e-1d1f-1b79",
+                    "type": "selectionEntry",
+                    "targetId": "da3c-1a1f-60f5-6daf",
+                    "collective": true
+                  }
+                ],
+                "type": "model",
+                "import": true,
+                "name": "Death Company Marine w/ special pistol",
+                "hidden": false,
+                "id": "9f8b-704e-603b-4ba3",
+                "selectionEntryGroups": [
+                  {
+                    "name": "Pistol",
+                    "hidden": false,
+                    "id": "dfad-4e6a-aada-c75f",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "5a0e-ba1f-1471-3ce4"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "5fa3-399f-9da1-e44c"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Hand flamer",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "d887-52c4-05a3-1dc0",
+                        "targetId": "9dc6-6ad8-818e-db2e",
+                        "constraints": []
+                      },
+                      {
+                        "import": true,
+                        "name": "Inferno Pistol",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "7ea1-7c7b-3906-3eaa",
+                        "targetId": "d8bf-e17f-d6fa-b7e8",
+                        "constraints": []
+                      },
+                      {
+                        "import": true,
+                        "name": "Plasma pistol",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "993f-d61d-bd9b-2cca",
+                        "targetId": "25c2-104f-fa0c-809e",
+                        "constraints": []
+                      }
+                    ],
+                    "defaultSelectionEntryId": "d887-52c4-05a3-1dc0"
+                  },
+                  {
+                    "name": "Melee weapon",
+                    "hidden": false,
+                    "id": "31d8-a6cb-13b7-3a7a",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "626e-f40b-a974-4186"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "ff2e-7da5-c88d-0110"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Chainsword",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "b10a-d230-d9c6-5765",
+                        "targetId": "9bd2-b6fb-c949-f91d",
+                        "constraints": []
+                      }
+                    ],
+                    "selectionEntries": [
+                      {
+                        "type": "upgrade",
+                        "import": true,
+                        "name": "Bolt Rifle and Combat Blade",
+                        "hidden": false,
+                        "id": "205f-e6e2-de49-5992",
+                        "entryLinks": [
+                          {
+                            "import": true,
+                            "name": "Bolt Rifle",
+                            "hidden": false,
+                            "type": "selectionEntry",
+                            "id": "4c46-0632-b961-e0b4",
+                            "targetId": "166c-92b5-55a3-67b9",
+                            "constraints": [
+                              {
+                                "type": "min",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "id": "34c0-8c62-2c73-41c4"
+                              },
+                              {
+                                "type": "max",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "id": "cc75-6919-9957-16ac"
+                              }
+                            ]
+                          },
+                          {
+                            "import": true,
+                            "name": "Combat Blade",
+                            "hidden": false,
+                            "type": "selectionEntry",
+                            "id": "77ec-96e9-d86e-8ebb",
+                            "targetId": "49b6-cf93-6136-6170",
+                            "constraints": [
+                              {
+                                "type": "min",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "id": "d520-be12-edee-9ab2"
+                              },
+                              {
+                                "type": "max",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "id": "752a-5bda-97b8-fae1"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    "defaultSelectionEntryId": "b10a-d230-d9c6-5765"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "9080-7631-b86b-be86"
+                  }
+                ]
+              },
+              {
+                "entryLinks": [
+                  {
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "0da0-0cce-a1dc-e66f",
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "5af0-e211-e2d9-c4c0",
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "import": true,
+                    "name": "Heavy Bolt Pistol",
+                    "hidden": false,
+                    "id": "722c-43d9-e2e0-85f3",
+                    "type": "selectionEntry",
+                    "targetId": "83a1-feb8-d495-aa28"
+                  },
+                  {
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "d33c-9010-e6ac-d493",
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "3e5a-a5a3-7656-b558",
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "import": true,
+                    "name": "Astartes Chainsword",
+                    "hidden": false,
+                    "id": "2bcb-a33d-b856-ac9f",
+                    "type": "selectionEntry",
+                    "targetId": "da3c-1a1f-60f5-6daf",
+                    "collective": true
+                  },
+                  {
+                    "import": true,
+                    "name": "Heavy Bolt Pistol",
+                    "hidden": false,
+                    "type": "selectionEntry",
+                    "id": "187c-47ab-1dca-6437",
+                    "targetId": "83a1-feb8-d495-aa28",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "e30c-01c9-55fb-4c86"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "82de-3bc3-3e5c-120f"
+                      }
+                    ]
+                  }
+                ],
+                "type": "model",
+                "import": true,
+                "name": "Death Company Marine w/ special melee weapon",
+                "hidden": false,
+                "id": "73af-5b88-219c-9455",
+                "selectionEntryGroups": [
+                  {
+                    "name": "Melee weapon",
+                    "hidden": false,
+                    "id": "6927-95f2-944f-4fca",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "a6c3-9e4a-d151-ba17"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "3572-f995-8e18-14a5"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Power fist",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "de46-2867-ecb6-9824",
+                        "targetId": "f8d8-7e77-4b71-faac",
+                        "constraints": []
+                      },
+                      {
+                        "import": true,
+                        "name": "Power weapon",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "dd5e-9d96-2401-132b",
+                        "targetId": "50dd-3e76-d993-4d1a",
+                        "constraints": []
+                      },
+                      {
+                        "import": true,
+                        "name": "Thunder Hammer",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "d947-b45b-9ea3-1edb",
+                        "targetId": "4913-96d4-2b1f-2c21",
+                        "constraints": []
+                      }
+                    ],
+                    "defaultSelectionEntryId": "de46-2867-ecb6-9824"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "03b7-e58f-cbe1-1461"
+                  }
+                ]
               }
-            ],
-            "name": "Death Company Marines",
-            "id": "edee-48a2-1e8a-2539",
-            "hidden": false,
-            "defaultSelectionEntryId": "1fcf-41cb-e457-99e3",
-            "sortIndex": 2
+            ]
           }
         ],
         "profiles": [
@@ -21442,6 +21419,336 @@
         "name": "Death Company Marines with Boltguns and Jump Packs [Legends]",
         "hidden": false,
         "id": "bcfe-f4fb-5c44-652d"
+      },
+      {
+        "type": "upgrade",
+        "import": true,
+        "name": "Chainsword",
+        "hidden": false,
+        "id": "9bd2-b6fb-c949-f91d",
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "Melee",
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "$text": "4",
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "$text": "3+",
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "$text": "5",
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "$text": "",
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ],
+            "name": "Chainsword",
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "hidden": false,
+            "id": "0bf6-6457-6d1b-8d4e"
+          }
+        ],
+        "comment": "11e Chainsword"
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "24\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "1",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "6",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "2",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Heavy, Rapid Fire 1",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "➤ Bolt Rifle - Focused Fire",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "d9e7-fe0d-2224-5972"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "24\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "2",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "5",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Assault, Rapid Fire 1",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "➤ Bolt Rifle - Saturation",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "67ad-96dc-07b8-d467"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Assault",
+            "hidden": false,
+            "type": "rule",
+            "id": "dec3-36bc-129d-3f97",
+            "targetId": "fc8a-8c24-bae9-cc1c"
+          },
+          {
+            "name": "Heavy",
+            "hidden": false,
+            "type": "rule",
+            "id": "1e62-46ee-6131-73a0",
+            "targetId": "1202-10a8-78e9-4c67"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Ranged Weapon",
+            "hidden": false,
+            "id": "1671-f80a-f85c-11c3",
+            "targetId": "eeda-8544-a2f3-3fab",
+            "primary": false
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Bolt Rifle",
+        "hidden": false,
+        "id": "166c-92b5-55a3-67b9",
+        "collective": true,
+        "comment": "11e Bolt Rifle"
+      },
+      {
+        "type": "upgrade",
+        "import": true,
+        "name": "Combat Blade",
+        "hidden": false,
+        "id": "49b6-cf93-6136-6170",
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "Melee",
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "$text": "3",
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "$text": "3+",
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "$text": "5",
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "$text": "0",
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "$text": "",
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ],
+            "name": "Combat Blade",
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "hidden": false,
+            "id": "62bc-69aa-5091-6b3c"
+          }
+        ],
+        "comment": "11e Combat Blade"
+      },
+      {
+        "type": "upgrade",
+        "import": true,
+        "name": "Grenade Launcher",
+        "hidden": false,
+        "id": "b83f-5340-7968-4443",
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "24\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "4",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "4",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Blast 1",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "➤ Grenade Launcher - Frag",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "408c-c5e3-ff8e-61c8"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "24\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "2",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "10",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-2",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "3",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Rapid Fire 1",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "➤ Grenade Launcher - Krak",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "43d3-61be-9259-b9f8"
+          }
+        ],
+        "comment": "11e Grenade Launcher"
       }
     ],
     "categoryEntries": [
