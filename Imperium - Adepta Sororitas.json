@@ -1323,6 +1323,30 @@
                     "targetId": "ecf8-cf72-7d5b-1b5b",
                     "primary": false
                   }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "0017-3a94-11f8-7fca",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
                 ]
               },
               {
@@ -1483,6 +1507,30 @@
                     "id": "74a0-ca84-ff00-9caa",
                     "targetId": "1cc1-f11a-4e8f-1bcc",
                     "primary": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "5c81-a47b-d3a0-31e8",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               },
