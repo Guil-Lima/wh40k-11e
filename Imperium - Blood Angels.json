@@ -112,7 +112,7 @@
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
@@ -139,7 +139,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": ""
+                "$text": "4+"
               }
             ],
             "name": "Astorath",
@@ -151,7 +151,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, each time a model in that unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6. On a 4+, do not remove it from play; that destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.",
+                "$text": "In the Fight phase, when a model in this unit is destroyed, if this unit has not been selected to fight this phase, roll one D6, with +1 to that roll if that model was engaged with an enemy unit with a T greater than or equal to this unit's T:\n■ On a 4+, do not remove that model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -165,7 +165,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model’s unit makes a Charge move, until the end of the turn, melee weapons equipped by models in that unit have the [DEVASTATING WOUNDS] ability.",
+                "$text": "If this unit made a charge move this turn, this unit's melee attacks have [DEVASTATING WOUNDS: non-MONSTER/VEHICLE].",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -600,7 +600,7 @@
           {
             "characteristics": [
               {
-                "$text": "You can re-roll Advance rolls made for this model.",
+                "$text": "This unit can re-roll advance rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -768,7 +768,7 @@
                                 "typeId": "9896-9419-16a1-92fc"
                               },
                               {
-                                "$text": "D6",
+                                "$text": "3",
                                 "name": "A",
                                 "typeId": "3bb-c35f-f54-fb08"
                               },
@@ -793,7 +793,7 @@
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
-                                "$text": "Assault, Ignores Cover, Torrent",
+                                "$text": "Assault, Blast 2, Torrent",
                                 "name": "Keywords",
                                 "typeId": "7f1b-8591-2fcf-d01c"
                               }
@@ -918,7 +918,7 @@
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
-                                "$text": "Assault, Sustained Hits 1",
+                                "$text": "Assault, Rapid Fire 2, Sustained Hits 1",
                                 "name": "Keywords",
                                 "typeId": "7f1b-8591-2fcf-d01c"
                               }
@@ -1024,7 +1024,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "D6+3",
+                            "$text": "6",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -1049,7 +1049,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Assault, Ignores Cover, Torrent",
+                            "$text": "Assault, Blast 2, Torrent",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -1125,7 +1125,7 @@
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "0",
+                            "$text": "-2",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -1135,7 +1135,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Assault, Devastating wounds, Twin-linked",
+                            "$text": "Assault, Sustained Hits 1, Twin-linked",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -2820,12 +2820,12 @@
           {
             "characteristics": [
               {
-                "$text": "7\"",
+                "$text": "8\"",
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
               {
-                "$text": "5",
+                "$text": "6",
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
@@ -2852,7 +2852,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": ""
+                "$text": "4+"
               }
             ],
             "name": "Chief Librarian Mephiston",
@@ -2860,20 +2860,6 @@
             "typeName": "Unit",
             "hidden": false,
             "id": "5bf5-5db9-18d4-55d1"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "This model is eligible to declare a charge in a turn which it Advanced.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "The Quickening [Psychic]",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "f775-5667-be0b-35bc"
           },
           {
             "characteristics": [
@@ -2904,6 +2890,34 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "b2e5-6730-a3c2-8011"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Quickening (psychic level 1): In your Command phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n■ On a 1, this unit is battle-shocked.\n■ The assault doctrine is active for this unit in addition to any other combat doctrine until the start of your next Command phase.\nTransfixing Gaze (psychic level 2): Start of your opponent's Movement phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n■ On a 1, this unit is battle-shocked.\n■ When an enemy unit within 6\" makes a fall-back move, that enemy unit must take a leadership roll. If that test is failed, that enemy unit must Remain Stationary (Core Rules, 09.04)."
+              }
+            ],
+            "name": "Chief Librarian (Psyker Level 3)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "c74e-5113-d7eb-e4df"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model has the psychic abilities listed in the Psychic Abilities section."
+              }
+            ],
+            "name": "Chief Librarian (psyker level 3)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "9324-e6f1-8a0e-4a6b"
           }
         ],
         "selectionEntries": [
@@ -2945,7 +2959,7 @@
                     "typeId": "94d-8a98-cf90-183e"
                   },
                   {
-                    "$text": "4",
+                    "$text": "5",
                     "name": "S",
                     "typeId": "2229-f494-25db-c5d3"
                   },
@@ -2955,12 +2969,12 @@
                     "typeId": "9ead-8a10-520-de15"
                   },
                   {
-                    "$text": "D3",
+                    "$text": "2",
                     "name": "D",
                     "typeId": "a354-c1c8-a745-f9e3"
                   },
                   {
-                    "$text": "Pistol, Psychic, Sustained Hits 1",
+                    "$text": "Assault, Close-quarters, Psychic",
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c"
                   }
@@ -2989,7 +3003,7 @@
                     "typeId": "94d-8a98-cf90-183e"
                   },
                   {
-                    "$text": "5",
+                    "$text": "6",
                     "name": "S",
                     "typeId": "2229-f494-25db-c5d3"
                   },
@@ -2999,12 +3013,12 @@
                     "typeId": "9ead-8a10-520-de15"
                   },
                   {
-                    "$text": "D3",
+                    "$text": "3",
                     "name": "D",
                     "typeId": "a354-c1c8-a745-f9e3"
                   },
                   {
-                    "$text": "Hazardous, Pistol, Psychic, Sustained Hits 3",
+                    "$text": "Assault, Close-quarters, Hazardous, Psychic",
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c"
                   }
@@ -3090,7 +3104,7 @@
                     "typeId": "95d1-95f-45b4-11d6"
                   },
                   {
-                    "$text": "9",
+                    "$text": "10",
                     "name": "S",
                     "typeId": "ab33-d393-96ce-ccba"
                   },
@@ -3100,7 +3114,7 @@
                     "typeId": "41a0-1301-112a-e2f2"
                   },
                   {
-                    "$text": "D3",
+                    "$text": "3",
                     "name": "D",
                     "typeId": "3254-9fe6-d824-513e"
                   },
@@ -3322,7 +3336,7 @@
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
@@ -3349,7 +3363,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": ""
+                "$text": "4+"
               }
             ],
             "name": "Commander Dante",
@@ -3361,7 +3375,7 @@
           {
             "characteristics": [
               {
-                "$text": "At the start of the Fight phase, each enemy unit within 6\" of this model must take a Battle-shock test, subtracting 1 from that test when they do",
+                "$text": "At the start of the Fight phase, each enemy unit within 6\" of this model makes a battle-shock roll, with -1 to that battle-shock roll.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -3375,21 +3389,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, add 1 to Advance and Charge rolls made for that unit and each time a model in that unit makes an attack, add 1 to the Hit roll.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Lord Regent of the Imperium Nihilus",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "56e5-d5ec-38c6-e113"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "This model can be attached to the following units:\n\n■ Assault Squad with Jump Packs\n■ Sanguinary Guard\n■ Vanguard Veteran Squad with Jump Packs\n■ Assault Intercessors with Jump Packs",
+                "$text": "This model can be attached to the following units:\n■ Assault Intercessors With Jump Packs\n■ Vanguard Veteran Squad With Jump Packs\n■ Sanguinary Guard",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -3399,6 +3399,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "b139-df4f-7162-cce8"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "The assault doctrine and tactical doctrine are active for this unit in addition to any other combat doctrine."
+              }
+            ],
+            "name": "Warden of the Imperium Nihilus",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "58ca-f0a7-e3e6-6e2b"
           }
         ],
         "infoLinks": [
@@ -3455,7 +3469,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "6\"",
+                    "$text": "9\"",
                     "name": "Range",
                     "typeId": "9896-9419-16a1-92fc"
                   },
@@ -3470,27 +3484,27 @@
                     "typeId": "94d-8a98-cf90-183e"
                   },
                   {
-                    "$text": "9",
+                    "$text": "10",
                     "name": "S",
                     "typeId": "2229-f494-25db-c5d3"
                   },
                   {
-                    "$text": "-4",
+                    "$text": "-3",
                     "name": "AP",
                     "typeId": "9ead-8a10-520-de15"
                   },
                   {
-                    "$text": "D6",
+                    "$text": "D3+2",
                     "name": "D",
                     "typeId": "a354-c1c8-a745-f9e3"
                   },
                   {
-                    "$text": "Melta 2, Pistol, Sustained Hits D3",
+                    "$text": "Close-quarters, Melta 2, Sustained Hits 1",
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c"
                   }
                 ],
-                "name": "Perdition",
+                "name": "Perdition Pistol",
                 "typeId": "f77d-b953-8fa4-b762",
                 "typeName": "Ranged Weapons",
                 "hidden": false,
@@ -6530,7 +6544,7 @@
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
@@ -6569,7 +6583,7 @@
           {
             "characteristics": [
               {
-                "$text": "You can re-roll Charge rolls made for this unit.",
+                "$text": "This unit has +1 to charge rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -9797,7 +9811,7 @@
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
@@ -9807,7 +9821,7 @@
                 "typeId": "450-a17e-9d5e-29da"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe"
               },
@@ -9824,7 +9838,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": ""
+                "$text": "4+"
               }
             ],
             "name": "Lemartes",
@@ -9836,7 +9850,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, each time an attack is allocated to a model in that unit, subtract 1 from the Damage characteristic of that attack.",
+                "$text": "Attacks that target this unit have -1 D.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -9850,7 +9864,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, melee weapons equipped by models in that unit have the [LETHAL HITS] ability.",
+                "$text": "This unit's melee attacks have [LETHAL HITS].",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -9905,7 +9919,7 @@
                     "typeId": "914c-b413-91e3-a132"
                   },
                   {
-                    "$text": "5",
+                    "$text": "6",
                     "name": "A",
                     "typeId": "2337-daa1-6682-b110"
                   },
@@ -9930,7 +9944,7 @@
                     "typeId": "3254-9fe6-d824-513e"
                   },
                   {
-                    "$text": "Lethal Hits",
+                    "$text": "Cleave 1, Lethal Hits",
                     "name": "Keywords",
                     "typeId": "893f-9000-ccf7-648e"
                   }
@@ -9982,7 +9996,7 @@
                     "typeId": "2229-f494-25db-c5d3"
                   },
                   {
-                    "$text": "-1",
+                    "$text": "-2",
                     "name": "AP",
                     "typeId": "9ead-8a10-520-de15"
                   },
@@ -9992,7 +10006,7 @@
                     "typeId": "a354-c1c8-a745-f9e3"
                   },
                   {
-                    "$text": "Pistol",
+                    "$text": "Close-quarters",
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c"
                   }
@@ -11100,7 +11114,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a melee attack targets this unit, subtract 1 from the Hit roll",
+                "$text": "Melee attacks that target this unit have -1 to hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -11114,7 +11128,7 @@
           {
             "characteristics": [
               {
-                "$text": "While a Character model is leading this unit, each time a melee attack targets this unit, subtract 1 from the Wound roll.",
+                "$text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -11396,27 +11410,27 @@
                           {
                             "characteristics": [
                               {
-                                "$text": "12\"",
+                                "$text": "18\"",
                                 "name": "Range",
                                 "typeId": "9896-9419-16a1-92fc"
                               },
                               {
-                                "$text": "2",
+                                "$text": "3",
                                 "name": "A",
                                 "typeId": "3bb-c35f-f54-fb08"
                               },
                               {
-                                "$text": "3+",
+                                "$text": "2+",
                                 "name": "BS",
                                 "typeId": "94d-8a98-cf90-183e"
                               },
                               {
-                                "$text": "4",
+                                "$text": "5",
                                 "name": "S",
                                 "typeId": "2229-f494-25db-c5d3"
                               },
                               {
-                                "$text": "0",
+                                "$text": "-1",
                                 "name": "AP",
                                 "typeId": "9ead-8a10-520-de15"
                               },
@@ -11426,7 +11440,7 @@
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
-                                "$text": "Pistol",
+                                "$text": "Assault, Close-quarters",
                                 "name": "Keywords",
                                 "typeId": "7f1b-8591-2fcf-d01c"
                               }
@@ -11488,7 +11502,7 @@
                         "typeId": "e703-ecb6-5ce7-aec1"
                       },
                       {
-                        "$text": "4",
+                        "$text": "5",
                         "name": "T",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
@@ -11508,14 +11522,14 @@
                         "typeId": "58d2-b879-49c7-43bc"
                       },
                       {
-                        "$text": "1",
+                        "$text": "2",
                         "name": "OC",
                         "typeId": "bef7-942a-1a23-59f8"
                       },
                       {
                         "name": "InSv",
                         "typeId": "55a7-5b54-c60d-11dc",
-                        "$text": ""
+                        "$text": "4+"
                       }
                     ],
                     "modifiers": [
@@ -12019,7 +12033,7 @@
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
@@ -12072,7 +12086,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, improve the Armour Penetration characteristic of melee weapons equipped by models in that unit by 1.",
+                "$text": "This unit has +1 T.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -12096,6 +12110,34 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "5d3b-5258-5aad-75ca"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Command phase, this unit heals D3+1 wounds."
+              }
+            ],
+            "name": "Narthecium (Once per turn, per unit)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "5899-c20c-1cc0-4a02"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model can be attached to the following units:\n■ ASSAULT INTERCESSOR SQUAD\n■ BLADEGUARD VETERAN SQUAD\n■ COMPANY HEROES\n■ DESOLATION SQUAD\n■ HELLBLASTER SQUAD\n■ INFERNUS SQUAD\n■ INTERCESSOR SQUAD\n■ STERNGUARD VETERAN SQUAD"
+              }
+            ],
+            "name": "Support",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "6e9a-443a-8a65-00a5"
           }
         ],
         "entryLinks": [
@@ -12560,7 +12602,7 @@
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
@@ -12587,7 +12629,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": ""
+                "$text": "4+"
               }
             ],
             "name": "The Sanguinor",
@@ -12599,7 +12641,7 @@
           {
             "characteristics": [
               {
-                "$text": "While a friendly Adeptus Astartes unit is within 6\" of this model, you can re-roll Battle-shock and Leadership tests taken for that unit",
+                "$text": "Friendly ADEPTUS ASTARTES units within 12\" of this model can re-roll leadership rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -12613,16 +12655,16 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle, at the end of your opponent’s Charge phase, if this model is still in Reserves, you can select one enemy unit  that made a Charge move this phase. Set this model up on the battlefield within Engagement Range of that enemy unit.",
                 "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "At the end of your opponent's Charge phase (excluding the first battle round), select up to one enemy unit that made a charge move this phase. This unit can make an ingress move and must be set up engaged with that enemy unit. That move does not prevent this unit from being eligible to move."
               }
             ],
-            "name": "Miraculous Savior",
+            "name": "Miraculous Saviour (Once per battle, per army)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "9c8e-d8c0-5604-60f0"
+            "id": "6750-7c7f-abe3-e036"
           }
         ],
         "costs": [
@@ -14579,7 +14621,7 @@
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
@@ -14606,7 +14648,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": ""
+                "$text": "4+"
               }
             ],
             "name": "Blood Angels Captain",
@@ -14618,7 +14660,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model can be attached to the following units:\n\n■ Assault Intercessor Squad\n■ Infernus Squad\n■ Intercessor Squad\n■ Sternguard Veteran Squad\n■ Company Heroes\n■ Tactical Squad",
+                "$text": "This model can be attached to the following units:\n■ Assault Intercessor Squad\n■ Company Heroes\n■ Infernus Squad\n■ Intercessor Squad\n■ Sternguard Veteran Squad",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -14628,6 +14670,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "a4a8-f68b-1cd2-e2e7"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Command phase, you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
+              }
+            ],
+            "name": "Strategic Acumen",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "7250-2f6c-e707-f0c5"
           }
         ],
         "selectionEntryGroups": [
@@ -14745,7 +14801,7 @@
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
@@ -14897,7 +14953,7 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
@@ -14912,7 +14968,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Pistol",
+                            "$text": "Close-quarters",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -15379,7 +15435,7 @@
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
@@ -15406,7 +15462,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": ""
+                "$text": "4+"
               }
             ],
             "name": "Death Company Captain",
@@ -15418,7 +15474,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model can be attached to the following units:\n\n■ Death Company Marines\n■ Death Company Marines with Bolt Rifles",
+                "$text": "This model can be attached to the following unit:\n■ Death Company Marines",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -15432,7 +15488,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, unless that unit starts the battle embarked within a Transport, models in that unit have the Scouts 6\" ability",
+                "$text": "This unit has Scouts 6\".",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -15446,7 +15502,7 @@
           {
             "characteristics": [
               {
-                "$text": "If this model is destroyed by a melee attack, after the attacking unit has finished making its attacks, you can roll one D6, adding 2 to the result if the attacking unit contains the enemy Warlord. On a 2-3, that enemy unit suffers D3 mortal wounds; on a 4-5, that enemy unit suffers 3 mortal wounds; on a 6+ that enemy unit suffers D3+3 mortal wounds.",
+                "$text": "In the Fight phase, when an enemy unit has fought, if this model was destroyed by those attacks, you can use this ability. If you do, roll one D6, with +2 to that roll if this model was engaged with an enemy WARLORD unit:\n■ On a 2-3, that enemy unit suffers D3 mortal wounds.\n■ On a 4-5, that enemy unit suffers 3 mortal wounds.\n■ On a 6+, that enemy unit suffers D3+3 mortal wounds.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -15511,7 +15567,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "7",
+                            "$text": "8",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
@@ -15521,7 +15577,7 @@
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
@@ -15536,7 +15592,7 @@
                             "typeId": "3254-9fe6-d824-513e"
                           },
                           {
-                            "$text": "-",
+                            "$text": "Sustained Hits 1",
                             "name": "Keywords",
                             "typeId": "893f-9000-ccf7-648e"
                           }
@@ -15612,7 +15668,7 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
@@ -15627,7 +15683,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "-",
+                            "$text": "Close-quarters",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -16049,7 +16105,7 @@
           {
             "characteristics": [
               {
-                "$text": "If this model is destroyed by a melee attack, after the attacking unit has finished making its attacks, you can roll one D6, adding 2 to the result if the attacking unit contains the enemy Warlord. On a 2-3, that enemy unit suffers D3 mortal wounds; on a 4-5, that enemy unit suffers 3 mortal wounds; on a 6+ that enemy unit suffers D3+3 mortal wounds.",
+                "$text": "In the Fight phase, when an enemy unit has fought, if this model was destroyed by those attacks, you can use this ability. If you do, roll one D6, with +2 to that roll if this model was engaged with an enemy WARLORD unit:\n■ On a 2-3, that enemy unit suffers D3 mortal wounds.\n■ On a 4-5, that enemy unit suffers 3 mortal wounds.\n■ On a 6+, that enemy unit suffers D3+3 mortal wounds.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -16068,7 +16124,7 @@
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
@@ -16095,7 +16151,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": ""
+                "$text": "4+"
               }
             ],
             "name": "Death Company Captain with Jump Pack",
@@ -16107,7 +16163,7 @@
           {
             "characteristics": [
               {
-                "$text": "When this model is leading a unit, melee weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability",
+                "$text": "This unit's melee attacks have [SUSTAINED HITS 1].",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -16317,7 +16373,7 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
@@ -16332,7 +16388,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "-",
+                            "$text": "Close-quarters",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -18253,7 +18309,7 @@
                                 "typeId": "94d-8a98-cf90-183e"
                               },
                               {
-                                "$text": "4",
+                                "$text": "5",
                                 "name": "S",
                                 "typeId": "2229-f494-25db-c5d3"
                               },
@@ -18268,7 +18324,7 @@
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
-                                "$text": "Pistol",
+                                "$text": "Close-quarters",
                                 "name": "Keywords",
                                 "typeId": "7f1b-8591-2fcf-d01c"
                               }
@@ -18476,7 +18532,7 @@
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
@@ -18515,7 +18571,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a model in this unit makes an attack, that attack has the [SUSTAINED HITS 1] ability if this unit is below its Starting Strength, or the [SUSTAINED HITS 2] ability if this unit is Below Half-strength.",
+                "$text": "This unit's attacks:\n■ Have [SUSTAINED HITS 1], if this unit is below starting strength.\n■ Or: have [SUSTAINED HITS 2], if this unit is below half-strength.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -19008,7 +19064,7 @@
           {
             "characteristics": [
               {
-                "$text": "8\"",
+                "$text": "10\"",
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
@@ -19052,7 +19108,7 @@
           {
             "characteristics": [
               {
-                "$text": "In your opponent's Shooting phase, each time an enemy unit has shot, if this model was hit by one or more of those attacks, it can make a Driven by Fury move. To do so, roll one D6 and add 2 to the roll; this model moves a number of inches up to the result, but must finish as close as possible to the closest enemy unit [excluding Aircraft]. When doing so, this model can be moved within\nEngagement Range of that enemy unit. A model cannot make a Driven by Fury move while it is Battle-shocked or within Engagement Range of one or more enemy units, and can only make one Driven by Fury move per phase.",
+                "$text": "In your opponent's Shooting phase, when an enemy unit has shot, if this unit was hit by those attacks, it can make a surge move of up to D6+1\".",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -19206,12 +19262,12 @@
                                 "typeId": "ab33-d393-96ce-ccba"
                               },
                               {
-                                "$text": "-2",
+                                "$text": "-3",
                                 "name": "AP",
                                 "typeId": "41a0-1301-112a-e2f2"
                               },
                               {
-                                "$text": "3",
+                                "$text": "D3+3",
                                 "name": "D",
                                 "typeId": "3254-9fe6-d824-513e"
                               },
@@ -19254,7 +19310,7 @@
                                 "typeId": "94d-8a98-cf90-183e"
                               },
                               {
-                                "$text": "4",
+                                "$text": "5",
                                 "name": "S",
                                 "typeId": "2229-f494-25db-c5d3"
                               },
@@ -20777,7 +20833,7 @@
       {
         "characteristics": [
           {
-            "$text": "Each time this model makes a melee attack, you can re-roll the Hit roll. While this model's unit is not within 6\" of one or more friendly ^^**Blood Angels Character**^^ models, or 12\" of one or more friendly ^^**Chaplain**^^ models, it cannot be selected to Fall Back and the Objective Control characteristic of models in this unit is 0.",
+            "$text": "■ This unit's melee attacks can re-roll hit rolls of 1.\n■ While this unit is not within 6\" of one or more friendly BLOOD ANGELS CHARACTER models, or not within 12\" of one or more friendly CHAPLAIN models, it cannot make a fall-back move and it's OC is modified to 0.",
             "name": "Description",
             "typeId": "9b8f-694b-e5e-b573"
           }

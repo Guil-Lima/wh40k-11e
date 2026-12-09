@@ -37,7 +37,7 @@
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "10"
+                "$text": "11"
               },
               {
                 "name": "Sv",
@@ -74,20 +74,6 @@
           {
             "characteristics": [
               {
-                "$text": "Each time an attack is allocated to this model, worsen the Armour Penetration characteristic of that attack by 1.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Ramshackle but Rugged",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "b13b-8579-e74d-5e09"
-          },
-          {
-            "characteristics": [
-              {
                 "name": "Capacity",
                 "typeId": "30f2-be70-861d-1b84",
                 "$text": "This model has a transport capacity of 22 **ORKS INFANTRY** models. If this model is equipped with a killkannon, it has a transport capacity of 12 **ORKS INFANTRY** models. Each **MEGA ARMOUR** or **JUMP PACK** model takes up the space of 2 models. The **GHAZGHKULL THRAKA** model takes up the space of 4 models."
@@ -98,6 +84,20 @@
             "typeName": "Transport",
             "hidden": false,
             "id": "47e9-685b-2c29-cbad"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Ranged attacks that target this unit have -1 D."
+              }
+            ],
+            "name": "Mobile Fortress",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "9dac-21d4-9348-52f8"
           }
         ],
         "constraints": [
@@ -1214,16 +1214,16 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a model in this unit makes an attack that targets a MONSTER or VEHICLE unit, you can re-roll the Hit roll.",
                 "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "When this unit ends a charge move, each enemy MONSTER/VEHICLE unit engaged with this unit makes a battle-shock roll:\n■ With -1 to that battle-shock roll.\n■ Or: With -2 to that battle-shock roll if this unit has 13+ models."
               }
             ],
-            "name": "Monster Hunters",
+            "name": "Mobbed",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "f91e-4d2d-c977-fab9"
+            "id": "e329-015b-922b-304c"
           }
         ],
         "infoLinks": [
@@ -1346,7 +1346,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "D3",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -1371,7 +1371,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Blast",
+                            "$text": "Anti-Monster/Vehicle 4+",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -1480,7 +1480,7 @@
                       {
                         "name": "InSv",
                         "typeId": "55a7-5b54-c60d-11dc",
-                        "$text": ""
+                        "$text": "6+"
                       }
                     ],
                     "name": "Beast Snagga Boy",
@@ -1605,7 +1605,7 @@
                       {
                         "name": "InSv",
                         "typeId": "55a7-5b54-c60d-11dc",
-                        "$text": ""
+                        "$text": "6+"
                       }
                     ],
                     "name": "Beast Snagga Boy",
@@ -1774,7 +1774,7 @@
                         "typeId": "450-a17e-9d5e-29da"
                       },
                       {
-                        "$text": "2",
+                        "$text": "1",
                         "name": "W",
                         "typeId": "750a-a2ec-90d3-21fe"
                       },
@@ -1791,7 +1791,7 @@
                       {
                         "name": "InSv",
                         "typeId": "55a7-5b54-c60d-11dc",
-                        "$text": ""
+                        "$text": "6+"
                       }
                     ],
                     "name": "Beast Snagga Nob",
@@ -1886,7 +1886,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "4",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
@@ -1896,12 +1896,12 @@
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "7",
+                            "$text": "8",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
                           {
-                            "$text": "-1",
+                            "$text": "-2",
                             "name": "AP",
                             "typeId": "41a0-1301-112a-e2f2"
                           },
@@ -1911,7 +1911,7 @@
                             "typeId": "3254-9fe6-d824-513e"
                           },
                           {
-                            "$text": "-",
+                            "$text": "Anti-Monster/Vehicle 4+",
                             "name": "Keywords",
                             "typeId": "893f-9000-ccf7-648e"
                           }
@@ -2450,7 +2450,7 @@
               {
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c",
-                "$text": "Close-quarters"
+                "$text": "Close-quarters, Lethal Hits: Non-monster/vehicle"
               }
             ],
             "name": "Slugga",
@@ -2580,7 +2580,7 @@
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "5"
+                "$text": "6"
               },
               {
                 "name": "Sv",
@@ -2631,20 +2631,6 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model makes a Charge move, until the end of the turn, melee weapons it is equipped with have the **[DEVASTATING WOUNDS]** ability.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Ferocious Rage",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "7990-644c-a395-eea5"
-          },
-          {
-            "characteristics": [
-              {
                 "$text": "This model can be attached to the following unit:\n- **^^Beast Snagga Boyz^^**",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
@@ -2655,6 +2641,34 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "962-8c04-c7ce-7ffc"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This unit's attacks have +1 to hit rolls."
+              }
+            ],
+            "name": "Dodge Dis!",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "9843-de72-5adc-bcb3"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, at the start or end of this unit's move, you can select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit:\n■ Is no longer battle-shocked.\n■ Is riled up until the start of your next turn."
+              }
+            ],
+            "name": "Keep Huntin’! (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "fc02-dedb-3352-efdd"
           }
         ],
         "categoryLinks": [
@@ -2781,17 +2795,17 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "4",
+                        "$text": "6",
                         "name": "A",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
-                        "$text": "3+",
+                        "$text": "2+",
                         "name": "WS",
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "10",
+                        "$text": "12",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
@@ -2806,12 +2820,12 @@
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
-                        "$text": "Anti-Monster 4+, Anti-Vehicle 4+",
+                        "$text": "Sustained Hits 2: Monster/vehicle",
                         "name": "Keywords",
                         "typeId": "893f-9000-ccf7-648e"
                       }
                     ],
-                    "name": "Beast Snagga klaw",
+                    "name": "Beast Snagga Klaw and Beastchoppa",
                     "typeId": "8a40-4aaa-c780-9046",
                     "typeName": "Melee Weapons",
                     "hidden": false,
@@ -2905,7 +2919,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Rapid Fire 1",
+                        "$text": "Lethal Hits: Non-monster/vehicle, Rapid Fire 1",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -3681,7 +3695,7 @@
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "8"
+                "$text": "9"
               },
               {
                 "name": "Sv",
@@ -3691,7 +3705,7 @@
               {
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "8"
+                "$text": "10"
               },
               {
                 "name": "LD",
@@ -3718,7 +3732,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, add 1 to Charge rolls made for that unit.",
+                "$text": "Friendly BEAST SNAGGA units within 6\" of this unit have +1 to charge rolls.",
                 "name": "Description",
                 "id": "c24f-13e1-5304-cc39",
                 "hidden": false,
@@ -3736,14 +3750,28 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "You can target this unit with the **Heroic Intervention stratagem**, regardless of any other uses of that **stratagem** this phase. If you do:\n▪ That use is ‑1 CP.\n▪ That use does not prevent any uses of that **stratagem** on other units this phase."
+                "$text": "While this unit is within 3\" of a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units), this unit has Lone Operative."
               }
             ],
-            "name": "Single-minded Predator",
+            "name": "Boss of da Hunt",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "23df-4fe3-d093-1c55"
+            "id": "14f0-3eaf-844f-4144"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, at the start or end of this unit's move, you can select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit:\n■ Is no longer battle-shocked.\n■ Is riled up until the start of your next turn."
+              }
+            ],
+            "name": "Keep Huntin’! (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "51e0-1c44-d388-b93f"
           }
         ],
         "infoLinks": [
@@ -3899,7 +3927,7 @@
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
-                        "$text": "4+",
+                        "$text": "3+",
                         "name": "WS",
                         "typeId": "95d1-95f-45b4-11d6"
                       },
@@ -3919,7 +3947,7 @@
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
-                        "$text": "Devastating Wounds, Extra Attacks",
+                        "$text": "Anti-Monster/Vehicle 3+, Extra Attacks",
                         "name": "Keywords",
                         "typeId": "893f-9000-ccf7-648e"
                       }
@@ -4456,7 +4484,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "D3",
+                "$text": "3",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -4481,7 +4509,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Blast",
+                "$text": "Anti-Monster/Vehicle 4+",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -4658,7 +4686,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, each time a model in that unit makes a ranged attack, re-roll a Hit roll of 1.",
+                "$text": "This unit's ranged attacks have:\n■ [Ignores Cover].\n■ If this unit is riled up, [Sustained Hits 1].",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -4672,7 +4700,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, in your Command phase, you can return 1 destroyed Bodyguard model to that unit.",
+                "$text": "In your Command phase, this unit heals 3 wounds.\nPlace a Grot Oiler token next to the unit, removing it when this ability is used.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -4717,7 +4745,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "This model can be attached to the following unit:\n- MEGANOBZ",
+                    "$text": "This model can be attached to the following units:\n■ Meganobz\n■ Mek Gunz",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -4758,22 +4786,22 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "3",
+                            "$text": "6",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
-                            "$text": "5+",
+                            "$text": "4+",
                             "name": "BS",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "8",
+                            "$text": "9",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-1",
+                            "$text": "-2",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -4783,7 +4811,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Blast",
+                            "$text": "Blast 1",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -5687,7 +5715,7 @@
                 "typeId": "9ead-8a10-520-de15"
               },
               {
-                "$text": "D6",
+                "$text": "3",
                 "name": "D",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
@@ -5772,7 +5800,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Rapid Fire 2",
+                "$text": "Lethal Hits: Non-monster/vehicle, Rapid Fire 2",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -6841,7 +6869,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, each time a model in that unit makes a ranged attack, re-roll a Hit roll of 1.",
+                "$text": "This unit's ranged attacks have:\n■ [Ignores Cover].\n■ If this unit is riled up, [Sustained Hits 1].",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -6851,20 +6879,6 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "a2ce-292e-f4ca-78ca"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks; that unit must take a Battle-shock test.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Deranged Snotling Assault",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "9464-ed84-cc39-5ccd"
           },
           {
             "characteristics": [
@@ -6879,6 +6893,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "2207-d598-7b99-c019"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model is within 3\" of a friendly ORKS INFANTRY unit (excluding BIG MEK WITH SHOKK ATTACK GUN units), this model has Lone Operative."
+              }
+            ],
+            "name": "Support Shokka",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "65ea-fdb4-399d-0c6e"
           }
         ],
         "entryLinks": [
@@ -7797,7 +7825,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a ranged attack is allocated to a model, if that model is not fully visible to every model in the attacking unit because of this FORTIFICATION, that model has the Benefit of Cover against that attack.",
+                "$text": "When an attack targets a unit that is not fully visible to the attacking model because of this unit, the target has the benefit of cover against that attack.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -7807,20 +7835,6 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "d8d6-4ad6-398a-e67d"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "While a friendly ORKS unit is within 6\" of this FORTIFICATION, improve the Leadership characteristic of models in that unit by 1.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Shoutin’ Pole (Aura)",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "69a-6435-91dc-1"
           },
           {
             "characteristics": [
@@ -7837,6 +7851,20 @@
             "typeName": "Transport",
             "hidden": false,
             "id": "3a93-176b-7f67-8845"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model is within range of your home objective, add the OC of models embarked within this model to this model's OC."
+              }
+            ],
+            "name": "Raucous Occupants",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "defd-f0be-a917-f010"
           }
         ],
         "infoLinks": [
@@ -7912,7 +7940,7 @@
                     "typeId": "9896-9419-16a1-92fc"
                   },
                   {
-                    "$text": "D6",
+                    "$text": "3",
                     "name": "A",
                     "typeId": "3bb-c35f-f54-fb08"
                   },
@@ -7937,7 +7965,7 @@
                     "typeId": "a354-c1c8-a745-f9e3"
                   },
                   {
-                    "$text": "Blast, Sustained Hits D3",
+                    "$text": "Blast 1",
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c"
                   }
@@ -7971,7 +7999,7 @@
                     "typeId": "2229-f494-25db-c5d3"
                   },
                   {
-                    "$text": "-4",
+                    "$text": "-3",
                     "name": "AP",
                     "typeId": "9ead-8a10-520-de15"
                   },
@@ -7981,7 +8009,7 @@
                     "typeId": "a354-c1c8-a745-f9e3"
                   },
                   {
-                    "$text": "Sustained Hits D3",
+                    "$text": "-",
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c"
                   }
@@ -8099,7 +8127,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Rapid Fire 2",
+                "$text": "Lethal Hits: Non-monster/vehicle, Rapid Fire 2",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -8276,7 +8304,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "At the end of your opponent’s Fight phase, select one visible enemy unit (excluding Lone Operative units) within 24\" of this unit, and roll one D6 for that unit: On a 4+, that unit suffers D6 mortal wounds."
+                "$text": "At the end of your opponent's Fight phase, select one visible enemy unit (excluding Lone Operative units) within 24\" of this unit, and roll one D6 for that unit:\n■ On a 1-3, that enemy unit suffers D3 mortal wounds.\n■ On a 4-5, that enemy unit suffers 3 mortal wounds.\n■ On a 6, that enemy unit suffers D3+3 mortal wounds."
               }
             ],
             "name": "Boom Bomb",
@@ -8685,7 +8713,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "4",
+                "$text": "8",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -8710,7 +8738,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Rapid Fire 2, Sustained Hits 1, Twin-linked",
+                "$text": "Lethal Hits: Non-monster/vehicle, Rapid Fire 4",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -9586,21 +9614,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This unit has +1 **Sv** against ranged attacks."
-              }
-            ],
-            "name": "Red Skull Kommandos",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "a847-cc84-74b0-f71"
-          },
-          {
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573",
-                "$text": "In your Movement phase, if this unit is unengaged, you can use this ability. If you do:\n- Place this unit in strategic reserves.\n- This unit has Deep Strike until the end of the phase."
+                "$text": "At the end of your opponent's Fight phase, if each model in this unit is hidden and unengaged, you can place this unit in strategic reserves."
               }
             ],
             "modifiers": [
@@ -9626,6 +9640,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "fb46-3ac9-17af-a7d7"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "At the end of your opponent's Movement phase, if this unit is in strategic reserves, this unit can make an ingress move."
+              }
+            ],
+            "name": "Deff from the Shadows (First battle round onwards)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "5b2c-d7ed-c141-92de"
           }
         ],
         "infoLinks": [
@@ -9779,7 +9807,7 @@
                     "typeId": "ab33-d393-96ce-ccba"
                   },
                   {
-                    "$text": "-1",
+                    "$text": "-2",
                     "name": "AP",
                     "typeId": "41a0-1301-112a-e2f2"
                   },
@@ -9789,12 +9817,12 @@
                     "typeId": "3254-9fe6-d824-513e"
                   },
                   {
-                    "$text": "Precision, Twin-linked",
+                    "$text": "Anti-Infantry 2+, Precision",
                     "name": "Keywords",
                     "typeId": "893f-9000-ccf7-648e"
                   }
                 ],
-                "name": "Mork’s Teeth",
+                "name": "Mork’s Teef",
                 "typeId": "8a40-4aaa-c780-9046",
                 "typeName": "Melee Weapons",
                 "hidden": false,
@@ -10130,7 +10158,7 @@
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
-                "$text": "4+",
+                "$text": "5+",
                 "name": "BS",
                 "typeId": "94d-8a98-cf90-183e"
               },
@@ -10150,7 +10178,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Pistol",
+                "$text": "Close-quarters, Lethal Hits: Non-monster/vehicle, Precision",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -10624,40 +10652,6 @@
           {
             "characteristics": [
               {
-                "$text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.",
-                "name": "Description",
-                "id": "a8e6-eada-cc59-9593",
-                "hidden": false,
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "instanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "1d6e-2579-8e7f-1ed4",
-                    "shared": true,
-                    "includeChildSelections": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              }
-            ],
-            "name": "Get Da Good Bitz",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "ab60-c8c9-453a-2345"
-          },
-          {
-            "characteristics": [
-              {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
                 "$text": "If this unit has a Starting Strength of 20, you can attach up to two Leader units to it instead of one (but only if one of those is a **WARBOSS** unit). If you do, and this unit is destroyed, the Leader units attached to it become separate units with their original Starting Strengths."
@@ -10668,6 +10662,48 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "4e0-4f2f-eacc-24a0"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have +1 to hit rolls.\nPlace any number of Ammo Runt tokens next to the unit, removing them when this ability is used."
+              }
+            ],
+            "name": "Ammo Runts (Once per battle, per unit)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "dc58-82d1-68c3-bbaa"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Being engaged does not prevent this unit from being eligible to start an action."
+              }
+            ],
+            "name": "Never Too Busy to Fight",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "d32a-3502-c540-a910"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In the Fight phase, if this unit made a charge move this turn, this unit's melee attacks have [Lethal Hits]."
+              }
+            ],
+            "name": "Tide of Muscle",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "56ec-1418-6c4d-1330"
           }
         ],
         "categoryLinks": [
@@ -11419,7 +11455,7 @@
                         "typeId": "450-a17e-9d5e-29da"
                       },
                       {
-                        "$text": "2",
+                        "$text": "1",
                         "name": "W",
                         "typeId": "750a-a2ec-90d3-21fe"
                       },
@@ -12217,7 +12253,7 @@
                 "typeId": "914c-b413-91e3-a132"
               },
               {
-                "$text": "3",
+                "$text": "4",
                 "name": "A",
                 "typeId": "2337-daa1-6682-b110"
               },
@@ -12242,7 +12278,7 @@
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
-                "$text": "-",
+                "$text": "Cleave 2",
                 "name": "Keywords",
                 "typeId": "893f-9000-ccf7-648e"
               }
@@ -12277,12 +12313,12 @@
                 "typeId": "2337-daa1-6682-b110"
               },
               {
-                "$text": "4+",
+                "$text": "3+",
                 "name": "WS",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
-                "$text": "9",
+                "$text": "10",
                 "name": "S",
                 "typeId": "ab33-d393-96ce-ccba"
               },
@@ -12524,7 +12560,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a model in this unit makes a ranged attack with a burna that targets an enemy unit within 6\", re-roll a Wound roll of 1. If the target of that attack is also within range of an objective marker, you can re-roll the Wound roll instead.",
+                "$text": "This unit's attacks that target a unit within 6\" of this unit can re-roll wound rolls of 1.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -13184,7 +13220,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "D6",
+                "$text": "3",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -13209,7 +13245,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Ignores Cover, Torrent",
+                "$text": "Blast 1, Torrent",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -13311,7 +13347,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "At the end of your opponent’s Fight phase, you can select one **visible** enemy unit (excluding **Lone Operative** units) within 24\" of this unit:\n- Friendly **ORKS** units' ranged attacks that target that enemy unit have **[IGNORES COVER]** until the end of your next turn.\n- Roll one D6 for each model in that enemy unit:\n-- For each 6, that enemy unit suffers 1 **mortal wound**."
+                "$text": "At the end of your opponent's Fight phase, select one visible enemy unit (excluding Lone Operative and MONSTER/VEHICLE units) within 36\" of this unit, and roll one D6 for that unit. On a 2+:\n■ That enemy unit suffers D3 mortal wounds.\n■ That enemy unit cannot be hidden until the end of your next turn.\n■ Ranged attacks that target that enemy unit have [IGNORES COVER] until the end of your next turn."
               }
             ],
             "name": "Burna Bomb",
@@ -13569,7 +13605,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "2D6",
+                            "$text": "6",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -13584,7 +13620,7 @@
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-1",
+                            "$text": "0",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -13594,7 +13630,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Blast, Ignores Cover",
+                            "$text": "Blast 2, Ignores Cover",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -14030,16 +14066,16 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model makes a ranged attack, every successful Hit roll scores a Critical Hit.",
                 "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Shooting phase, this unit's ranged attacks that target a unit (excluding FLY units) have +1 to hit rolls."
               }
             ],
-            "name": "Dakkastorm",
+            "name": "Strafing Run",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "276f-2632-2303-3c9a"
+            "id": "41cb-561a-775f-f0c7"
           }
         ],
         "infoLinks": [
@@ -14511,14 +14547,14 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Each time this model ends a Charge move, select one enemy unit within Engagement Range of it and roll one D6: on a 2‑5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds."
+                "$text": "Attacks that target this unit have -1 D."
               }
             ],
-            "name": "Piston-driven Brutality",
+            "name": "Dread ’Ard",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "6ae-e6e3-8715-618f"
+            "id": "8fa4-54bc-c10d-f33b"
           }
         ],
         "infoLinks": [
@@ -14726,7 +14762,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "A",
                             "id": "ab2a-72b0-7859-b9c8",
                             "hidden": false,
@@ -14761,7 +14797,7 @@
                             "typeId": "3254-9fe6-d824-513e"
                           },
                           {
-                            "$text": "Dead Choppy",
+                            "$text": "Cleave 1",
                             "name": "Keywords",
                             "id": "0556-f1c7-ae1b-c140",
                             "hidden": false,
@@ -15242,7 +15278,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "D6",
+                "$text": "3",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -15267,7 +15303,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Ignores Cover, Torrent",
+                "$text": "Blast 1, Torrent",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -15374,7 +15410,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model’s unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit.",
+                "$text": "This unit has +1 to advance rolls.",
                 "name": "Description",
                 "id": "6115-8029-26cc-24",
                 "hidden": false,
@@ -15400,6 +15436,20 @@
                 "$text": "This model can be attached to the following unit:\n- **^^Warbikers^^**"
               }
             ]
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, at the start or end of this unit's move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit):\n■ Is no longer battle-shocked.\n■ Is riled up until the start of your next turn."
+              }
+            ],
+            "name": "Get Back in da Race! (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "579b-ce9d-3cb6-473c"
           }
         ],
         "constraints": [
@@ -15608,12 +15658,12 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Assault",
+                        "$text": "Assault, Lethal Hits: Non-monster/vehicle",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ],
-                    "name": "Deffkilla boomstikks",
+                    "name": "Boomstikks",
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
                     "hidden": false,
@@ -15677,17 +15727,17 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "12\"",
+                        "$text": "Melee",
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
-                        "$text": "D6",
+                        "$text": "3",
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
-                        "$text": "N/A",
+                        "$text": "3+",
                         "name": "BS",
                         "typeId": "94d-8a98-cf90-183e"
                       },
@@ -15707,7 +15757,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Ignores Cover, Torrent",
+                        "$text": "Cleave 1, Extra Attacks",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -15784,7 +15834,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "12\"",
+                        "$text": "Melee",
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc"
                       },
@@ -15794,27 +15844,27 @@
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
-                        "$text": "5+",
+                        "$text": "3+",
                         "name": "BS",
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "9",
+                        "$text": "10",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "-4",
+                        "$text": "-3",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "D6",
+                        "$text": "D6+2",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Melta 2",
+                        "$text": "Extra Attacks",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -15965,17 +16015,17 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "4",
+                        "$text": "5",
                         "name": "A",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
-                        "$text": "3+",
+                        "$text": "2+",
                         "name": "WS",
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "10",
+                        "$text": "7",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
@@ -15990,7 +16040,7 @@
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
-                        "$text": "-",
+                        "$text": "Cleave 2",
                         "name": "Keywords",
                         "typeId": "893f-9000-ccf7-648e"
                       }
@@ -16321,7 +16371,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this unit ends a Normal move, you can select one enemy unit it moved over during that move and roll one D6 for each model in this unit: for each 4+, that enemy unit suffers 1 mortal wound.",
+                "$text": "In your Shooting phase, if this unit made an ingress move this turn, this unit's ranged attacks have +1 to hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -16331,6 +16381,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "8fd8-7707-a91-6a40"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "At the end of your opponent's Fight phase, if this unit is unengaged, you can place this unit in strategic reserves."
+              }
+            ],
+            "name": "Aerial Manoover",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "9afd-f0fe-f69e-6393"
           }
         ],
         "infoLinks": [
@@ -17104,7 +17168,7 @@
                 "typeId": "450-a17e-9d5e-29da"
               },
               {
-                "$text": "2",
+                "$text": "3",
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe"
               },
@@ -17133,16 +17197,16 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a model in this unit targets the closest eligible target with its snazzgun, until the end of the phase, that weapon has an Attacks characteristic of 4.",
                 "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Shooting phase, if any of the following apply, this unit's ranged attacks have +1 AP:\n■ This unit is within range of an objective.\n■ The target of that attack is within range of an objective."
               }
             ],
-            "name": "Gun-crazy Show-offs",
+            "name": "Finderz Keeperz",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "cbc1-7e63-1279-b1e7"
+            "id": "3d9c-5da2-78cd-8033"
           }
         ],
         "infoLinks": [
@@ -17933,7 +17997,7 @@
           {
             "characteristics": [
               {
-                "$text": "If this unit is in your army, its Ghazghkull Thraka model must be your **^^Warlord^^**.",
+                "$text": "If this model is in your army, it must be your WARLORD.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -17949,7 +18013,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "While this unit is leading a unit, each time a model in that unit makes a melee attack, add 1 to the Hit roll and add 1 to the Wound roll and if the Waaagh! is active for your army, a Critical Hit is scored on a successful unmodified Hit roll of 5+."
+                "$text": "While a friendly ORKS unit is within 6\" of this unit, that unit's melee attacks have:\n■ +1 to hit rolls.\n■ +1 to wound rolls."
               }
             ],
             "name": "Prophet of Da Great Waaagh!",
@@ -17957,20 +18021,6 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "1f74-9a0a-cff7-fc6e"
-          },
-          {
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573",
-                "$text": "While a friendly **ORKS** unit is within 12\" of Makari, if the Waaagh! is active for your army, melee weapons equipped by models in that unit have the **[LETHAL HITS]** ability."
-              }
-            ],
-            "name": "Ghazghkull’s Waaagh! Banner (Aura)",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "931a-8c1c-92fc-cba"
           },
           {
             "name": "Leader",
@@ -17985,6 +18035,34 @@
                 "$text": "This unit can be attached to the following units:\n- **BOYZ**\n- **MEGANOBZ**\n- **NOBZ**"
               }
             ]
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this unit is within 3\" of another friendly ORKS INFANTRY unit, this unit has Lone Operative."
+              }
+            ],
+            "name": "Da Grand Warlord's Ladz",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "b9f9-2ce8-71b9-b218"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, you can select a number of friendly ORKS units equal to or less than the current battle round number. Those units are riled up until the start of your next turn.\nPlace one Makari token next to the unit, removing it after this ability is used."
+              }
+            ],
+            "name": "Makari, Hoist Dat Banner! (Once per battle, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "a429-f32e-01c2-401c"
           }
         ],
         "categoryLinks": [
@@ -18062,12 +18140,12 @@
                   {
                     "name": "M",
                     "typeId": "e703-ecb6-5ce7-aec1",
-                    "$text": "5\""
+                    "$text": "8\""
                   },
                   {
                     "name": "T",
                     "typeId": "d29d-cf75-fc2d-34a4",
-                    "$text": "6"
+                    "$text": "10"
                   },
                   {
                     "name": "Sv",
@@ -18077,7 +18155,7 @@
                   {
                     "name": "W",
                     "typeId": "750a-a2ec-90d3-21fe",
-                    "$text": "10"
+                    "$text": "16"
                   },
                   {
                     "name": "LD",
@@ -18344,37 +18422,37 @@
                   {
                     "name": "M",
                     "typeId": "e703-ecb6-5ce7-aec1",
-                    "$text": "5\""
+                    "$text": "8\""
                   },
                   {
                     "name": "T",
                     "typeId": "d29d-cf75-fc2d-34a4",
-                    "$text": "6"
+                    "$text": "10"
                   },
                   {
                     "name": "Sv",
                     "typeId": "450-a17e-9d5e-29da",
-                    "$text": "7+"
+                    "$text": "2+"
                   },
                   {
                     "name": "W",
                     "typeId": "750a-a2ec-90d3-21fe",
-                    "$text": "1"
+                    "$text": "16"
                   },
                   {
                     "name": "LD",
                     "typeId": "58d2-b879-49c7-43bc",
-                    "$text": "8+"
+                    "$text": "6+"
                   },
                   {
                     "name": "OC",
                     "typeId": "bef7-942a-1a23-59f8",
-                    "$text": "1"
+                    "$text": "4"
                   },
                   {
                     "name": "InSv",
                     "typeId": "55a7-5b54-c60d-11dc",
-                    "$text": "2+*"
+                    "$text": "4+"
                   }
                 ],
                 "name": "Makari",
@@ -18976,7 +19054,7 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "8\""
+                "$text": "9\""
               },
               {
                 "name": "T",
@@ -18986,7 +19064,7 @@
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": "3+"
+                "$text": "2+"
               },
               {
                 "name": "W",
@@ -19018,21 +19096,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model makes a Normal, Advance or Fall Back move, it can move over enemy models (excluding MONSTER and VEHICLE models) and terrain features that are 4\" or less in height as if they were not there.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Clankin’ Forward",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "6cf6-66e7-fc11-a281"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "Each time this model makes a melee attack, if the Waaagh! is active for your army, add 1 to the Hit roll.",
+                "$text": "This unit's melee attacks can re-roll hit rolls of 1.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -19058,6 +19122,20 @@
             "typeName": "Transport",
             "hidden": false,
             "id": "35fd-efb1-bd0b-7943"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, when this unit ends a normal move, units embarked within this unit can make an assault disembark move."
+              }
+            ],
+            "name": "Gut Hatch",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "1dcb-9afd-685a-3b17"
           }
         ],
         "infoLinks": [
@@ -19824,7 +19902,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "At the start of your Movement phase, roll one D6 for each objective marker you control that has one or more units from your army with this ability within range of it (excluding Battle‑shocked units). If one or more of those rolls is a 4+, you gain 1CP."
+                "$text": "At the end of your Movement phase, if this unit is controlling an objective, that objective is secured."
               }
             ],
             "name": "Thievin’ Scavengers",
@@ -19832,6 +19910,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "f1f6-dbea-fe70-ee9d"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "For the purposes of transport capacity, each 2 Gretchin models (rounding up) take up the space of 1 model."
+              }
+            ],
+            "name": "Downtrodden",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "1f2f-3e2d-b787-76e6"
           }
         ],
         "infoLinks": [
@@ -20567,7 +20659,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": ""
+                "$text": "6+"
               }
             ],
             "name": "Hunta Rig",
@@ -20575,20 +20667,6 @@
             "typeName": "Unit",
             "hidden": false,
             "id": "5c33-1d22-3a8c-d38"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "For each model embarked within this TRANSPORT, add 1 to the Attacks characteristic of this model’s butcha boyz weapon (to a maximum of +6).",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "On Da Hunt",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "f3d8-79ce-af0a-4cec"
           },
           {
             "characteristics": [
@@ -20603,6 +20681,34 @@
             "typeName": "Transport",
             "hidden": false,
             "id": "9476-8408-7d63-3861"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This unit's Butcha Boyz weapon has +2 A for each model embarked within this unit (to a maximum of +22 A)."
+              }
+            ],
+            "name": "Fully Loaded Butchery",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "2cbb-5924-7e4d-70ba"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "When you target this unit with the Crushing Impact stratagem, that use is -1 CP."
+              }
+            ],
+            "name": "Tramplasquig Charge",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "b57f-ff12-113a-ba6c"
           }
         ],
         "infoLinks": [
@@ -21188,7 +21294,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "D6",
+                "$text": "3",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -21213,7 +21319,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Blast, Indirect Fire",
+                "$text": "Blast 2, Indirect Fire",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -21291,7 +21397,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Anti-Monster 2+, Anti-Vehicle 2+, Snagged",
+                "$text": "Anti-Monster/Vehicle 2+",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -21532,7 +21638,7 @@
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
-                "$text": "-",
+                "$text": "Cleave 1, Extra Attacks",
                 "name": "Keywords",
                 "typeId": "893f-9000-ccf7-648e"
               }
@@ -22134,7 +22240,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": ""
+                "$text": "6+"
               }
             ],
             "name": "Kill Rig",
@@ -22156,6 +22262,34 @@
             "typeName": "Transport",
             "hidden": false,
             "id": "d1d4-a611-4811-6c4e"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Beastscent (psychic level 1): In your Movement phase, when a unit embarked within this unit is selected to make a disembark move, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n■ On a 1, this unit is battle-shocked.\n■ That disembarking unit's attacks that target a MONSTER/VEHICLE unit have +1 to wound rolls until the end of the turn.\nWarpath (psychic level 1): In the Fight phase, when this unit is selected to fight, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n■ On a 1, this unit is battle-shocked.\n■ This unit's melee attacks have [Lethal Hits] and [Psychic]."
+              }
+            ],
+            "name": "Psychic Abilities",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "25c5-9ab5-e714-a2d8"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model has the psychic abilities listed in the Psychic Abilities section."
+              }
+            ],
+            "name": "Wurrboy (psyker level 1)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "ed39-4092-0963-48a5"
           }
         ],
         "categoryLinks": [
@@ -22539,7 +22673,7 @@
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
-                        "$text": "D3",
+                        "$text": "1",
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
@@ -22559,7 +22693,7 @@
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "D6",
+                        "$text": "6",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
@@ -22964,14 +23098,14 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Each time this unit is selected to shoot, you can roll one D6:\n- On a 1‑2, this unit suffers D3 mortal wounds.\n- On a 3‑4, until the end of the phase, add 1 to the Strength characteristic of ranged weapons equipped by models in this unit.\n- On a 5‑6, until the end of the phase, add 1 to the Attacks characteristic of ranged weapons equipped by models in this unit."
+                "$text": "This unit's attacks that target a unit that has no models with a T of 7+ have +1 to hit rolls."
               }
             ],
-            "name": "Shooty Power Trip",
+            "name": "Spiteful Power Trip",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "2d69-8e7f-9d12-c775"
+            "id": "0f14-6747-1c98-c656"
           }
         ],
         "infoLinks": [
@@ -24030,28 +24164,42 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Enemy units cannot target this unit with **snap shooting** attacks."
+                "$text": "In your Movement phase, you can select one enemy unit within 12\" of this unit. That unit has +3\" detection range until the end of the turn.\nPlace one Kommando Grot token next to that enemy unit to remind you."
               }
             ],
-            "name": "Sneaky Gitz",
+            "name": "Found ’Em!",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "9af1-58d9-2635-cc15"
+            "id": "cc66-d0e6-3b53-f163"
           },
           {
             "characteristics": [
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "At the start of the Declare Battle Formations step this unit can be split into two units, each containing five models. (when splitting a unit in this way, make a note of which models form each of the two new units. If you are splitting a unit that is equipped with 1 bomb squig and/or 1 distraction grot, only one of the new units can use that ability during the battle – make a note of which of the new units this will be)."
+                "$text": "This unit's attacks that target a hidden unit have +1 to hit rolls."
               }
             ],
-            "name": "Patrol Squad",
+            "name": "Nowhere to Hide",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "2202-5092-3d23-fc9f"
+            "id": "7c2e-af15-4c53-1f5e"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In the Declare Battle Formations step, you can split this unit into two units, each with a starting strength of 5. If you do, select which one of those units will have the Bomb Squig ability and which one of those units will have the Found 'Em! ability."
+              }
+            ],
+            "name": "Taktikal Know-wotz",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "63b1-104d-14e8-47d6"
           }
         ],
         "categoryLinks": [
@@ -24356,7 +24504,7 @@
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "9",
+                            "$text": "8",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
@@ -24854,7 +25002,7 @@
                         "typeId": "450-a17e-9d5e-29da"
                       },
                       {
-                        "$text": "2",
+                        "$text": "1",
                         "name": "W",
                         "typeId": "750a-a2ec-90d3-21fe"
                       },
@@ -26217,7 +26365,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a model in this unit makes a ranged attack, re-roll a Hit roll of 1. If that attack targets a unit that is within range of an objective marker, you can re-roll the Hit roll instead.",
+                "$text": "■ This unit's ranged attacks can re-roll hit rolls of 1.\n■ This unit's ranged attacks that target a unit within range of an objective can re-roll hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -27475,7 +27623,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "While the Waaagh! is active for your army, models in this unit have the Feel No Pain 5+ ability."
+                "$text": "In the Fight phase, if this unit is riled up, this unit has +1 to hit rolls."
               }
             ],
             "modifiers": [
@@ -27501,6 +27649,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "19eb-919d-254f-18e1"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Attacks that target this unit have -1 AP."
+              }
+            ],
+            "name": "Arrogant Invulnerability",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "3697-141f-ed8c-d146"
           }
         ],
         "infoLinks": [
@@ -28227,7 +28389,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "2",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
@@ -28237,17 +28399,17 @@
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "12",
+                            "$text": "10",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
                           {
-                            "$text": "-3",
+                            "$text": "-2",
                             "name": "AP",
                             "typeId": "41a0-1301-112a-e2f2"
                           },
                           {
-                            "$text": "2",
+                            "$text": "3",
                             "name": "D",
                             "typeId": "3254-9fe6-d824-513e"
                           },
@@ -29005,7 +29167,7 @@
                 "typeId": "914c-b413-91e3-a132"
               },
               {
-                "$text": "2",
+                "$text": "3",
                 "name": "A",
                 "typeId": "2337-daa1-6682-b110"
               },
@@ -29015,17 +29177,17 @@
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
-                "$text": "12",
+                "$text": "10",
                 "name": "S",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
-                "$text": "-3",
+                "$text": "-2",
                 "name": "AP",
                 "typeId": "41a0-1301-112a-e2f2"
               },
               {
-                "$text": "2",
+                "$text": "3",
                 "name": "D",
                 "typeId": "3254-9fe6-d824-513e"
               },
@@ -29953,20 +30115,6 @@
           {
             "characteristics": [
               {
-                "$text": "At the end of your Movement phase, you can select one friendly ORKS VEHICLE model within 3\" of this model. That VEHICLE model regains up to D3 lost wounds, and, until the start of your next Movement phase, each time that VEHICLE model makes an attack, add 1 to the Hit roll. Each model can only be selected for this ability once per turn.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Mekaniak",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "1e6c-5c2-76b4-bb89"
-          },
-          {
-            "characteristics": [
-              {
                 "$text": "6\"",
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1"
@@ -30007,6 +30155,48 @@
             "typeName": "Unit",
             "hidden": false,
             "id": "fdf4-57dc-ce5e-b7ce"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS VEHICLE model (excluding AIRCRAFT/TITANIC models) within 3\" of this model:\n■ That VEHICLE model heals D3 wounds.\n■ That VEHICLE model's attacks have +1 to hit rolls until the start of your next Movement phase."
+              }
+            ],
+            "name": "Clever Know-wotz",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "22ca-b21d-8363-1a04"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This unit's ranged attacks have [Ignores Cover]."
+              }
+            ],
+            "name": "Kustom Dakka",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "c03b-74af-fa75-4513"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model can be attached to the following units:\n■ BOYZ\n■ FLASH GITZ\n■ MEK GUNZ\n■ NOBZ\n■ TANKBUSTAS"
+              }
+            ],
+            "name": "Support",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "ce34-9af6-3ebc-8435"
           }
         ],
         "selectionEntryGroups": [
@@ -30799,18 +30989,16 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a model in this unit makes a ranged attack that targets a unit that is at its Starting Strength (excluding MONSTERS and VEHICLES), re-roll a Hit roll of 1.",
                 "name": "Description",
-                "id": "94e3-1065-5606-63af",
-                "hidden": false,
-                "typeId": "9b8f-694b-e5e-b573"
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Shooting phase, when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks. That enemy unit has the ability below that matches that weapon's name until the start of your next turn:\n■ Bubblechukka: This unit is wobbled. While a wobbled unit is attacking, its targets have the benefit of cover against those attacks.\n■ Kustom Mega-kannon: This unit is zapped. While a unit is zapped, that unit has -1 Ld.\n■ Smasha Gun: This unit is smashed. While a unit is smashed, that unit has -2\" M.\n■ Traktor Kannon: This unit is grounded. While a unit is grounded, it cannot take to the skies.\nPlace five Grot Crew tokens next to each Mek Gun model, removing one each time its Mek Gun model loses a wound (a Mek Gun model itself is considered to represent its final wound)."
               }
             ],
-            "name": "Splat!",
+            "name": "Madcap Artillery",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "ff6-3afb-8c90-deed"
+            "id": "9524-9b0b-c086-3e4b"
           }
         ],
         "rules": [
@@ -30942,7 +31130,7 @@
                                 "typeId": "9896-9419-16a1-92fc"
                               },
                               {
-                                "$text": "D3+1",
+                                "$text": "4",
                                 "name": "A",
                                 "id": "d1be-804c-6072-879a",
                                 "hidden": false,
@@ -30956,7 +31144,7 @@
                                 "typeId": "94d-8a98-cf90-183e"
                               },
                               {
-                                "$text": "9",
+                                "$text": "7",
                                 "name": "S",
                                 "id": "56f1-b127-51d0-cf26",
                                 "hidden": false,
@@ -30977,7 +31165,7 @@
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
-                                "$text": "Blast",
+                                "$text": "Blast 1",
                                 "name": "Keywords",
                                 "id": "55f9-bc8d-3762-9d14",
                                 "hidden": false,
@@ -31471,7 +31659,7 @@
                                 "typeId": "9896-9419-16a1-92fc"
                               },
                               {
-                                "$text": "D6",
+                                "$text": "D3+1",
                                 "name": "A",
                                 "id": "4404-9dc1-305-dbbe",
                                 "hidden": false,
@@ -31492,21 +31680,21 @@
                                 "typeId": "2229-f494-25db-c5d3"
                               },
                               {
-                                "$text": "-1",
+                                "$text": "-2",
                                 "name": "AP",
                                 "id": "1191-1568-34dc-591a",
                                 "hidden": false,
                                 "typeId": "9ead-8a10-520-de15"
                               },
                               {
-                                "$text": "D6",
+                                "$text": "4",
                                 "name": "D",
                                 "id": "dc99-575a-a402-2262",
                                 "hidden": false,
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
-                                "$text": "Blast, Hazardous",
+                                "$text": "Blast 1, Hazardous",
                                 "name": "Keywords",
                                 "id": "2631-e9d1-9ac7-7083",
                                 "hidden": false,
@@ -31690,7 +31878,7 @@
                                 "typeId": "9896-9419-16a1-92fc"
                               },
                               {
-                                "$text": "1",
+                                "$text": "2",
                                 "name": "A",
                                 "typeId": "3bb-c35f-f54-fb08"
                               },
@@ -31700,7 +31888,7 @@
                                 "typeId": "94d-8a98-cf90-183e"
                               },
                               {
-                                "$text": "10",
+                                "$text": "6",
                                 "name": "S",
                                 "typeId": "2229-f494-25db-c5d3"
                               },
@@ -31710,12 +31898,12 @@
                                 "typeId": "9ead-8a10-520-de15"
                               },
                               {
-                                "$text": "D6+1",
+                                "$text": "D3+3",
                                 "name": "D",
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
-                                "$text": "Anti-Fly 2+, Devastating Wounds",
+                                "$text": "Anti-Fly 2+",
                                 "name": "Keywords",
                                 "typeId": "7f1b-8591-2fcf-d01c"
                               }
@@ -32251,7 +32439,7 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "8\""
+                "$text": "9\""
               },
               {
                 "name": "T",
@@ -32261,7 +32449,7 @@
               {
                 "name": "Sv",
                 "typeId": "450-a17e-9d5e-29da",
-                "$text": "3+"
+                "$text": "2+"
               },
               {
                 "name": "W",
@@ -32293,23 +32481,9 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model makes a Normal, Advance or Fall Back move, it can move over enemy models (excluding MONSTER and VEHICLE models) and terrain features that are 4\" or less in height as if they were not there.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Clankin’ Forward",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "248b-1e4b-5c37-b49"
-          },
-          {
-            "characteristics": [
-              {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Each time this model makes a ranged attack, if the Waaagh! is active for your army, add 1 to the Hit roll."
+                "$text": "In your Shooting phase, this unit's ranged attacks can re-roll hit rolls of 1."
               }
             ],
             "name": "Big an’ Shooty",
@@ -32333,6 +32507,20 @@
             "typeName": "Transport",
             "hidden": false,
             "id": "6330-d593-447f-7b62"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, when this unit ends a normal move, units embarked within this unit can make an assault disembark move."
+              }
+            ],
+            "name": "Gut Hatch",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "6224-bd28-8099-f72f"
           }
         ],
         "infoLinks": [
@@ -32559,17 +32747,17 @@
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
-                        "$text": "D6+3",
+                        "$text": "3",
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
-                        "$text": "5+",
+                        "$text": "4+",
                         "name": "BS",
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "10",
+                        "$text": "12",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
@@ -32579,12 +32767,12 @@
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "D6",
+                        "$text": "4",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Blast, Hazardous",
+                        "$text": "Blast 1, Hazardous",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -33042,7 +33230,7 @@
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "8"
+                "$text": "9"
               },
               {
                 "name": "Sv",
@@ -33052,7 +33240,7 @@
               {
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "8"
+                "$text": "10"
               },
               {
                 "name": "LD",
@@ -33079,7 +33267,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model makes an attack that targets a **^^Monster^^** or **^^Vehicle^^** unit, add 1 to the Damage characteristic of that attack. Each time this model makes an attack that targets a **^^Titanic^^** unit, add 2 to the Damage characteristic of that attack instead.",
+                "$text": "This unit's melee attacks that target a MONSTER/VEHICLE unit can re-roll wound rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -33093,7 +33281,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, each time a model in that unit is destroyed by a melee attack, if it has not fought this phase, roll on D6; on a 4+, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+                "$text": "In the Fight phase, when this model is destroyed, if this unit has not been selected to fight this phase, roll one D6:\n■ On a 2+, do not remove this model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield.",
                 "name": "Description",
                 "id": "676b-1456-8ad0-a755",
                 "hidden": false,
@@ -33119,6 +33307,20 @@
                 "$text": "This model can be attached to the following unit:\n- **^^Squighog Boyz^^**"
               }
             ]
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this unit is within 3\" of a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units), this unit has Lone Operative."
+              }
+            ],
+            "name": "Beast Snagga Following",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "3fb7-4ce6-970c-a467"
           }
         ],
         "infoLinks": [
@@ -33241,7 +33443,7 @@
                     "typeId": "3254-9fe6-d824-513e"
                   },
                   {
-                    "$text": "Devastating Wounds, Extra Attacks",
+                    "$text": "Anti-Monster/Vehicle 3+, Extra Attacks",
                     "name": "Keywords",
                     "typeId": "893f-9000-ccf7-648e"
                   }
@@ -33566,7 +33768,7 @@
               {
                 "name": "OC",
                 "typeId": "bef7-942a-1a23-59f8",
-                "$text": "6"
+                "$text": "3"
               },
               {
                 "name": "InSv",
@@ -33585,7 +33787,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "- This unit has a 5+ InSv.\n- While the Waaagh! is active for this unit, this unit has +1 T."
+                "$text": "This unit has +1 to charge rolls."
               }
             ],
             "name": "Waaagh! Banner",
@@ -34125,7 +34327,7 @@
                 "typeId": "450-a17e-9d5e-29da"
               },
               {
-                "$text": "2",
+                "$text": "3",
                 "name": "W",
                 "typeId": "750a-a2ec-90d3-21fe"
               },
@@ -34154,18 +34356,16 @@
           {
             "characteristics": [
               {
-                "$text": "While a WARBOSS model is leading this unit, each time an attack targets this unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of this unit, subtract 1 from the Wound roll.",
                 "name": "Description",
-                "id": "d123-4bd3-ea2d-7f26",
-                "hidden": false,
-                "typeId": "9b8f-694b-e5e-b573"
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While making a charge move, this unit can move through models (excluding MONSTER/VEHICLE models)."
               }
             ],
-            "name": "Da Boss’ Ladz",
+            "name": "Get Out da Way!",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "c44-b390-e18d-9712"
+            "id": "5f77-1dc7-5788-c2d4"
           }
         ],
         "infoLinks": [
@@ -34608,7 +34808,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "Once per battle for each ammo runt this unit has, when this unit is selected to shoot, it can use this ability. If it does, until the end of the phase, ranged weapons equipped by models in this unit have the [LETHAL HITS] ability.\nDesigner’s Note: Place the relevant number of Ammo Runt tokens next to the unit, removing one each time the unit uses this ability.",
+                        "$text": "In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have +1 to hit rolls.\nPlace any number of Ammo Runt tokens next to the unit, removing them when this ability is used.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -35494,7 +35694,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": ""
+                "$text": "6+"
               }
             ],
             "name": "Painboss",
@@ -35520,16 +35720,58 @@
           {
             "characteristics": [
               {
-                "$text": "At the end of your Movement phase, select one friendly BEAST SNAGGA CHARACTER model within 3\" of this model. That model is healed and regains up to 3 lost wounds. Each model can only be healed once per turn",
                 "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls."
               }
             ],
-            "name": "Sawbonez",
+            "name": "Hardy Bioniks",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "5af7-1b55-1bcf-a1be"
+            "id": "f64e-f653-b442-ee4b"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Command phase, select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit heals 3 wounds.\nPlace a Grot Orderly token next to the unit, removing it when this ability is used."
+              }
+            ],
+            "name": "Push Dat Bit Back In (Once per battle, per unit)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "9e16-9ba8-d32b-e2f6"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model is attached to a MOUNTED unit, this model:\n■ Does not have INFANTRY.\n■ Has MOBILE and MOUNTED.\n■ Has +4\" M."
+              }
+            ],
+            "name": "Runnin’ wiv da Herd",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "60c4-ce55-4cd8-3ade"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model can be attached to the following units:\n■ BEAST SNAGGA BOYZ\n■ SQUIGHOG BOYZ"
+              }
+            ],
+            "name": "Support",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "3ed1-9507-b6b6-748e"
           }
         ],
         "categoryLinks": [
@@ -35744,12 +35986,12 @@
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
-                        "$text": "4+",
+                        "$text": "3+",
                         "name": "WS",
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "9",
+                        "$text": "10",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
@@ -35764,7 +36006,7 @@
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
-                        "$text": "Anti-Monster 4+, Anti-Vehicle 4+",
+                        "$text": "Anti-Monster/Vehicle 4+",
                         "name": "Keywords",
                         "typeId": "893f-9000-ccf7-648e"
                       }
@@ -36422,16 +36664,44 @@
           {
             "characteristics": [
               {
-                "$text": "Each time an attack made by this model with its ’urty syringe scores a Critical Wound against a unit (excluding VEHICLE units), that unit suffers D6 mortal wounds.",
                 "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "When this model uses its Crude Surgery ability, you can add D3 to the number of wounds healed.\nPlace a Grot Orderly token next to the unit, removing it when this ability is used."
               }
             ],
-            "name": "Hold Still and Say ‘Aargh!’",
+            "name": "Catch Dat Red Bit (Once per battle, per unit)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "1012-69d1-7946-2312"
+            "id": "f0be-309f-28e0-2f3e"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Command phase, this unit heals 3 wounds."
+              }
+            ],
+            "name": "Crude Surgery",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "8f77-266c-ddc7-0385"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model can be attached to the following units:\n■ BOYZ\n■ BREAKA BOYZ\n■ FLASH GITZ\n■ NOBZ\n■ TANKBUSTAS"
+              }
+            ],
+            "name": "Support",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "325f-10cd-54aa-ddea"
           }
         ],
         "selectionEntryGroups": [
@@ -38583,16 +38853,16 @@
           {
             "characteristics": [
               {
-                "$text": "You can ignore any or all modifiers to this unit’s Move characteristic and to Advance and Charge rolls made for this unit.",
                 "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "If this unit made a charge move this turn, this unit's attacks have +1 D."
               }
             ],
-            "name": "Wild Ride",
+            "name": "Brutal Impact",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "225-c66d-542c-3ea1"
+            "id": "7dc4-2885-4081-ca2b"
           }
         ],
         "infoLinks": [
@@ -39281,7 +39551,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": "6+"
+                "$text": "5+"
               }
             ],
             "name": "Stompa",
@@ -39307,7 +39577,7 @@
           {
             "characteristics": [
               {
-                "$text": "While a friendly ORKS unit is within 12\" of this model, each time you take a Battle-shock test for that unit, add 1 to that test.",
+                "$text": "This unit is riled up.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -39317,20 +39587,6 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "fce0-ad1a-4c02-dbd5"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "Each time this model makes a Normal, Advance or Fall Back move, it can move over models (excluding **^^Titanic^^** models) and terrain features that are 4\" or less in height as if they were not there.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Stompin’ Forward",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "98e3-6215-2597-aa86"
           },
           {
             "characteristics": [
@@ -39345,6 +39601,20 @@
             "typeName": "Transport",
             "hidden": false,
             "id": "6c4a-42e4-b9fa-8bf8"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, when a unit embarked within this unit is selected to make a disembark move, that unit is riled up until the start of your next turn."
+              }
+            ],
+            "name": "Idol of Belligerence",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "2608-8bec-f21a-3af9"
           }
         ],
         "entryLinks": [
@@ -39845,12 +40115,12 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "100\"",
+                        "$text": "72\"",
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
-                        "$text": "D6",
+                        "$text": "12",
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
@@ -39860,7 +40130,7 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "12",
+                        "$text": "14",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
@@ -39875,12 +40145,12 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Blast",
+                        "$text": "Blast 2",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ],
-                    "name": "Supa-rokkits",
+                    "name": "Deffkannon and Supa-rokkits",
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
                     "hidden": false,
@@ -40300,6 +40570,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "3ddd-d93d-d7af-ddb7"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "When this unit is selected to fight, if this unit made a charge move this turn, you can use this ability. If you do, this unit's melee attacks have:\n■ +1 A and S.\n■ [Hazardous]."
+              }
+            ],
+            "name": "Rokkit Charge",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "080a-b80e-8f82-a6c1"
           }
         ],
         "categoryLinks": [
@@ -40740,7 +41024,7 @@
                         "typeId": "450-a17e-9d5e-29da"
                       },
                       {
-                        "$text": "2",
+                        "$text": "1",
                         "name": "W",
                         "typeId": "750a-a2ec-90d3-21fe"
                       },
@@ -41401,6 +41685,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "1ea4-3804-49fa-3c0a"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That unit makes a battle-shock roll, with -1 to that battle-shock roll."
+              }
+            ],
+            "name": "Rokkit Barrage",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "07dc-1f54-eb2c-02ba"
           }
         ],
         "infoLinks": [
@@ -42064,7 +42362,7 @@
                       {
                         "characteristics": [
                           {
-                            "$text": "Once per battle, when the bearer’s unit is selected to shoot in your Shooting phase, the bearer can use its pulsa rokkit. If it does, until the end of the phase, improve the Strength and Armour Penetration characteristics of ranged weapons equipped by models in the bearer’s unit by 1.",
+                            "$text": "In your Shooting phase, when this unit is selected to shoot, you can select one enemy MONSTER/VEHICLE unit within 24\" of this unit. If you do. this unit's attacks that target that unit have:\n■ +1 AP\n■ [LETHAL HITS]",
                             "name": "Description",
                             "typeId": "9b8f-694b-e5e-b573"
                           }
@@ -42561,20 +42859,6 @@
           {
             "characteristics": [
               {
-                "$text": "At the start of your Command phase, this model regains 1 lost wound.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Grot Riggers",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "5fdb-9e2f-88df-12cf"
-          },
-          {
-            "characteristics": [
-              {
                 "$text": "This model has a transport capacity of 12 ORKS INFANTRY models. Each MEGA ARMOUR model takes up the space of 2 models. It cannot transport JUMP PACK or GHAZGHKULL THRAKA models.",
                 "name": "Capacity",
                 "typeId": "30f2-be70-861d-1b84"
@@ -42585,6 +42869,20 @@
             "typeName": "Transport",
             "hidden": false,
             "id": "ca7e-d8e6-943-b800"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this model, units embarked within this model can make a disembark move using the rapid disembark mode."
+              }
+            ],
+            "name": "Pilin’ Out",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "bc7a-70a6-7c5e-26ea"
           }
         ],
         "infoLinks": [
@@ -43112,16 +43410,16 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a model in this unit makes a ranged attack that targets a unit within 9\", improve the Armour Penetration characteristic of that attack by 1.",
                 "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "If this unit made a charge move this turn, this unit's melee attacks have:\n■ +1 S and D."
               }
             ],
-            "name": "Drive-by Dakka",
+            "name": "High-speed Carnage",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "97fb-dd9a-9db6-c77f"
+            "id": "6a58-547b-41d4-8229"
           }
         ],
         "infoLinks": [
@@ -43495,7 +43793,7 @@
                       {
                         "name": "W",
                         "typeId": "750a-a2ec-90d3-21fe",
-                        "$text": "4"
+                        "$text": "3"
                       },
                       {
                         "name": "LD",
@@ -44131,7 +44429,7 @@
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "5"
+                "$text": "6"
               },
               {
                 "name": "Sv",
@@ -44168,7 +44466,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, each time a model in that unit makes a melee attack, add 1 to the Hit roll.",
+                "$text": "If this unit made a charge move this turn, this model's melee attacks have:\n■ +3 A.\n■ +2 S.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -44180,20 +44478,6 @@
             "id": "b69d-41f0-d640-64"
           },
           {
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573",
-                "$text": "While the Waaagh! is active for your army, add 4 to the Attacks characteristic of this model’s melee weapons."
-              }
-            ],
-            "name": "Da Biggest and da Best",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "a22d-294f-6401-5dfe"
-          },
-          {
             "name": "Leader",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -44203,9 +44487,37 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model can be attached to the following units:\n- **^^Boyz^^**\n- **^^Nobz^^**"
+                "$text": "This model can be attached to the following units:\n■ Boyz\n■ Breaka Boyz\n■ Nobz"
               }
             ]
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this model's ranged attacks have +1 to hit rolls.\nPlace a Boss' Ammo Runt token next to the unit, removing it when this ability is used."
+              }
+            ],
+            "name": "Boss’ Ammo Runt (Once per battle, per unit)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "9f9d-7095-220e-3538"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS unit within 6\" of this unit. That unit:\n■ Is no longer battle-shocked.\n■ Is riled up until the start of your next turn."
+              }
+            ],
+            "name": "Intimidating Motivation (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "89ba-03a0-1295-762e"
           }
         ],
         "infoLinks": [
@@ -45199,7 +45511,7 @@
               {
                 "name": "T",
                 "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "6"
+                "$text": "7"
               },
               {
                 "name": "Sv",
@@ -45248,20 +45560,6 @@
             "id": "2a90-5b01-924f-d72c"
           },
           {
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573",
-                "$text": "While the Waaagh! is active for your army, this model’s ’uge choppa has a Damage characteristic of 3."
-              }
-            ],
-            "name": "Dead Brutal",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "b423-a011-7b47-5afa"
-          },
-          {
             "name": "Leader",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -45274,6 +45572,34 @@
                 "$text": "This model can be attached to the following unit:\n- **^^Meganobz^^**"
               }
             ]
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS unit within 6\" of this unit. That unit:\n■ Is no longer battle-shocked.\n■ Is riled up until the start of your next turn."
+              }
+            ],
+            "name": "Intimidating Motivation (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "2fea-bd36-0cde-ebc7"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "When this unit ends a charge move, you can select one enemy unit engaged with this unit. If you do, roll one D6 for each model in this unit engaged with that enemy unit:\n■ For each 3+, that enemy unit suffers 1 mortal wound."
+              }
+            ],
+            "name": "Krushin’ Impetus",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "2c08-d465-6d55-9bbd"
           }
         ],
         "infoLinks": [
@@ -45466,7 +45792,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Rapid Fire 2",
+                        "$text": "Lethal Hits: Non-monster/vehicle, Rapid Fire 2",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -46235,16 +46561,16 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model makes a ranged attack that targets a unit that cannot FLY, re-roll a Hit roll of 1.",
                 "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Shooting phase, this unit's ranged attacks that target a MONSTER/VEHICLE unit have +1 to wound rolls."
               }
             ],
-            "name": "Blastajet Attack Run",
+            "name": "Go fer da Weak Spot",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "4a2d-2388-d446-e087"
+            "id": "f39f-ca08-36f4-7c6e"
           }
         ],
         "infoLinks": [
@@ -46308,7 +46634,7 @@
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
-                        "$text": "D3",
+                        "$text": "4",
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
@@ -46318,7 +46644,7 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "9",
+                        "$text": "6",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
@@ -46328,12 +46654,12 @@
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "4",
+                        "$text": "3",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Blast",
+                        "$text": "Ignores Cover",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -46411,7 +46737,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "D3",
+                            "$text": "4",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -46431,17 +46757,17 @@
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
-                            "$text": "D6",
+                            "$text": "4",
                             "name": "D",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Blast, Hazardous, Twin-linked",
+                            "$text": "Hazardous, Ignores Cover",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "name": "Twin wazbom mega-kannon",
+                        "name": "Dual Wazbom Mega-kannon",
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "hidden": false,
@@ -46513,12 +46839,12 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "3",
+                            "$text": "6",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
-                            "$text": "5+",
+                            "$text": "4+",
                             "name": "BS",
                             "typeId": "94d-8a98-cf90-183e"
                           },
@@ -46528,22 +46854,22 @@
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-1",
+                            "$text": "-2",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
-                            "$text": "D6+1",
+                            "$text": "3",
                             "name": "D",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Blast, Twin-linked",
+                            "$text": "Blast 1, Ignores Cover, Rapid Fire 6",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "name": "Twin tellyport mega-blasta",
+                        "name": "Dual Tellyport Mega-blasta",
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "hidden": false,
@@ -46595,7 +46921,7 @@
                       {
                         "characteristics": [
                           {
-                            "$text": "The bearer has a 4+ invulnerable save, but it loses the **^^Grenades^^** keyword.",
+                            "$text": "Models in this unit:\n■ Have 5+ InSv.\n■ Do not have SMOKE.",
                             "name": "Description",
                             "typeId": "9b8f-694b-e5e-b573"
                           }
@@ -46656,7 +46982,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "4",
+                            "$text": "8",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -46681,12 +47007,12 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Rapid Fire 2, Sustained Hits 1, Twin-linked",
+                            "$text": "Ignores Cover, Lethal Hits: Non-monster/vehicle, Rapid Fire 4",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "name": "Twin supa-shoota",
+                        "name": "Dual Supa-shoota",
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "hidden": false,
@@ -47289,7 +47615,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, add 1 to the Strength and Damage characteristics of this model’s ’Eadbanger weapon for every 5 models in that unit (rounding down), but while that unit contains 10 or more models, that weapon has the **[HAZARDOUS]** ability.",
+                "$text": "This model has the psychic abilities listed in the Psychic Abilities section (see above).",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -47331,6 +47657,34 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "b454-678a-aab4-1b51"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Da Jump (psychic level 1, once per army, per battle round): In your Movement phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n■ On a 1, this unit is battle-shocked.\n■ Place this unit in strategic reserves.\n■ This unit has Deep Strike.\nWarpath (psychic level 1): In the Fight phase, when this unit is selected to fight, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n■ On a 1, this unit is battle-shocked.\n■ This unit's melee attacks can re-roll wound rolls of 1.\n■ This unit's melee attacks have [Psychic]."
+              }
+            ],
+            "name": "Psychic Abilities",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "4315-9acb-70dc-2c81"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model can be attached to the following units:\n■ BEAST SNAGGA BOYZ\n■ BOYZ"
+              }
+            ],
+            "name": "Support",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "8e04-e32f-315e-2bdd"
           }
         ],
         "infoLinks": [
@@ -48899,7 +49253,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": ""
+                "$text": "6+"
               }
             ],
             "name": "Zodgrod Wortsnagga",
@@ -48911,7 +49265,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit:\n- Models in that unit have the Scouts 9\" ability.\n- Each time a model in that unit makes an attack, add 1 to the Hit roll and add 1 to the Wound roll.\n- Each time an attack targets that unit, subtract 1 from the Wound roll.",
+                "$text": "■ This unit is riled up.\n■ This unit's Scavenged Shivs weapons have +1 A, WS and S.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -48921,38 +49275,6 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "950a-82f7-79fd-342a"
-          },
-          {
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573",
-                "$text": "While the Waaagh! is active for your army, add 6\" to the Move characteristic of models in this model’s unit."
-              }
-            ],
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "instanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "1d6e-2579-8e7f-1ed4",
-                    "shared": true,
-                    "includeChildSelections": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              }
-            ],
-            "name": "Special Dose",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "d247-c00f-3a26-192e"
           },
           {
             "characteristics": [
@@ -49137,7 +49459,7 @@
                     "typeId": "a354-c1c8-a745-f9e3"
                   },
                   {
-                    "$text": "Anti-Monster 4+, Pistol",
+                    "$text": "Anti-Monster/Vehicle 4+, Close-quarters, Devastating Wounds: Monster/vehicle",
                     "name": "Keywords",
                     "id": "7f48-c6a3-1228-e3d6",
                     "hidden": false,
@@ -53001,7 +53323,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model does not suffer the penalty to its Hit rolls for making ranged attacks while enemy units are within Engagement Range of it.",
+                "$text": "This unit's attacks can ignore modifiers to:\n■ BS/WS.\n■ Hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -53103,7 +53425,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "2D6",
+                            "$text": "8",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -53128,7 +53450,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Blast",
+                            "$text": "Blast 1",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -59495,12 +59817,12 @@
                 "typeId": "41a0-1301-112a-e2f2"
               },
               {
-                "$text": "1",
+                "$text": "D6",
                 "name": "D",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
-                "$text": "Anti-Infantry 4+, Extra Attacks, Precision",
+                "$text": "Anti-Infantry 4+, Devastating Wounds: Infantry, Extra Attacks",
                 "name": "Keywords",
                 "typeId": "893f-9000-ccf7-648e"
               }
@@ -60175,14 +60497,28 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "In your Shooting phase, when this unit has resolved its attacks, select one enemy unit hit by one or more of those attacks. That enemy unit is **suppressed** until the start of your next Command phase. (While a unit is **suppressed**, it has ‑1 to **hit rolls**.)"
+                "$text": "In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That unit is busted until the end of the turn:\n■ Friendly SPEED FREEKS units' attacks that target a busted unit have [Lethal Hits]."
               }
             ],
-            "name": "Indiscriminate Detonations",
+            "name": "Bust ’Em",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "1bd1-1e2e-2783-15b4"
+            "id": "c0fd-4e43-4f95-2658"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While each model in this unit is within 3\" of a friendly SPEED FREEKS unit (excluding WARTRAKK units), this unit has Lone Operative."
+              }
+            ],
+            "name": "Speednob Support",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "8de9-a8d0-7c06-a2e9"
           }
         ],
         "infoLinks": [
@@ -60205,7 +60541,7 @@
                 "id": "3967-b9c5-36c0-6eac",
                 "profiles": [
                   {
-                    "name": "Choppas",
+                    "name": "Kustom Choppa",
                     "typeId": "8a40-4aaa-c780-9046",
                     "typeName": "Melee Weapons",
                     "hidden": false,
@@ -60219,7 +60555,7 @@
                       {
                         "name": "A",
                         "typeId": "2337-daa1-6682-b110",
-                        "$text": "5"
+                        "$text": "4"
                       },
                       {
                         "name": "WS",
@@ -60229,17 +60565,17 @@
                       {
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "4"
+                        "$text": "5"
                       },
                       {
                         "name": "AP",
                         "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-1"
+                        "$text": "-2"
                       },
                       {
                         "name": "D",
                         "typeId": "3254-9fe6-d824-513e",
-                        "$text": "1"
+                        "$text": "2"
                       },
                       {
                         "name": "Keywords",
@@ -63820,7 +64156,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "3",
+                "$text": "6",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -63845,12 +64181,12 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Rapid Fire 2, Twin-linked",
+                "$text": "Lethal Hits: Non-monster/vehicle, Rapid Fire 4",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ],
-            "name": "Twin big shoota",
+            "name": "Dual Big Shoota",
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
@@ -64831,7 +65167,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "1",
+                "$text": "2",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -64841,7 +65177,7 @@
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
-                "$text": "9",
+                "$text": "10",
                 "name": "S",
                 "typeId": "2229-f494-25db-c5d3"
               },
@@ -64851,12 +65187,12 @@
                 "typeId": "9ead-8a10-520-de15"
               },
               {
-                "$text": "D6",
+                "$text": "D6+1",
                 "name": "D",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "-",
+                "$text": "Rapid Fire 2",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -64894,7 +65230,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "D6",
+                "$text": "6",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -64919,7 +65255,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Blast",
+                "$text": "Blast 1, Rapid Fire 6",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -68156,7 +68492,7 @@
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
-                "$text": "8",
+                "$text": "10",
                 "name": "S",
                 "typeId": "ab33-d393-96ce-ccba"
               },
@@ -68222,7 +68558,7 @@
                 "typeId": "2337-daa1-6682-b110"
               },
               {
-                "$text": "4+",
+                "$text": "3+",
                 "name": "WS",
                 "typeId": "95d1-95f-45b4-11d6"
               },
@@ -68242,7 +68578,7 @@
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
-                "$text": "Extra Attacks",
+                "$text": "Cleave 2, Extra Attacks",
                 "name": "Keywords",
                 "typeId": "893f-9000-ccf7-648e"
               }
@@ -70018,7 +70354,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Pistol",
+                "$text": "Close-quarters, Lethal Hits: Non-monster/vehicle",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -70069,7 +70405,7 @@
               {
                 "name": "S",
                 "typeId": "ab33-d393-96ce-ccba",
-                "$text": "4"
+                "$text": "5"
               },
               {
                 "name": "AP",
@@ -70111,7 +70447,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "3",
+                "$text": "6",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -70136,12 +70472,12 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Assault, Rapid Fire 2, Twin-linked",
+                "$text": "Assault, Lethal Hits: Non-monster/vehicle",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ],
-            "name": "Twin dakkagun",
+            "name": "Dual Dakkagun",
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
@@ -71592,7 +71928,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, each time a model in that unit makes a ranged attack, re-roll a Hit roll of 1.",
+                "$text": "This unit's ranged attacks have:\n■ [Ignores Cover].\n■ If this unit is riled up, [Sustained Hits 1].",
                 "name": "Description",
                 "id": "2b09-6e93-8aee-f5d9",
                 "hidden": false,
@@ -71610,7 +71946,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "You can re‑roll Advance rolls made for this model’s unit. In addition, each time this model’s unit makes a Normal, Advance or Fall Back move, models in that unit can move through models and terrain features. When doing so, they can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed."
+                "$text": "In your Movement phase, when this unit is selected to make an advance move, you can use this ability. If you do:\n■ This unit can change that advance roll to a 6.\n■ This unit can move through all types of model.\n■ When this unit ends that advance move, make a hazard roll for each model in this unit."
               }
             ],
             "modifiers": [
@@ -72978,7 +73314,7 @@
                     "typeId": "a354-c1c8-a745-f9e3"
                   },
                   {
-                    "$text": "Pistol",
+                    "$text": "Close-quarters",
                     "name": "Keywords",
                     "id": "7a5b-cfd4-b580-f668",
                     "hidden": false,
@@ -73045,7 +73381,7 @@
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
               {
-                "$text": "7+",
+                "$text": "6+",
                 "name": "Sv",
                 "id": "b29d-c9f1-ab04-9289",
                 "hidden": false,
@@ -73066,7 +73402,7 @@
                 "typeId": "58d2-b879-49c7-43bc"
               },
               {
-                "$text": "2",
+                "$text": "1",
                 "name": "OC",
                 "id": "43cf-733-3779-b222",
                 "hidden": false,
@@ -73187,28 +73523,28 @@
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
               {
-                "$text": "5",
+                "$text": "2",
                 "name": "T",
                 "id": "3de6-38cd-c5e5-28f7",
                 "hidden": false,
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
               {
-                "$text": "5+",
+                "$text": "6+",
                 "name": "Sv",
                 "id": "2044-88-256d-f1d9",
                 "hidden": false,
                 "typeId": "450-a17e-9d5e-29da"
               },
               {
-                "$text": "2",
+                "$text": "1",
                 "name": "W",
                 "id": "3795-1a69-3dfd-8ba4",
                 "hidden": false,
                 "typeId": "750a-a2ec-90d3-21fe"
               },
               {
-                "$text": "7+",
+                "$text": "8+",
                 "name": "LD",
                 "id": "3b40-44c3-57da-3cb7",
                 "hidden": false,
@@ -73345,14 +73681,14 @@
                     "typeId": "3254-9fe6-d824-513e"
                   },
                   {
-                    "$text": "Anti-Monster 4+, Anti-Vehicle 4+, Lance",
+                    "$text": "Anti-Monster/Vehicle 4+",
                     "name": "Keywords",
                     "id": "811c-fcce-5f0c-2dab",
                     "hidden": false,
                     "typeId": "893f-9000-ccf7-648e"
                   }
                 ],
-                "name": "Stikka (melee)",
+                "name": "Stikka",
                 "typeId": "8a40-4aaa-c780-9046",
                 "typeName": "Melee Weapons",
                 "hidden": false,
@@ -73403,14 +73739,14 @@
                     "typeId": "a354-c1c8-a745-f9e3"
                   },
                   {
-                    "$text": "Assault, Anti-Monster 4+, Anti-Vehicle 4+",
+                    "$text": "Anti-Monster/Vehicle 4+, Assault",
                     "name": "Keywords",
                     "id": "48ed-f6b9-ce50-d7c1",
                     "hidden": false,
                     "typeId": "7f1b-8591-2fcf-d01c"
                   }
                 ],
-                "name": "Stikka (ranged)",
+                "name": "Stikka",
                 "typeId": "f77d-b953-8fa4-b762",
                 "typeName": "Ranged Weapons",
                 "hidden": false,
@@ -73459,7 +73795,7 @@
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
               {
-                "$text": "7",
+                "$text": "6",
                 "name": "T",
                 "id": "fe76-44ae-b3d9-26d3",
                 "hidden": false,
@@ -73496,7 +73832,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": ""
+                "$text": "6+"
               }
             ],
             "name": "Squighog Boyz",
@@ -73579,7 +73915,7 @@
                 "typeId": "e703-ecb6-5ce7-aec1"
               },
               {
-                "$text": "7",
+                "$text": "6",
                 "name": "T",
                 "id": "6aca-ed32-44fc-35e",
                 "hidden": false,
@@ -73593,7 +73929,7 @@
                 "typeId": "450-a17e-9d5e-29da"
               },
               {
-                "$text": "4",
+                "$text": "3",
                 "name": "W",
                 "id": "f342-3223-4f83-6099",
                 "hidden": false,
@@ -73616,7 +73952,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": ""
+                "$text": "6+"
               }
             ],
             "name": "Nob on Smasha Squig",
@@ -73653,7 +73989,7 @@
                     "typeId": "95d1-95f-45b4-11d6"
                   },
                   {
-                    "$text": "6",
+                    "$text": "7",
                     "name": "S",
                     "id": "857d-a3bc-9864-effe",
                     "hidden": false,
@@ -73674,7 +74010,7 @@
                     "typeId": "3254-9fe6-d824-513e"
                   },
                   {
-                    "$text": "Anti-Monster 4+, Anti-Vehicle 4+",
+                    "$text": "Anti-Monster/Vehicle 4+, Cleave 2",
                     "name": "Keywords",
                     "id": "fa37-c5e8-2f0d-3ff6",
                     "hidden": false,
@@ -74137,7 +74473,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this unit declares a charge, you can re-roll the Charge roll.",
+                "$text": "This unit has +1 to charge rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -74272,17 +74608,17 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "2",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
-                            "$text": "3+",
+                            "$text": "4+",
                             "name": "WS",
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "6",
+                            "$text": "12",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
@@ -74297,7 +74633,7 @@
                             "typeId": "3254-9fe6-d824-513e"
                           },
                           {
-                            "$text": "Anti-Monster 4+, Anti-Vehicle 4+, Devastating Wounds, Hazardous",
+                            "$text": "Devastating Wounds, Hazardous",
                             "name": "Keywords",
                             "typeId": "893f-9000-ccf7-648e"
                           }
@@ -74388,7 +74724,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "5",
+                            "$text": "4",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
@@ -74403,17 +74739,17 @@
                             "typeId": "ab33-d393-96ce-ccba"
                           },
                           {
-                            "$text": "-1",
+                            "$text": "-2",
                             "name": "AP",
                             "typeId": "41a0-1301-112a-e2f2"
                           },
                           {
-                            "$text": "1",
+                            "$text": "2",
                             "name": "D",
                             "typeId": "3254-9fe6-d824-513e"
                           },
                           {
-                            "$text": "Anti-Monster 4+, Anti-Vehicle 4+, Twin-linked",
+                            "$text": "Anti-Monster/Vehicle 4+",
                             "name": "Keywords",
                             "typeId": "893f-9000-ccf7-648e"
                           }
@@ -75293,7 +75629,7 @@
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
-                "$text": "-",
+                "$text": "Cleave 2",
                 "name": "Keywords",
                 "typeId": "893f-9000-ccf7-648e"
               }
@@ -75405,7 +75741,7 @@
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
-                "$text": "9",
+                "$text": "10",
                 "name": "S",
                 "typeId": "ab33-d393-96ce-ccba"
               },
@@ -75523,17 +75859,17 @@
                 "typeId": "914c-b413-91e3-a132"
               },
               {
-                "$text": "4",
+                "$text": "6",
                 "name": "A",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
-                "$text": "3+",
+                "$text": "2+",
                 "name": "WS",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
-                "$text": "10",
+                "$text": "12",
                 "name": "S",
                 "typeId": "ab33-d393-96ce-ccba"
               },
@@ -75595,17 +75931,17 @@
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
-                "$text": "12",
+                "$text": "10",
                 "name": "S",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
-                "$text": "-3",
+                "$text": "-2",
                 "name": "AP",
                 "typeId": "41a0-1301-112a-e2f2"
               },
               {
-                "$text": "2",
+                "$text": "3",
                 "name": "D",
                 "typeId": "3254-9fe6-d824-513e"
               },
@@ -75727,7 +76063,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Rapid Fire 1",
+                "$text": "Lethal Hits: Non-monster/vehicle, Rapid Fire 1",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -76706,12 +77042,12 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "D3",
+                "$text": "3",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
-                "$text": "5+",
+                "$text": "4+",
                 "name": "BS",
                 "typeId": "94d-8a98-cf90-183e"
               },
@@ -76726,12 +77062,12 @@
                 "typeId": "9ead-8a10-520-de15"
               },
               {
-                "$text": "D6",
+                "$text": "3",
                 "name": "D",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Blast, Hazardous",
+                "$text": "Close-quarters, Hazardous",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -76793,7 +77129,7 @@
           {
             "characteristics": [
               {
-                "$text": "While the bearer is leading a unit, models in that unit have a 4+ invulnerable save against ranged attacks.",
+                "$text": "This unit has 4+ InSv against ranged attacks.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -76821,7 +77157,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "D6+1",
+                "$text": "D3+3",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -76831,7 +77167,7 @@
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
-                "$text": "9",
+                "$text": "12",
                 "name": "S",
                 "typeId": "2229-f494-25db-c5d3"
               },
@@ -76841,12 +77177,12 @@
                 "typeId": "9ead-8a10-520-de15"
               },
               {
-                "$text": "D6",
+                "$text": "D6+1",
                 "name": "D",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Blast, Heavy",
+                "$text": "Blast 1, Heavy",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -77029,7 +77365,7 @@
                 "typeId": "914c-b413-91e3-a132"
               },
               {
-                "$text": "6",
+                "$text": "4",
                 "name": "A",
                 "typeId": "2337-daa1-6682-b110"
               },
@@ -77044,7 +77380,7 @@
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
-                "$text": "0",
+                "$text": "-1",
                 "name": "AP",
                 "typeId": "41a0-1301-112a-e2f2"
               },
@@ -77054,7 +77390,7 @@
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
-                "$text": "-",
+                "$text": "Cleave 1, Hazardous",
                 "name": "Keywords",
                 "typeId": "893f-9000-ccf7-648e"
               }
@@ -79258,28 +79594,28 @@
           {
             "characteristics": [
               {
-                "$text": "36\"",
+                "$text": "24\"",
                 "name": "Range",
                 "id": "dab1-624a-7038-667a",
                 "hidden": false,
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "1",
+                "$text": "3",
                 "name": "A",
                 "id": "ffe5-7e8f-7428-5f08",
                 "hidden": false,
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
-                "$text": "5+",
+                "$text": "4+",
                 "name": "BS",
                 "id": "c634-2902-2202-f52c",
                 "hidden": false,
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
-                "$text": "10",
+                "$text": "6",
                 "name": "S",
                 "id": "4f25-b682-b81-d2ee",
                 "hidden": false,
@@ -79293,14 +79629,14 @@
                 "typeId": "9ead-8a10-520-de15"
               },
               {
-                "$text": "D6+1",
+                "$text": "D3+3",
                 "name": "D",
                 "id": "f213-3a20-f5ce-314f",
                 "hidden": false,
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Anti-Fly 3+, Devastating Wounds",
+                "$text": "Anti-Fly 2+",
                 "name": "Keywords",
                 "id": "fd2d-196c-aa14-5843",
                 "hidden": false,
@@ -79365,7 +79701,7 @@
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
-                "$text": "9",
+                "$text": "10",
                 "name": "S",
                 "typeId": "2229-f494-25db-c5d3"
               },
@@ -79380,7 +79716,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Pistol",
+                "$text": "Close-quarters",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -79504,7 +79840,7 @@
                 "typeId": "914c-b413-91e3-a132"
               },
               {
-                "$text": "2",
+                "$text": "3",
                 "name": "A",
                 "typeId": "2337-daa1-6682-b110"
               },
@@ -79610,7 +79946,7 @@
                 "typeId": "893f-9000-ccf7-648e"
               }
             ],
-            "name": "Squig jaws",
+            "name": "Squig’s Jaws",
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
             "hidden": false,
@@ -79659,7 +79995,7 @@
                 "typeId": "914c-b413-91e3-a132"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "A",
                 "typeId": "2337-daa1-6682-b110"
               },
@@ -79679,12 +80015,12 @@
                 "typeId": "41a0-1301-112a-e2f2"
               },
               {
-                "$text": "2",
+                "$text": "3",
                 "name": "D",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
-                "$text": "-",
+                "$text": "Cleave 2",
                 "name": "Keywords",
                 "typeId": "893f-9000-ccf7-648e"
               }
@@ -81256,34 +81592,6 @@
           {
             "characteristics": [
               {
-                "$text": "At the start of your Command phase, this model regains up to D3 lost wounds.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Fixit da Grot",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "6651-b7f6-221f-a9f8"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "If this model is your **^^Warlord^^**, **^^Warbiker^^** units from your army have the **^^Battleline^^** keyword.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Waaagh! Wazdakka",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "39c0-6a34-247c-6f18"
-          },
-          {
-            "characteristics": [
-              {
                 "$text": "Each time this unit Advances, do not make an Advance roll for it. Instead, until the end of the phase:\n- Add 6\" to the Move characteristic of models in this unit.\n- Models in this unit can move through models and terrain features.",
                 "name": "Description",
                 "typeId": "5b8c-0fc0-bf7b-a96f"
@@ -81322,6 +81630,34 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "e967-bc48-102d-f106"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Command phase, select one Throttlerokkit Shokka Engine ability (see above). This unit has that ability until the start of your next Command phase."
+              }
+            ],
+            "name": "Full Throttle",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "b679-408c-08cb-a740"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Turbo Engine: When this unit is selected to make an advance/fall-back move, that move does not prevent this unit from being eligible to declare a charge.\nShokk Attack Engine: In your Command phase, if this unit is unengaged, you can place this unit in strategic reserves.\nPulse Jet: In your Movement phase, when this unit is selected to move, if this unit is unengaged, this unit can make a pulse jet move."
+              }
+            ],
+            "name": "Throttlerokkit Shokka Engine Abilities",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "5e4c-f5f0-2fb2-4ded"
           }
         ],
         "infoLinks": [
@@ -81497,7 +81833,7 @@
                     "typeId": "a354-c1c8-a745-f9e3"
                   },
                   {
-                    "$text": "Assault, Sustained Hits 1",
+                    "$text": "Assault, Lethal Hits: Non-monster/vehicle, Sustained Hits 1",
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c"
                   }
@@ -81586,7 +81922,7 @@
                     "typeId": "3254-9fe6-d824-513e"
                   },
                   {
-                    "$text": "Lance",
+                    "$text": "Cleave 2, Lance",
                     "name": "Keywords",
                     "typeId": "893f-9000-ccf7-648e"
                   }
@@ -81719,7 +82055,7 @@
                     "typeId": "914c-b413-91e3-a132"
                   },
                   {
-                    "$text": "6",
+                    "$text": "3",
                     "name": "A",
                     "typeId": "2337-daa1-6682-b110"
                   },
@@ -81744,7 +82080,7 @@
                     "typeId": "3254-9fe6-d824-513e"
                   },
                   {
-                    "$text": "Extra Attacks",
+                    "$text": "Cleave 1, Extra Attacks",
                     "name": "Keywords",
                     "typeId": "893f-9000-ccf7-648e"
                   }
@@ -82612,7 +82948,7 @@
               {
                 "name": "A",
                 "typeId": "2337-daa1-6682-b110",
-                "$text": "5"
+                "$text": "4"
               },
               {
                 "name": "WS",
@@ -82622,17 +82958,17 @@
               {
                 "name": "S",
                 "typeId": "ab33-d393-96ce-ccba",
-                "$text": "4"
+                "$text": "5"
               },
               {
                 "name": "AP",
                 "typeId": "41a0-1301-112a-e2f2",
-                "$text": "-1"
+                "$text": "-2"
               },
               {
                 "name": "D",
                 "typeId": "3254-9fe6-d824-513e",
-                "$text": "1"
+                "$text": "2"
               },
               {
                 "name": "Keywords",
@@ -82640,7 +82976,7 @@
                 "$text": ""
               }
             ],
-            "name": "Choppa",
+            "name": "Kustom Choppa",
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
             "hidden": false,
@@ -82745,7 +83081,7 @@
               {
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08",
-                "$text": "2"
+                "$text": "4"
               },
               {
                 "name": "BS",
@@ -82770,7 +83106,7 @@
               {
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c",
-                "$text": "Rapid Fire 2"
+                "$text": "Lethal Hits: Non-monster/vehicle, Rapid Fire 2"
               }
             ],
             "name": "Kustom shoota",
@@ -82901,14 +83237,28 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "In your Shooting phase, while making attacks with this unit, if its blitzkannon targeted a non‑**MONSTER/VEHICLE** unit, that weapon has +6 **A**."
+                "$text": "In your Shooting phase, if this unit's Blitzkannon weapon targets a unit (excluding MONSTER/VEHICLE units), that weapon has +6 A."
               }
             ],
-            "name": "Dakkablitz",
+            "name": "Blitz Dem Gitz!",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
-            "id": "892e-e88e-18bb-e77b"
+            "id": "a03e-8682-6872-cc9b"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "If this unit is riled up, this unit's ranged attacks have [Sustained Hits 1]."
+              }
+            ],
+            "name": "Even More Dakka",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "714c-4ea1-0c1f-bbc8"
           }
         ],
         "infoLinks": [
@@ -83032,7 +83382,7 @@
                       {
                         "name": "BS",
                         "typeId": "94d-8a98-cf90-183e",
-                        "$text": "5+"
+                        "$text": "4+"
                       },
                       {
                         "name": "S",
@@ -83052,7 +83402,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Heavy, Sustained Hits 1"
+                        "$text": "Ignores Cover, Lethal Hits: Non-monster/vehicle"
                       }
                     ]
                   }
@@ -103272,12 +103622,12 @@
           {
             "name": "M",
             "typeId": "e703-ecb6-5ce7-aec1",
-            "$text": "6\""
+            "$text": "8\""
           },
           {
             "name": "T",
             "typeId": "d29d-cf75-fc2d-34a4",
-            "$text": "6"
+            "$text": "7"
           },
           {
             "name": "Sv",
@@ -103360,17 +103710,17 @@
           {
             "name": "M",
             "typeId": "e703-ecb6-5ce7-aec1",
-            "$text": "3\""
+            "$text": "5\""
           },
           {
             "name": "T",
             "typeId": "d29d-cf75-fc2d-34a4",
-            "$text": "5"
+            "$text": "6"
           },
           {
             "name": "Sv",
             "typeId": "450-a17e-9d5e-29da",
-            "$text": "5+"
+            "$text": "4+"
           },
           {
             "name": "W",
