@@ -159592,13 +159592,21 @@
                 "constraints": [
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
                     "id": "1d7f-c2ea-d8af-1bf6",
                     "includeChildSelections": true,
                     "includeChildForces": true
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "910f-469b-469c-f351"
                   }
                 ],
                 "profiles": [
@@ -196356,12 +196364,20 @@
             "constraints": [
               {
                 "type": "max",
-                "value": 1,
+                "value": 3,
                 "field": "selections",
                 "scope": "roster",
                 "shared": true,
                 "id": "25ad-f59d-8302-6765",
                 "includeChildSelections": true
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "1366-3dce-f1d3-ed22"
               }
             ],
             "costs": [
@@ -196432,12 +196448,20 @@
             "constraints": [
               {
                 "type": "max",
-                "value": 1,
+                "value": 3,
                 "field": "selections",
                 "scope": "roster",
                 "shared": true,
                 "id": "0287-4f31-50c3-2450",
                 "includeChildSelections": true
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "cc2d-6103-a4ed-c9ef"
               }
             ],
             "costs": [
@@ -196747,15 +196771,6 @@
             "shared": true,
             "id": "27c2-1dfe-e5ef-9b23",
             "includeChildSelections": true
-          },
-          {
-            "type": "max",
-            "value": 3,
-            "field": "selections",
-            "scope": "roster",
-            "shared": true,
-            "id": "715a-4394-fe08-d08e",
-            "includeChildSelections": true
           }
         ],
         "selectionEntryGroups": [
@@ -196841,7 +196856,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -196957,7 +196972,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -197124,7 +197139,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -197209,7 +197224,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -197310,7 +197325,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -197360,7 +197375,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -197461,7 +197476,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -197583,7 +197598,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -197706,7 +197721,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -197829,7 +197844,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -197878,6 +197893,26 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "^-$",
+                    "position": 1,
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "append",
+                    "value": "Sustained Hits 1: non-Monster/Vehicle",
+                    "field": "893f-9000-ccf7-648e",
+                    "join": ", ",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "skipIfPresent": "Sustained Hits 1: non-Monster/Vehicle",
+                    "comment": "upgrade-effect"
                   }
                 ]
               }
@@ -197965,7 +198000,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -198088,7 +198123,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -198160,7 +198195,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,

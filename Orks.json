@@ -88296,13 +88296,21 @@
                 "constraints": [
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
                     "id": "e73a-e4c4-1f84-9278",
                     "includeChildSelections": true,
                     "includeChildForces": false
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "02e6-411c-9cc5-f13e"
                   }
                 ],
                 "costs": [
@@ -103132,7 +103140,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -103438,7 +103446,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -103576,7 +103584,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -103699,7 +103707,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -103822,7 +103830,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -103866,6 +103874,26 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "^-$",
+                    "position": 1,
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "append",
+                    "value": "Lethal Hits: non-Monster/Vehicle",
+                    "field": "893f-9000-ccf7-648e",
+                    "join": ", ",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "skipIfPresent": "Lethal Hits: non-Monster/Vehicle",
+                    "comment": "upgrade-effect"
                   }
                 ]
               }
@@ -103953,7 +103981,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -104025,7 +104053,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -104148,7 +104176,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -104271,7 +104299,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -104343,7 +104371,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -104466,7 +104494,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -104538,7 +104566,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -104661,7 +104689,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -104746,7 +104774,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -104809,15 +104837,6 @@
             "scope": "self",
             "shared": true,
             "id": "pa55-8500-e25e-f8e0",
-            "includeChildSelections": true
-          },
-          {
-            "type": "max",
-            "value": 3,
-            "field": "selections",
-            "scope": "roster",
-            "shared": true,
-            "id": "pab6-e5cf-1245-6da3",
             "includeChildSelections": true
           }
         ],

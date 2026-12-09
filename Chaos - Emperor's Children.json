@@ -40592,6 +40592,14 @@
                     "shared": true,
                     "id": "fcaa-910b-ad7c-f649",
                     "includeChildSelections": true
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "9a64-e86d-3565-56f4"
                   }
                 ],
                 "costs": [
@@ -40674,6 +40682,46 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "^-$",
+                    "position": 1,
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "append",
+                    "value": "Sustained Hits 1",
+                    "field": "893f-9000-ccf7-648e",
+                    "join": ", ",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "skipIfPresent": "Sustained Hits 1",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "^-$",
+                    "position": 1,
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "append",
+                    "value": "Sustained Hits 1",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "join": ", ",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "skipIfPresent": "Sustained Hits 1",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "profiles": [
@@ -40803,6 +40851,14 @@
                     "id": "324a-4278-0c0d-12b2",
                     "includeChildSelections": true,
                     "includeChildForces": true
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "69d5-4427-f90b-43d1"
                   }
                 ],
                 "profiles": [
@@ -40953,6 +41009,14 @@
                     "id": "27f2-f3b0-7fd5-cf3d",
                     "includeChildSelections": true,
                     "includeChildForces": true
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "49eb-c6e3-69ce-888e"
                   }
                 ],
                 "profiles": [
@@ -41192,15 +41256,6 @@
             "scope": "self",
             "shared": true,
             "id": "pa55-8500-e25e-f8e0",
-            "includeChildSelections": true
-          },
-          {
-            "type": "max",
-            "value": 3,
-            "field": "selections",
-            "scope": "roster",
-            "shared": true,
-            "id": "pab6-e5cf-1245-6da3",
             "includeChildSelections": true
           }
         ],
