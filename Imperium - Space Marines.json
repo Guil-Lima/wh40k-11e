@@ -140543,7 +140543,7 @@
             "type": "upgrade",
             "import": true,
             "name": "Anvil Siege Force",
-            "hidden": false,
+            "hidden": true,
             "id": "b7d2-99c0-a2ed-3dce",
             "costs": [
               {
@@ -140562,7 +140562,8 @@
                 "includeChildSelections": true,
                 "id": "d9bc-3bbb-148c-9984"
               }
-            ]
+            ],
+            "comment": "Not an 11th edition detachment (MFM v1.7 / Wahapedia 11e)"
           },
           {
             "rules": [
@@ -140604,6 +140605,39 @@
                 "targetId": "6fe0-3dbe-f7e0-10bb",
                 "primary": false
               }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "comment": "unique-detachment",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "f762-182a-4a1a-5a47",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "252b-bcfa-6605-5849",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              }
             ]
           },
           {
@@ -140618,7 +140652,7 @@
             "type": "upgrade",
             "import": true,
             "name": "Firestorm Assault Force",
-            "hidden": false,
+            "hidden": true,
             "id": "abb4-dc89-4e0-9150",
             "costs": [
               {
@@ -140637,7 +140671,8 @@
                 "includeChildSelections": true,
                 "id": "1dda-8678-41b1-3ce9"
               }
-            ]
+            ],
+            "comment": "Not an 11th edition detachment (MFM v1.7 / Wahapedia 11e)"
           },
           {
             "rules": [
@@ -140693,7 +140728,7 @@
             "type": "upgrade",
             "import": true,
             "name": "Vanguard Spearhead",
-            "hidden": false,
+            "hidden": true,
             "id": "cdda-2bc8-a746-80f",
             "costs": [
               {
@@ -140712,7 +140747,8 @@
                 "includeChildSelections": true,
                 "id": "27cd-1c52-6f18-5ae5"
               }
-            ]
+            ],
+            "comment": "Not an 11th edition detachment (MFM v1.7 / Wahapedia 11e)"
           },
           {
             "modifiers": [
@@ -140743,7 +140779,7 @@
             "type": "upgrade",
             "import": true,
             "name": "1st Company Task Force",
-            "hidden": false,
+            "hidden": true,
             "id": "5d64-4100-80e-c8f3",
             "costs": [
               {
@@ -140762,7 +140798,8 @@
                 "includeChildSelections": true,
                 "id": "8fa9-8720-55cc-673a"
               }
-            ]
+            ],
+            "comment": "Not an 11th edition detachment (MFM v1.7 / Wahapedia 11e)"
           },
           {
             "modifiers": [
@@ -141088,7 +141125,7 @@
             "type": "upgrade",
             "import": true,
             "name": "Librarius Conclave",
-            "hidden": false,
+            "hidden": true,
             "id": "ce39-a420-4206-827c",
             "costs": [
               {
@@ -141107,7 +141144,8 @@
                 "includeChildSelections": true,
                 "id": "258d-6f7f-aaf9-b3f0"
               }
-            ]
+            ],
+            "comment": "Not an 11th edition detachment (MFM v1.7 / Wahapedia 11e)"
           },
           {
             "modifiers": [
@@ -141184,6 +141222,37 @@
                 "type": "set",
                 "value": true,
                 "field": "hidden"
+              },
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "comment": "unique-detachment",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "df12-1b68-54dd-426d",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "9d23-833a-17cb-2d7d",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "rules": [
@@ -141325,6 +141394,37 @@
                 "type": "set",
                 "value": true,
                 "field": "hidden"
+              },
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "comment": "unique-detachment",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "df12-1b68-54dd-426d",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "afb4-59c7-fa93-55f6",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "rules": [
@@ -141810,7 +141910,7 @@
             "type": "upgrade",
             "import": true,
             "name": "Emperor's Shield",
-            "hidden": false,
+            "hidden": true,
             "id": "1dea-4c70-8d4d-3415",
             "costs": [
               {
@@ -141829,7 +141929,8 @@
                 "includeChildSelections": true,
                 "id": "5aae-4e0f-5991-42fe"
               }
-            ]
+            ],
+            "comment": "Not an 11th edition detachment (MFM v1.7 / Wahapedia 11e)"
           },
           {
             "modifiers": [
@@ -141847,6 +141948,37 @@
                 "type": "set",
                 "value": true,
                 "field": "hidden"
+              },
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "comment": "unique-detachment",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "fc68-9630-95d7-6043",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "27ee-40d9-8414-000c",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "rules": [
@@ -141919,7 +142051,7 @@
             "type": "upgrade",
             "import": true,
             "name": "Hammer of Avernii",
-            "hidden": false,
+            "hidden": true,
             "id": "2496-d271-a92f-d1c0",
             "costs": [
               {
@@ -141938,7 +142070,8 @@
                 "includeChildSelections": true,
                 "id": "3283-77cd-6e4c-df03"
               }
-            ]
+            ],
+            "comment": "Not an 11th edition detachment (MFM v1.7 / Wahapedia 11e)"
           },
           {
             "modifiers": [
@@ -142195,7 +142328,7 @@
             "type": "upgrade",
             "import": true,
             "name": "Bastion Task Force",
-            "hidden": false,
+            "hidden": true,
             "id": "8884-ddf9-a44a-ec7a",
             "costs": [
               {
@@ -142232,7 +142365,8 @@
                 "includeChildSelections": true,
                 "id": "a2e4-626f-8fe0-f46b"
               }
-            ]
+            ],
+            "comment": "Not an 11th edition detachment (MFM v1.7 / Wahapedia 11e)"
           },
           {
             "rules": [
@@ -142246,7 +142380,7 @@
             "type": "upgrade",
             "import": true,
             "name": "Orbital Assault Force",
-            "hidden": false,
+            "hidden": true,
             "id": "72a9-ef68-b384-1421",
             "costs": [
               {
@@ -142265,7 +142399,8 @@
                 "includeChildSelections": true,
                 "id": "b6b8-bd55-ed94-6636"
               }
-            ]
+            ],
+            "comment": "Not an 11th edition detachment (MFM v1.7 / Wahapedia 11e)"
           },
           {
             "rules": [
@@ -142296,7 +142431,7 @@
             "type": "upgrade",
             "import": true,
             "name": "Reclamation Force",
-            "hidden": false,
+            "hidden": true,
             "id": "0b71-29ad-7485-83bd",
             "costs": [
               {
@@ -142315,7 +142450,8 @@
                 "includeChildSelections": true,
                 "id": "ddd7-5aec-e6f3-5309"
               }
-            ]
+            ],
+            "comment": "Not an 11th edition detachment (MFM v1.7 / Wahapedia 11e)"
           },
           {
             "rules": [
@@ -142371,7 +142507,7 @@
             "type": "upgrade",
             "import": true,
             "name": "Headhunter Task Force",
-            "hidden": false,
+            "hidden": true,
             "id": "cf4f-5c50-4a22-6960",
             "costs": [
               {
@@ -142390,7 +142526,8 @@
                 "includeChildSelections": true,
                 "id": "2fa9-4ced-ed94-b332"
               }
-            ]
+            ],
+            "comment": "Not an 11th edition detachment (MFM v1.7 / Wahapedia 11e)"
           },
           {
             "type": "upgrade",
@@ -142590,6 +142727,37 @@
                 "type": "set",
                 "value": true,
                 "field": "hidden"
+              },
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "comment": "unique-detachment",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "aa86-1617-4029-fcd7",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "252b-bcfa-6605-5849",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "rules": [
@@ -142912,6 +143080,37 @@
                 "type": "set",
                 "value": true,
                 "field": "hidden"
+              },
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "comment": "unique-detachment",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "aa86-1617-4029-fcd7",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "f762-182a-4a1a-5a47",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "rules": [
@@ -143032,6 +143231,39 @@
                 "targetId": "ecf8-cf72-7d5b-1b5b",
                 "primary": false
               }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "comment": "unique-detachment",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "27ee-40d9-8414-000c",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "dd81-2af4-e7d9-bd07",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              }
             ]
           },
           {
@@ -143073,6 +143305,30 @@
                 "id": "3bbd-f8e2-0014-7e0f",
                 "targetId": "1cc1-f11a-4e8f-1bcc",
                 "primary": false
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "comment": "unique-detachment",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "ad4b-e1d6-15b6-7028",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -143116,6 +143372,39 @@
                 "targetId": "ecf8-cf72-7d5b-1b5b",
                 "primary": false
               }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "comment": "unique-detachment",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "fc68-9630-95d7-6043",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "dd81-2af4-e7d9-bd07",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              }
             ]
           },
           {
@@ -143157,6 +143446,39 @@
                 "id": "3909-cf3c-92f0-7a5c",
                 "targetId": "0936-9767-1cc7-52ae",
                 "primary": false
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "comment": "unique-detachment",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "9d23-833a-17cb-2d7d",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "afb4-59c7-fa93-55f6",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -143200,6 +143522,39 @@
                 "targetId": "1cc1-f11a-4e8f-1bcc",
                 "primary": false
               }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "comment": "unique-detachment",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "36dd-780a-3572-244e",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "c993-296b-0ea9-d609",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              }
             ]
           },
           {
@@ -143241,6 +143596,30 @@
                 "id": "00cc-5561-50f4-981d",
                 "targetId": "1cc1-f11a-4e8f-1bcc",
                 "primary": false
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "comment": "unique-detachment",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "6a4c-3232-9638-a76f",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -143284,6 +143663,39 @@
                 "targetId": "6fe0-3dbe-f7e0-10bb",
                 "primary": false
               }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "comment": "unique-detachment",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "1208-1607-4c0f-1bd7",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "c993-296b-0ea9-d609",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              }
             ]
           },
           {
@@ -143326,6 +143738,30 @@
                 "targetId": "1cc1-f11a-4e8f-1bcc",
                 "primary": false
               }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "comment": "unique-detachment",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "b66d-31b8-367c-c1e8",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              }
             ]
           },
           {
@@ -143367,6 +143803,39 @@
                 "id": "e045-0211-deba-82aa",
                 "targetId": "0936-9767-1cc7-52ae",
                 "primary": false
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "comment": "unique-detachment",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "1208-1607-4c0f-1bd7",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "36dd-780a-3572-244e",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -143451,6 +143920,30 @@
                 "id": "7c2a-497c-3213-3a2f",
                 "targetId": "0936-9767-1cc7-52ae",
                 "primary": false
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "comment": "unique-detachment",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "d3e7-2f06-bbdb-dc34",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
