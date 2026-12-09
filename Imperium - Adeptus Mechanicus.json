@@ -16889,7 +16889,7 @@
                 "hidden": false,
                 "id": "7a3d-dcaf-9983-30dc",
                 "type": "selectionEntry",
-                "targetId": "2b1f-798d-9bca-4ad9"
+                "targetId": "56be-8cb2-c54e-3875"
               }
             ],
             "name": "Wargear",
@@ -24419,12 +24419,12 @@
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
-                        "$text": "Extra Attacks",
+                        "$text": "extra attacks",
                         "name": "Keywords",
                         "typeId": "893f-9000-ccf7-648e"
                       }
                     ],
-                    "name": "Servo arm",
+                    "name": "Servo-arm",
                     "typeId": "8a40-4aaa-c780-9046",
                     "typeName": "Melee Weapons",
                     "hidden": false,
@@ -24638,7 +24638,7 @@
                 "hidden": false,
                 "id": "7ae8-9a5b-2f90-2c78",
                 "type": "selectionEntry",
-                "targetId": "2b1f-798d-9bca-4ad9"
+                "targetId": "56be-8cb2-c54e-3875"
               }
             ],
             "name": "Wargear",
@@ -26436,7 +26436,7 @@
                 "hidden": false,
                 "id": "fd76-d241-96fb-7463",
                 "type": "selectionEntry",
-                "targetId": "2b1f-798d-9bca-4ad9"
+                "targetId": "56be-8cb2-c54e-3875"
               }
             ],
             "name": "Wargear",
@@ -27099,7 +27099,7 @@
                 "hidden": false,
                 "id": "44cd-1441-b29d-85d0",
                 "type": "selectionEntry",
-                "targetId": "2b1f-798d-9bca-4ad9"
+                "targetId": "56be-8cb2-c54e-3875"
               }
             ],
             "selectionEntries": [
@@ -33389,7 +33389,7 @@
                 "hidden": false,
                 "id": "966e-b790-a1c9-e3ef",
                 "type": "selectionEntry",
-                "targetId": "2b1f-798d-9bca-4ad9"
+                "targetId": "56be-8cb2-c54e-3875"
               }
             ],
             "selectionEntries": [
@@ -42262,7 +42262,7 @@
                 "typeId": "893f-9000-ccf7-648e"
               }
             ],
-            "name": "Close combat weapon",
+            "name": "Close-combat weapon",
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
             "hidden": false,
@@ -42669,6 +42669,113 @@
             ]
           }
         ]
+      },
+      {
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "id": "b784-4e51-8754-dc43"
+          }
+        ],
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "12\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "1",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "6",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Devastating Wounds, Pistol",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "9cfd-1c32-585f-7d5c",
+                    "shared": true,
+                    "id": "276d-e9c2-8db9-de54"
+                  }
+                ],
+                "type": "set",
+                "value": "3+",
+                "field": "94d-8a98-cf90-183e"
+              }
+            ],
+            "id": "7487-bb2a-3905-c081",
+            "name": "Mechanicus pistol",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Devastating Wounds",
+            "hidden": false,
+            "type": "rule",
+            "id": "7f05-bd1d-adc8-8dfc",
+            "targetId": "be1e-ac8e-1e2c-3528"
+          },
+          {
+            "name": "Pistol",
+            "hidden": false,
+            "type": "rule",
+            "id": "c81d-ce72-f528-2f71",
+            "targetId": "8bf7-8812-923d-29e4"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Ranged Weapon",
+            "hidden": false,
+            "id": "c030-8a29-d8e3-3596",
+            "targetId": "eeda-8544-a2f3-3fab",
+            "primary": false
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Mechanicus pistol",
+        "hidden": false,
+        "id": "56be-8cb2-c54e-3875",
+        "comment": "waha split of 2b1f-798d-9bca-4ad9"
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -55510,7 +55617,7 @@
                 "name": "Noospheric Recon",
                 "id": "1651-2f8e-81c9-b135",
                 "hidden": false,
-                "description": "- Friendly **PTERAXII/INFILTRATORS/RANGERS/SERBERYS RAIDERS/ SERBERYS SULPHURHOUNDS** units have **RECON AUGURY**. \n- Friendly **RECON AUGURY** units have the following ability: **Enhanced Augurs**: In your Shooting phase, this unit can select one **visible** enemy unit within 12\". That enemy unit is **analysed**: \n- While a unit is **analysed**, that unit has +3\" **detection range**."
+                "description": "- Friendly PTERAXII/INFILTRATORS/RANGERS/SERBERYS RAIDERS/ SERBERYS SULPHURHOUNDS units have RECON AUGURY.\n- Friendly RECON AUGURY units have the following ability:\n**Enhanced Augurs:** In your Shooting phase, this unit can select one **visible** enemy unit within 12\". That enemy unit is **analysed**:\n- While a unit is **analysed**, that unit has +3\" **detection range**."
               }
             ],
             "categoryLinks": [
@@ -56067,6 +56174,32 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "Lords of the Forge"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "infoLinks": [
+      {
+        "name": "Doctrina Imperatives",
+        "hidden": false,
+        "type": "rule",
+        "id": "3463-ae23-0cd6-5661",
+        "targetId": "7a21-a958-e47d-5c0d",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "conditions": [
+              {
+                "type": "notInstanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "77b9-2f66-3f9b-5cf3",
+                "shared": true
               }
             ]
           }

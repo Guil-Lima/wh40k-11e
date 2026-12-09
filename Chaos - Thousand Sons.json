@@ -7197,7 +7197,7 @@
               {
                 "rules": [
                   {
-                    "description": "In your Command phase, you can select one of the abilities listed below to take effect until the start of your next Command phase. You can only select each of these abilities once per battle.\n\n\n**Imbued Manifestation**\nAdd 6\" to the range characteristic of ranged Psychic weapons equipped by ^^**Thousand Sons^^** models in your army.\n\n\n**Psychic Maelstrom**\nEach time a ^^**Thousand Sons^^** model from your army makes an attack with a Psychic weapon, add 1 to the Wound roll.\n\n\n**Wrath of the Immaterium**\nPsychic weapons equipped by ^^**Thousand Sons^^** models in your army have the [Devastating Wounds] ability.",
+                    "description": "In your Command phase, you can select one of the abilities listed below to take effect until the start of your next Command phase. You can only select each of these abilities once per battle.Imbued ManifestationAdd 6\" to the Range characteristic of ranged Psychic weapons equipped by THOUSAND SONS models from your army.Psychic MaelstromEach time a THOUSAND SONS model from your army makes an attack with a Psychic weapon, add 1 to the **Wound roll**.Wrath of the ImmateriumPsychic weapons equipped by THOUSAND SONS models from your army have the [devastating wounds] ability.",
                     "name": "Kindred Sorcery",
                     "id": "59b7-88a6-8e96-f854",
                     "hidden": false
@@ -7812,10 +7812,10 @@
                 ],
                 "rules": [
                   {
-                    "name": "All-seeing Mutant Hordes",
+                    "name": "All-Seeing Mutant Hordes",
                     "id": "8304-115a-fc14-30ec",
                     "hidden": false,
-                    "description": "- Friendly **TZAANGORS** units have **BATTLELINE**. \n- In your Shooting phase, while a friendly **MUTANT** unit is shooting, enemy units have +6\" **detection range**. \nThis **detachment** has the **MUTANT** tag and cannot be taken with another **MUTANT detachment**."
+                    "description": "- Friendly TZAANGORS units have BATTLELINE.\n- In your Shooting phase, while a friendly MUTANT unit is shooting, enemy units have +6\" detection range.\nThis detachment has the MUTANT tag and cannot be taken with another MUTANT detachment."
                   }
                 ],
                 "constraints": [
@@ -14115,7 +14115,7 @@
                 "hidden": false,
                 "id": "5806-4bb1-dc86-3dfe",
                 "collective": false,
-                "targetId": "74f5-4553-6d71-b44c",
+                "targetId": "2b44-696a-a7ae-f4d4",
                 "type": "selectionEntry"
               },
               {
@@ -15265,7 +15265,7 @@
                 "hidden": false,
                 "id": "70dd-66c6-168e-6e1b",
                 "collective": false,
-                "targetId": "74f5-4553-6d71-b44c",
+                "targetId": "2b44-696a-a7ae-f4d4",
                 "type": "selectionEntry"
               },
               {
@@ -26795,7 +26795,7 @@
                 "hidden": false,
                 "id": "cc11-59d3-1b6f-e31",
                 "collective": false,
-                "targetId": "c70d-46dc-32da-b1a4",
+                "targetId": "09a3-0af7-899f-c28e",
                 "type": "selectionEntry"
               }
             ],
@@ -27583,7 +27583,7 @@
                 "hidden": false,
                 "id": "c91f-5744-df83-a6d6",
                 "type": "selectionEntry",
-                "targetId": "74f5-4553-6d71-b44c"
+                "targetId": "23bf-12ec-1f3b-18d7"
               }
             ],
             "selectionEntries": [
@@ -46401,12 +46401,12 @@
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
-                                "$text": "Melta 2",
+                                "$text": "melta 2",
                                 "name": "Keywords",
                                 "typeId": "7f1b-8591-2fcf-d01c"
                               }
                             ],
-                            "name": "Pyraflux magma cutter",
+                            "name": "Pyraflux magma cutters",
                             "typeId": "f77d-b953-8fa4-b762",
                             "typeName": "Ranged Weapons",
                             "hidden": false,
@@ -47118,6 +47118,430 @@
         "hidden": false,
         "id": "b069-6851-b6a8-3026",
         "collective": false
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "12\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "1",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "5",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-2",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Pistol",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "3789-4546-1d0a-f02b",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "type": "set",
+                "value": "3+",
+                "field": "94d-8a98-cf90-183e"
+              }
+            ],
+            "id": "3a90-7bc3-18f6-d5a6",
+            "name": "Inferno bolt pistol",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons"
+          }
+        ],
+        "infoLinks": [
+          {
+            "id": "821b-c389-7448-a77c",
+            "name": "Pistol",
+            "hidden": false,
+            "targetId": "8bf7-8812-923d-29e4",
+            "type": "rule"
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 0
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Ranged Weapon",
+            "hidden": false,
+            "id": "49b8-f424-df09-1bb7",
+            "targetId": "eeda-8544-a2f3-3fab",
+            "primary": false
+          }
+        ],
+        "id": "09a3-0af7-899f-c28e",
+        "name": "Inferno bolt pistol",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "type": "upgrade",
+        "comment": "waha split of c70d-46dc-32da-b1a4"
+      },
+      {
+        "constraints": [
+          {
+            "field": "selections",
+            "scope": "parent",
+            "value": 1,
+            "percentValue": false,
+            "shared": true,
+            "includeChildSelections": false,
+            "includeChildForces": false,
+            "id": "f2b5-a144-bb2e-d00a",
+            "type": "max"
+          },
+          {
+            "field": "selections",
+            "scope": "parent",
+            "value": 1,
+            "percentValue": false,
+            "shared": true,
+            "includeChildSelections": false,
+            "includeChildForces": false,
+            "id": "6f2f-5ed4-f71e-4520",
+            "type": "min"
+          }
+        ],
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "Melee",
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "$text": "5",
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "$text": "3+",
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "$text": "6",
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "$text": "D3",
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "$text": "Psychic",
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ],
+            "modifiers": [
+              {
+                "conditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "010f-ca66-75a1-379b",
+                        "shared": true
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "740a-892c-8958-defa",
+                        "shared": true
+                      }
+                    ],
+                    "type": "or"
+                  }
+                ],
+                "type": "set",
+                "value": 5,
+                "field": "2337-daa1-6682-b110"
+              },
+              {
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "010f-ca66-75a1-379b",
+                    "shared": true
+                  }
+                ],
+                "type": "set",
+                "value": "2+",
+                "field": "95d1-95f-45b4-11d6"
+              }
+            ],
+            "id": "fc5b-e772-8691-40f5",
+            "name": "Force weapon",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons"
+          }
+        ],
+        "infoLinks": [
+          {
+            "id": "fd29-f105-d1e3-a83e",
+            "name": "Psychic",
+            "hidden": false,
+            "targetId": "e9c4-2bb8-12ee-cd1b",
+            "type": "rule"
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 0
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Psychic Weapon",
+            "hidden": false,
+            "id": "9edd-f80c-4e53-de46",
+            "targetId": "4546-4a0c-b3be-e84c",
+            "primary": false
+          },
+          {
+            "name": "Melee Weapon",
+            "hidden": false,
+            "id": "b6bf-c3b1-e17c-16bb",
+            "targetId": "ccdd-3987-11ed-90cd",
+            "primary": false
+          },
+          {
+            "name": "Damage Dx Weapon",
+            "hidden": false,
+            "id": "c390-1855-9846-8be9",
+            "targetId": "4986-bf86-beb4-13ac",
+            "primary": false
+          }
+        ],
+        "id": "23bf-12ec-1f3b-18d7",
+        "name": "Force weapon",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "type": "upgrade",
+        "comment": "waha split of 74f5-4553-6d71-b44c"
+      },
+      {
+        "constraints": [
+          {
+            "field": "selections",
+            "scope": "parent",
+            "value": 1,
+            "percentValue": false,
+            "shared": true,
+            "includeChildSelections": false,
+            "includeChildForces": false,
+            "id": "31ea-a5ba-55e9-ca51",
+            "type": "max"
+          },
+          {
+            "field": "selections",
+            "scope": "parent",
+            "value": 1,
+            "percentValue": false,
+            "shared": true,
+            "includeChildSelections": false,
+            "includeChildForces": false,
+            "id": "6371-77a6-c0e5-d047",
+            "type": "min"
+          }
+        ],
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "Melee",
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "$text": "5",
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "$text": "2+",
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "$text": "6",
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "$text": "D3",
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "$text": "Psychic",
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ],
+            "modifiers": [
+              {
+                "conditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "010f-ca66-75a1-379b",
+                        "shared": true
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "740a-892c-8958-defa",
+                        "shared": true
+                      }
+                    ],
+                    "type": "or"
+                  }
+                ],
+                "type": "set",
+                "value": 5,
+                "field": "2337-daa1-6682-b110"
+              },
+              {
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "010f-ca66-75a1-379b",
+                    "shared": true
+                  }
+                ],
+                "type": "set",
+                "value": "2+",
+                "field": "95d1-95f-45b4-11d6"
+              }
+            ],
+            "id": "5c08-877e-4b72-5696",
+            "name": "Force weapon",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons"
+          }
+        ],
+        "infoLinks": [
+          {
+            "id": "e3d4-1238-e4a5-022d",
+            "name": "Psychic",
+            "hidden": false,
+            "targetId": "e9c4-2bb8-12ee-cd1b",
+            "type": "rule"
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 0
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Psychic Weapon",
+            "hidden": false,
+            "id": "2df3-58a6-4d9e-fd92",
+            "targetId": "4546-4a0c-b3be-e84c",
+            "primary": false
+          },
+          {
+            "name": "Melee Weapon",
+            "hidden": false,
+            "id": "17b3-bc52-4747-68f7",
+            "targetId": "ccdd-3987-11ed-90cd",
+            "primary": false
+          },
+          {
+            "name": "Damage Dx Weapon",
+            "hidden": false,
+            "id": "c8f0-951f-711f-a2cd",
+            "targetId": "4986-bf86-beb4-13ac",
+            "primary": false
+          }
+        ],
+        "id": "2b44-696a-a7ae-f4d4",
+        "name": "Force weapon",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "type": "upgrade",
+        "comment": "waha split of 74f5-4553-6d71-b44c"
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -61587,6 +62011,15 @@
     "library": false,
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
-    "type": "catalogue"
+    "type": "catalogue",
+    "infoLinks": [
+      {
+        "name": "Cabal of Sorcerers",
+        "hidden": false,
+        "type": "rule",
+        "id": "7504-47f8-62e4-2cf3",
+        "targetId": "b280-6105-5358-ba2e"
+      }
+    ]
   }
 }
