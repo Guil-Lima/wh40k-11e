@@ -2038,7 +2038,7 @@
               {
                 "rules": [
                   {
-                    "description": "Units from your army have the relevant abilities presented below.\n\n MURDERER’S COWL\n\nThe most murderous seek not to hide in the Dark Master’s pall. The shadows extend before them, offering a rapid route to slaughter.\n\nSHADOW LEGION KHORNE units only. This unit is eligible to shoot and declare a charge in a turn in which it Advanced.\n\n PENUMBRAL PUPPETRY\n\nMutative agents of change, touched by the Dark Master’s umbral aura, summon illusory magicks to confound and confuse their desperate foes.\n\nSHADOW LEGION TZEENTCH units only. This unit has **Stealth**. Each time a melee attack targets this unit, subtract 1 from the **Hit roll**.\n\n GLOAM ROT\n\nBorne upon the gloaming wisp of Be’lakor’s shadow, this debilitating curse atrophies muscle and withers flesh, greatly weakening its victims.\n\nSHADOW LEGION NURGLE units only. Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the **Wound roll**.\n\n SHADOW’S CARESS\n\nThe Dark Master’s shadow falls across his thralls, masking their approach.\n\nSHADOW LEGION SLAANESH units only. Enemy units cannot target this unit with **snap shooting** attacks.\n\n DISCIPLES OF BE’LAKOR\n\nBe’lakor’s immortal ego draws into his orbit those as yet unclaimed by any one Chaos God. Their hate-filled pacts are made to the entire fell pantheon, and the dangerous boons they receive see them plunged along paths of perpetual night straight into the enemy’s midst.\n\nSHADOW LEGION UNDIVIDED units only.\n\n- This unit has the **Dark Pacts** army rule, and can use it as described in Codex: Chaos Space Marines, even though your Army Faction is not ^^**HERETIC ASTARTES**^^. If this unit is BE’LAKOR, it automatically passes the **Leadership test** required for Dark Pacts.\n\n- SHADOW LEGION HERETIC ASTARTES models in this unit have the **Deep Strike** ability.",
+                    "description": "Units from your army have the relevant abilities presented below.\n\n MURDERER’S COWL\n\nThe most murderous seek not to hide in the Dark Master’s pall. The shadows extend before them, offering a rapid route to slaughter.\n\nSHADOW LEGION KHORNE units only. This unit is eligible to shoot and declare a charge in a turn in which it Advanced.\n\n PENUMBRAL PUPPETRY\n\nMutative agents of change, touched by the Dark Master’s umbral aura, summon illusory magicks to confound and confuse their desperate foes.\n\nSHADOW LEGION TZEENTCH units only.\n- In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have **Stealth** until that unit has shot.\n- Melee attacks that target this unit have -1 to **hit rolls**.\n\n GLOAM ROT\n\nBorne upon the gloaming wisp of Be’lakor’s shadow, this debilitating curse atrophies muscle and withers flesh, greatly weakening its victims.\n\nSHADOW LEGION NURGLE units only. Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the **Wound roll**.\n\n SHADOW’S CARESS\n\nThe Dark Master’s shadow falls across his thralls, masking their approach.\n\nSHADOW LEGION SLAANESH units only. Enemy units cannot target this unit with **snap shooting** attacks.\n\n DISCIPLES OF BE’LAKOR\n\nBe’lakor’s immortal ego draws into his orbit those as yet unclaimed by any one Chaos God. Their hate-filled pacts are made to the entire fell pantheon, and the dangerous boons they receive see them plunged along paths of perpetual night straight into the enemy’s midst.\n\nSHADOW LEGION UNDIVIDED units only.\n\n- This unit has the **Dark Pacts** army rule, and can use it as described in Codex: Chaos Space Marines, even though your Army Faction is not ^^**HERETIC ASTARTES**^^. If this unit is BE’LAKOR, it automatically passes the **Leadership test** required for Dark Pacts.\n\n- SHADOW LEGION HERETIC ASTARTES models in this unit have the **Deep Strike** ability.",
                     "name": "First Prince of Chaos",
                     "id": "78ed-576b-c0bf-0182",
                     "hidden": false
@@ -2593,6 +2593,13 @@
             "hidden": false,
             "type": "profile",
             "targetId": "9d61-cb44-2518-f584"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "fbff-c8ac-1110-e862",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -3230,6 +3237,13 @@
             "hidden": false,
             "type": "profile",
             "targetId": "b864-9b7d-e224-f6be"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "3361-d362-7a19-6a4a",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -4091,7 +4105,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 320
+            "value": 310
           },
           {
             "name": "Crusade Points",
@@ -5119,7 +5133,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 55
           }
         ],
         "modifiers": [
@@ -7977,7 +7991,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -11565,6 +11579,13 @@
             "hidden": false,
             "type": "profile",
             "targetId": "d4db-ebd5-8c2f-3616"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "d3ec-5280-ac37-0b88",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -14924,7 +14945,7 @@
           {
             "characteristics": [
               {
-                "$text": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this model, models in that unit have the Stealth ability.",
+                "$text": "While a friendly ^^**LEGIONES DAEMONICA**^^ unit is within 6\" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -15738,7 +15759,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 190
           },
           {
             "name": "Crusade Points",
@@ -16967,7 +16988,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 190
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -17404,13 +17425,13 @@
           {
             "characteristics": [
               {
-                "$text": "At the end of your Command phase, if this model is on the battlefield, take a Leadership test for this model; if that test is passed, you gain 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
             "id": "7b59-bde5-96c3-d746",
-            "name": "One Head Looks Forward",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -17479,6 +17500,13 @@
             "hidden": false,
             "type": "profile",
             "targetId": "7213-ada6-8b04-e001"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "1e44-4f0f-25b5-fbda",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -17870,7 +17898,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 305
+            "value": 285
           },
           {
             "name": "Crusade Points",
@@ -18108,6 +18136,13 @@
             "hidden": false,
             "type": "profile",
             "targetId": "36f2-466c-a396-051c"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "ce07-3e80-08b4-e582",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -18839,7 +18874,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 320
+            "value": 310
           },
           {
             "name": "Crusade Points",
@@ -19698,7 +19733,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -23103,7 +23138,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 115
           }
         ],
         "modifiers": [
@@ -27080,7 +27115,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           }
         ],
         "modifiers": [
@@ -27923,6 +27958,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "9bf4-280f-bbe2-6fbb"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "afaa-884c-3eea-806c",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -28284,7 +28326,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 280
+            "value": 270
           },
           {
             "name": "Crusade Points",
@@ -28586,6 +28628,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "9bf4-280f-bbe2-6fbb"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "ea4d-82c4-2a94-f0a8",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -29396,7 +29445,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 265
+            "value": 255
           },
           {
             "name": "Crusade Points",
@@ -33377,7 +33426,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -34096,7 +34145,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 45
+            "value": 40
           },
           {
             "name": "Crusade Points",
@@ -35104,7 +35153,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 220,
+            "value": 200,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -36179,7 +36228,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           }
         ],
         "modifierGroups": [
@@ -36785,6 +36834,13 @@
             "hidden": false,
             "type": "profile",
             "targetId": "25c8-c84a-4f3d-7b60"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "5013-9032-d25a-ab92",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -37657,6 +37713,13 @@
             "hidden": false,
             "type": "profile",
             "targetId": "1d4c-b5d1-2e67-43f6"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "5845-15d6-d2fa-1b1e",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -39998,7 +40061,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -41127,7 +41190,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -43956,7 +44019,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -44338,7 +44401,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 190,
+            "value": 180,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -69748,7 +69811,7 @@
       {
         "characteristics": [
           {
-            "$text": "Each time an attack targets this unit, subtract 1 from the Hit roll.",
+            "$text": "In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have **Stealth** until that unit has shot.\n\nMelee attacks that target this unit have -1 to **hit rolls**.",
             "name": "Description",
             "typeId": "9b8f-694b-e5e-b573"
           }

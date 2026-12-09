@@ -561,7 +561,7 @@
               {
                 "rules": [
                   {
-                    "description": "^^**Leagues of Votann^^** units from your army have the following ability:\n\n**Guerrilla Adepts:** In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
+                    "description": "Friendly ^^**HERNKYN**^^ units have the following ability:\n\n**Guerrilla Adepts:** In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That enemy unit is **assailed**:\n- Friendly ^^**LEAGUES OF VOTANN**^^ units’ ranged attacks that target an **assailed** enemy unit have **[IGNORES COVER]**.",
                     "name": "Assailed From Every Angle",
                     "id": "bbb9-77f9-7c5f-a964",
                     "hidden": false
@@ -705,7 +705,7 @@
               {
                 "rules": [
                   {
-                    "description": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone and has one or more ^^**Iron-Master^^** and/or ^^**Memnyr Strategist^^** models from your army within range of it (to a maximum of 2YP gained from this Detachment rule per turn).\n\nIn your Shooting phase, each time a ^^**Brôkhyr, Ironkin Steeljacks^^** or ^^**Arkanyst Evaluator^^** unit from your army is selected to shoot, you can spend 1YP. If you do, until the end of the phase, each time a model in that unit makes an attack, re-roll a Hit roll of 1.",
+                    "description": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone.\n\n- Friendly ^^**BRÔKHYR/IRONKIN STEELJACKS/ARKANYST EVALUATOR**^^ units’ attacks can re-roll hit rolls of 1.\n- In your Shooting phase, when a friendly ^^**LEAGUES OF VOTANN**^^ unit is selected to shoot, you can spend 1YP. If you do, that unit’s attacks can re-roll hit rolls of 1.",
                     "name": "Optimal Application",
                     "id": "3557-568d-4745-af79",
                     "hidden": false
@@ -1345,12 +1345,12 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle round, when a friendly ^^**Leagues of Votann**^^ unit within 12\" of this model is targeted with a Stratagem, this model can use this ability. If it does, reduce the CP cost of that Stratagem by 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Grim Efficiency",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -1373,11 +1373,11 @@
             "type": "rule"
           },
           {
-            "name": "Guerrilla Adepts",
-            "id": "2fba-7a57-ee61-474b",
+            "name": "Strategic Commander",
             "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
+            "type": "rule",
+            "id": "12d3-b83b-5cfd-b549",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -1583,7 +1583,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -1768,13 +1768,6 @@
             "hidden": false,
             "targetId": "351a-a702-9080-7f08",
             "type": "rule"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "a779-b950-23b3-58a5",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
           },
           {
             "modifiers": [
@@ -5205,11 +5198,11 @@
             "type": "rule"
           },
           {
-            "name": "Guerrilla Adepts",
-            "id": "87b0-5aae-bcd9-f0b9",
+            "name": "Strategic Commander",
             "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
+            "type": "rule",
+            "id": "b194-8a43-88b1-3c24",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -5687,7 +5680,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -6280,13 +6273,6 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "d04e-f4e2-5701-22df",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
           }
         ],
         "categoryLinks": [
@@ -7181,13 +7167,6 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "6c16-79b0-f816-2088",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
           }
         ],
         "categoryLinks": [
@@ -8427,13 +8406,6 @@
             "hidden": false,
             "targetId": "351a-a702-9080-7f08",
             "type": "rule"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "08da-a1d3-b916-8dc4",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
           }
         ],
         "categoryLinks": [
@@ -10166,13 +10138,6 @@
             "hidden": false,
             "targetId": "351a-a702-9080-7f08",
             "type": "rule"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "dce1-02e3-bdd5-f37e",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
           }
         ],
         "categoryLinks": [
@@ -12244,13 +12209,6 @@
             "hidden": false,
             "targetId": "9bf4-280f-bbe2-6fbb",
             "type": "rule"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "ae1b-eebd-02a4-5793",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
           },
           {
             "modifiers": [
@@ -15678,13 +15636,6 @@
             "type": "rule"
           },
           {
-            "name": "Guerrilla Adepts",
-            "id": "39d3-8258-1626-f145",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
-          },
-          {
             "name": "Firebase Control (Aura)",
             "id": "aa1e-1538-7034-915a",
             "hidden": false,
@@ -16777,13 +16728,6 @@
             "hidden": false,
             "targetId": "351a-a702-9080-7f08",
             "type": "rule"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "10cf-7c22-8eca-1cb6",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
           }
         ],
         "categoryLinks": [
@@ -17781,13 +17725,6 @@
             "hidden": false,
             "targetId": "b68a-5ded-65ac-98c",
             "type": "rule"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "e0fd-0248-be8b-c981",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
           },
           {
             "name": "Firebase Control (Aura)",
@@ -20891,11 +20828,11 @@
             "type": "rule"
           },
           {
-            "name": "Guerrilla Adepts",
-            "id": "4bfd-e542-fd71-1fb3",
+            "name": "Strategic Commander",
             "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
+            "type": "rule",
+            "id": "1d61-3419-4bfb-b02f",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "costs": [
@@ -21111,13 +21048,6 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "60d8-3061-fb35-a48c",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
           }
         ],
         "entryLinks": [
@@ -21790,13 +21720,6 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b68a-5ded-65ac-98c"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "72f4-b509-7b4b-73ef",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
           }
         ],
         "entryLinks": [
@@ -24815,13 +24738,6 @@
         ],
         "infoLinks": [
           {
-            "name": "Guerrilla Adepts",
-            "id": "40dc-84d8-b5f6-74ed",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
-          },
-          {
             "name": "Prioritised Efficiency",
             "id": "ae9f-1452-f1fa-3fa1",
             "hidden": false,
@@ -25781,13 +25697,6 @@
           }
         ],
         "infoLinks": [
-          {
-            "name": "Guerrilla Adepts",
-            "id": "9ddf-aa0a-a810-7f1b",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
-          },
           {
             "name": "Prioritised Efficiency",
             "id": "57b2-b34f-a9ac-c0c0",
@@ -26828,13 +26737,6 @@
             "hidden": false,
             "type": "rule",
             "targetId": "351a-a702-9080-7f08"
-          },
-          {
-            "name": "Guerrilla Adepts",
-            "id": "01ef-2c60-62af-792f",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "3ec4-7c77-e372-884e"
           }
         ],
         "categoryLinks": [
@@ -28747,6 +28649,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "9bf4-280f-bbe2-6fbb"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "8f25-f64f-7218-d55a",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "profiles": [
@@ -29280,7 +29189,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. In your Shooting phase, after the bearer’s unit has shot, you gain 1YP for each assailed enemy unit hit by one or more of those attacks (to a maximum of 3YP).",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. While your army is in Hostile Acquisition, this unit’s ranged attacks have **[ASSAULT]**.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -29296,7 +29205,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 10
+                "value": 20
               },
               {
                 "name": "Crusade Points",
@@ -29396,7 +29305,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. In your Shooting phase, after the bearer’s unit has shot, select one ^^**MONSTER**^^ or ^^**VEHICLE**^^ unit hit by one or more of those attacks; until the start of your next Shooting phase, that unit is pinned.",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. In your Shooting phase, after the bearer’s unit has shot, select one enemy unit hit by those attacks. That enemy unit is **assailed**.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -30261,7 +30170,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "Iron-master model only. In your Shooting phase, after the bearer has shot, and in the Fight phase, after the bearer has fought, select one enemy ^^**MONSTER**^^ or ^^**VEHICLE**^^ unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. In any phase, when this unit has attacked, you can select one enemy unit hit by those attacks. That enemy unit is **suppressed** until the start of your next Command phase:\n- While a unit is **suppressed**, that unit has -1 to hit rolls.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -30277,7 +30186,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 5
+                "value": 10
               },
               {
                 "name": "Crusade Points",
@@ -30392,7 +30301,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "Memnyr Strategist model only. Each time the bearer’s unit is selected to shoot, if you spend YP using the Optimal Application Detachment rule when doing so, you can roll one D6: on a 2+, you gain 1YP.",
+                    "$text": "^^**IRON-MASTER/MEMNYR STRATEGIST**^^ model only. This unit’s ranged attacks have **[IGNORES COVER]**.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -30408,7 +30317,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 10
+                "value": 15
               },
               {
                 "name": "Crusade Points",
@@ -46713,7 +46622,7 @@
       {
         "characteristics": [
           {
-            "$text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
+            "$text": "In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That enemy unit is **assailed**:\n- Friendly ^^**LEAGUES OF VOTANN**^^ units’ ranged attacks that target an **assailed** enemy unit have **[IGNORES COVER]**.",
             "name": "Description",
             "typeId": "9b8f-694b-e5e-b573"
           }

@@ -2,7 +2,7 @@
   "catalogue": {
     "rules": [
       {
-        "description": "If your Army Faction is ^^**IMPERIAL KNIGHTS**^^, at the end of the Read Mission Objectives step, you must determine your army’s Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part, shown below.\n\nTo determine your army’s Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table below. The selected Deed will describe what needs to be achieved in order to complete that Deed.\n\nTo determine your army’s Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant table below. Until the end of the battle, the ability described in the Quality selected applies to all models in your army with this ability.\n\nThe first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 2CP, or 3CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).\n\n   Deed\n **D6**\n We vow to lay low the tyrant...\nAt the start of the battle, select one ^^**CHARACTER**^^ model in your opponent’s army. This Deed is completed at the end of a turn if that ^^**CHARACTER**^^ is destroyed. **  **\n We swear to reclaim the realm...\nThis deed is completed at the end of your opponent’s turn if you control more objective markers than your opponent. **  **\n We pledge to reap a great tally...\nThis deed is completed at the end of the battle round if the number of enemy units destroyed this battle round is greater than the battle round number even if those units are subsequently returned to the battlefield (for example, two destroyed enemy units in the first battle round). **  **\n\n   Quality\n **D6**\n ...with our martial valour risen over all.\nEach time this model is selected to shoot or fight, you can re-roll one **Hit roll** and you can re-roll one **Wound roll**. **  **\n ...and we are eager for the challenge.\nAdd 2\" to this model’s Move characteristic and add 1 to **Advance** and **Charge rolls** made for this model. **  **\n ...yet shall our legacy be unsullied.\nImprove this model’s Objective Control characteristic by 2 and its Leadership characteristic by 1. ** **",
+        "description": "If your Army Faction is ^^**IMPERIAL KNIGHTS**^^, at the end of the Read Mission Objectives step, you must determine your army’s Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part, shown below.\n\nTo determine your army’s Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table below. The selected Deed will describe what needs to be achieved in order to complete that Deed.\n\nTo determine your army’s Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant table below. Until the end of the battle, the ability described in the Quality selected applies to all models in your army with this ability.\n\nThe first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 1CP, or 2CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).\n\n   Deed\n **D6**\n We vow to lay low the tyrant...\nAt the start of the battle, select one ^^**CHARACTER**^^ model in your opponent’s army. This Deed is completed at the end of a turn if that ^^**CHARACTER**^^ is destroyed. **  **\n We swear to reclaim the realm...\nThis deed is completed at the end of your opponent’s turn if you control more objective markers than your opponent. **  **\n We pledge to reap a great tally...\nThis deed is completed at the end of the battle round if the number of enemy units destroyed this battle round is greater than the battle round number even if those units are subsequently returned to the battlefield (for example, two destroyed enemy units in the first battle round). **  **\n\n   Quality\n **D6**\n ...with our martial valour risen over all.\nEach time this model is selected to shoot or fight, you can re-roll one **Hit roll** and you can re-roll one **Wound roll**. **  **\n ...and we are eager for the challenge.\nAdd 2\" to this model’s Move characteristic and add 1 to **Advance** and **Charge rolls** made for this model. **  **\n ...yet shall our legacy be unsullied.\nImprove this model’s Objective Control characteristic by 2 and its Leadership characteristic by 1. ** **",
         "modifiers": [
           {
             "conditions": [
@@ -480,12 +480,12 @@
               {
                 "characteristics": [
                   {
-                    "$text": "Once per turn, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+                    "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ],
-                "name": "Legendary Freeblade",
+                "name": "Tactical Leader (Once per battle round, per army)",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
@@ -960,7 +960,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed **^^Transport^^** and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex unit is not considered to be destroyed until Sir Hekhtur is also destroyed.",
+                    "$text": "If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed **^^Transport^^** and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex model/unit is not considered to be destroyed or to have left the battlefield until Sir Hekhtur is also destroyed.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -1234,7 +1234,16 @@
         "type": "unit",
         "import": true,
         "name": "Canis Rex",
-        "id": "55fb-9c91-1a4f-3037"
+        "id": "55fb-9c91-1a4f-3037",
+        "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "d920-77e3-e820-3967",
+            "targetId": "d4d5-4375-0e91-c7d0"
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -2991,6 +3000,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "cbd-943-bc7b-20ec"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "f5cd-6743-e2e2-334c",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -3809,6 +3825,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "cbd-943-bc7b-20ec"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "8577-0f72-9fa1-cca8",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -4465,6 +4488,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "cbd-943-bc7b-20ec"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "d74c-8b45-9ff6-bad8",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -5398,6 +5428,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "be1e-ac8e-1e2c-3528"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "74da-57c3-d8b1-2294",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -6121,6 +6158,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "1897-c22c-9597-12b1"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "ffb0-7786-e171-8d26",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -7051,6 +7095,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "cbd-943-bc7b-20ec"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "1a65-ca8f-0207-2b01",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -8039,6 +8090,13 @@
             "hidden": false,
             "type": "profile",
             "targetId": "0cc9-e726-c0fa-c4f3"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "b67f-37a7-45c4-bb8a",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -8081,7 +8139,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 425
+            "value": 435
           },
           {
             "name": "Crusade Points",
@@ -8379,7 +8437,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "48\"",
+                        "$text": "36\"",
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc"
                       },
@@ -8394,7 +8452,7 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "8",
+                        "$text": "9",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
@@ -8423,7 +8481,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "48\"",
+                        "$text": "36\"",
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc"
                       },
@@ -8438,7 +8496,7 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "9",
+                        "$text": "10",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
@@ -9005,6 +9063,13 @@
             "hidden": false,
             "type": "profile",
             "targetId": "0cc9-e726-c0fa-c4f3"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "13aa-ffc4-6fd5-b27d",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -9047,7 +9112,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 390
+            "value": 400
           },
           {
             "name": "Crusade Points",
@@ -9350,7 +9415,7 @@
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
-                        "$text": "3D6",
+                        "$text": "D6+6",
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
@@ -9360,12 +9425,12 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "8",
+                        "$text": "10",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "-1",
+                        "$text": "-2",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
@@ -9375,7 +9440,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Ignores Cover, Torrent",
+                        "$text": "Torrent",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -9388,13 +9453,6 @@
                   }
                 ],
                 "infoLinks": [
-                  {
-                    "name": "Ignores Cover",
-                    "id": "b0ac-f23-d1c6-6d23",
-                    "hidden": false,
-                    "type": "rule",
-                    "targetId": "4640-43e7-30b-215a"
-                  },
                   {
                     "name": "Torrent",
                     "id": "e65b-3beb-fa9b-bb7b",
@@ -10733,6 +10791,13 @@
             "id": "70ff-8d4c-3be5-5d37",
             "targetId": "b927-8eeb-7cc3-8dec",
             "primary": false
+          },
+          {
+            "name": "Character",
+            "hidden": false,
+            "id": "55ec-d353-d4dd-b87b",
+            "targetId": "9cfd-1c32-585f-7d5c",
+            "primary": false
           }
         ],
         "profiles": [
@@ -10793,6 +10858,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "8107-cbfe-4bc2-99e1"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "This unit cannot be given an enhancement, unless otherwise stated.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "A Class of Their Own",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "1898-3c0d-f781-2cb4"
           }
         ],
         "infoLinks": [
@@ -10837,6 +10916,13 @@
             "type": "rule",
             "id": "6ff1-83ac-2934-cce8",
             "targetId": "cbd-943-bc7b-20ec"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "d8c1-b376-0ec6-ebd6",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "costs": [
@@ -11583,6 +11669,20 @@
             "typeName": "Unit",
             "hidden": false,
             "id": "e6ec-843a-ab40-28a"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "This unit cannot be given an enhancement, unless otherwise stated.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "A Class of Their Own",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "c604-37af-748f-6448"
           }
         ],
         "categoryLinks": [
@@ -11640,6 +11740,13 @@
             "id": "470b-818a-d49d-7c4c",
             "targetId": "b927-8eeb-7cc3-8dec",
             "primary": false
+          },
+          {
+            "name": "Character",
+            "hidden": false,
+            "id": "5aeb-e37c-8d5f-9951",
+            "targetId": "9cfd-1c32-585f-7d5c",
+            "primary": false
           }
         ],
         "infoLinks": [
@@ -11684,6 +11791,13 @@
             "type": "rule",
             "id": "7788-1df9-f8fd-55e",
             "targetId": "cbd-943-bc7b-20ec"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "70e6-afe5-b23c-84ce",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "infoGroups": [
@@ -12951,6 +13065,13 @@
             "type": "profile",
             "id": "dbc0-df71-4c4-dd28",
             "targetId": "1934-9c67-78e2-4fd9"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "f8a2-d14d-8237-1e23",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "infoGroups": [
@@ -13693,6 +13814,13 @@
             "type": "profile",
             "id": "e789-67bd-40c6-6a97",
             "targetId": "8552-862d-6a49-4879"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "2723-926d-2a45-558a",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "profiles": [
@@ -14182,7 +14310,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Twin-linked",
+                        "$text": "Ignores Cover, Twin-linked",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -14201,6 +14329,13 @@
                     "hidden": false,
                     "type": "rule",
                     "targetId": "cf93-ad4d-2f08-a79d"
+                  },
+                  {
+                    "name": "Ignores Cover",
+                    "hidden": false,
+                    "type": "rule",
+                    "id": "60d1-a91b-4cb4-52e6",
+                    "targetId": "4640-43e7-30b-215a"
                   }
                 ],
                 "selectionEntryGroups": [
@@ -14272,7 +14407,7 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "4",
+                        "$text": "5",
                         "name": "A",
                         "typeId": "2337-daa1-6682-b110"
                       },
@@ -14316,7 +14451,7 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "12",
+                        "$text": "15",
                         "name": "A",
                         "typeId": "2337-daa1-6682-b110"
                       },
@@ -14547,6 +14682,13 @@
             "type": "profile",
             "id": "1c11-91db-4b61-45b3",
             "targetId": "8552-862d-6a49-4879"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "41ed-9a24-eefe-f75e",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "infoGroups": [
@@ -15122,7 +15264,7 @@
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
-                        "$text": "2D6",
+                        "$text": "D6+6",
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
@@ -15132,12 +15274,12 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "8",
+                        "$text": "10",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "-1",
+                        "$text": "-2",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
@@ -15147,7 +15289,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Torrent, Ignores Cover",
+                        "$text": "Torrent",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -15160,13 +15302,6 @@
                   }
                 ],
                 "infoLinks": [
-                  {
-                    "name": "Ignores Cover",
-                    "id": "753d-4967-a629-b44",
-                    "hidden": false,
-                    "type": "rule",
-                    "targetId": "4640-43e7-30b-215a"
-                  },
                   {
                     "name": "Torrent",
                     "id": "3bf-472-4c59-1eca",
@@ -15251,7 +15386,7 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "4",
+                        "$text": "5",
                         "name": "A",
                         "typeId": "2337-daa1-6682-b110"
                       },
@@ -15295,7 +15430,7 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "12",
+                        "$text": "15",
                         "name": "A",
                         "typeId": "2337-daa1-6682-b110"
                       },
@@ -15396,7 +15531,7 @@
                 "typeId": "914c-b413-91e3-a132"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "A",
                 "typeId": "2337-daa1-6682-b110"
               },
@@ -15440,7 +15575,7 @@
                 "typeId": "914c-b413-91e3-a132"
               },
               {
-                "$text": "12",
+                "$text": "15",
                 "name": "A",
                 "typeId": "2337-daa1-6682-b110"
               },
@@ -15501,7 +15636,7 @@
                 "typeId": "914c-b413-91e3-a132"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "A",
                 "typeId": "2337-daa1-6682-b110"
               },
@@ -15545,7 +15680,7 @@
                 "typeId": "914c-b413-91e3-a132"
               },
               {
-                "$text": "8",
+                "$text": "10",
                 "name": "A",
                 "typeId": "2337-daa1-6682-b110"
               },
@@ -15785,6 +15920,13 @@
             "type": "rule",
             "id": "1934-8a95-538b-41de",
             "targetId": "5e13-1624-d280-418d"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "fa85-a0d2-debb-e89c",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -16771,6 +16913,13 @@
             "type": "profile",
             "id": "9789-fe34-e915-2548",
             "targetId": "a274-b647-186a-54ee"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "7f55-125b-53e8-b1d1",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -17843,6 +17992,13 @@
             "type": "profile",
             "id": "4956-c695-a318-9c82",
             "targetId": "a274-b647-186a-54ee"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "d248-85eb-a1da-2812",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "infoGroups": [
@@ -20750,6 +20906,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "cbd-943-bc7b-20ec"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "d739-fd1f-3c25-327e",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -21482,7 +21645,7 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "8",
+                        "$text": "9",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
@@ -21526,7 +21689,7 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "9",
+                        "$text": "10",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
@@ -27156,7 +27319,7 @@
               {
                 "name": "Detachment Points",
                 "typeId": "82ae-1066-5107-6ae0",
-                "value": 3
+                "value": 2
               }
             ]
           },
@@ -32446,7 +32609,7 @@
       {
         "characteristics": [
           {
-            "$text": "While a friendly **^^Armiger^^** model is within 6\" of this model, each time a ranged attack targets that model, it has the Benefit of Cover against that attack.",
+            "$text": "Friendly **^^Armiger^^** units within 6\" of this unit have Feel No Pain 6+.",
             "name": "Description",
             "typeId": "9b8f-694b-e5e-b573"
           }

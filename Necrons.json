@@ -13800,6 +13800,13 @@
             "type": "infoGroup",
             "id": "4fca-8136-8318-9f9e",
             "targetId": "4ee-d749-4ddc-323d"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "0038-05dd-1721-8ab5",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "profiles": [
@@ -13820,12 +13827,12 @@
           {
             "characteristics": [
               {
-                "$text": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Grand Strategist",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -15663,6 +15670,13 @@
             "type": "rule",
             "id": "65d0-6517-761-8d48",
             "targetId": "a511-d9ca-17d0-42c5"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "d855-0245-61b9-bee2",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "profiles": [
@@ -19021,6 +19035,13 @@
             "type": "rule",
             "id": "f60d-86b7-33d6-c3d2",
             "targetId": "b68a-5ded-65ac-98c"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "b96d-0088-321b-3555",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -19895,11 +19916,11 @@
             "targetId": "a511-d9ca-17d0-42c5"
           },
           {
-            "name": "My Will Be Done",
-            "id": "2c2f-0ed2-3e0e-1b0d",
+            "name": "Strategic Commander",
             "hidden": false,
-            "type": "profile",
-            "targetId": "95f2-8c65-7342-354d"
+            "type": "rule",
+            "id": "3951-809f-704f-3bc6",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -19998,6 +20019,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "7eaa-f4a5-901d-2420"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "560a-0596-e0d9-8350"
           }
         ],
         "selectionEntryGroups": [
@@ -22144,7 +22179,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -23476,7 +23511,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -24020,7 +24055,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 190,
+            "value": 180,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -24451,7 +24486,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 130,
+            "value": 120,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -25924,7 +25959,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -33958,7 +33993,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -33999,7 +34034,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 110,
+            "value": 100,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -38219,7 +38254,7 @@
           {
             "characteristics": [
               {
-                "$text": "In your Shooting phase, each time you select a target for this model’s twin tesla destructor, roll one D6 for the target unit and one D6 for every other enemy unit within 3\" of the target unit. On a 5+, the unit being rolled for is struck by arcing energies; after resolving all of this model’s attacks against the target unit, each unit struck by arcing energies suffers D3 mortal wounds.",
+                "$text": "In your Shooting phase, after this model has shot, select up to one enemy unit hit by an attack made by this model's twin tesla destructor this phase. Roll one D6 for that enemy unit and one D6 for every other enemy unit within 3\" of the target unit. On a 5+, the unit being rolled for is struck by arcing energies; after resolving all of this model’s attacks against the target unit, each unit struck by arcing energies suffers D3 mortal wounds.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -41147,7 +41182,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 125
           },
           {
             "name": "Crusade Points",
@@ -46352,6 +46387,13 @@
             "type": "rule",
             "id": "fbd0-1de0-3066-5d83",
             "targetId": "a511-d9ca-17d0-42c5"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "351a-e01b-c5f7-ae22",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "profiles": [
@@ -52602,11 +52644,11 @@
             "targetId": "a511-d9ca-17d0-42c5"
           },
           {
-            "name": "My Will Be Done",
-            "id": "5b03-dbbd-8e81-2ce4",
+            "name": "Strategic Commander",
             "hidden": false,
-            "type": "profile",
-            "targetId": "95f2-8c65-7342-354d"
+            "type": "rule",
+            "id": "d4ec-eb38-5857-789c",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -52705,6 +52747,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "3131-c5e7-912d-7c9b"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "6fbb-c43c-2d4a-c0d8"
           }
         ],
         "constraints": [
@@ -55394,7 +55450,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -59279,13 +59335,13 @@
     ],
     "sharedRules": [
       {
-        "description": "If your Army Faction is ^^**NECRONS**^^, at the end of your Command phase, each friendly unit with this ability that is on the battlefield activates its **Reanimation Protocols**:\n\n- When a unit’s **Reanimation Protocols** activate, that unit heals D3 wounds.\n\n**Example:** A unit of Lokhust Destroyers (which have a Wounds characteristic of 3) activates its Reanimation Protocols. The unit had a Starting Strength of 3, but currently contains 2 models, and one of those models has lost 1 wound. A 3 is rolled to see how many wounds are reanimated. The first of these reanimated wounds restores the wounded Lokhust Destroyer back to 3 wounds. The second of these reanimated wounds returns the destroyed Lokhust Destroyer to the battlefield with 1 wound remaining. The third of these reanimated wounds restores one of the remaining lost wounds to the same Lokhust Destroyer that was just returned. The unit now contains 3 models, two of which have 3 wounds remaining and one of which has 2 wounds remaining.",
+        "description": "If your Army Faction is ^^**NECRONS**^^, in your Command phase, each friendly unit with this ability that is on the battlefield activates its **Reanimation Protocols**:\n\n- When a unit’s **Reanimation Protocols** activate, that unit heals D3 wounds.\n\n**Example:** A unit of Lokhust Destroyers (which have a Wounds characteristic of 3) activates its Reanimation Protocols. The unit had a Starting Strength of 3, but currently contains 2 models, and one of those models has lost 1 wound. A 3 is rolled to see how many wounds are reanimated. The first of these reanimated wounds restores the wounded Lokhust Destroyer back to 3 wounds. The second of these reanimated wounds returns the destroyed Lokhust Destroyer to the battlefield with 1 wound remaining. The third of these reanimated wounds restores one of the remaining lost wounds to the same Lokhust Destroyer that was just returned. The unit now contains 3 models, two of which have 3 wounds remaining and one of which has 2 wounds remaining.",
         "name": "Reanimation Protocols",
         "hidden": false,
         "id": "a511-d9ca-17d0-42c5"
       },
       {
-        "description": "Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll. If one or more targets of that charge are Below Half-strength, add 1 to the Charge roll as well.\n\nEach time a ^^**DESTROYER CULT**^^ unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack.",
+        "description": "Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll. If one or more targets of that charge are Below Half-strength, add 1 to the Charge roll as well.\n\nEach time a ^^**DESTROYER CULT**^^ unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack.\n\nFriendly ^^**NEKROSOR AMMENTAR**^^ models have Strategic Commander.",
         "name": "Annihilation Protocol",
         "id": "cb2f-c68b-f66e-93ae",
         "hidden": false
@@ -59327,7 +59383,7 @@
         "hidden": false
       },
       {
-        "description": "- Add 2 to the Strength characteristic of weapons equipped by ^^**Destroyer Cult^^** models from your army. \n- The first time each turn that a ^^**Destroyer Cult^^** unit from your army makes attacks that destroy a unit or cause it to become Below Half‑strength, after that unit has finished resolving its attacks, until the end of the turn, add 2 to the Strength characteristic of weapons equipped by friendly ^^**Necrons^^** models (excluding ^^**Destroyer Cult, Monster^^** and ^^**Titanic^^** models).",
+        "description": "- Add 2 to the Strength characteristic of weapons equipped by ^^**Destroyer Cult^^** models from your army. \n- The first time each turn that a ^^**Destroyer Cult^^** unit from your army makes attacks that destroy a unit or cause it to become Below Half‑strength, after that unit has finished resolving its attacks, until the end of the turn, add 2 to the Strength characteristic of weapons equipped by friendly ^^**Necrons^^** models (excluding ^^**Destroyer Cult, Monster^^** and ^^**Titanic^^** models).\n\nFriendly ^^**NEKROSOR AMMENTAR**^^ models have Strategic Commander.",
         "name": "Cold Fervour",
         "id": "6033-8abb-9299-a5dc",
         "hidden": false

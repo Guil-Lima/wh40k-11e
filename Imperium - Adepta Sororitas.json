@@ -3961,11 +3961,11 @@
             "targetId": "7ef7-dca6-e2ea-ecc8"
           },
           {
-            "name": "Sacred Command",
-            "id": "664e-dc7d-430c-b8e7",
+            "name": "Strategic Commander",
             "hidden": false,
-            "type": "profile",
-            "targetId": "e8c6-0df9-48c0-7c29"
+            "type": "rule",
+            "id": "c205-a458-8cdb-5eac",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -5257,6 +5257,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "603-dd8e-d3f3-6dc0"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "756b-e445-e425-bcb8"
           }
         ],
         "infoGroups": [
@@ -5809,7 +5823,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -8227,7 +8241,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 40
+            "value": 30
           },
           {
             "name": "Crusade Points",
@@ -8872,7 +8886,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 45
+            "value": 35
           }
         ],
         "categoryLinks": [
@@ -9503,7 +9517,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -12370,7 +12384,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 45
           }
         ],
         "categoryLinks": [
@@ -13053,7 +13067,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -14167,6 +14181,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b68a-5ded-65ac-98c"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "40e8-48bd-5c13-ac7d",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "infoGroups": [
@@ -14263,12 +14284,12 @@
           {
             "characteristics": [
               {
-                "$text": "If this model is on the battlefield at the start\nof your Command phase, you can choose one of the following:\n■ Discard 1 Miracle dice and gain 1CP.\n■ Take a Leadership test for this model, if that test is passed, gain 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Fiery Conviction",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -15602,7 +15623,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 130,
+            "value": 140,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -15891,7 +15912,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 215
+            "value": 245
           },
           {
             "name": "Crusade Points",
@@ -15991,6 +16012,13 @@
             "type": "rule",
             "id": "c605-bfad-83b9-8b7f",
             "targetId": "b68a-5ded-65ac-98c"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "3e0f-57c7-79b7-77a8",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "infoGroups": [
@@ -17329,7 +17357,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 185
           },
           {
             "name": "Crusade Points",
@@ -18021,7 +18049,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 10
+                        "value": 5
                       },
                       {
                         "name": "Crusade Points",
@@ -18791,7 +18819,7 @@
                           {
                             "name": "pts",
                             "typeId": "51b2-306e-1021-d207",
-                            "value": 10
+                            "value": 5
                           },
                           {
                             "name": "Crusade Points",
@@ -21563,7 +21591,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 140,
+            "value": 150,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -21575,6 +21603,47 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "7d63-7b55-a632-6a10",
+                        "shared": true,
+                        "childName": "Repentia Squad"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -22711,7 +22780,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 125
           },
           {
             "name": "Crusade Points",
@@ -25891,7 +25960,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 75
           }
         ],
         "categoryLinks": [
@@ -26471,7 +26540,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 245
+            "value": 260
           },
           {
             "name": "Crusade Points",
@@ -29338,18 +29407,18 @@
             "targetId": "7cb5-dd6b-dd87-ad3b"
           },
           {
-            "name": "Sacred Command",
-            "id": "6180-19b4-15bc-d4fa",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "e8c6-0df9-48c0-7c29"
-          },
-          {
             "name": "Condemnatory Psalms",
             "id": "90af-7fe6-5c73-7189",
             "hidden": false,
             "type": "profile",
             "targetId": "fae1-d802-ca71-8a55"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "fcbf-0c41-f037-5094",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -29897,6 +29966,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "d29e-6553-723c-5067"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "8a27-ac1b-1477-e431"
           }
         ],
         "infoGroups": [
@@ -35051,6 +35134,47 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "e286-849d-8f74-75e6",
+                        "shared": true,
+                        "childName": "Celestian Insidiants"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -37627,6 +37751,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "9bf4-280f-bbe2-6fbb"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "4fc8-f3ee-3d63-0dcf",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -37727,7 +37858,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 155
           },
           {
             "name": "Crusade Points",
@@ -52246,7 +52377,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 10
+                    "value": 15
                   },
                   {
                     "name": "Crusade Points",

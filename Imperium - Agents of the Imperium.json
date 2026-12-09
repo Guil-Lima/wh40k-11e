@@ -584,7 +584,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           }
         ],
         "modifiers": [
@@ -700,7 +700,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -1284,7 +1284,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           }
         ],
         "categoryLinks": [
@@ -1847,7 +1847,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           }
         ],
         "categoryLinks": [
@@ -5096,7 +5096,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 80
           }
         ],
         "categoryLinks": [
@@ -7907,7 +7907,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 80
           }
         ],
         "modifiers": [
@@ -9687,7 +9687,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           }
         ],
         "categoryLinks": [
@@ -10997,6 +10997,13 @@
             "type": "profile",
             "id": "59ba-7984-7233-ab7f",
             "targetId": "730a-dcfd-f2aa-cdd6"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "f60b-8e32-2b3b-33f8",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "profiles": [
@@ -11509,6 +11516,13 @@
             "type": "rule",
             "id": "9d3c-500e-8eaa-1527",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "8360-5587-5507-9033",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "profiles": [
@@ -11573,12 +11587,12 @@
           {
             "characteristics": [
               {
-                "$text": "Each time your opponent gains a CP as the result of an ability, roll one D6: on a 2+, you also gain 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Spy Network",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -12072,6 +12086,13 @@
             "type": "rule",
             "id": "21ec-a2bd-f775-36ee",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "c17d-dc64-eecf-f1ae",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "profiles": [
@@ -13009,11 +13030,11 @@
             "targetId": "b4dd-3e1f-41cb-218f"
           },
           {
-            "name": "Power of the Rosette",
+            "name": "Strategic Commander",
             "hidden": false,
-            "type": "profile",
-            "id": "e20-46fe-896a-6a6f",
-            "targetId": "45a6-4631-f66e-3ca2"
+            "type": "rule",
+            "id": "8931-e19c-2851-f4da",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -13112,6 +13133,20 @@
             "typeName": "Unit",
             "hidden": false,
             "id": "82ca-9509-a837-71ca"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "c778-93f3-3ddf-3a7e"
           }
         ],
         "selectionEntryGroups": [
@@ -26451,7 +26486,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -28766,7 +28801,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           }
         ],
         "categoryLinks": [
@@ -29414,6 +29449,22 @@
           }
         ],
         "modifiers": [
+          {
+            "type": "set",
+            "value": 115,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "notInstanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "b00-cd86-4b4c-97ba",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
           {
             "type": "increment",
             "value": 10,
@@ -50296,6 +50347,13 @@
             "id": "45e7-8529-529c-deb9",
             "targetId": "ab1c-1334-d1cc-08df",
             "primary": false
+          },
+          {
+            "name": "Captain",
+            "hidden": false,
+            "id": "9f8d-672b-67b6-9001",
+            "targetId": "2d7f-1892-2fd0-e29c",
+            "primary": false
           }
         ],
         "infoLinks": [
@@ -50319,6 +50377,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "9bf4-280f-bbe2-6fbb"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "e4cd-d46b-d7a6-7166",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "profiles": [
@@ -50840,6 +50905,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "7f10-badc-6eb2-c3f5",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "costs": [
@@ -61851,6 +61923,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "58c1-ec7a-74f5-26b9"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "7528-fd2e-72b9-3590",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "costs": [
@@ -63240,7 +63319,7 @@
     ],
     "sharedRules": [
       {
-        "description": "If your Army Faction is ^^**AGENTS OF THE IMPERIUM**^^, then in the Select Detachment Rules step, you can select one of the available Detachments from this book as normal.\n\nIf your Army Faction is not ^^**AGENTS OF THE IMPERIUM**^^, but every model in your army has the ^^**IMPERIUM**^^ keyword, you can include ^^**AGENTS OF THE IMPERIUM**^^ units in your army even if they do not have the Faction keyword you selected in the Select Army Faction step. In this case, the maximum number of ^^**AGENTS OF THE IMPERIUM**^^ units you can include in your army depends on the battle size, as shown below.\n\n BATTLE SIZE **RETINUE UNITS** **CHARACTER UNITS** **REQUISITIONED UNITS**\n Incursion **1** **1** **1**\n Strike Force **2** **2** **1**\n Onslaught **3** **3** **2**\n\nNote that you can include AGENTS OF THE IMPERIUM DEDICATED TRANSPORT units in such an army as normal, but each unit must start the battle with one or more units embarked within it, or it cannot be deployed for that battle and will count as having been destroyed during the first battle round.",
+        "description": "If your Army Faction is ^^**AGENTS OF THE IMPERIUM**^^, then in the Select Detachment Rules step, you can select one or more of the available Detachments as normal.\n\nIf your Army Faction is not ^^**AGENTS OF THE IMPERIUM**^^, but every model in your army has the ^^**IMPERIUM**^^ keyword, you can include ^^**AGENTS OF THE IMPERIUM**^^ units in your army even if they do not have the Faction keyword you selected in the Select Army Faction step. In this case, the maximum number of ^^**AGENTS OF THE IMPERIUM**^^ units you can include in your army depends on the battle size, as shown below.\n\n BATTLE SIZE **RETINUE UNITS** **CHARACTER UNITS** **REQUISITIONED UNITS**\n Incursion **1** **1** **1**\n Strike Force **2** **2** **1**\n Onslaught **3** **3** **2**\n\nNote that you can include AGENTS OF THE IMPERIUM DEDICATED TRANSPORT units in such an army as normal, but each unit must start the battle with one or more units embarked within it, or it cannot be deployed for that battle and will count as having been destroyed during the first battle round.",
         "modifiers": [
           {
             "conditions": [

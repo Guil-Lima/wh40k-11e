@@ -8060,7 +8060,7 @@
                               {
                                 "name": "pts",
                                 "typeId": "51b2-306e-1021-d207",
-                                "value": 5
+                                "value": 10
                               }
                             ]
                           }
@@ -8867,7 +8867,7 @@
                               {
                                 "name": "pts",
                                 "typeId": "51b2-306e-1021-d207",
-                                "value": 5
+                                "value": 10
                               }
                             ]
                           }
@@ -9131,7 +9131,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 380,
+            "value": 400,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -19842,7 +19842,16 @@
                 "import": true,
                 "name": "Intercessor w/ heavy bolt pistol and Jump Pack",
                 "hidden": false,
-                "id": "13c9-7b74-3736-15b4"
+                "id": "13c9-7b74-3736-15b4",
+                "categoryLinks": [
+                  {
+                    "name": "Tacticus",
+                    "hidden": false,
+                    "id": "1246-f863-f64a-7567",
+                    "targetId": "5179-8ede-45e3-49a2",
+                    "primary": false
+                  }
+                ]
               },
               {
                 "entryLinks": [
@@ -20119,6 +20128,15 @@
                 ],
                 "constraints": [
                   {
+                    "type": "min",
+                    "value": 5,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "8db5-24e6-4813-31bc-min",
+                    "includeChildSelections": false
+                  },
+                  {
                     "type": "max",
                     "value": 5,
                     "field": "selections",
@@ -20178,7 +20196,16 @@
                 "import": true,
                 "name": "Heavy Intercessor w/ Jump Pack",
                 "hidden": false,
-                "id": "d773-5ee0-d647-efaa"
+                "id": "d773-5ee0-d647-efaa",
+                "categoryLinks": [
+                  {
+                    "name": "Gravis",
+                    "hidden": false,
+                    "id": "2b07-9a91-0a08-0fc4",
+                    "targetId": "81f0-f40e-c36c-5a30",
+                    "primary": false
+                  }
+                ]
               },
               {
                 "entryLinks": [
@@ -20317,7 +20344,16 @@
                 "import": true,
                 "name": "Intercessor w/ plasma pistol and Jump Pack",
                 "hidden": false,
-                "id": "cd78-e267-5f72-a2a2"
+                "id": "cd78-e267-5f72-a2a2",
+                "categoryLinks": [
+                  {
+                    "name": "Tacticus",
+                    "hidden": false,
+                    "id": "7481-f6c3-97f7-9a57",
+                    "targetId": "5179-8ede-45e3-49a2",
+                    "primary": false
+                  }
+                ]
               }
             ],
             "name": "Unit Composition",

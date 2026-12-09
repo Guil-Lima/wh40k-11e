@@ -390,6 +390,13 @@
             "type": "rule",
             "id": "2a80-4ea2-fc93-5757",
             "targetId": "eeb6-c42-48f7-cc21"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "3541-080b-49ff-881e",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "profiles": [
@@ -931,6 +938,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "0865-974e-72e7-441e",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -1041,12 +1055,12 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Puretide's Teachings",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -2745,6 +2759,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "44be-15cf-973e-3320",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -3733,6 +3754,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "fc8a-8c24-bae9-cc1c"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "afeb-f6f6-a979-7109",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -4932,7 +4960,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 50
+            "value": 40
           }
         ],
         "infoLinks": [
@@ -5801,7 +5829,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 50
+            "value": 40
           }
         ],
         "modifierGroups": [
@@ -8993,7 +9021,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -17542,6 +17570,32 @@
             "type": "rule",
             "id": "d7a3-2e12-182c-78f1",
             "targetId": "4640-43e7-30b-215a"
+          },
+          {
+            "name": "Localised Stealth Projectors (Aura)",
+            "id": "d364-1fcd-2950-008d",
+            "hidden": false,
+            "targetId": "b2d8-1aa1-f125-d1ff",
+            "type": "profile",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "97bc-1349-fb9d-c04f",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Auxiliary Cadre"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "constraints": [
@@ -24510,7 +24564,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 190
+            "value": 180
           },
           {
             "name": "Crusade Points",
@@ -29515,7 +29569,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 20
+            "value": 85
           }
         ],
         "modifiers": [
@@ -31196,7 +31250,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 375
+            "value": 360
           },
           {
             "name": "Crusade Points",
@@ -52588,6 +52642,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "2f16-ccca-7d1e-6cc4"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "5b21-f5d8-20b0-c98a"
           }
         ],
         "infoLinks": [
@@ -52611,13 +52679,6 @@
             "id": "fda6-ef76-eb77-e9f7",
             "type": "rule",
             "targetId": "ada6-bac1-ffe0-d6f7"
-          },
-          {
-            "targetId": "f42-3984-7ed8-157",
-            "id": "b7a2-94c8-3f5a-4fd1",
-            "type": "profile",
-            "name": "War Leader",
-            "hidden": false
           },
           {
             "name": "Stealth",
@@ -61943,7 +62004,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 240
+            "value": 250
           },
           {
             "name": "Crusade Points",
@@ -67508,7 +67569,7 @@
           {
             "rules": [
               {
-                "description": "Friendly KROOT/VESPID STINGWINGS units have the following ability:\n**Harnessed Alien Instincts:** In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is **prey-marked**:\n\n- While a unit is **prey-marked**, that unit has +3\" detection range\n\nFriendly GHOSTKEEL BATTLESUIT/STEALTH BATTLESUITS units have the following ability:\n\n**Localised Stealth Projectors (Aura):** When a friendly ^^**KROOT/VESPID STINGWINGS**^^ unit within 6\" of this unit has shot, those attacks do not prevent that unit from being hidden.\nThis detachment has the AUXILIARIES tag and cannot be taken with another ^^**AUXILIARIES**^^ **detachment**.",
+                "description": "Friendly ^^**KROOT/VESPID STINGWINGS**^^ units have the following ability:\n\n**Harnessed Alien Instincts:** In your Shooting phase, this unit can select one visible enemy unit within 24\". That enemy unit is **prey-marked**:\n\n- While a unit is **prey-marked**, that unit has +3\" detection range.\n\nFriendly ^^**GHOSTKEEL BATTLESUIT/PATHFINDER TEAM/STEALTH BATTLESUITS**^^ units have the following ability:\n\n**Localised Stealth Projectors (Aura):** When a friendly ^^**KROOT/VESPID STINGWINGS**^^ unit within 9\" of this unit has shot, those attacks do not prevent that unit from being hidden.\n\nThis detachment has the AUXILIARIES tag and cannot be taken with another ^^**AUXILIARIES**^^ **detachment**.",
                 "name": "Integrated Command Structure",
                 "id": "eb32-1926-a607-c01c",
                 "hidden": false
@@ -82794,7 +82855,7 @@
           {
             "name": "Description",
             "typeId": "9b8f-694b-e5e-b573",
-            "$text": "In your Shooting phase, this unit can select one **visible** enemy unit within 12\". That enemy unit is **prey‑marked**:\n- While a unit is **prey‑marked**, that unit has +3\" **detection range**."
+            "$text": "In your Shooting phase, this unit can select one **visible** enemy unit within 24\". That enemy unit is **prey‑marked**:\n- While a unit is **prey‑marked**, that unit has +3\" **detection range**."
           }
         ],
         "comment": "Auxiliary Cadre detachment rule"
@@ -82809,7 +82870,7 @@
           {
             "name": "Description",
             "typeId": "9b8f-694b-e5e-b573",
-            "$text": "When a friendly **KROOT/VESPID STINGWINGS** unit within 6\" of this unit has shot, those attacks do not prevent that unit from being **hidden**."
+            "$text": "When a friendly **KROOT/VESPID STINGWINGS** unit within 9\" of this unit has shot, those attacks do not prevent that unit from being **hidden**."
           }
         ],
         "comment": "Auxiliary Cadre detachment rule"

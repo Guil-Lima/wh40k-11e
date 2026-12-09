@@ -100,6 +100,20 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "5862-3f6e-1151-0331"
           }
         ],
         "infoLinks": [
@@ -139,11 +153,11 @@
             "targetId": "86aa-437f-260b-5cad"
           },
           {
-            "name": "Will of the Hive Mind",
+            "name": "Strategic Commander",
             "hidden": false,
-            "type": "profile",
-            "id": "edb4-b975-82dc-c551",
-            "targetId": "13-98c1-d481-eb95"
+            "type": "rule",
+            "id": "37d6-192b-5373-2349",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -10199,7 +10213,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "D6+1",
+                "$text": "4",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -10209,12 +10223,12 @@
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
-                "$text": "7",
+                "$text": "8",
                 "name": "S",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
-                "$text": "-1",
+                "$text": "-2",
                 "name": "AP",
                 "typeId": "9ead-8a10-520-de15"
               },
@@ -10224,7 +10238,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Blast",
+                "$text": "Blast 2",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -10234,15 +10248,6 @@
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons"
-          }
-        ],
-        "infoLinks": [
-          {
-            "id": "8def-543c-9b61-3f4a",
-            "name": "Blast",
-            "hidden": false,
-            "targetId": "6c1f-1cf7-ff25-c99e",
-            "type": "rule"
           }
         ],
         "costs": [
@@ -10266,7 +10271,16 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "upgrade"
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Blast",
+            "hidden": false,
+            "type": "rule",
+            "id": "a859-ab6d-4ddb-037a",
+            "targetId": "6c1f-1cf7-ff25-c99e"
+          }
+        ]
       },
       {
         "profiles": [
@@ -10278,7 +10292,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "D3",
+                "$text": "2",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -10288,22 +10302,22 @@
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
-                "$text": "9",
+                "$text": "12",
                 "name": "S",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
-                "$text": "-2",
+                "$text": "-3",
                 "name": "AP",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
-                "$text": "3",
+                "$text": "D3+3",
                 "name": "D",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Blast",
+                "$text": "-",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -10313,15 +10327,6 @@
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons"
-          }
-        ],
-        "infoLinks": [
-          {
-            "id": "a401-8242-8687-ef8f",
-            "name": "Blast",
-            "hidden": false,
-            "targetId": "6c1f-1cf7-ff25-c99e",
-            "type": "rule"
           }
         ],
         "costs": [
@@ -15334,121 +15339,6 @@
                     "shared": true,
                     "includeChildSelections": true,
                     "includeChildForces": false,
-                    "id": "aa15-16fb-2417-ba7",
-                    "type": "max"
-                  }
-                ],
-                "profiles": [
-                  {
-                    "characteristics": [
-                      {
-                        "$text": "**^^Tyranids Monster^^** only. Once per battle, when a Psychic Attack is allocated to the bearer, it can use this ability. If it does, until the end of the phase, the bearer has the Feel No Pain 5+ ability against Psychic Attacks.",
-                        "name": "Description",
-                        "typeId": "9b8f-694b-e5e-b573"
-                      }
-                    ],
-                    "id": "9ea8-c4dd-d536-1929",
-                    "name": "Null Nodules",
-                    "hidden": false,
-                    "typeId": "9cc3-6d83-4dd3-9b64",
-                    "typeName": "Abilities"
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  },
-                  {
-                    "name": "Crusade Points",
-                    "typeId": "b03b-c239-15a5-da55",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Battle Honours",
-                    "typeId": "75bb-ded1-c86d-bdf0",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Experience",
-                    "typeId": "a623-fe74-1d33-cddf",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Weapon Modifications",
-                    "typeId": "716d-91b7-d55a-1022",
-                    "value": 0
-                  },
-                  {
-                    "name": "Blackstone Fragments",
-                    "typeId": "ac6b-ced3-9b5e-9a6e",
-                    "value": 0
-                  },
-                  {
-                    "name": "Detachment Points",
-                    "typeId": "82ae-1066-5107-6ae0",
-                    "value": 0
-                  },
-                  {
-                    "name": "Enhancements",
-                    "typeId": "f759-1bc4-cb3a-f0d2",
-                    "value": 1
-                  }
-                ],
-                "id": "a871-eedb-51f1-d830",
-                "name": "Null Nodules",
-                "hidden": false,
-                "collective": false,
-                "import": true,
-                "type": "upgrade"
-              },
-              {
-                "modifiers": [
-                  {
-                    "conditionGroups": [
-                      {
-                        "conditions": [
-                          {
-                            "field": "selections",
-                            "scope": "ancestor",
-                            "value": 1,
-                            "percentValue": false,
-                            "shared": true,
-                            "includeChildSelections": true,
-                            "includeChildForces": true,
-                            "childId": "9693-cf84-fe69-37a9",
-                            "type": "notInstanceOf"
-                          },
-                          {
-                            "field": "selections",
-                            "scope": "ancestor",
-                            "value": 1,
-                            "percentValue": false,
-                            "shared": true,
-                            "includeChildSelections": true,
-                            "includeChildForces": true,
-                            "childId": "d1d8-6ae0-1be7-e9e",
-                            "type": "notInstanceOf"
-                          }
-                        ],
-                        "type": "or"
-                      }
-                    ],
-                    "type": "set",
-                    "field": "hidden",
-                    "value": true
-                  }
-                ],
-                "constraints": [
-                  {
-                    "field": "selections",
-                    "scope": "roster",
-                    "value": 1,
-                    "percentValue": false,
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "includeChildForces": false,
                     "id": "2e4d-3dd4-3ec4-87e0",
                     "type": "max"
                   }
@@ -15572,7 +15462,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "**^^Tyranids Monster^^** only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 3+, do not remove it from play. It can fight after the attacking model's unit has finished making its attacks, and is then removed from play.",
+                        "$text": "**^^Tyranids Monster^^** only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play. It can fight after the attacking model's unit has finished making its attacks, and is then removed from play.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -22924,7 +22814,7 @@
                       {
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573",
-                        "$text": "The broodmind bond between this Patriarch and its Purestrain spawn is so strong that it can virtually wield them like its own vicious talons.\n\nPATRIARCH model only. This unit's attacks can re-roll wound rolls of 1."
+                        "$text": "The broodmind bond between this Patriarch and its Purestrain spawn is so strong that it can virtually wield them like its own vicious talons.\n\nPATRIARCH model only. This unit's attacks can:\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1."
                       }
                     ],
                     "name": "Talons of the Sire",
@@ -23580,7 +23470,7 @@
               {
                 "name": "Detachment Points",
                 "typeId": "82ae-1066-5107-6ae0",
-                "value": 2
+                "value": 1
               }
             ]
           },
@@ -27813,7 +27703,7 @@
           {
             "rules": [
               {
-                "description": "Add 1 to Charge rolls made for **^^Aberrants^^**, **^^Biophagus^^** and **^^Purestrain Genestealers^^** units from your army. In addition, each time such a unit is selected to fight, if it made a Charge move this turn, until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by the models in that unit.",
+                "description": "Add 1 to Charge rolls made for **^^Aberrants^^**, **^^Biophagus^^** and **^^Purestrain Genestealers^^** units from your army. In addition, each time such a unit is selected to fight, if it made a Charge move this turn, until the end of the phase, that unit’s melee attacks have **[SUSTAINED HITS 1]**.",
                 "name": "Hypermorphic Fury",
                 "id": "0a4d-88d1-161e-213b",
                 "hidden": false
@@ -34450,6 +34340,163 @@
                 "scope": "parent",
                 "shared": true,
                 "id": "pa27-82ea-24da-4a32"
+              }
+            ]
+          },
+          {
+            "name": "Crusher Stampede Upgrades",
+            "id": "4c1d-8c87-3dcf-0236",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "id": "6c8f-1390-414f-56b9",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "2070-d263-505a-48cc",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "includeChildForces": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "6a97-3500-9629-ef6f"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "shared": true,
+                    "id": "aa15-16fb-2417-ba7",
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "Compound ocular biomorphs and thermosensory organs enhance the ranged accuracy of these monstrous organisms.\n\nCARNIFEXES unit only. This unit has +1 BS.",
+                        "name": "Description",
+                        "typeId": "9b8f-694b-e5e-b573"
+                      }
+                    ],
+                    "id": "9ea8-c4dd-d536-1929",
+                    "name": "Enhanced Senses",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 10
+                  },
+                  {
+                    "name": "Crusade Points",
+                    "typeId": "b03b-c239-15a5-da55",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Battle Honours",
+                    "typeId": "75bb-ded1-c86d-bdf0",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Experience",
+                    "typeId": "a623-fe74-1d33-cddf",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Weapon Modifications",
+                    "typeId": "716d-91b7-d55a-1022",
+                    "value": 0
+                  },
+                  {
+                    "name": "Blackstone Fragments",
+                    "typeId": "ac6b-ced3-9b5e-9a6e",
+                    "value": 0
+                  },
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 0
+                  }
+                ],
+                "id": "a871-eedb-51f1-d830",
+                "name": "Enhanced Senses",
+                "hidden": false,
+                "collective": false,
+                "import": true,
+                "type": "upgrade"
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "lessThan",
+                        "value": 1,
+                        "field": "forces",
+                        "scope": "roster",
+                        "childId": "cac3-71d1-ea4b-795d",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      },
+                      {
+                        "type": "lessThan",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "roster",
+                        "childId": "850e-bee1-4845-820d",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "b422-1d1b-43bd-1fee"
               }
             ]
           }

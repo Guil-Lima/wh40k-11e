@@ -2899,7 +2899,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time an attack is allocated to this model, if the Strength characteristic of that attack is greater than the Toughness characteristic of this model, subtract 1 from the Wound roll.",
+                "$text": "Attacks that target this unit with a **S** greater than this unit's **T** have -1 to wound rolls.\n\n(Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ InSv.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -2929,7 +2929,7 @@
           {
             "characteristics": [
               {
-                "$text": "3+",
+                "$text": "4+",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -3320,7 +3320,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 415
+            "value": 385
           },
           {
             "name": "Crusade Points",
@@ -4477,7 +4477,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 200
+            "value": 210
           }
         ],
         "constraints": [
@@ -5458,7 +5458,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -6327,7 +6327,7 @@
         "modifiers": [
           {
             "type": "increment",
-            "value": 10,
+            "value": 15,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -6373,7 +6373,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -8678,7 +8678,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 135
           },
           {
             "name": "Crusade Points",
@@ -10709,7 +10709,7 @@
                 "localConditionGroups": [
                   {
                     "type": "atLeast",
-                    "value": 2,
+                    "value": 1,
                     "scope": "parent",
                     "field": "selections",
                     "includeChildSelections": true,
@@ -11836,7 +11836,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 380,
+            "value": 400,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -18600,6 +18600,23 @@
           }
         ],
         "modifiers": [
+          {
+            "type": "set",
+            "value": 400,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "48fb-ebd6-dd17-729b",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
           {
             "conditions": [
               {

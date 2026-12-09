@@ -10494,7 +10494,7 @@
                   {
                     "name": "Detachment Points",
                     "typeId": "82ae-1066-5107-6ae0",
-                    "value": 3
+                    "value": 2
                   }
                 ],
                 "constraints": [
@@ -10860,7 +10860,7 @@
                   {
                     "name": "Detachment Points",
                     "typeId": "82ae-1066-5107-6ae0",
-                    "value": 3
+                    "value": 2
                   }
                 ],
                 "constraints": [
@@ -11027,10 +11027,10 @@
                     "primary": false
                   },
                   {
-                    "name": "Disruption",
+                    "name": "Reconnaissance",
                     "hidden": false,
-                    "id": "40e2-6e64-390d-c23b",
-                    "targetId": "ecf8-cf72-7d5b-1b5b",
+                    "id": "5970-8e7a-3867-0dca",
+                    "targetId": "b4a7-5083-fe94-4d24",
                     "primary": false
                   }
                 ]
@@ -11083,7 +11083,7 @@
                   {
                     "name": "Detachment Points",
                     "typeId": "82ae-1066-5107-6ae0",
-                    "value": 3
+                    "value": 2
                   }
                 ],
                 "constraints": [
@@ -11099,10 +11099,10 @@
                 ],
                 "categoryLinks": [
                   {
-                    "name": "Disruption",
+                    "name": "Purge the Foe",
                     "hidden": false,
-                    "id": "1861-6588-228b-7a8c",
-                    "targetId": "ecf8-cf72-7d5b-1b5b",
+                    "id": "d40d-9b5a-bb33-9449",
+                    "targetId": "6fe0-3dbe-f7e0-10bb",
                     "primary": false
                   }
                 ]
@@ -11255,10 +11255,10 @@
                 ],
                 "categoryLinks": [
                   {
-                    "name": "Disruption",
+                    "name": "Purge the Foe",
                     "hidden": false,
-                    "id": "40af-bd0b-294f-a966",
-                    "targetId": "ecf8-cf72-7d5b-1b5b",
+                    "id": "7f70-c4b2-d6d1-8138",
+                    "targetId": "6fe0-3dbe-f7e0-10bb",
                     "primary": false
                   }
                 ]
@@ -11669,11 +11669,11 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Each time this model makes a Dark Pact and does not fail the resulting **leadership roll**, if the result of that roll was 7+, you gain 1CP."
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP."
               }
             ],
             "id": "c6c6-4956-b0e4-8e3c",
-            "name": "Dark Destiny",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -11756,6 +11756,13 @@
             "hidden": false,
             "targetId": "fd69-68cc-5d63-c84d",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "2e8a-3ed9-59bd-8b21",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -12323,6 +12330,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "8fd5-ca60-9a06-2087",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -12669,7 +12683,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           }
         ],
         "selectionEntryGroups": [
@@ -12835,6 +12849,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "9bf4-280f-bbe2-6fbb"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "bb07-ad54-026f-85f3",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -13328,6 +13349,13 @@
             "hidden": false,
             "targetId": "fd69-68cc-5d63-c84d",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "65cd-354a-7dd5-eac7",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -14173,6 +14201,13 @@
             "hidden": false,
             "targetId": "fd69-68cc-5d63-c84d",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "6216-4e35-b75d-6e11",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -16127,7 +16162,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "constraints": [
@@ -17215,6 +17250,20 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "6b5c-9fdf-404f-d47b"
           }
         ],
         "infoLinks": [
@@ -17233,11 +17282,11 @@
             "type": "rule"
           },
           {
-            "name": "Lord of Chaos",
+            "name": "Strategic Commander",
             "hidden": false,
-            "type": "profile",
-            "id": "6160-6e0a-1a69-754c",
-            "targetId": "73e9-284e-fd62-4056"
+            "type": "rule",
+            "id": "939d-029b-2a44-f7e8",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -18131,6 +18180,20 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "1176-b23d-4bad-2716"
           }
         ],
         "infoLinks": [
@@ -18149,18 +18212,18 @@
             "type": "rule"
           },
           {
-            "name": "Lord of Chaos",
-            "hidden": false,
-            "type": "profile",
-            "id": "212c-24f1-8f4-68f3",
-            "targetId": "73e9-284e-fd62-4056"
-          },
-          {
             "name": "Deep Strike",
             "id": "9c6e-4893-75b5-b422",
             "hidden": false,
             "type": "rule",
             "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "f5cf-357a-131c-78b0",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -18406,12 +18469,12 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "0",
+                            "$text": "-1",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -20246,12 +20309,12 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "0",
+                            "$text": "-1",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -20873,6 +20936,13 @@
             "hidden": false,
             "targetId": "fd69-68cc-5d63-c84d",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "5806-a82c-a0d3-313b",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -23715,12 +23785,12 @@
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "S",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
-                "$text": "0",
+                "$text": "-1",
                 "name": "AP",
                 "typeId": "9ead-8a10-520-de15"
               },
@@ -26475,7 +26545,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 180,
+            "value": 165,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -28681,7 +28751,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           }
         ],
         "modifierGroups": [
@@ -30968,7 +31038,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 370,
+            "value": 390,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -30985,7 +31055,7 @@
           },
           {
             "type": "increment",
-            "value": 30,
+            "value": 40,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -32812,12 +32882,12 @@
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "S",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
-                "$text": "0",
+                "$text": "-1",
                 "name": "AP",
                 "typeId": "9ead-8a10-520-de15"
               },
@@ -33381,7 +33451,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -34269,7 +34339,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -34538,7 +34608,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 280,
+            "value": 260,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -36027,7 +36097,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 130
           }
         ],
         "modifierGroups": [
@@ -38859,7 +38929,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 75
           }
         ],
         "modifierGroups": [
@@ -39218,7 +39288,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 225,
+            "value": 210,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -40857,7 +40927,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -41833,7 +41903,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 115
           },
           {
             "name": "Crusade Points",
@@ -43672,7 +43742,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 125
           },
           {
             "name": "Crusade Points",
@@ -44634,7 +44704,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -45282,6 +45352,13 @@
             "hidden": false,
             "targetId": "7cb5-dd6b-dd87-ad3b",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "e6d0-3d4c-051e-b17b",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -51867,7 +51944,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 130
           },
           {
             "name": "Crusade Points",
@@ -52926,7 +53003,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 145
+            "value": 135
           }
         ],
         "modifierGroups": [
@@ -53616,7 +53693,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 180
+            "value": 170
           }
         ],
         "modifierGroups": [
@@ -57269,7 +57346,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 155
           },
           {
             "name": "Crusade Points",
@@ -58649,7 +58726,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 75
           }
         ],
         "modifierGroups": [
@@ -68218,12 +68295,12 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "0",
+                            "$text": "-1",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -76439,12 +76516,12 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "0",
+                            "$text": "-1",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -84687,12 +84764,12 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "0",
+                            "$text": "-1",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -88657,6 +88734,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "c7c1-daef-4791-caed"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "8cc1-fe0b-3042-e68c"
           }
         ],
         "infoLinks": [
@@ -88675,18 +88766,18 @@
             "type": "rule"
           },
           {
-            "name": "Lord of Chaos",
-            "id": "7487-5b8-e9a0-cbad",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "73e9-284e-fd62-4056"
-          },
-          {
             "name": "Dark Pacts",
             "id": "cfd3-2a58-ef1a-f1ba",
             "hidden": false,
             "targetId": "fd69-68cc-5d63-c84d",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "70e3-efc7-723d-e99d",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "selectionEntryGroups": [
@@ -89151,7 +89242,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -97385,7 +97476,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 140
           },
           {
             "name": "Crusade Points",
@@ -98790,7 +98881,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -98821,7 +98912,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 220,
+            "value": 200,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -99034,6 +99125,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "73de-073e-e5fb-2beb",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "profiles": [
@@ -102330,7 +102428,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -102692,7 +102790,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -103786,6 +103884,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "602f-5e11-e255-f678",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "entryLinks": [
@@ -109706,7 +109811,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "HERETIC ASTARTES INFANTRY model only. At the start of your Command phase, you can select one other ^^**HERETIC ASTARTES INFANTRY CHARACTER**^^ model from your army (excluding EPIC HEROES). Until the start of your next Command phase, the bearer gains the ^^**PSYKER**^^ keyword, and replace the bearer’s datasheet abilities with the datasheet abilities of the ^^**CHARACTER**^^ you selected.",
+                    "$text": "HERETIC ASTARTES INFANTRY model only. (Once per battle, per army) At the start of the first battle round, you can use this ability. If you do, select one other friendly ^^**HERETIC ASTARTES CHARACTER**^^ model: that model is soul-linked until the end of the battle. When this model is destroyed, if a friendly soul-linked model is on the battlefield, at the end of the phase, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged, with 3 wounds remaining, and that friendly model is no longer soul-linked.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -125906,12 +126011,12 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "4",
+                        "$text": "5",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "0",
+                        "$text": "-1",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
