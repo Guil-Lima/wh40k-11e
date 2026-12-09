@@ -8224,6 +8224,13 @@
             "type": "rule",
             "id": "392b-d21e-7a78-16d5",
             "targetId": "e68b-b42f-6f7c-4670"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "5d63-f31e-a756-2f2e",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -8475,7 +8482,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 330
+            "value": 350
           },
           {
             "name": "Crusade Points",
@@ -9104,6 +9111,13 @@
             "hidden": false,
             "targetId": "7cb5-dd6b-dd87-ad3b",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "93f6-172f-1003-a06a",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -9646,12 +9660,12 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle round, one model from your army with this ability can use it when a friendly WORLD EATERS unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Direct the Slaughter",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -9679,6 +9693,13 @@
             "type": "rule",
             "id": "fe1b-14fd-b42f-2bbf",
             "targetId": "e68b-b42f-6f7c-4670"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "702a-ac6c-6a07-a32a",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -9786,7 +9807,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 200
+            "value": 180
           },
           {
             "name": "Crusade Points",
@@ -10467,6 +10488,13 @@
             "type": "rule",
             "id": "41de-78e-b9aa-66f1",
             "targetId": "e68b-b42f-6f7c-4670"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "b56b-d121-e4e2-37a5",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -11276,6 +11304,13 @@
             "type": "rule",
             "id": "87e8-46cb-9300-fc4",
             "targetId": "e68b-b42f-6f7c-4670"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "9636-57c6-8795-9d19",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -11366,7 +11401,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -12681,6 +12716,23 @@
         "modifiers": [
           {
             "type": "set",
+            "value": 340,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 11,
+                "field": "selections",
+                "scope": "f909-00c7-8ba4-018a",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
             "value": 4,
             "field": "95ca-220b-459e-826c",
             "conditions": [
@@ -12693,23 +12745,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "set",
-            "value": 330,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 11,
-                "field": "selections",
-                "scope": "f909-00c7-8ba4-018a",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
               }
             ]
           }
@@ -13435,7 +13470,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 180
           },
           {
             "name": "Crusade Points",
@@ -14187,6 +14222,64 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 350,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "45f6-8429-a1d9-2a51",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "45f6-8429-a1d9-2a51",
+                        "shared": true,
+                        "childName": "Chaos Terminators"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditionGroups": [
               {
                 "conditionGroups": [
@@ -14374,63 +14467,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "set",
-            "value": 350,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 6,
-                "field": "selections",
-                "scope": "45f6-8429-a1d9-2a51",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 10,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "45f6-8429-a1d9-2a51",
-                        "shared": true,
-                        "childName": "Chaos Terminators"
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           }
@@ -16560,23 +16596,6 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 2,
-            "field": "0ce0-ebde-7eb7-c6ac",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "set",
             "value": 120,
             "field": "51b2-306e-1021-d207",
             "conditions": [
@@ -16589,6 +16608,23 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "0ce0-ebde-7eb7-c6ac",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -18451,23 +18487,6 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 2,
-            "field": "8ece-4482-3679-cdf4",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "set",
             "value": 250,
             "field": "51b2-306e-1021-d207",
             "conditions": [
@@ -18505,8 +18524,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -18520,6 +18540,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "8ece-4482-3679-cdf4",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -19223,24 +19260,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 2,
-            "field": "c03a-27d6-373b-d628",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "set",
-            "value": 260,
+            "value": 270,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -19277,8 +19297,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -19292,6 +19313,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "c03a-27d6-373b-d628",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -19674,7 +19712,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 135
           },
           {
             "name": "Crusade Points",
@@ -20726,23 +20764,6 @@
         "type": "model",
         "modifiers": [
           {
-            "type": "set",
-            "value": 2,
-            "field": "1f9c-7c84-c0c3-bcfb",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
             "type": "increment",
             "value": 20,
             "field": "51b2-306e-1021-d207",
@@ -20764,8 +20785,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -20779,6 +20801,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "1f9c-7c84-c0c3-bcfb",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -21935,23 +21974,6 @@
         "type": "model",
         "modifiers": [
           {
-            "type": "set",
-            "value": 2,
-            "field": "7fd1-40ba-0386-c5e4",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
             "type": "increment",
             "value": 10,
             "field": "51b2-306e-1021-d207",
@@ -21973,8 +21995,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -21988,6 +22011,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "7fd1-40ba-0386-c5e4",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -23029,23 +23069,6 @@
         "type": "model",
         "modifiers": [
           {
-            "type": "set",
-            "value": 2,
-            "field": "40c5-de47-1748-5066",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
             "type": "increment",
             "value": 10,
             "field": "51b2-306e-1021-d207",
@@ -23067,8 +23090,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -23082,6 +23106,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "40c5-de47-1748-5066",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -23190,7 +23231,7 @@
           {
             "characteristics": [
               {
-                "$text": "At the end of your opponent's Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model; this model can then either:\n■ Shoot at that unit, but only if it is an eligible target.\n■ Declare a charge. This unit must end that charge move engaged with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn).",
+                "$text": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that charge move engaged with the enemy unit you selected.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -23627,7 +23668,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -24020,7 +24061,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   }
@@ -24552,23 +24593,6 @@
         "type": "model",
         "modifiers": [
           {
-            "type": "set",
-            "value": 2,
-            "field": "dfe6-419c-bb1e-5fc7",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
             "type": "increment",
             "value": 40,
             "field": "51b2-306e-1021-d207",
@@ -24590,8 +24614,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -24605,6 +24630,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "dfe6-419c-bb1e-5fc7",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -24864,7 +24906,14 @@
                         "id": "d96a-851e-455a-ec36",
                         "collective": false,
                         "targetId": "a58b-974d-14a0-ece2",
-                        "type": "selectionEntry"
+                        "type": "selectionEntry",
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          }
+                        ]
                       }
                     ],
                     "costs": [
@@ -25115,7 +25164,14 @@
                         "id": "97c3-e31e-4ea7-569d",
                         "collective": false,
                         "targetId": "a58b-974d-14a0-ece2",
-                        "type": "selectionEntry"
+                        "type": "selectionEntry",
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          }
+                        ]
                       }
                     ],
                     "costs": [
@@ -25222,7 +25278,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -25483,23 +25539,6 @@
         "type": "model",
         "modifiers": [
           {
-            "type": "set",
-            "value": 2,
-            "field": "2f95-b866-ca01-897d",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
             "type": "increment",
             "value": 15,
             "field": "51b2-306e-1021-d207",
@@ -25521,8 +25560,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -25536,6 +25576,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "2f95-b866-ca01-897d",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -25662,7 +25719,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 5
+            "value": 0
           }
         ],
         "infoLinks": [
@@ -28070,7 +28127,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 155
           },
           {
             "name": "Crusade Points",
@@ -29175,23 +29232,6 @@
         "type": "model",
         "modifiers": [
           {
-            "type": "set",
-            "value": 2,
-            "field": "f3fe-d895-183f-355e",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
             "type": "increment",
             "value": 10,
             "field": "51b2-306e-1021-d207",
@@ -29213,8 +29253,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -29228,6 +29269,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "f3fe-d895-183f-355e",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -29324,7 +29382,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "In your opponent's Movement phase, each time an enemy unit is set up or ends a Normal, Advance or Fall Back move within 8\" of this model, any units embarked within it can disembark."
+                "$text": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this model, units embarked within this model can make a disembark move using the rapid disembark mode."
               }
             ],
             "id": "d170-6fa7-f88c-f888",
@@ -29626,7 +29684,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -29852,6 +29910,47 @@
         "type": "model",
         "modifiers": [
           {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 3,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "e849-ce40-ee43-7623",
+                        "shared": true,
+                        "childName": "Chaos Rhino"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "type": "set",
             "value": 4,
             "field": "4948-64ff-2ada-a602",
@@ -29867,46 +29966,6 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
-          },
-          {
-            "conditionGroups": [
-              {
-                "localConditionGroups": [
-                  {
-                    "conditions": [
-                      {
-                        "childId": "any",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "before",
-                        "value": 1
-                      },
-                      {
-                        "childId": "e849-ce40-ee43-7623",
-                        "childName": "Chaos Rhino",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ],
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 3
-                  }
-                ],
-                "type": "and"
-              }
-            ],
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10
           }
         ]
       },
@@ -31662,23 +31721,6 @@
         "type": "model",
         "modifiers": [
           {
-            "type": "set",
-            "value": 2,
-            "field": "2094-1b2f-fef4-0276",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "d62d-db22-4893-4bc0",
-                "shared": true,
-                "includeChildSelections": true,
-                "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
             "type": "increment",
             "value": 30,
             "field": "51b2-306e-1021-d207",
@@ -31700,21 +31742,39 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "81e1-b212-69c1-308f",
+                        "childId": "836c-f65b-6bcb-9663",
                         "shared": true,
-                        "childName": "Forgefiend"
+                        "childName": "Khorne Lord of Skulls"
                       }
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "2094-1b2f-fef4-0276",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
               }
             ]
           }
@@ -31801,12 +31861,12 @@
                   {
                     "name": "Detachment Points",
                     "typeId": "82ae-1066-5107-6ae0",
-                    "value": 3
+                    "value": 2
                   }
                 ],
                 "rules": [
                   {
-                    "description": "Each time a ^^**World Eaters^^** unit from your army makes a Charge move, until the end of the turn, add 1 to the Attacks characteristic and add 2 to the Strength characteristic of melee weapons equipped by models in that unit.",
+                    "description": "Friendly ^^**WORLD EATERS**^^ units’ melee attacks have +1 **A**.",
                     "name": "Relentless Rage",
                     "id": "5fc9-9ee8-8657-65b6",
                     "hidden": false
@@ -31987,7 +32047,7 @@
               {
                 "rules": [
                   {
-                    "description": "Each time a ^^**Blood Legions^^** or ^^**World Eaters^^** unit from your army destroys an enemy unit, roll one D6; on a 3+, you gain 1 Blood Tithe point (BTP). At the start of the Command phase, you can spend 1 or more of your BTP to activate one of the following abilities until the end of the battle.\n\n\n**Enraged Abjuration [2BTP]**\n^^**Blood Legions^^** and ^^**World Eaters^^** models from your army have the Feel No Pain 5+ ability against Psychic Attacks and mortal wounds.\n\n\n**Daemonic Rage [3BTP]**\nMelee weapons equipped by ^^**Blood Legions^^** units from your army have the [Lance] ability.\n\n\n**Boon of Blood [4BTP]**\n^^**Blood Legions^^** units from your army have a 4+ invulnerable save.\n\n\n**Might of Khorne [5BTP]**\n^^**Blood Legions^^** units from your army gain the Blessings of Khorne ability.",
+                    "description": "Each time a Blood Legions or World Eaters unit from your army destroys an enemy unit, roll one D6: on a 3+, you gain 1 Blood Tithe point (BTP). At the start of the Command phase, you can spend one or more of your BTP to activate one of the following abilities until the end of the battle:\n\n- **Enraged Abjuration [2BTP]**\n^^**BLOOD LEGIONS**^^ and ^^**WORLD EATERS**^^ models from your army have the Feel No Pain 5+ ability against Psychic Attacks and mortal wounds.\n\n- **Daemonic Rage [3BTP]**\nMelee weapons equipped by ^^**BLOOD LEGIONS**^^ units from your army have the [lance] ability.\n\n- **Boon of Blood [4BTP]**\n^^**BLOOD LEGIONS**^^ units from your army have a 4+ invulnerable save.\n\n- **Might of Khorne [5BTP]**\n^^**BLOOD LEGIONS**^^ units from your army gain the Blessings of Khorne ability.\n\nRESTRICTIONS\nYou can include the Blood Legions units in your army. The combined points cost of such units you can include in your army is:\n\n**Incursion:** Up to 500 pts\n**Strike Force:** Up to 1000 pts\n**Onslaught:** Up to 1500 pts\n\nNo ^^**BLOOD LEGIONS**^^ model from your army can be your ^^**WARLORD**^^.",
                     "name": "Blood Tithe",
                     "id": "ece7-477d-069f-b782",
                     "hidden": false
@@ -37482,7 +37542,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 320
+            "value": 310
           },
           {
             "name": "Crusade Points",
@@ -37521,6 +37581,47 @@
           }
         ],
         "modifiers": [
+          {
+            "type": "increment",
+            "value": 15,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "4ad2-bd20-6dfe-776b",
+                        "shared": true,
+                        "childName": "Bloodthirster"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "conditionGroups": [
               {
@@ -37565,46 +37666,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 15,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "4ad2-bd20-6dfe-776b",
-                        "shared": true,
-                        "childName": "Bloodthirster"
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           }
@@ -38152,6 +38213,9 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 190,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -38160,14 +38224,51 @@
                 "scope": "e65f-c7c7-1d18-1a60",
                 "childId": "model",
                 "shared": true,
-                "percentValue": false,
                 "includeChildSelections": true,
-                "includeChildForces": false
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 190,
-            "field": "51b2-306e-1021-d207"
+            ]
+          },
+          {
+            "type": "increment",
+            "value": 20,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "e65f-c7c7-1d18-1a60",
+                        "shared": true,
+                        "childName": "Bloodcrushers"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "conditionGroups": [
@@ -38213,46 +38314,6 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 20,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "e65f-c7c7-1d18-1a60",
-                        "shared": true,
-                        "childName": "Bloodcrushers"
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           }
@@ -38718,6 +38779,9 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 150,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -38726,14 +38790,10 @@
                 "scope": "b657-1743-6e3a-0838",
                 "childId": "model",
                 "shared": true,
-                "percentValue": false,
                 "includeChildSelections": true,
-                "includeChildForces": false
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 150,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
             "conditionGroups": [
@@ -41421,7 +41481,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 15
+            "value": 10
           },
           {
             "name": "Crusade Points",
@@ -41534,7 +41594,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 15
+            "value": 10
           },
           {
             "name": "Crusade Points",
@@ -41633,7 +41693,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "Add 1 to the Attacks and Damage characteristics of melee weapons (excluding Extra Attacks weapons) equipped by the bearer.",
+                    "$text": "^^**WORLD EATERS**^^ model only. Add 1 to the Attacks and Damage characteristics of melee weapons (excluding Extra Attacks weapons) equipped by the bearer.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -41873,7 +41933,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "You can re-roll Charge rolls made for the bearer's unit. In addition, while the Unbridled Bloodlust Blessing of Khorne is active for your army, add 1 to Charge rolls made for the bearer's unit.",
+                    "$text": "^^**WORLD EATERS**^^ model only. You can re-roll Charge rolls made for the bearer’s unit. In addition, while the Unbridled Bloodlust Blessing of Khorne is active for your army, add 1 to Charge rolls made for the bearer’s unit.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -42000,7 +42060,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "Each time an attack is allocated to the bearer, subtract 1 from the Damage characteristic of that attack.",
+                    "$text": "^^**WORLD EATERS**^^ model only. Each time an attack is allocated to the bearer, subtract 1 from the Damage characteristic of that attack.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -42127,7 +42187,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "Each time you make a Blessings of Khorne roll, if the bearer is on the battlefield, you can re-roll up to 2 of the D6 rolled.",
+                    "$text": "^^**WORLD EATERS**^^ model only. Each time you make a Blessings of Khorne roll, if the bearer is on the battlefield, you can re-roll up to two of the D6 rolled.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -42285,7 +42345,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "Add 1 to the bearer's Toughness characteristic and the bearer has the Feel No Pain 5+ ability.",
+                    "$text": "World Eaters Monster model only. Add 1 to the bearer’s Toughness characteristic and the bearer has the Feel No Pain 5+ ability.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -42450,7 +42510,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "During the Declare Battle Formations step, the bearer can be attached to a ^^**Jakhals^^** or ^^**Goremongers^^** unit. If attached to a ^^**Goremongers^^** unit, the bearer has the Infiltrators ability.",
+                    "$text": "WORLD EATERS INFANTRY model only. The bearer has the Infiltrators ability.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -42577,7 +42637,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "Add 3\" to the range of the bearer's Aura abilities.",
+                    "$text": "World Eaters Monster model only. Add 3\" to the range of the bearers Aura abilities.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -42719,7 +42779,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "After both players have deployed their armies, select up to 3 ^^**Jakhals^^** and/or ^^**Goremongers^^** units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves, regardless of how many units are already in Strategic Reserves.",
+                    "$text": "World Eaters model only. After both players have deployed their armies, select up to three Jakhals and/or Goremongers units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves, regardless of how many units are already in Strategic Reserves.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -42845,7 +42905,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "During the Declare Battle Formations step, the bearer can be attached to a ^^**Bloodcrushers^^** or ^^**Flesh Hounds^^** unit. While leading one of these units, the bearer has the Deep Strike ability, and it has the ^^**Blood Legions^^** Faction keyword instead of the ^^**World Eaters^^** Faction keyword.",
+                    "$text": "LORD ON JUGGERNAUT model only. The bearer has the Deep Strike ability and it has the BLOOD LEGIONS Faction keyword instead of the ^^**WORLD EATERS**^^ Faction keyword.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -42984,7 +43044,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "The bearer has a Save characteristic of 2+. If the bearer is destroyed, you gain 1 Blood Tithe point.",
+                    "$text": "Blood Legions or World Eaters model only. The bearer has a Save characteristic of 2+. If the bearer is destroyed, you gain 1 Blood Tithe point.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -43102,7 +43162,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "While a friendly ^^**Blood Legions^^** unit is within 6\" of the bearer, that unit has the Blessings of Khorne ability. If the Might of Khorne ability is active for your army, then while a friendly ^^**Blood Legions^^** unit is within 6\" of the bearer, you can re-roll Battle-shock tests taken for that unit.",
+                    "$text": "World Eaters model only. While a friendly Blood Legions unit is within 6\" of the bearer, that unit has the Blessings of Khorne ability. If the Might of Khorne ability is active for your army, then while a friendly ^^**BLOOD LEGIONS**^^ unit is within 6\" of the bearer, you can re-roll Battle-shock tests taken for that unit.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -43229,7 +43289,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "Add 1 to the Attacks, Strength and Damage characteristics of the bearer's melee weapons. Each time the bearer's unit destroys an enemy unit with a melee attack, do not roll to gain a Blood Tithe point, you automatically gain 1 Blood Tithe point instead.",
+                    "$text": "World Eaters model only. Add 1 to the Attacks, Strength and Damage characteristics of the bearers melee weapons. Each time the bearer’s unit destroys an enemy unit with a melee attack, do not roll to gain a Blood Tithe point, you automatically gain 1 Blood Tithe point instead.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -43468,7 +43528,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "Each time a model in the bearer's unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+, instead of only a 6.",
+                    "$text": "World Eaters Daemon model only. Each time a model in the bearer’s unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+, instead of only a 6.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -43610,7 +43670,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "Each time the bearer's unit destroys an enemy unit, roll one D6: on a 4+, you gain 1CP.",
+                    "$text": "World Eaters Daemon model only. Each time the bearer’s unit destroys an enemy unit, roll one D6: on a 4+, you gain 1CP.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -43752,7 +43812,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "The bearer's Deadly Demise ability inflicts mortal wounds on a D6 roll of 2+ instead of on a 6. In addition, the bearer has the Deadly Demise D3+1 ability, instead of the Deadly Demise D3 ability.",
+                    "$text": "World Eaters Daemon model only. The bearer’s Deadly Demise ability inflicts mortal wounds on a D6 roll of 2+ instead of on a 6. In addition, the bearer has the Deadly Demise D3+1 ability, instead of the Deadly Demise D3 ability.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -43894,7 +43954,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "Each time the bearer's unit makes a Brazen Fury move, it is treated as having rolled a 6 for the distance the unit can be moved.",
+                    "$text": "Slaughterbound model only. Each time the bearer’s unit makes a Brazen Fury move, it is treated as having rolled a 6 for the distance the unit can be moved.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -44021,7 +44081,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "In the Declare Battle Formations step, if the bearer starts the battle embarked within a ^^**Dedicated Transport^^**, that ^^**Dedicated Transport^^** has the Scouts 9\" ability.",
+                    "$text": "World Eaters model only. In the Declare Battle Formations step, if the bearer starts the battle embarked within a Dedicated Transport, that ^^**DEDICATED TRANSPORT**^^ has the Scouts 9\" ability.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -44273,7 +44333,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "Once per battle, at the start of the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer's unit has the Fights First ability.",
+                    "$text": "World Eaters model only. Once per battle, at the start of the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer’s unit has the Fights First ability.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -44399,7 +44459,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "If the bearer's unit disembarked from a ^^**Transport^^** this turn, until the end of the turn, enemy units cannot use the Fire Overwatch Stratagem to shoot at the bearer's unit.",
+                    "$text": "World Eaters model only. If the bearer’s unit disembarked from a Transport this turn, until the end of the turn, enemy units cannot use the Fire Overwatch Stratagem to shoot at the bearer’s unit.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
@@ -52384,7 +52444,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 25
+                    "value": 20
                   },
                   {
                     "name": "Crusade Points",
@@ -52479,7 +52539,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 40
+                    "value": 30
                   },
                   {
                     "name": "Crusade Points",
@@ -52761,7 +52821,7 @@
     ],
     "sharedRules": [
       {
-        "description": "This unit has +1 to charge rolls.",
+        "description": "If your Army Faction is ^^**WORLD EATERS**^^, at the start of the battle round, you can make a Blessings of Khorne roll. To do so, roll eight D6. You can then use those dice to activate up to two Blessings of Khorne (see below). Each Blessing of Khorne specifies the dice results it requires (where a number is specified, a double or triple of that value or higher is required). You can only activate each Blessing of Khorne once per battle round. Any unused dice from the Blessings of Khorne roll are then discarded. Once activated, each Blessing of Khorne applies to all units from your army with this ability until the end of the battle round.\n\n**Example:** Ash makes a Blessings of Khorne roll, getting the following: 1, 2, 2, 2, 3, 4, 6, 6. First they use the two 6s to activate Warp Blades (which requires a double 5+), leaving the following dice: 1,2, 2, 2, 3, 4. They then use the two 2s to activate Unbridled Bloodlust. Now that two Blessings of Khorne have been activated, no more can be activated and the remaining dice are discarded.\n\n UNBRIDLED BLOODLUST\n\nThis unit has +1 to **charge rolls**\n\n RAGE-FUELLED INVIGORATION\n\nEach time a model in this unit makes a Pile-in or **Consolidation move**, it can move up to 6\" instead of up to 3\".\n\n TOTAL CARNAGE\n\nEach time a model in this unit is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.\n\n MARTIAL EXCELLENCE\n\nMelee weapons equipped by models in this unit have the ^^**[SUSTAINED**^^ HITS 1] ability.\n\n WARP BLADES\n\nMelee weapons equipped by models in this unit have the ^^**[LETHAL**^^ HITS] ability.\n\n DECAPITATING STRIKES\n\nEach time a model in this unit makes a melee attack that targets an ^^**INFANTRY**^^ unit, that attack has the ^^**[DEVASTATING**^^ WOUNDS] ability.",
         "id": "e68b-b42f-6f7c-4670",
         "name": "Blessings of Khorne",
         "hidden": false

@@ -2098,7 +2098,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -2787,7 +2787,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -4645,47 +4645,6 @@
                 "includeChildForces": true
               }
             ]
-          },
-          {
-            "type": "increment",
-            "value": 0,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 3,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "self",
-                        "shared": true,
-                        "childName": "self"
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "a037-a89c-f59f-8b1e",
-                        "shared": true,
-                        "childName": "Brotherhood Terminator Squad"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
           }
         ],
         "categoryLinks": [
@@ -6187,6 +6146,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "6a5e-1316-2d87-93c5"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "46d3-5a2f-2d97-892a",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "selectionEntries": [
@@ -6741,6 +6707,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "ecd8-2298-e581-30d1"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "27ed-aa92-3508-00a0"
           }
         ],
         "infoLinks": [
@@ -6759,18 +6739,18 @@
             "targetId": "b4dd-3e1f-41cb-218f"
           },
           {
-            "name": "Warrior Strategist",
-            "id": "2b7b-2f15-5798-f6e3",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "cb03-8115-df85-19ac"
-          },
-          {
             "name": "Gate of Infinity",
             "id": "a6ea-add8-13fd-a179",
             "hidden": false,
             "type": "rule",
             "targetId": "6a5e-1316-2d87-93c5"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "9af1-e610-0c13-0bc1",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "selectionEntryGroups": [
@@ -7492,6 +7472,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "1ee5-63a2-6c01-e628"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "ad30-9307-88e6-36dd"
           }
         ],
         "infoLinks": [
@@ -7531,11 +7525,11 @@
             "targetId": "6a5e-1316-2d87-93c5"
           },
           {
-            "name": "Warrior Strategist",
-            "id": "ddc4-b362-78bd-b163",
+            "name": "Strategic Commander",
             "hidden": false,
-            "type": "profile",
-            "targetId": "cb03-8115-df85-19ac"
+            "type": "rule",
+            "id": "8ec3-27c6-c158-3c9f",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "selectionEntryGroups": [
@@ -8173,7 +8167,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -8373,6 +8367,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "6a5e-1316-2d87-93c5"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "5ba8-8aff-416b-524b",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "selectionEntries": [
@@ -10932,7 +10933,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 80
           }
         ],
         "categoryLinks": [
@@ -11516,44 +11517,45 @@
         "id": "841f-98b-fbf3-c8ee",
         "modifiers": [
           {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
+                "type": "and",
                 "localConditionGroups": [
                   {
+                    "type": "atLeast",
+                    "value": 3,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
                     "conditions": [
                       {
-                        "childId": "any",
+                        "type": "before",
+                        "value": 1,
                         "field": "selections",
                         "scope": "self",
+                        "childId": "self",
                         "shared": true,
-                        "type": "before",
-                        "value": 1
+                        "childName": "self"
                       },
                       {
-                        "childId": "841f-98b-fbf3-c8ee",
-                        "childName": "Razorback",
+                        "type": "instanceOf",
+                        "value": 1,
                         "field": "selections",
                         "scope": "self",
+                        "childId": "841f-98b-fbf3-c8ee",
                         "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
+                        "childName": "Razorback"
                       }
-                    ],
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 3
+                    ]
                   }
-                ],
-                "type": "and"
+                ]
               }
-            ],
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10
+            ]
           }
         ]
       },
@@ -11562,7 +11564,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -12131,44 +12133,45 @@
         "id": "5ffd-f698-a1bb-fba7",
         "modifiers": [
           {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
+                "type": "and",
                 "localConditionGroups": [
                   {
+                    "type": "atLeast",
+                    "value": 3,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
                     "conditions": [
                       {
-                        "childId": "any",
+                        "type": "before",
+                        "value": 1,
                         "field": "selections",
                         "scope": "self",
+                        "childId": "self",
                         "shared": true,
-                        "type": "before",
-                        "value": 1
+                        "childName": "self"
                       },
                       {
-                        "childId": "5ffd-f698-a1bb-fba7",
-                        "childName": "Rhino",
+                        "type": "instanceOf",
+                        "value": 1,
                         "field": "selections",
                         "scope": "self",
+                        "childId": "5ffd-f698-a1bb-fba7",
                         "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
+                        "childName": "Rhino"
                       }
-                    ],
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 3
+                    ]
                   }
-                ],
-                "type": "and"
+                ]
               }
-            ],
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10
+            ]
           }
         ]
       },
@@ -15414,6 +15417,9 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 270,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -15421,12 +15427,11 @@
                 "field": "selections",
                 "scope": "d9f7-71b7-8e67-7f44",
                 "childId": "model",
-                "shared": true
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 270,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
             "type": "increment",
@@ -17028,7 +17033,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 205
+            "value": 195
           },
           {
             "name": "Crusade Points",
@@ -17748,7 +17753,7 @@
           },
           {
             "type": "set",
-            "value": 385,
+            "value": 370,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -17765,7 +17770,7 @@
           },
           {
             "type": "set",
-            "value": 490,
+            "value": 460,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -20591,7 +20596,7 @@
                           {
                             "name": "pts",
                             "typeId": "51b2-306e-1021-d207",
-                            "value": 5
+                            "value": 0
                           }
                         ]
                       },
@@ -21182,7 +21187,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 50
+            "value": 60
           }
         ],
         "categoryLinks": [
@@ -22273,6 +22278,9 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 250,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -22280,12 +22288,11 @@
                 "field": "selections",
                 "scope": "d81f-c9ac-e338-ba37",
                 "childId": "model",
-                "shared": true
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 250,
-            "field": "51b2-306e-1021-d207"
+            ]
           }
         ],
         "costs": [
@@ -34304,7 +34311,7 @@
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ],
-                    "name": "Ephemeral Tome",
+                    "name": "The Ephemeral Tome",
                     "typeId": "9cc3-6d83-4dd3-9b64",
                     "typeName": "Abilities",
                     "hidden": false,
@@ -34389,7 +34396,7 @@
                 ],
                 "type": "upgrade",
                 "import": true,
-                "name": "Ephemeral Tome",
+                "name": "The Ephemeral Tome",
                 "hidden": false,
                 "id": "9af9-320a-64f0-c741"
               },
@@ -34403,7 +34410,7 @@
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ],
-                    "name": "Sixty-sixth Seal",
+                    "name": "The Sixty-sixth Seal",
                     "typeId": "9cc3-6d83-4dd3-9b64",
                     "typeName": "Abilities",
                     "hidden": false,
@@ -34470,7 +34477,7 @@
                 ],
                 "type": "upgrade",
                 "import": true,
-                "name": "Sixty-sixth Seal",
+                "name": "The Sixty-sixth Seal",
                 "hidden": false,
                 "id": "54af-e64e-34b5-d9bd"
               },
@@ -34613,7 +34620,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "^^**Grey Knights^^** model only. Each time the bearer's unit is set up in your Reinforcements step, the bearer can use this Enhancement. If it does, the bearer's unit can make a Normal Move of up to D6\", and until the end of the turn, the bearer's unit is not eligible to declare a Charge.",
+                        "$text": "^^**GREY KNIGHTS**^^ model only. When this unit ends an ingress move, you can use this ability. If you do:\n\n- This unit can make a normal move of up to D6\".\n\n- Until the end of the turn, this unit is not eligible to declare a charge.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -36347,7 +36354,7 @@
           {
             "rules": [
               {
-                "description": "In your Shooting phase, when a friendly **INTERCEPTOR SQUAD** unit has shot, if that unit did not make an **ingress move** this turn, you can use this ability. If you do:\n- That unit <ins>cannot</ins> use its **Personal Teleporters** ability.\n- That unit can make a **surge move** of up to D6+1\".",
+                "description": "In your Shooting phase, when a friendly INTERCEPTOR SQUAD unit has shot, you can use this ability. If you do:\n\n- That unit cannot use its **Personal Teleporters** ability.\n\n- That unit can make a surge move of up to D6+1\".",
                 "name": "Echojump",
                 "id": "c1ea-9cd3-5556-e2a3",
                 "hidden": false
@@ -44594,7 +44601,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 10
                   },
                   {
                     "name": "Crusade Points",
@@ -44749,7 +44756,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Predestined Coordinates",
-                "hidden": false,
+                "hidden": true,
                 "id": "366a-95c0-f749-a3e4",
                 "constraints": [
                   {
@@ -44809,7 +44816,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 10
                   },
                   {
                     "name": "Crusade Points",
@@ -44893,7 +44900,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Astral Overlap",
-                "hidden": false,
+                "hidden": true,
                 "id": "22d4-0106-051f-5208",
                 "constraints": [
                   {
@@ -44935,7 +44942,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 10
                   },
                   {
                     "name": "Crusade Points",
@@ -45822,7 +45829,7 @@
     ],
     "sharedRules": [
       {
-        "description": "If your Army Faction is **^^Grey Knights^^**, at the end of your opponent’s Fight phase, you can select a number of units from your army that are on the battlefield (excluding units that are within Engagement Range of one or more enemy units), providing every model in those units has this ability. The maximum number of units you can select depends on the battle size, as follows:\n\nIncursion - Up to 2 units\nStrike Force - Up to 3 units\nOnslaught - Up to 4 units\n\nOnce you have made your selections, remove those units from the battlefield and place them into Strategic Reserves.",
+        "description": "If your Army Faction is ^^**GREY KNIGHTS**^^, at the end of your opponent’s Fight phase, you can select a number of units (see below) from your army that are on the battlefield (excluding units that are within Engagement Range of one or more enemy units), provided every model in those units has this ability. The maximum number of units you can select depends on the battle size, as follows:\n\n  **BATTLE SIZE** **NUMBER OF UNITS**\n Incursion Up to 2 units\n Strike Force Up to 3 units\n Onslaught Up to 4 units\n\n- Place those units in strategic reserves.\n\n- Those units can make an ingress move in your next Movement phase (including in your first turn).",
         "name": "Gate of Infinity",
         "id": "6a5e-1316-2d87-93c5",
         "hidden": false

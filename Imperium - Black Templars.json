@@ -733,6 +733,14 @@
             "type": "selectionEntry",
             "id": "d5b0-353e-1d58-a47e",
             "targetId": "caa-f869-3cbd-b48e"
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "cc37-5622-f3eb-ba62",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "infoLinks": [
@@ -769,7 +777,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -826,7 +834,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 115
           },
           {
             "name": "Crusade Points",
@@ -1256,6 +1264,14 @@
             "import": true,
             "targetId": "caa-f869-3cbd-b48e",
             "type": "selectionEntry"
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "0972-bfb9-aa66-dab8",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "selectionEntryGroups": [
@@ -2590,20 +2606,21 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 305,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
                 "value": 11,
                 "field": "selections",
                 "scope": "8bbe-e7fc-44b7-ed94",
-                "childId": "6fc8-d787-7895-ec66",
+                "childId": "model",
                 "shared": true,
-                "id": "f8f1-a0a-81ed-680b"
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 305,
-            "field": "51b2-306e-1021-d207"
+            ]
           }
         ],
         "profiles": [
@@ -2735,6 +2752,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "888c-71b2-5163-c8fa",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [
@@ -3093,7 +3118,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -3912,7 +3937,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 140,
+            "value": 130,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -3929,7 +3954,7 @@
           },
           {
             "type": "set",
-            "value": 250,
+            "value": 235,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -3946,7 +3971,7 @@
           },
           {
             "type": "set",
-            "value": 275,
+            "value": 260,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -4065,6 +4090,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "9739-7cb7-2bf6-6635",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [
@@ -4551,6 +4584,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "39bc-8a62-ae33-b315",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [
@@ -6999,6 +7040,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "9240-d074-a355-7602",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [
@@ -7326,6 +7375,14 @@
             "id": "6d08-4bf2-94ba-7190",
             "type": "selectionEntryGroup",
             "targetId": "f545-8ae0-b440-8407"
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "b810-c11d-019a-4f30",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "infoLinks": [
@@ -7979,42 +8036,6 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "cf4f-5c50-4a22-6960",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true,
-                "childName": "Headhunter Task Force"
-              }
-            ],
-            "type": "add",
-            "value": "b6a1-a3f9-16eb-2d31",
-            "field": "category"
-          },
-          {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "childId": "8810-ebe3-94f2-8eab",
-                "shared": true,
-                "childName": "Tank Ace Character",
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ],
-            "type": "add",
-            "value": "9cfd-1c32-585f-7d5c",
-            "field": "category"
-          },
-          {
             "type": "increment",
             "value": 20,
             "field": "51b2-306e-1021-d207",
@@ -8054,6 +8075,42 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cf4f-5c50-4a22-6960",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true,
+                "childName": "Headhunter Task Force"
+              }
+            ],
+            "type": "add",
+            "value": "b6a1-a3f9-16eb-2d31",
+            "field": "category"
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "childId": "8810-ebe3-94f2-8eab",
+                "shared": true,
+                "childName": "Tank Ace Character",
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "add",
+            "value": "9cfd-1c32-585f-7d5c",
+            "field": "category"
           }
         ],
         "type": "model",
@@ -8125,6 +8182,14 @@
             "id": "9039-dfd7-249e-3259",
             "type": "selectionEntryGroup",
             "targetId": "f545-8ae0-b440-8407"
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "71f8-e2ea-cdf1-f501",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "infoLinks": [
@@ -8816,42 +8881,6 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "cf4f-5c50-4a22-6960",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true,
-                "childName": "Headhunter Task Force"
-              }
-            ],
-            "type": "add",
-            "value": "b6a1-a3f9-16eb-2d31",
-            "field": "category"
-          },
-          {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "childId": "8810-ebe3-94f2-8eab",
-                "shared": true,
-                "childName": "Tank Ace Character",
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ],
-            "type": "add",
-            "value": "9cfd-1c32-585f-7d5c",
-            "field": "category"
-          },
-          {
             "type": "increment",
             "value": 20,
             "field": "51b2-306e-1021-d207",
@@ -8891,6 +8920,42 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cf4f-5c50-4a22-6960",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true,
+                "childName": "Headhunter Task Force"
+              }
+            ],
+            "type": "add",
+            "value": "b6a1-a3f9-16eb-2d31",
+            "field": "category"
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "childId": "8810-ebe3-94f2-8eab",
+                "shared": true,
+                "childName": "Tank Ace Character",
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "add",
+            "value": "9cfd-1c32-585f-7d5c",
+            "field": "category"
           }
         ],
         "type": "model",
@@ -9065,6 +9130,14 @@
             "id": "46f9-7e70-7b60-8791",
             "type": "selectionEntryGroup",
             "targetId": "f545-8ae0-b440-8407"
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "5100-7054-8b71-2b7d",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "infoLinks": [
@@ -9596,42 +9669,6 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "cf4f-5c50-4a22-6960",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true,
-                "childName": "Headhunter Task Force"
-              }
-            ],
-            "type": "add",
-            "value": "b6a1-a3f9-16eb-2d31",
-            "field": "category"
-          },
-          {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "childId": "8810-ebe3-94f2-8eab",
-                "shared": true,
-                "childName": "Tank Ace Character",
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ],
-            "type": "add",
-            "value": "9cfd-1c32-585f-7d5c",
-            "field": "category"
-          },
-          {
             "type": "increment",
             "value": 20,
             "field": "51b2-306e-1021-d207",
@@ -9671,6 +9708,42 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cf4f-5c50-4a22-6960",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true,
+                "childName": "Headhunter Task Force"
+              }
+            ],
+            "type": "add",
+            "value": "b6a1-a3f9-16eb-2d31",
+            "field": "category"
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "childId": "8810-ebe3-94f2-8eab",
+                "shared": true,
+                "childName": "Tank Ace Character",
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "add",
+            "value": "9cfd-1c32-585f-7d5c",
+            "field": "category"
           }
         ],
         "type": "model",
@@ -9684,7 +9757,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -9993,7 +10066,14 @@
                     "import": true,
                     "name": "Orbital Comms Array",
                     "hidden": false,
-                    "id": "188a-9bc2-59f5-727d"
+                    "id": "188a-9bc2-59f5-727d",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 10
+                      }
+                    ]
                   },
                   {
                     "profiles": [
@@ -10553,6 +10633,47 @@
         ],
         "modifiers": [
           {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 3,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "fa27-4bc1-72c9-894f",
+                        "shared": true,
+                        "childName": "Impulsor"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -10569,46 +10690,6 @@
             "type": "add",
             "value": "9cfd-1c32-585f-7d5c",
             "field": "category"
-          },
-          {
-            "conditionGroups": [
-              {
-                "localConditionGroups": [
-                  {
-                    "conditions": [
-                      {
-                        "childId": "any",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "before",
-                        "value": 1
-                      },
-                      {
-                        "childId": "fa27-4bc1-72c9-894f",
-                        "childName": "Impulsor",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ],
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 3
-                  }
-                ],
-                "type": "and"
-              }
-            ],
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10
           }
         ],
         "type": "model",
@@ -10622,7 +10703,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 190
+            "value": 200
           },
           {
             "name": "Crusade Points",
@@ -10860,6 +10941,14 @@
             "id": "4255-bc78-19a9-d725",
             "type": "selectionEntryGroup",
             "targetId": "f545-8ae0-b440-8407"
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "6ca6-ae10-538c-4fba",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "selectionEntryGroups": [
@@ -11402,42 +11491,6 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "cf4f-5c50-4a22-6960",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true,
-                "childName": "Headhunter Task Force"
-              }
-            ],
-            "type": "add",
-            "value": "b6a1-a3f9-16eb-2d31",
-            "field": "category"
-          },
-          {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "childId": "8810-ebe3-94f2-8eab",
-                "shared": true,
-                "childName": "Tank Ace Character",
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ],
-            "type": "add",
-            "value": "9cfd-1c32-585f-7d5c",
-            "field": "category"
-          },
-          {
             "type": "increment",
             "value": 20,
             "field": "51b2-306e-1021-d207",
@@ -11477,6 +11530,42 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cf4f-5c50-4a22-6960",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true,
+                "childName": "Headhunter Task Force"
+              }
+            ],
+            "type": "add",
+            "value": "b6a1-a3f9-16eb-2d31",
+            "field": "category"
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "childId": "8810-ebe3-94f2-8eab",
+                "shared": true,
+                "childName": "Tank Ace Character",
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "add",
+            "value": "9cfd-1c32-585f-7d5c",
+            "field": "category"
           }
         ],
         "type": "model",
@@ -11490,7 +11579,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 265
+            "value": 270
           },
           {
             "name": "Crusade Points",
@@ -11590,6 +11679,14 @@
             "id": "8e75-a878-7e30-d738",
             "type": "selectionEntryGroup",
             "targetId": "f545-8ae0-b440-8407"
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "0893-119f-0a5d-626b",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "infoLinks": [
@@ -12389,42 +12486,6 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "cf4f-5c50-4a22-6960",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true,
-                "childName": "Headhunter Task Force"
-              }
-            ],
-            "type": "add",
-            "value": "b6a1-a3f9-16eb-2d31",
-            "field": "category"
-          },
-          {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "childId": "8810-ebe3-94f2-8eab",
-                "shared": true,
-                "childName": "Tank Ace Character",
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ],
-            "type": "add",
-            "value": "9cfd-1c32-585f-7d5c",
-            "field": "category"
-          },
-          {
             "type": "increment",
             "value": 20,
             "field": "51b2-306e-1021-d207",
@@ -12464,6 +12525,42 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cf4f-5c50-4a22-6960",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true,
+                "childName": "Headhunter Task Force"
+              }
+            ],
+            "type": "add",
+            "value": "b6a1-a3f9-16eb-2d31",
+            "field": "category"
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "childId": "8810-ebe3-94f2-8eab",
+                "shared": true,
+                "childName": "Tank Ace Character",
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "add",
+            "value": "9cfd-1c32-585f-7d5c",
+            "field": "category"
           }
         ],
         "type": "model",
@@ -12477,7 +12574,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -12652,6 +12749,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "df3c-241f-0915-32ed",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "infoLinks": [
@@ -13244,6 +13349,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "7026-78e1-839d-7e77",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "infoLinks": [
@@ -13944,50 +14057,7 @@
         "import": true,
         "name": "Marshal",
         "hidden": false,
-        "id": "68dd-5f49-4f17-cd84",
-        "modifiers": [
-          {
-            "type": "increment",
-            "value": 0,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "self",
-                        "shared": true,
-                        "childName": "self"
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "68dd-5f49-4f17-cd84",
-                        "shared": true,
-                        "childName": "Marshal"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        ]
+        "id": "68dd-5f49-4f17-cd84"
       },
       {
         "infoLinks": [
@@ -14410,6 +14480,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "sortIndex": 3
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "c8cf-fb43-ca96-c6f6",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "selectionEntryGroups": [
@@ -15485,6 +15563,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "8e79-530f-db95-5bed",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "type": "model",
@@ -15498,7 +15584,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 230
+            "value": 220
           }
         ],
         "constraints": [
@@ -15681,6 +15767,14 @@
             "id": "6fbb-7980-b3a4-89bd",
             "type": "selectionEntryGroup",
             "targetId": "f545-8ae0-b440-8407"
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "d73a-e7f5-7b3e-d143",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "categoryLinks": [
@@ -16145,42 +16239,6 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "roster",
-                "childId": "cf4f-5c50-4a22-6960",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true,
-                "childName": "Headhunter Task Force"
-              }
-            ],
-            "type": "add",
-            "value": "b6a1-a3f9-16eb-2d31",
-            "field": "category"
-          },
-          {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "childId": "8810-ebe3-94f2-8eab",
-                "shared": true,
-                "childName": "Tank Ace Character",
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ],
-            "type": "add",
-            "value": "9cfd-1c32-585f-7d5c",
-            "field": "category"
-          },
-          {
             "type": "increment",
             "value": 20,
             "field": "51b2-306e-1021-d207",
@@ -16220,6 +16278,42 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cf4f-5c50-4a22-6960",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true,
+                "childName": "Headhunter Task Force"
+              }
+            ],
+            "type": "add",
+            "value": "b6a1-a3f9-16eb-2d31",
+            "field": "category"
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "childId": "8810-ebe3-94f2-8eab",
+                "shared": true,
+                "childName": "Tank Ace Character",
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "add",
+            "value": "9cfd-1c32-585f-7d5c",
+            "field": "category"
           }
         ],
         "type": "model",
@@ -17199,44 +17293,45 @@
             ]
           },
           {
+            "type": "increment",
+            "value": 15,
+            "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
+                "type": "and",
                 "localConditionGroups": [
                   {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
                     "conditions": [
                       {
-                        "childId": "any",
+                        "type": "before",
+                        "value": 1,
                         "field": "selections",
                         "scope": "self",
+                        "childId": "self",
                         "shared": true,
-                        "type": "before",
-                        "value": 1
+                        "childName": "self"
                       },
                       {
-                        "childId": "a499-86fa-4d0c-b06d",
-                        "childName": "Sternguard Veteran Squad",
+                        "type": "instanceOf",
+                        "value": 1,
                         "field": "selections",
                         "scope": "self",
+                        "childId": "a499-86fa-4d0c-b06d",
                         "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
+                        "childName": "Sternguard Veteran Squad"
                       }
-                    ],
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 2
+                    ]
                   }
-                ],
-                "type": "and"
+                ]
               }
-            ],
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 15
+            ]
           }
         ],
         "categoryLinks": [
@@ -18433,7 +18528,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 380,
+            "value": 400,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -18449,44 +18544,45 @@
             ]
           },
           {
+            "type": "increment",
+            "value": 40,
+            "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
+                "type": "and",
                 "localConditionGroups": [
                   {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
                     "conditions": [
                       {
-                        "childId": "any",
+                        "type": "before",
+                        "value": 1,
                         "field": "selections",
                         "scope": "self",
+                        "childId": "self",
                         "shared": true,
-                        "type": "before",
-                        "value": 1
+                        "childName": "self"
                       },
                       {
-                        "childId": "80ad-6e62-65e3-e667",
-                        "childName": "Terminator Squad",
+                        "type": "instanceOf",
+                        "value": 1,
                         "field": "selections",
                         "scope": "self",
+                        "childId": "80ad-6e62-65e3-e667",
                         "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
+                        "childName": "Terminator Squad"
                       }
-                    ],
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 2
+                    ]
                   }
-                ],
-                "type": "and"
+                ]
               }
-            ],
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 40
+            ]
           }
         ],
         "entryLinks": [
@@ -18498,6 +18594,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "d154-d1bf-2712-90cb",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [
@@ -18975,6 +19079,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9e5d-de4c-c5d1-1d3e",
             "sortIndex": 3
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "ecca-8935-e4bb-6629",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [

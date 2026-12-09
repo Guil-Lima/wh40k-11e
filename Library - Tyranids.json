@@ -100,6 +100,20 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "5862-3f6e-1151-0331"
           }
         ],
         "infoLinks": [
@@ -139,11 +153,11 @@
             "targetId": "86aa-437f-260b-5cad"
           },
           {
-            "name": "Will of the Hive Mind",
+            "name": "Strategic Commander",
             "hidden": false,
-            "type": "profile",
-            "id": "edb4-b975-82dc-c551",
-            "targetId": "13-98c1-d481-eb95"
+            "type": "rule",
+            "id": "37d6-192b-5373-2349",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -8607,44 +8621,45 @@
         "id": "fada-677a-f6a4-cd12",
         "modifiers": [
           {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
+                "type": "and",
                 "localConditionGroups": [
                   {
+                    "type": "atLeast",
+                    "value": 3,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
                     "conditions": [
                       {
-                        "childId": "any",
+                        "type": "before",
+                        "value": 1,
                         "field": "selections",
                         "scope": "self",
+                        "childId": "self",
                         "shared": true,
-                        "type": "before",
-                        "value": 1
+                        "childName": "self"
                       },
                       {
-                        "childId": "fada-677a-f6a4-cd12",
-                        "childName": "Tyrannocyte",
+                        "type": "instanceOf",
+                        "value": 1,
                         "field": "selections",
                         "scope": "self",
+                        "childId": "fada-677a-f6a4-cd12",
                         "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
+                        "childName": "Tyrannocyte"
                       }
-                    ],
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 3
+                    ]
                   }
-                ],
-                "type": "and"
+                ]
               }
-            ],
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10
+            ]
           }
         ]
       },
@@ -10198,7 +10213,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "D6+1",
+                "$text": "4",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -10208,12 +10223,12 @@
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
-                "$text": "7",
+                "$text": "8",
                 "name": "S",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
-                "$text": "-1",
+                "$text": "-2",
                 "name": "AP",
                 "typeId": "9ead-8a10-520-de15"
               },
@@ -10223,7 +10238,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Blast",
+                "$text": "Blast 2",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -10233,15 +10248,6 @@
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons"
-          }
-        ],
-        "infoLinks": [
-          {
-            "id": "8def-543c-9b61-3f4a",
-            "name": "Blast",
-            "hidden": false,
-            "targetId": "6c1f-1cf7-ff25-c99e",
-            "type": "rule"
           }
         ],
         "costs": [
@@ -10265,7 +10271,16 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "upgrade"
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Blast",
+            "hidden": false,
+            "type": "rule",
+            "id": "a859-ab6d-4ddb-037a",
+            "targetId": "6c1f-1cf7-ff25-c99e"
+          }
+        ]
       },
       {
         "profiles": [
@@ -10277,7 +10292,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "D3",
+                "$text": "2",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -10287,22 +10302,22 @@
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
-                "$text": "9",
+                "$text": "12",
                 "name": "S",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
-                "$text": "-2",
+                "$text": "-3",
                 "name": "AP",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
-                "$text": "3",
+                "$text": "D3+3",
                 "name": "D",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Blast",
+                "$text": "-",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -10312,15 +10327,6 @@
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons"
-          }
-        ],
-        "infoLinks": [
-          {
-            "id": "a401-8242-8687-ef8f",
-            "name": "Blast",
-            "hidden": false,
-            "targetId": "6c1f-1cf7-ff25-c99e",
-            "type": "rule"
           }
         ],
         "costs": [
@@ -14717,7 +14723,7 @@
                       }
                     ],
                     "id": "c664-fd7d-1b66-2780",
-                    "name": "Instinctive Defense",
+                    "name": "Instinctive Defence",
                     "hidden": false,
                     "typeId": "9cc3-6d83-4dd3-9b64",
                     "typeName": "Abilities"
@@ -14766,7 +14772,7 @@
                   }
                 ],
                 "id": "1173-a18c-18fb-fac9",
-                "name": "Instinctive Defense",
+                "name": "Instinctive Defence",
                 "hidden": false,
                 "collective": false,
                 "import": true,
@@ -15212,7 +15218,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "**^^Tyranids Monster^^** only. Each time the bearer makes a melee attack that targets a **^^Monster^^**or **^^Vehicle^^**unit, add 1 to the Wound roll.",
+                        "$text": "Tyranids Monster model only. Each time the bearer makes a melee attack that targets a ^^**MONSTER**^^ or ^^**VEHICLE**^^ unit, add 1 to the Wound roll.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -15319,121 +15325,6 @@
                     "shared": true,
                     "includeChildSelections": true,
                     "includeChildForces": false,
-                    "id": "aa15-16fb-2417-ba7",
-                    "type": "max"
-                  }
-                ],
-                "profiles": [
-                  {
-                    "characteristics": [
-                      {
-                        "$text": "**^^Tyranids Monster^^** only. Once per battle, when a Psychic Attack is allocated to the bearer, it can use this ability. If it does, until the end of the phase, the bearer has the Feel No Pain 5+ ability against Psychic Attacks.",
-                        "name": "Description",
-                        "typeId": "9b8f-694b-e5e-b573"
-                      }
-                    ],
-                    "id": "9ea8-c4dd-d536-1929",
-                    "name": "Null Nodules",
-                    "hidden": false,
-                    "typeId": "9cc3-6d83-4dd3-9b64",
-                    "typeName": "Abilities"
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  },
-                  {
-                    "name": "Crusade Points",
-                    "typeId": "b03b-c239-15a5-da55",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Battle Honours",
-                    "typeId": "75bb-ded1-c86d-bdf0",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Experience",
-                    "typeId": "a623-fe74-1d33-cddf",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Weapon Modifications",
-                    "typeId": "716d-91b7-d55a-1022",
-                    "value": 0
-                  },
-                  {
-                    "name": "Blackstone Fragments",
-                    "typeId": "ac6b-ced3-9b5e-9a6e",
-                    "value": 0
-                  },
-                  {
-                    "name": "Detachment Points",
-                    "typeId": "82ae-1066-5107-6ae0",
-                    "value": 0
-                  },
-                  {
-                    "name": "Enhancements",
-                    "typeId": "f759-1bc4-cb3a-f0d2",
-                    "value": 1
-                  }
-                ],
-                "id": "a871-eedb-51f1-d830",
-                "name": "Null Nodules",
-                "hidden": false,
-                "collective": false,
-                "import": true,
-                "type": "upgrade"
-              },
-              {
-                "modifiers": [
-                  {
-                    "conditionGroups": [
-                      {
-                        "conditions": [
-                          {
-                            "field": "selections",
-                            "scope": "ancestor",
-                            "value": 1,
-                            "percentValue": false,
-                            "shared": true,
-                            "includeChildSelections": true,
-                            "includeChildForces": true,
-                            "childId": "9693-cf84-fe69-37a9",
-                            "type": "notInstanceOf"
-                          },
-                          {
-                            "field": "selections",
-                            "scope": "ancestor",
-                            "value": 1,
-                            "percentValue": false,
-                            "shared": true,
-                            "includeChildSelections": true,
-                            "includeChildForces": true,
-                            "childId": "d1d8-6ae0-1be7-e9e",
-                            "type": "notInstanceOf"
-                          }
-                        ],
-                        "type": "or"
-                      }
-                    ],
-                    "type": "set",
-                    "field": "hidden",
-                    "value": true
-                  }
-                ],
-                "constraints": [
-                  {
-                    "field": "selections",
-                    "scope": "roster",
-                    "value": 1,
-                    "percentValue": false,
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "includeChildForces": false,
                     "id": "2e4d-3dd4-3ec4-87e0",
                     "type": "max"
                   }
@@ -15442,7 +15333,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "**^^Tyranids Monster^^** only. Add 3 to the bearer's Objective Control characteristic.",
+                        "$text": "Tyranids Monster model only. Add 3 to the bearer’s Objective Control characteristic.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -15557,7 +15448,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "**^^Tyranids Monster^^** only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 3+, do not remove it from play. It can fight after the attacking model's unit has finished making its attacks, and is then removed from play.",
+                        "$text": "**^^Tyranids Monster^^** only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play. It can fight after the attacking model's unit has finished making its attacks, and is then removed from play.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -16334,7 +16225,7 @@
                       }
                     ],
                     "id": "d687-22aa-c30e-ca79",
-                    "name": "Naturalised Camoflage",
+                    "name": "Naturalised Camouflage",
                     "hidden": false,
                     "typeId": "9cc3-6d83-4dd3-9b64",
                     "typeName": "Abilities"
@@ -16383,7 +16274,7 @@
                   }
                 ],
                 "id": "ab34-ffd7-199d-5b79",
-                "name": "Naturalised Camoflage",
+                "name": "Naturalised Camouflage",
                 "hidden": false,
                 "collective": false,
                 "import": true,
@@ -16658,7 +16549,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "**^^Tyranids^^** model only. Each time the bearer's unit makes a Pile In or Consolidation, models in this unit can move an additional 3\"",
+                        "$text": "^^**TYRANIDS**^^ model only. Each time the bearer’s unit Piles In or Consolidates, models in this unit can move an additional 3\".",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -16858,7 +16749,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 30
                   },
                   {
                     "name": "Crusade Points",
@@ -17078,7 +16969,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "**^^Vanguard Invader^^** model only. At the start of the battle, select one enemy unit. Each time the bearer makes an attack that targets that enemy unit, add 1 to the Hit roll and Wound roll.",
+                        "$text": "Vanguard Invader model only. At the start of the battle, select one enemy unit. Each time the bearer makes an attack that targets that enemy unit, add 1 to the Hit roll and add 1 to the Wound roll.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -17204,7 +17095,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "**^^Vanguard Invader^^** only. The bearer has the Stealth ability and each time a ranged attack targets the bearer's unit, models in that unit have the Benefit of Cover against that attack.",
+                        "$text": "VANGUARD INVADER model only. This unit has Stealth.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -17348,132 +17239,6 @@
               }
             ],
             "selectionEntries": [
-              {
-                "modifiers": [
-                  {
-                    "conditionGroups": [
-                      {
-                        "conditions": [
-                          {
-                            "type": "notInstanceOf",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "root-entry",
-                            "childId": "6ed1-0e06-b0d6-0cc2",
-                            "shared": true,
-                            "percentValue": false,
-                            "includeChildSelections": true,
-                            "includeChildForces": true
-                          },
-                          {
-                            "type": "notInstanceOf",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "root-entry",
-                            "childId": "d5b9-2986-70fe-f755",
-                            "shared": true,
-                            "percentValue": false,
-                            "includeChildSelections": true,
-                            "includeChildForces": true
-                          }
-                        ],
-                        "type": "and"
-                      }
-                    ],
-                    "type": "set",
-                    "field": "hidden",
-                    "value": true
-                  }
-                ],
-                "constraints": [
-                  {
-                    "field": "selections",
-                    "scope": "parent",
-                    "value": 1,
-                    "percentValue": false,
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "id": "4fa3-d4eb-1b99-5c2b",
-                    "type": "max"
-                  },
-                  {
-                    "field": "selections",
-                    "scope": "roster",
-                    "value": 1,
-                    "percentValue": false,
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "includeChildForces": false,
-                    "id": "c383-b912-a78c-a938",
-                    "type": "max"
-                  }
-                ],
-                "profiles": [
-                  {
-                    "characteristics": [
-                      {
-                        "$text": "**^^Winged Tyranid Prime^^** model only. Each time an attack targets the bearer’s unit, subtract 1 from the Hit roll.",
-                        "name": "Description",
-                        "typeId": "9b8f-694b-e5e-b573"
-                      }
-                    ],
-                    "id": "66c6-4d4b-8198-1813",
-                    "name": "Sensory Assimilation",
-                    "hidden": false,
-                    "typeId": "9cc3-6d83-4dd3-9b64",
-                    "typeName": "Abilities"
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 20
-                  },
-                  {
-                    "name": "Crusade Points",
-                    "typeId": "b03b-c239-15a5-da55",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Battle Honours",
-                    "typeId": "75bb-ded1-c86d-bdf0",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Experience",
-                    "typeId": "a623-fe74-1d33-cddf",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Weapon Modifications",
-                    "typeId": "716d-91b7-d55a-1022",
-                    "value": 0
-                  },
-                  {
-                    "name": "Blackstone Fragments",
-                    "typeId": "ac6b-ced3-9b5e-9a6e",
-                    "value": 0
-                  },
-                  {
-                    "name": "Detachment Points",
-                    "typeId": "82ae-1066-5107-6ae0",
-                    "value": 0
-                  },
-                  {
-                    "name": "Enhancements",
-                    "typeId": "f759-1bc4-cb3a-f0d2",
-                    "value": 1
-                  }
-                ],
-                "id": "4631-2936-9ffd-65e1",
-                "name": "Sensory Assimilation",
-                "hidden": false,
-                "collective": false,
-                "import": true,
-                "type": "upgrade"
-              },
               {
                 "modifiers": [
                   {
@@ -17739,116 +17504,6 @@
                 ],
                 "id": "2670-661d-34d7-d135",
                 "name": "Ocular Adaptation",
-                "hidden": false,
-                "collective": false,
-                "import": true,
-                "type": "upgrade"
-              },
-              {
-                "modifiers": [
-                  {
-                    "conditions": [
-                      {
-                        "type": "notInstanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "root-entry",
-                        "childId": "2917-4769-ded1-a00c",
-                        "shared": true,
-                        "percentValue": false,
-                        "includeChildSelections": true,
-                        "includeChildForces": true
-                      }
-                    ],
-                    "type": "set",
-                    "field": "hidden",
-                    "value": true
-                  }
-                ],
-                "constraints": [
-                  {
-                    "field": "selections",
-                    "scope": "parent",
-                    "value": 1,
-                    "percentValue": false,
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "id": "5d63-97e7-68a9-fc9b",
-                    "type": "max"
-                  },
-                  {
-                    "field": "selections",
-                    "scope": "roster",
-                    "value": 1,
-                    "percentValue": false,
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "includeChildForces": false,
-                    "id": "d2c1-ee69-8d9a-0cb2",
-                    "type": "max"
-                  }
-                ],
-                "profiles": [
-                  {
-                    "characteristics": [
-                      {
-                        "$text": "**^^Neurotyrant^^** model only. During the Declare Battle Formations step, the bearer can be attached to a **^^Tyranid Warriors^^** unit.",
-                        "name": "Description",
-                        "typeId": "9b8f-694b-e5e-b573"
-                      }
-                    ],
-                    "id": "dbfc-5831-8950-b277",
-                    "name": "Synaptic Tyrant",
-                    "hidden": false,
-                    "typeId": "9cc3-6d83-4dd3-9b64",
-                    "typeName": "Abilities"
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  },
-                  {
-                    "name": "Crusade Points",
-                    "typeId": "b03b-c239-15a5-da55",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Battle Honours",
-                    "typeId": "75bb-ded1-c86d-bdf0",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Experience",
-                    "typeId": "a623-fe74-1d33-cddf",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Weapon Modifications",
-                    "typeId": "716d-91b7-d55a-1022",
-                    "value": 0
-                  },
-                  {
-                    "name": "Blackstone Fragments",
-                    "typeId": "ac6b-ced3-9b5e-9a6e",
-                    "value": 0
-                  },
-                  {
-                    "name": "Detachment Points",
-                    "typeId": "82ae-1066-5107-6ae0",
-                    "value": 0
-                  },
-                  {
-                    "name": "Enhancements",
-                    "typeId": "f759-1bc4-cb3a-f0d2",
-                    "value": 1
-                  }
-                ],
-                "id": "ce69-6326-c819-9488",
-                "name": "Synaptic Tyrant",
                 "hidden": false,
                 "collective": false,
                 "import": true,
@@ -18209,116 +17864,6 @@
                 ],
                 "id": "fe84-1d81-827d-7473",
                 "name": "Trygon Prime",
-                "hidden": false,
-                "collective": false,
-                "import": true,
-                "type": "upgrade"
-              },
-              {
-                "modifiers": [
-                  {
-                    "conditions": [
-                      {
-                        "type": "notInstanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "ancestor",
-                        "childId": "d1d8-6ae0-1be7-e9e",
-                        "shared": true,
-                        "percentValue": false,
-                        "includeChildSelections": true,
-                        "includeChildForces": true
-                      }
-                    ],
-                    "type": "set",
-                    "field": "hidden",
-                    "value": true
-                  }
-                ],
-                "constraints": [
-                  {
-                    "field": "selections",
-                    "scope": "parent",
-                    "value": 1,
-                    "percentValue": false,
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "id": "df4c-6f6c-ce4b-40f9",
-                    "type": "max"
-                  },
-                  {
-                    "field": "selections",
-                    "scope": "roster",
-                    "value": 1,
-                    "percentValue": false,
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "includeChildForces": false,
-                    "id": "dc8e-9553-2fb8-3d9d",
-                    "type": "max"
-                  }
-                ],
-                "profiles": [
-                  {
-                    "characteristics": [
-                      {
-                        "$text": "**^^Tyranids^^** model only. Once per battle, you can target the bearer’s unit with the Rapid Ingress stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
-                        "name": "Description",
-                        "typeId": "9b8f-694b-e5e-b573"
-                      }
-                    ],
-                    "id": "dff7-ef91-6ed8-3cdd",
-                    "name": "Synaptic Strategy",
-                    "hidden": false,
-                    "typeId": "9cc3-6d83-4dd3-9b64",
-                    "typeName": "Abilities"
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 15
-                  },
-                  {
-                    "name": "Crusade Points",
-                    "typeId": "b03b-c239-15a5-da55",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Battle Honours",
-                    "typeId": "75bb-ded1-c86d-bdf0",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Experience",
-                    "typeId": "a623-fe74-1d33-cddf",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Weapon Modifications",
-                    "typeId": "716d-91b7-d55a-1022",
-                    "value": 0
-                  },
-                  {
-                    "name": "Blackstone Fragments",
-                    "typeId": "ac6b-ced3-9b5e-9a6e",
-                    "value": 0
-                  },
-                  {
-                    "name": "Detachment Points",
-                    "typeId": "82ae-1066-5107-6ae0",
-                    "value": 0
-                  },
-                  {
-                    "name": "Enhancements",
-                    "typeId": "f759-1bc4-cb3a-f0d2",
-                    "value": 1
-                  }
-                ],
-                "id": "4632-bb29-3e38-bb30",
-                "name": "Synaptic Synergy",
                 "hidden": false,
                 "collective": false,
                 "import": true,
@@ -18689,7 +18234,7 @@
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ],
-                    "name": "Biomorph Adaption",
+                    "name": "Biomorph Adaptation",
                     "typeId": "9cc3-6d83-4dd3-9b64",
                     "typeName": "Abilities",
                     "hidden": false,
@@ -18854,7 +18399,7 @@
                 ],
                 "type": "upgrade",
                 "import": true,
-                "name": "Biomorph Adaption",
+                "name": "Biomorph Adaptation",
                 "hidden": false,
                 "id": "460b-5456-314e-7a7e"
               },
@@ -19520,12 +19065,12 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "**^^Genestealer Cults Infantry^^** model only. Each time you target the bearer's unit with the Fire Overwatch Stratagem, while resolving that stratagem, hits are successfully scored on a 5+.",
+                        "$text": "^^**GENESTEALER CULTS INFANTRY**^^ model only. Each time you target the bearer’s unit with the Fire Overwatch Stratagem, while resolving that Stratagem, hits are scored on unmodified Hit rolls of 5+.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ],
-                    "name": "Fire-point Commander",
+                    "name": "Firepoint Commander",
                     "typeId": "9cc3-6d83-4dd3-9b64",
                     "typeName": "Abilities",
                     "hidden": false,
@@ -19587,7 +19132,7 @@
                 ],
                 "type": "upgrade",
                 "import": true,
-                "name": "Fire-point Commander",
+                "name": "Firepoint Commander",
                 "hidden": false,
                 "id": "5ff4-2297-eba0-a0aa"
               }
@@ -23255,7 +22800,7 @@
                       {
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573",
-                        "$text": "The broodmind bond between this Patriarch and its Purestrain spawn is so strong that it can virtually wield them like its own vicious talons.\n\nPATRIARCH model only. This unit's attacks can re-roll wound rolls of 1."
+                        "$text": "The broodmind bond between this Patriarch and its Purestrain spawn is so strong that it can virtually wield them like its own vicious talons.\n\nPATRIARCH model only. This unit's attacks can:\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1."
                       }
                     ],
                     "name": "Talons of the Sire",
@@ -23402,22 +22947,98 @@
                 "field": "hidden"
               }
             ],
+            "selectionEntries": [],
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "5d48-cc82-d151-40a3",
+                "includeChildSelections": false
+              }
+            ],
+            "comment": "Genestealer Cults",
+            "name": "Xenocult Masses Enhancements",
+            "id": "6df4-eeee-94cd-17f8",
+            "hidden": false
+          },
+          {
+            "name": "Xenocult Masses Enhancements",
+            "id": "bba8-1a72-bd49-7dac",
+            "hidden": false,
+            "modifiers": [
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "lessThan",
+                        "value": 1,
+                        "field": "forces",
+                        "scope": "roster",
+                        "childId": "cac3-71d1-ea4b-795d",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      },
+                      {
+                        "type": "equalTo",
+                        "value": 0,
+                        "field": "selections",
+                        "scope": "roster",
+                        "childId": "pa49-5630-df9b-9480",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      },
+                      {
+                        "type": "equalTo",
+                        "value": 0,
+                        "field": "selections",
+                        "scope": "roster",
+                        "childId": "deed-cbf8-1ac5-0294",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "2d3c-4b0b-6ca9-85bf",
+                "includeChildSelections": false
+              }
+            ],
             "selectionEntries": [
               {
                 "profiles": [
                   {
                     "characteristics": [
                       {
+                        "$text": "MAGUS/PRIMUS model only. This unit’s attacks can re-roll damage rolls.",
                         "name": "Description",
-                        "typeId": "9b8f-694b-e5e-b573",
-                        "$text": "Fighting under the eyes of the very leaders of their cult, the faithful are gripped by an unwavering determination to excel in battle.\n\nMAGUS/PRIMUS model only. This unit's attacks can re-roll damage rolls."
+                        "typeId": "9b8f-694b-e5e-b573"
                       }
                     ],
                     "name": "Inspired to Greatness",
                     "typeId": "9cc3-6d83-4dd3-9b64",
                     "typeName": "Abilities",
                     "hidden": false,
-                    "id": "5565-d1e4-e4af-d759"
+                    "id": "6953-8577-aa26-0cb0"
                   }
                 ],
                 "modifiers": [
@@ -23425,40 +23046,25 @@
                     "type": "set",
                     "value": true,
                     "field": "hidden",
-                    "id": "pa4a-ac95-43c2-edcc",
                     "conditionGroups": [
                       {
                         "type": "and",
-                        "conditionGroups": [
+                        "conditions": [
                           {
-                            "type": "or",
-                            "conditions": [
-                              {
-                                "type": "notInstanceOf",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "ancestor",
-                                "childId": "46a5-442b-8c19-355c",
-                                "shared": true,
-                                "includeChildSelections": true,
-                                "includeChildForces": true
-                              }
-                            ]
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "46a5-442b-8c19-355c",
+                            "shared": true
                           },
                           {
-                            "type": "or",
-                            "conditions": [
-                              {
-                                "type": "notInstanceOf",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "ancestor",
-                                "childId": "3253-f6f5-2121-8a2f",
-                                "shared": true,
-                                "includeChildSelections": true,
-                                "includeChildForces": true
-                              }
-                            ]
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "3253-f6f5-2121-8a2f",
+                            "shared": true
                           }
                         ]
                       }
@@ -23472,7 +23078,7 @@
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
-                    "id": "0c91-2332-f0be-3603",
+                    "id": "01da-3ef7-f8cf-a356",
                     "includeChildSelections": true
                   }
                 ],
@@ -23522,24 +23128,9 @@
                 "import": true,
                 "name": "Inspired to Greatness",
                 "hidden": false,
-                "id": "9ff2-d63f-aaa9-8da8"
+                "id": "7874-a49e-76ca-72c6"
               }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "5d48-cc82-d151-40a3",
-                "includeChildSelections": false
-              }
-            ],
-            "comment": "Genestealer Cults",
-            "name": "Xenocult Masses Enhancements",
-            "id": "6df4-eeee-94cd-17f8",
-            "hidden": false
+            ]
           }
         ],
         "entryLinks": [
@@ -23601,7 +23192,7 @@
             "rules": [
               {
                 "description": "At the start of the first battle round, select one of the following Hyper-adaptations to be active for **^^Tyranids^^** units from your army until the end of the battle:\n\n**SWARMING INSTINCTS**\nEach time a **^^Tyranids^^** model with this Hyper-adaptation makes an attack that targets an enemy **^^Infantry^^** or **^^Swarm^^** unit, that attack has the **[SUSTAINED HITS 1]** ability.\n\n**HYPER-AGGRESSION**\nEach time a **^^Tyranids^^** model with this Hyper-adaptation makes an attack that targets an enemy **^^Monster^^** or **^^Vehicle^^** unit, that attack has the **[LETHAL HITS]** ability.\n\n**HIVE PREDATORS**\nEach time a **^^Tyranids^^** model with this Hyper-adaptation makes an attack that targets an enemy **^^Character^^** unit, if a Critical Hit is scored, that attack has the **[PRECISION]** ability.",
-                "name": "Hyper Adaptions",
+                "name": "Hyper-adaptations",
                 "id": "9faa-bec0-9a4e-901e",
                 "hidden": false
               }
@@ -23771,7 +23362,7 @@
             "rules": [
               {
                 "description": "At the start of the battle round, you can select one of the Synaptic Imperatives shown below. Until the end of the battle round, that Synaptic Imperative is active for your army and while a **^^Tyranids^^** unit from your army is within Synapse Range of your army, it will benefit from it. Each Synaptic Imperative can only be selected once per battle.\n\n- **Synaptic Augmentation:** While this unit is within Synapse Range of your army, models in this unit have a 5+ invulnerable save.\n- **Surging Vitality:** While this unit is within Synapse Range of your army, add 1 to Advance and Charge rolls made for this unit.\n- **Goaded to Slaughter:** While this unit is within Synapse Range of your army, each time a model in this unit makes a melee attack, add 1 to the Hit roll",
-                "name": "Synaptic Imperitives",
+                "name": "Synaptic Imperatives",
                 "id": "443e-6ef5-6bdd-e418",
                 "hidden": false
               }
@@ -23865,7 +23456,7 @@
               {
                 "name": "Detachment Points",
                 "typeId": "82ae-1066-5107-6ae0",
-                "value": 2
+                "value": 1
               }
             ]
           },
@@ -23953,7 +23544,7 @@
                 "hidden": false
               },
               {
-                "description": "**^^Tyranid Warriors^^**, **^^Tyranid Prime with Lash Whip^^** and **^^Winged Tyranid Prime^^** units from your army have a 5+ invulnerable save.",
+                "description": "- Friendly TYRANID WARRIORS WITH RANGED BIO-WEAPONS/TYRANID WARRIORS WITH MELEE BIO-WEAPONS units have:\n- ^^**TYRANID WARRIORS**^^.\n\n- BATTLELINE.\n\n- TYRANID WARRIORS/TYRANID PRIME WITH LASH WHIP/WINGED TYRANID PRIME models from your army have 5+ InSv.",
                 "name": "Leader-beasts",
                 "id": "372a-a870-cbf9-05e4",
                 "hidden": false
@@ -24014,7 +23605,7 @@
                 "hidden": false
               },
               {
-                "description": "Each time a **^^Tyranids^^** model from your army makes an attack, re-roll a Hit roll of 1.\n\nEach time a **^^Burrower^^** unit from your army is set up on the battlefield from Reserves, place a circular 40mm Tunnel Marker anywhere on the battlefield within 1\" of that unit and more than 3\" horizontally away from all enemy units.\n\nIn the Reinforcements step of your Movement phase, when you set up a unit on the battlefield from Reserves, you can set that unit up wholly within 9\" of one of your Tunnel Markers and more than 6\" horizontally away from any enemy units.\n\nIf an enemy model (excluding **^^Aircraft^^**) ends any kind of move within 3\" of one of your Tunnel Markers, that Tunnel Marker is removed from the battlefield.",
+                "description": "Each time a Tyranids model from your army makes an attack, re-roll a Hit roll of 1.\n\nEach time a Burrower unit from your army is set up on the battlefield from Reserves, place a circular 40mm Tunnel Marker anywhere on the battlefield within 1\" of that unit and more than 3\" horizontally away from all enemy units.\n\nIn the Reinforcements step of your Movement phase, when you set up a unit on the battlefield from Reserves, you can set that unit up wholly within 9\" of one of your Tunnel Markers and more than 6\" horizontally away from any enemy units.\n\nIf an enemy model (excluding ^^**AIRCRAFT**^^) ends any kind of move within 3\" of one of your Tunnel Markers, that Tunnel Marker is removed from the battlefield.\n\nKEYWORDS\nMawloc and Trygon units from your army have the ^^**BURROWER**^^ keyword.\n\nIn the Muster Armies step, you can select up to 2 ^^**TRYGON**^^ models from your army. The selected units gain the ^^**CHARACTER**^^ keyword.\n\n**Designer’s Note:** This means that the selected models can be given Enhancements and one of them can be selected as your ^^**WARLORD**^^.",
                 "name": "Surprise Assault",
                 "id": "e55b-01c2-96c1-8435",
                 "hidden": false
@@ -24357,7 +23948,7 @@
           {
             "rules": [
               {
-                "description": "Friendly **NORN EMISSARY/NORN ASSIMILATOR** units have the **Protean Purpose** ability.",
+                "description": "Friendly NORN EMISSARY/NORN ASSIMILATOR units have the following ability:\n\n**Protean Purpose:** (Once per battle, per unit) In your Command phase, you can use this ability. If you do, this unit can make a selection for its **Singular Purpose** ability (this replaces the previous selection).",
                 "name": "Higher Imperatives",
                 "id": "a994-e5b4-fca3-88dc",
                 "hidden": false
@@ -28098,7 +27689,7 @@
           {
             "rules": [
               {
-                "description": "Add 1 to Charge rolls made for **^^Aberrants^^**, **^^Biophagus^^** and **^^Purestrain Genestealers^^** units from your army. In addition, each time such a unit is selected to fight, if it made a Charge move this turn, until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by the models in that unit.",
+                "description": "Add 1 to Charge rolls made for **^^Aberrants^^**, **^^Biophagus^^** and **^^Purestrain Genestealers^^** units from your army. In addition, each time such a unit is selected to fight, if it made a Charge move this turn, until the end of the phase, that unit’s melee attacks have **[SUSTAINED HITS 1]**.",
                 "name": "Hypermorphic Fury",
                 "id": "0a4d-88d1-161e-213b",
                 "hidden": false
@@ -28206,7 +27797,7 @@
                 "hidden": false
               },
               {
-                "description": "A GENESTEALER CULTS model must be your WARLORD, and ASTRA MILITARUM models from your army lose the Voice of Command ability if they have it. You cannot include units with any of the following keywords in your army using this rule: AIRCRAFT; COMMISSAR; EPIC HERO; MILITARUM TEMPESTUS; OGRYN; RATLING; TECH-PRIEST ENGINSEER; MINISTORUM PRIEST.",
+                "description": "Each time an ASTRA MILITARUm unit from your army (see below) is selected to shoot, you can select one enemy unit within 18\" of and visible to that unit. If you do, until the end of the phase, models in that ^^**ASTRA MILITARUM**^^ unit can only target that enemy unit (and only if it is an eligible target) and that enemy unit is caught in overlapping fire. While an enemy unit is caught in overlapping fire, each time a ^^**GENESTEALER CULTS**^^ model from your army targets that enemy unit with a ranged attack, add 1 to the Hit roll.",
                 "name": "Integrated Tactics",
                 "id": "2ac6-4080-aea3-847e",
                 "hidden": false
@@ -28245,6 +27836,13 @@
                 "id": "f261-3139-c966-359c",
                 "includeChildSelections": false
               }
+            ],
+            "costs": [
+              {
+                "name": "Detachment Points",
+                "typeId": "82ae-1066-5107-6ae0",
+                "value": 2
+              }
             ]
           },
           {
@@ -28256,7 +27854,7 @@
                 "hidden": false
               },
               {
-                "description": "At the end of your Movement phase, for each TYRANIDS SYNAPSE unit from your army, you can select one friendly GENESTEALER CULTS unit (excluding PURESTRAIN GENESTEALER and PATRIARCH units) and one friendly TYRANIDS unit each within 9\" of and visible to that SYNAPSE unit. If you do, that GENESTEALER CULTS unit from your army suffers D3+1 mortal wounds and one model in the selected TYRANIDS unit regains up to that many lost wounds and until the start of your next Movement phase, each time a model in the selected TYRANIDS unit makes an attack, add 1 to the Hit roll.\n\nTYRANIDS units from your army have the following ability:\n\nCatalyst (Aura): While an enemy unit is within 6\" of this unit, each time a friendly GENESTEALER CULTS unit makes an attack that targets that enemy unit, add 1 to the Hit roll.",
+                "description": "At the end of your Movement phase, for each Tyranids Synapse unit from your army, you can select one friendly Genestealer Cults unit (excluding Purestrain Genestealer and Patriarch units) and one friendly Tyranids unit each within 9\" of and visible to that ^^**SYNAPSE**^^ unit. If you do, that ^^**GENESTEALER CULTS**^^ unit from your army suffers D3+1 mortal wounds and one model in the selected ^^**TYRANIDS**^^ unit regains up to that many lost wounds and until the start of your next Movement phase, each time a model in the selected ^^**TYRANIDS**^^ unit makes an attack, add 1 to the Hit roll.\n\n^^**TYRANIDS**^^ units from your army have the following ability:\n\n**Catalyst (Aura):** While an enemy unit is within 6\" of this unit, each time a friendly ^^**GENESTEALER CULTS**^^ unit makes an attack that targets that enemy unit, add 1 to the Hit roll.\n\nThe Star Children’s Blessings\nYou can include Tyranids Vanguard Invader units (excluding ^^**AIRCRAFT**^^, ^^**BROODLORD**^^ and ^^**GENESTEALERS**^^ units) in your army. The combined points cost of such units depends on your battle size:\n\n- **Incursion:** Up to 500 pts\n\n- **Strike Force:** Up to 1000 pts\n\n- **Onslaught:** Up to 1500 pts\n\nNo ^^**TYRANIDS**^^ models from your army can be your ^^**WARLORD**^^.",
                 "name": "Psionic Parasitism",
                 "id": "8db4-851f-477e-325e",
                 "hidden": false
@@ -28294,6 +27892,13 @@
                 "shared": true,
                 "id": "3201-d9d1-fa04-2f0b",
                 "includeChildSelections": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "Detachment Points",
+                "typeId": "82ae-1066-5107-6ae0",
+                "value": 2
               }
             ]
           },
@@ -28477,6 +28082,13 @@
                 "id": "3585-2492-71d4-1870",
                 "includeChildSelections": false
               }
+            ],
+            "costs": [
+              {
+                "name": "Detachment Points",
+                "typeId": "82ae-1066-5107-6ae0",
+                "value": 1
+              }
             ]
           },
           {
@@ -28530,6 +28142,13 @@
                 "id": "8f9b-2111-6a83-6744",
                 "includeChildSelections": false
               }
+            ],
+            "costs": [
+              {
+                "name": "Detachment Points",
+                "typeId": "82ae-1066-5107-6ae0",
+                "value": 1
+              }
             ]
           },
           {
@@ -28582,6 +28201,13 @@
                 "shared": true,
                 "id": "3184-31ec-3dc2-21cf",
                 "includeChildSelections": false
+              }
+            ],
+            "costs": [
+              {
+                "name": "Detachment Points",
+                "typeId": "82ae-1066-5107-6ae0",
+                "value": 1
               }
             ]
           }
@@ -32837,7 +32463,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 30
                   },
                   {
                     "name": "Crusade Points",
@@ -33040,7 +32666,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Devious Disguises",
-                "hidden": false,
+                "hidden": true,
                 "id": "5398-3d10-e060-16a2",
                 "constraints": [
                   {
@@ -33082,7 +32708,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 15
                   },
                   {
                     "name": "Crusade Points",
@@ -33466,7 +33092,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 15
                   },
                   {
                     "name": "Crusade Points",
@@ -33837,7 +33463,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 30
                   },
                   {
                     "name": "Crusade Points",
@@ -34700,6 +34326,163 @@
                 "scope": "parent",
                 "shared": true,
                 "id": "pa27-82ea-24da-4a32"
+              }
+            ]
+          },
+          {
+            "name": "Crusher Stampede Upgrades",
+            "id": "4c1d-8c87-3dcf-0236",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "id": "6c8f-1390-414f-56b9",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "2070-d263-505a-48cc",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "includeChildForces": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "6a97-3500-9629-ef6f"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "shared": true,
+                    "id": "aa15-16fb-2417-ba7",
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "Compound ocular biomorphs and thermosensory organs enhance the ranged accuracy of these monstrous organisms.\n\nCARNIFEXES unit only. This unit has +1 BS.",
+                        "name": "Description",
+                        "typeId": "9b8f-694b-e5e-b573"
+                      }
+                    ],
+                    "id": "9ea8-c4dd-d536-1929",
+                    "name": "Enhanced Senses",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 10
+                  },
+                  {
+                    "name": "Crusade Points",
+                    "typeId": "b03b-c239-15a5-da55",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Battle Honours",
+                    "typeId": "75bb-ded1-c86d-bdf0",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Experience",
+                    "typeId": "a623-fe74-1d33-cddf",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Weapon Modifications",
+                    "typeId": "716d-91b7-d55a-1022",
+                    "value": 0
+                  },
+                  {
+                    "name": "Blackstone Fragments",
+                    "typeId": "ac6b-ced3-9b5e-9a6e",
+                    "value": 0
+                  },
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 0
+                  }
+                ],
+                "id": "a871-eedb-51f1-d830",
+                "name": "Enhanced Senses",
+                "hidden": false,
+                "collective": false,
+                "import": true,
+                "type": "upgrade"
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "lessThan",
+                        "value": 1,
+                        "field": "forces",
+                        "scope": "roster",
+                        "childId": "cac3-71d1-ea4b-795d",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      },
+                      {
+                        "type": "lessThan",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "roster",
+                        "childId": "850e-bee1-4845-820d",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "b422-1d1b-43bd-1fee"
               }
             ]
           }

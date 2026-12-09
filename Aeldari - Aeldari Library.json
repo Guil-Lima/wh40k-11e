@@ -1520,7 +1520,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 125
           },
           {
             "name": "Crusade Points",
@@ -2935,13 +2935,13 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that stratagem by 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
             "id": "ef73-7885-790f-2bea",
-            "name": "Path of Command",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -4202,6 +4202,13 @@
             "type": "rule",
             "id": "3bd7-964d-296f-3b54",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "4db0-0c9d-0d01-5d50",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "modifierGroups": [
@@ -4397,13 +4404,13 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that stratagem by 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
             "id": "e4c4-6600-236a-29c7",
-            "name": "Path of Command",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -5525,6 +5532,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "195d-ee2a-4204-6a4e",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "modifiers": [
@@ -7163,6 +7177,23 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 110,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "cc68-ad19-7285-7a11",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "conditionGroups": [
               {
                 "conditions": [
@@ -7220,23 +7251,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "type": "set",
-            "value": 110,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 6,
-                "field": "selections",
-                "scope": "cc68-ad19-7285-7a11",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
           }
         ],
         "profiles": [
@@ -9039,6 +9053,23 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 125,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "cbb7-6669-a014-36fe",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -9142,23 +9173,6 @@
             "type": "add",
             "value": "13bf-2bee-3ae0-b414",
             "field": "category"
-          },
-          {
-            "type": "set",
-            "value": 140,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 6,
-                "field": "selections",
-                "scope": "cbb7-6669-a014-36fe",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
           }
         ],
         "profiles": [
@@ -12792,7 +12806,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 145
           }
         ],
         "modifiers": [
@@ -13067,21 +13081,6 @@
       {
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "forces",
-                "scope": "roster",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true
-              }
-            ],
-            "type": "set",
-            "value": true,
-            "field": "hidden"
-          },
-          {
             "type": "set",
             "value": 200,
             "field": "51b2-306e-1021-d207",
@@ -13097,6 +13096,21 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "forces",
+                "scope": "roster",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "profiles": [
@@ -14541,7 +14555,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -15558,6 +15572,23 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 140,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "e6c2-f3b2-6d3e-c3d3",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -15600,23 +15631,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "type": "set",
-            "value": 140,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 6,
-                "field": "selections",
-                "scope": "e6c2-f3b2-6d3e-c3d3",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
           }
         ],
         "categoryLinks": [
@@ -16966,7 +16980,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -17052,7 +17066,7 @@
           {
             "characteristics": [
               {
-                "$text": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -17074,7 +17088,7 @@
                 "field": "hidden"
               }
             ],
-            "name": "Diviner of the Futures",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -17619,6 +17633,13 @@
             "type": "rule",
             "id": "5bf9-26b6-35d9-4ebe",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "724e-a52b-bd57-4890",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "selectionEntryGroups": [
@@ -20769,6 +20790,64 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 240,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "5374-9e93-8af2-819e",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "5374-9e93-8af2-819e",
+                        "shared": true,
+                        "childName": "Fire Dragons"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -20811,63 +20890,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "type": "set",
-            "value": 240,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 6,
-                "field": "selections",
-                "scope": "5374-9e93-8af2-819e",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 10,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "5374-9e93-8af2-819e",
-                        "shared": true,
-                        "childName": "Fire Dragons"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
           }
         ],
         "categoryLinks": [
@@ -22235,7 +22257,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 140
           },
           {
             "name": "Crusade Points",
@@ -22829,6 +22851,47 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "9940-a69b-682e-ccf4",
+                        "shared": true,
+                        "childName": "Fire Prism"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "constraints": [
@@ -24512,7 +24575,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 155
+            "value": 140
           }
         ],
         "profiles": [
@@ -25022,6 +25085,23 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 165,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "7fcb-9262-474a-7cec",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -25064,23 +25144,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "type": "set",
-            "value": 165,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 6,
-                "field": "selections",
-                "scope": "7fcb-9262-474a-7cec",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
           }
         ],
         "categoryLinks": [
@@ -28731,7 +28794,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -29304,7 +29367,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 155
           },
           {
             "name": "Crusade Points",
@@ -29843,21 +29906,6 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "forces",
-                "scope": "roster",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true
-              }
-            ],
-            "type": "set",
-            "value": true,
-            "field": "hidden"
-          },
-          {
             "type": "increment",
             "value": 30,
             "field": "51b2-306e-1021-d207",
@@ -29879,8 +29927,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -29896,6 +29945,21 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "forces",
+                "scope": "roster",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "constraints": [
@@ -30152,6 +30216,23 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 110,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "b98b-701f-9c0c-5437",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -30194,23 +30275,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "type": "set",
-            "value": 110,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 6,
-                "field": "selections",
-                "scope": "b98b-701f-9c0c-5437",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
           }
         ],
         "categoryLinks": [
@@ -32093,21 +32157,6 @@
       {
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "forces",
-                "scope": "roster",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true
-              }
-            ],
-            "type": "set",
-            "value": true,
-            "field": "hidden"
-          },
-          {
             "type": "set",
             "value": 200,
             "field": "51b2-306e-1021-d207",
@@ -32123,6 +32172,21 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "forces",
+                "scope": "roster",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "categoryLinks": [
@@ -33454,21 +33518,6 @@
       {
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "forces",
-                "scope": "roster",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true
-              }
-            ],
-            "type": "set",
-            "value": true,
-            "field": "hidden"
-          },
-          {
             "type": "set",
             "value": 165,
             "field": "51b2-306e-1021-d207",
@@ -33484,6 +33533,21 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "forces",
+                "scope": "roster",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "categoryLinks": [
@@ -33532,7 +33596,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -34219,23 +34283,8 @@
       {
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "forces",
-                "scope": "roster",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true
-              }
-            ],
             "type": "set",
-            "value": true,
-            "field": "hidden"
-          },
-          {
-            "type": "set",
-            "value": 180,
+            "value": 160,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -34249,6 +34298,21 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "forces",
+                "scope": "roster",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "categoryLinks": [
@@ -34309,7 +34373,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -35133,7 +35197,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 95
           }
         ],
         "profiles": [
@@ -36740,6 +36804,20 @@
             "typeName": "Transport",
             "hidden": false,
             "id": "9c6-2ec1-17be-c398"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "When a unit embarked within this unit is selected to make an emergency disembark move, +1 to those hazard rolls.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Acrobatic Escape",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "d679-8468-00eb-5335"
           }
         ],
         "infoLinks": [
@@ -36788,6 +36866,47 @@
         ],
         "modifiers": [
           {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 3,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "854b-f8e-28fa-8c24",
+                        "shared": true,
+                        "childName": "Starweaver"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -36801,46 +36920,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "conditionGroups": [
-              {
-                "localConditionGroups": [
-                  {
-                    "conditions": [
-                      {
-                        "childId": "any",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "before",
-                        "value": 1
-                      },
-                      {
-                        "childId": "854b-f8e-28fa-8c24",
-                        "childName": "Starweaver",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ],
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 3
-                  }
-                ],
-                "type": "and"
-              }
-            ],
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10
           }
         ],
         "constraints": [
@@ -38248,6 +38327,23 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 130,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "c90f-a8e5-6afa-eb91",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "conditionGroups": [
               {
                 "conditions": [
@@ -38290,23 +38386,6 @@
             "type": "set",
             "value": 1,
             "field": "8f4a-1c6c-bd7c-25ff"
-          },
-          {
-            "type": "set",
-            "value": 145,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 6,
-                "field": "selections",
-                "scope": "c90f-a8e5-6afa-eb91",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
           }
         ],
         "categoryLinks": [
@@ -38354,7 +38433,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -39857,21 +39936,6 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "forces",
-                "scope": "roster",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true
-              }
-            ],
-            "type": "set",
-            "value": true,
-            "field": "hidden"
-          },
-          {
             "type": "increment",
             "value": 20,
             "field": "51b2-306e-1021-d207",
@@ -39893,8 +39957,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -39910,6 +39975,21 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "forces",
+                "scope": "roster",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "constraints": [
@@ -40345,6 +40425,64 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 190,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "240f-70a4-7ba7-a538",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "increment",
+            "value": 15,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "240f-70a4-7ba7-a538",
+                        "shared": true,
+                        "childName": "Swooping Hawks"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditionGroups": [
               {
                 "conditionGroups": [
@@ -40397,63 +40535,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "type": "set",
-            "value": 190,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 6,
-                "field": "selections",
-                "scope": "240f-70a4-7ba7-a538",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 15,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "240f-70a4-7ba7-a538",
-                        "shared": true,
-                        "childName": "Swooping Hawks"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
           }
         ],
         "categoryLinks": [
@@ -40521,7 +40602,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -43207,7 +43288,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -44401,6 +44482,57 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 90,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "dac1-6a7f-a06a-82cf",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 175,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 7,
+                "field": "selections",
+                "scope": "dac1-6a7f-a06a-82cf",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 180,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 12,
+                "field": "selections",
+                "scope": "dac1-6a7f-a06a-82cf",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "conditionGroups": [
               {
                 "conditions": [
@@ -44776,57 +44908,6 @@
             "type": "set-primary",
             "value": "e338-111e-d0c6-b687",
             "field": "category"
-          },
-          {
-            "type": "set",
-            "value": 100,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 6,
-                "field": "selections",
-                "scope": "dac1-6a7f-a06a-82cf",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
-          },
-          {
-            "type": "set",
-            "value": 190,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 7,
-                "field": "selections",
-                "scope": "dac1-6a7f-a06a-82cf",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
-          },
-          {
-            "type": "set",
-            "value": 205,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 12,
-                "field": "selections",
-                "scope": "dac1-6a7f-a06a-82cf",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
           }
         ],
         "constraints": [
@@ -46436,7 +46517,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -47438,7 +47519,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time an enemy unit declares a charge, if one or more units with this ability are selected as a target of that charge, subtract 2 from the Charge roll.",
+                "$text": "Each time an enemy unit declares a charge, if one or more units with this ability are selected as a target of that charge, subtract 1 from the Charge roll.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -47991,6 +48072,23 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 110,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 3,
+                "field": "selections",
+                "scope": "d61-c058-6bd1-112f",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -48049,23 +48147,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "type": "set",
-            "value": 110,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 3,
-                "field": "selections",
-                "scope": "d61-c058-6bd1-112f",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
           }
         ],
         "categoryLinks": [
@@ -48891,6 +48972,64 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 190,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "57ec-47a8-a59a-6a46",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "increment",
+            "value": 20,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "57ec-47a8-a59a-6a46",
+                        "shared": true,
+                        "childName": "Warp Spiders"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditionGroups": [
               {
                 "conditionGroups": [
@@ -48943,63 +49082,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "type": "set",
-            "value": 200,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 6,
-                "field": "selections",
-                "scope": "57ec-47a8-a59a-6a46",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 20,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "57ec-47a8-a59a-6a46",
-                        "shared": true,
-                        "childName": "Warp Spiders"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
           }
         ],
         "categoryLinks": [
@@ -49060,7 +49142,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -50554,7 +50636,7 @@
               {
                 "name": "Capacity",
                 "typeId": "30f2-be70-861d-1b84",
-                "$text": "This model has a transport capacity of 12 **ASURYANI INFANTRY** models. Each **WRAITH CONSTRUCT** model takes the space of 2 models. It cannot transport **JUMP PACK** models or **YNNARI** models (excluding **ASURYANI**, **YVRAINE** and **THE VISARCH** models)."
+                "$text": "This model has a transport capacity of 12 **AELDARI INFANTRY** models. It cannot transport **JUMP PACK** models, and it cannot transport **YNNARI** models (excluding **ASURYANI**/**YVRAINE**/**THE VISARCH** models). Each **WRAITH CONSTRUCT** model takes up the space of 2 models."
               }
             ],
             "name": "Wave Serpent",
@@ -51423,6 +51505,47 @@
         ],
         "modifiers": [
           {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 3,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "ad88-f706-318c-e70e",
+                        "shared": true,
+                        "childName": "Wave Serpent"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -51436,46 +51559,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "conditionGroups": [
-              {
-                "localConditionGroups": [
-                  {
-                    "conditions": [
-                      {
-                        "childId": "any",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "before",
-                        "value": 1
-                      },
-                      {
-                        "childId": "ad88-f706-318c-e70e",
-                        "childName": "Wave Serpent",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ],
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 3
-                  }
-                ],
-                "type": "and"
-              }
-            ],
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10
           }
         ],
         "constraints": [
@@ -52558,6 +52641,23 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 170,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 4,
+                "field": "selections",
+                "scope": "592a-b255-6c58-19ec",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -52605,23 +52705,6 @@
             "type": "set",
             "value": 6,
             "field": "a2c9-1821-93ce-3900"
-          },
-          {
-            "type": "set",
-            "value": 170,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 4,
-                "field": "selections",
-                "scope": "592a-b255-6c58-19ec",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
           }
         ],
         "constraints": [
@@ -53146,7 +53229,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "D6+4",
+                            "$text": "8",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -53171,7 +53254,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Blast",
+                            "$text": "Blast 2",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -53181,15 +53264,6 @@
                         "typeName": "Ranged Weapons",
                         "hidden": false,
                         "id": "6474-db97-fca6-b8d"
-                      }
-                    ],
-                    "infoLinks": [
-                      {
-                        "name": "Blast",
-                        "id": "00bc-9f6f-b242-cc1a",
-                        "hidden": false,
-                        "type": "rule",
-                        "targetId": "6c1f-1cf7-ff25-c99e"
                       }
                     ],
                     "entryLinks": [
@@ -53206,7 +53280,16 @@
                     "import": true,
                     "name": "Suncannon",
                     "hidden": false,
-                    "id": "a286-ba4e-bcc0-3911"
+                    "id": "a286-ba4e-bcc0-3911",
+                    "infoLinks": [
+                      {
+                        "name": "Blast",
+                        "hidden": false,
+                        "type": "rule",
+                        "id": "576a-9a88-1cc6-680f",
+                        "targetId": "6c1f-1cf7-ff25-c99e"
+                      }
+                    ]
                   }
                 ],
                 "constraints": [
@@ -53620,12 +53703,12 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model's Heavy Wraithcannon or Suncannon targets a unit within half range, you can re-roll the dice to determine the number of attacks made.",
+                "$text": "When this unit is selected to make a fall-back move, that fall-back move does not prevent this unit from being eligible to shoot.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Point-blank Devastation",
+            "name": "Relentless Fusillade",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -53657,21 +53740,6 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "forces",
-                "scope": "roster",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true
-              }
-            ],
-            "type": "set",
-            "value": true,
-            "field": "hidden"
-          },
-          {
             "type": "increment",
             "value": 20,
             "field": "51b2-306e-1021-d207",
@@ -53693,8 +53761,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -53710,6 +53779,21 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "forces",
+                "scope": "roster",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "constraints": [
@@ -56369,7 +56453,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "At the start of the Fight phase, select one enemy unit within Engagement Range of this model. Until the end of the phase, each time a friendly AELDARI model makes an attack that targets that unit, you can re-roll a Wound roll of 1."
+                "$text": "At the start of the Fight phase, select one enemy unit within Engagement Range of this model. Until the end of the phase, each time a friendly **AELDARI** model makes an attack that targets that unit, that model’s attacks can:\n- Re‑roll hit rolls of 1.\n- Re‑roll wound rolls of 1."
               }
             ],
             "name": "Herald of Ynnead",
@@ -58442,12 +58526,12 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Devious Mastermind",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -58559,6 +58643,13 @@
             "type": "rule",
             "id": "ac88-54a8-85e0-6230",
             "targetId": "5e02-2ddc-f55-e6dd"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "ea39-0829-92ed-8ba1",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "modifierGroups": [
@@ -61242,21 +61333,6 @@
       {
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "forces",
-                "scope": "roster",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true
-              }
-            ],
-            "type": "set",
-            "value": true,
-            "field": "hidden"
-          },
-          {
             "type": "set",
             "value": 100,
             "field": "51b2-306e-1021-d207",
@@ -61272,6 +61348,21 @@
                 "includeChildForces": true
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "forces",
+                "scope": "roster",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "categoryLinks": [
@@ -62150,7 +62241,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -62469,22 +62560,21 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 170,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
+                "type": "atLeast",
+                "value": 4,
                 "field": "selections",
                 "scope": "d729-7e1f-93a9-b1c5",
-                "value": 3,
-                "percentValue": false,
+                "childId": "model",
                 "shared": true,
                 "includeChildSelections": true,
-                "includeChildForces": false,
-                "childId": "model",
-                "type": "greaterThan"
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "field": "51b2-306e-1021-d207",
-            "value": 170
+            ]
           },
           {
             "conditions": [
@@ -63994,21 +64084,6 @@
       {
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "forces",
-                "scope": "roster",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true
-              }
-            ],
-            "type": "set",
-            "value": true,
-            "field": "hidden"
-          },
-          {
             "type": "set",
             "value": 180,
             "field": "51b2-306e-1021-d207",
@@ -64047,8 +64122,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -64064,6 +64140,21 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "forces",
+                "scope": "roster",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "categoryLinks": [
@@ -65683,8 +65774,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -66626,7 +66718,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -68952,7 +69044,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 160,
+            "value": 150,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -68989,8 +69081,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -69048,7 +69141,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -70411,6 +70504,47 @@
         ],
         "modifiers": [
           {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 3,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "635b-21f4-f801-453",
+                        "shared": true,
+                        "childName": "Raider"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -70424,46 +70558,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "conditionGroups": [
-              {
-                "localConditionGroups": [
-                  {
-                    "conditions": [
-                      {
-                        "childId": "any",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "before",
-                        "value": 1
-                      },
-                      {
-                        "childId": "635b-21f4-f801-453",
-                        "childName": "Raider",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ],
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 3
-                  }
-                ],
-                "type": "and"
-              }
-            ],
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10
           }
         ],
         "constraints": [
@@ -71231,46 +71325,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "type": "increment",
-            "value": 0,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "3376-d337-6a33-4bca",
-                        "shared": true,
-                        "childName": "Ravager"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
           }
         ],
         "constraints": [
@@ -71580,7 +71634,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 155
           }
         ],
         "profiles": [
@@ -72682,21 +72736,6 @@
       {
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "forces",
-                "scope": "roster",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true
-              }
-            ],
-            "type": "set",
-            "value": true,
-            "field": "hidden"
-          },
-          {
             "type": "set",
             "value": 150,
             "field": "51b2-306e-1021-d207",
@@ -72735,8 +72774,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -72752,6 +72792,21 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "forces",
+                "scope": "roster",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "categoryLinks": [
@@ -74953,21 +75008,6 @@
       {
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "forces",
-                "scope": "roster",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true
-              }
-            ],
-            "type": "set",
-            "value": true,
-            "field": "hidden"
-          },
-          {
             "type": "increment",
             "value": 10,
             "field": "51b2-306e-1021-d207",
@@ -74989,8 +75029,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -75006,6 +75047,21 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "forces",
+                "scope": "roster",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "categoryLinks": [
@@ -77324,21 +77380,6 @@
       {
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "forces",
-                "scope": "roster",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true
-              }
-            ],
-            "type": "set",
-            "value": true,
-            "field": "hidden"
-          },
-          {
             "type": "set",
             "value": 140,
             "field": "51b2-306e-1021-d207",
@@ -77377,8 +77418,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -77394,6 +77436,21 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "forces",
+                "scope": "roster",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "categoryLinks": [
@@ -79904,6 +79961,47 @@
         ],
         "modifiers": [
           {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 3,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "ee2c-6ca0-5e29-37a6",
+                        "shared": true,
+                        "childName": "Venom"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -79917,46 +80015,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "conditionGroups": [
-              {
-                "localConditionGroups": [
-                  {
-                    "conditions": [
-                      {
-                        "childId": "any",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "before",
-                        "value": 1
-                      },
-                      {
-                        "childId": "ee2c-6ca0-5e29-37a6",
-                        "childName": "Venom",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ],
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 3
-                  }
-                ],
-                "type": "and"
-              }
-            ],
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10
           }
         ],
         "constraints": [
@@ -80266,7 +80324,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 245
+            "value": 225
           },
           {
             "name": "Crusade Points",
@@ -89519,6 +89577,40 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 115,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "9c94-b663-fd31-6001",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 230,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "9c94-b663-fd31-6001",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "field": "selections",
@@ -89612,7 +89704,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 30
           }
         ],
         "selectionEntries": [
@@ -107160,6 +107252,23 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 90,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "f52d-1814-7d66-1f7b",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "conditionGroups": [
               {
                 "conditionGroups": [
@@ -107218,23 +107327,6 @@
             "type": "set",
             "value": 1,
             "field": "7c82-ba35-7333-01eb"
-          },
-          {
-            "type": "set",
-            "value": 90,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 2,
-                "field": "selections",
-                "scope": "f52d-1814-7d66-1f7b",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
           }
         ],
         "constraints": [
@@ -108978,12 +109070,12 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Reborn Mastermind",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -110065,7 +110157,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 80
+                "value": 0
               },
               {
                 "name": "Crusade Points",
@@ -110298,7 +110390,8 @@
             "hidden": false,
             "id": "309a-28be-6cc6-a37c",
             "collective": false,
-            "sortIndex": 2
+            "sortIndex": 2,
+            "modifiers": []
           }
         ],
         "constraints": [
@@ -110340,6 +110433,23 @@
           }
         ],
         "modifiers": [
+          {
+            "type": "set",
+            "value": 160,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "bcec-dc54-9242-4e13",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
           {
             "conditions": [
               {
@@ -110627,7 +110737,14 @@
         "import": true,
         "name": "War Walkers",
         "hidden": false,
-        "id": "bcec-dc54-9242-4e13"
+        "id": "bcec-dc54-9242-4e13",
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 80
+          }
+        ]
       },
       {
         "constraints": [
@@ -112726,6 +112843,23 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 140,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "814d-56c9-78fe-2123",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -112739,30 +112873,13 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "type": "set",
-            "value": 140,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 2,
-                "field": "selections",
-                "scope": "self",
-                "childId": "model",
-                "shared": true,
-                "childName": "model",
-                "includeChildSelections": true
-              }
-            ]
           }
         ],
         "profiles": [
           {
             "characteristics": [
               {
-                "$text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                "$text": "In your Shooting phase, when this unit has shot, if this unit is unengaged, you can use this ability. If you do:\n- This unit can make a normal move of up to D6\".\n- This unit is not eligible to declare a charge until the end of the turn.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -113284,7 +113401,7 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "5",
+                        "$text": "8",
                         "name": "A",
                         "typeId": "2337-daa1-6682-b110"
                       },
@@ -113294,7 +113411,7 @@
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "16",
+                        "$text": "14",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
@@ -113304,65 +113421,21 @@
                         "typeId": "41a0-1301-112a-e2f2"
                       },
                       {
-                        "$text": "6",
+                        "$text": "5",
                         "name": "D",
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
-                        "$text": "-",
+                        "$text": "Cleave 2, Devastating Wounds",
                         "name": "Keywords",
                         "typeId": "893f-9000-ccf7-648e"
                       }
                     ],
-                    "name": "➤ Titanic Ghostglaive - Strike",
+                    "name": "Titanic Ghostglaive",
                     "typeId": "8a40-4aaa-c780-9046",
                     "typeName": "Melee Weapons",
                     "hidden": false,
                     "id": "f80b-dedc-197b-aa21"
-                  },
-                  {
-                    "characteristics": [
-                      {
-                        "$text": "Melee",
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132"
-                      },
-                      {
-                        "$text": "15",
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110"
-                      },
-                      {
-                        "$text": "3+",
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6"
-                      },
-                      {
-                        "$text": "8",
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba"
-                      },
-                      {
-                        "$text": "-2",
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2"
-                      },
-                      {
-                        "$text": "2",
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e"
-                      },
-                      {
-                        "$text": "-",
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e"
-                      }
-                    ],
-                    "name": "➤ Titanic Ghostglaive - Sweep",
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "hidden": false,
-                    "id": "2f46-3d3d-e857-6331"
                   }
                 ],
                 "constraints": [
@@ -113399,7 +113472,23 @@
                 "import": true,
                 "name": "Titanic Ghostglaive",
                 "hidden": false,
-                "id": "2d05-efec-bda2-f059"
+                "id": "2d05-efec-bda2-f059",
+                "infoLinks": [
+                  {
+                    "name": "Cleave",
+                    "hidden": false,
+                    "type": "rule",
+                    "id": "d75a-fb57-e1d7-7ad8",
+                    "targetId": "bf16-5d16-4725-f912"
+                  },
+                  {
+                    "name": "Devastating Wounds",
+                    "hidden": false,
+                    "type": "rule",
+                    "id": "014c-2954-38b2-9311",
+                    "targetId": "be1e-ac8e-1e2c-3528"
+                  }
+                ]
               }
             ],
             "selectionEntryGroups": [
@@ -113415,7 +113504,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "D3",
+                            "$text": "2",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -113435,7 +113524,7 @@
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
-                            "$text": "2D6",
+                            "$text": "D6+4",
                             "name": "D",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
@@ -113910,21 +113999,6 @@
         ],
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "forces",
-                "scope": "roster",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true
-              }
-            ],
-            "type": "set",
-            "value": true,
-            "field": "hidden"
-          },
-          {
             "type": "increment",
             "value": 20,
             "field": "51b2-306e-1021-d207",
@@ -113946,8 +114020,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -113963,6 +114038,21 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "forces",
+                "scope": "roster",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "constraints": [
@@ -117463,38 +117553,6 @@
       {
         "modifiers": [
           {
-            "conditionGroups": [
-              {
-                "conditions": [
-                  {
-                    "type": "lessThan",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "roster",
-                    "childId": "925e-85fb-b477-70be",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "includeChildForces": true
-                  },
-                  {
-                    "type": "notInstanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "cac3-71d1-ea4b-795d",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "includeChildForces": true
-                  }
-                ],
-                "type": "and"
-              }
-            ],
-            "type": "set",
-            "value": true,
-            "field": "hidden"
-          },
-          {
             "type": "set",
             "value": 160,
             "field": "51b2-306e-1021-d207",
@@ -117533,8 +117591,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -117550,6 +117609,38 @@
                 ]
               }
             ]
+          },
+          {
+            "conditionGroups": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "925e-85fb-b477-70be",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "notInstanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "and"
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "categoryLinks": [
@@ -117710,7 +117801,7 @@
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
@@ -117889,7 +117980,7 @@
                                 "typeId": "ab33-d393-96ce-ccba"
                               },
                               {
-                                "$text": "-1",
+                                "$text": "-2",
                                 "name": "AP",
                                 "typeId": "41a0-1301-112a-e2f2"
                               },
@@ -117918,7 +118009,7 @@
                                 "typeId": "914c-b413-91e3-a132"
                               },
                               {
-                                "$text": "3",
+                                "$text": "4",
                                 "name": "A",
                                 "typeId": "2337-daa1-6682-b110"
                               },
@@ -117928,7 +118019,7 @@
                                 "typeId": "95d1-95f-45b4-11d6"
                               },
                               {
-                                "$text": "4",
+                                "$text": "5",
                                 "name": "S",
                                 "typeId": "ab33-d393-96ce-ccba"
                               },
@@ -118000,7 +118091,7 @@
                                 "typeId": "95d1-95f-45b4-11d6"
                               },
                               {
-                                "$text": "4",
+                                "$text": "5",
                                 "name": "S",
                                 "typeId": "ab33-d393-96ce-ccba"
                               },
@@ -118369,6 +118460,23 @@
       {
         "modifiers": [
           {
+            "type": "set",
+            "value": 120,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 4,
+                "field": "selections",
+                "scope": "915d-ad53-9518-7a85",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -118414,23 +118522,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "type": "set",
-            "value": 120,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 4,
-                "field": "selections",
-                "scope": "915d-ad53-9518-7a85",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
           }
         ],
         "categoryLinks": [
@@ -121024,6 +121115,47 @@
         ],
         "modifiers": [
           {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 3,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "8e15-3c74-d36f-7669",
+                        "shared": true,
+                        "childName": "Ynnari Raider"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -121069,46 +121201,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "conditionGroups": [
-              {
-                "localConditionGroups": [
-                  {
-                    "conditions": [
-                      {
-                        "childId": "any",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "before",
-                        "value": 1
-                      },
-                      {
-                        "childId": "8e15-3c74-d36f-7669",
-                        "childName": "Ynnari Raider",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ],
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 3
-                  }
-                ],
-                "type": "and"
-              }
-            ],
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10
           }
         ],
         "constraints": [
@@ -121962,6 +122054,47 @@
         ],
         "modifiers": [
           {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 3,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "5443-6671-baeb-77a3",
+                        "shared": true,
+                        "childName": "Ynnari Venom"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -122007,46 +122140,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "conditionGroups": [
-              {
-                "localConditionGroups": [
-                  {
-                    "conditions": [
-                      {
-                        "childId": "any",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "before",
-                        "value": 1
-                      },
-                      {
-                        "childId": "5443-6671-baeb-77a3",
-                        "childName": "Ynnari Venom",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ],
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 3
-                  }
-                ],
-                "type": "and"
-              }
-            ],
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10
           }
         ],
         "constraints": [
@@ -122467,7 +122560,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "**TRIGGER**: When an eligible **VEHICLE** unit from your army is selected to make an Advance move.’\n**EFFECT**: Until the end of the turn, ranged weapons equipped by this unit have the **[ASSAULT]** ability."
+                "$text": "**TRIGGER**: When an eligible **VEHICLE** unit from your army is selected to make a Normal move.\n**EFFECT**: Until the end of the phase, add D6+1\" to the Move characteristic of models in that unit."
               }
             ],
             "name": "Star Engines",
@@ -123798,6 +123891,13 @@
             "hidden": false,
             "targetId": "9bf4-280f-bbe2-6fbb",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "7e4a-b44a-3102-5f43",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "costs": [
@@ -126157,21 +126257,6 @@
       {
         "modifiers": [
           {
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 1,
-                "field": "forces",
-                "scope": "roster",
-                "childId": "1d6e-2579-8e7f-1ed4",
-                "shared": true
-              }
-            ],
-            "type": "set",
-            "value": true,
-            "field": "hidden"
-          },
-          {
             "type": "increment",
             "value": 10,
             "field": "51b2-306e-1021-d207",
@@ -126193,8 +126278,9 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "self",
-                        "childId": "any",
-                        "shared": true
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
                       },
                       {
                         "type": "instanceOf",
@@ -126210,6 +126296,21 @@
                 ]
               }
             ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "forces",
+                "scope": "roster",
+                "childId": "1d6e-2579-8e7f-1ed4",
+                "shared": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ],
         "categoryLinks": [
@@ -126279,7 +126380,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -128584,6 +128685,13 @@
             "hidden": false,
             "targetId": "ada6-bac1-ffe0-d6f7",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "a10d-341e-6861-eba8",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "selectionEntries": [
@@ -129743,7 +129851,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 70
+                "value": 0
               },
               {
                 "name": "Crusade Points",
@@ -130176,7 +130284,8 @@
             "hidden": false,
             "id": "f972-78f9-204e-d55c",
             "collective": false,
-            "sortIndex": 3
+            "sortIndex": 3,
+            "modifiers": []
           }
         ],
         "constraints": [
@@ -130228,6 +130337,23 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 140,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "a074-87f8-810d-492a",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -130277,7 +130403,7 @@
           {
             "characteristics": [
               {
-                "$text": "At the start of your opponent’s Shooting phase, this unit can use this ability. If it does, select one ^^**Aeldari**^^ Infantry unit from your army visible to and within 36\" of this unit: until the end of the phase, that unit has the Stealth ability.",
+                "$text": "In your Shooting phase, when this unit has shot, select up to one enemy unit (excluding ^^**MONSTER**^^/^^**VEHICLE**^^ units) hit by those Starfang Grenade Launcher attacks. That enemy unit is hallucinating until the start of your next turn:\n\nWhile a unit is hallucinating, that unit’s ranged attacks have ‑6\" R (to a minimum of 6\" R).",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -130578,7 +130704,14 @@
         "import": true,
         "name": "Starfangs",
         "hidden": false,
-        "id": "a074-87f8-810d-492a"
+        "id": "a074-87f8-810d-492a",
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 70
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -132057,7 +132190,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -132097,6 +132230,23 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 140,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 6,
+                "field": "selections",
+                "scope": "662e-14c3-c894-e830",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
             "conditionGroups": [
               {
                 "conditions": [
@@ -132125,63 +132275,6 @@
             "type": "set",
             "value": true,
             "field": "hidden"
-          },
-          {
-            "type": "set",
-            "value": 140,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "atLeast",
-                "value": 6,
-                "field": "selections",
-                "scope": "662e-14c3-c894-e830",
-                "childId": "model",
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true
-              }
-            ]
-          },
-          {
-            "type": "increment",
-            "value": 0,
-            "field": "51b2-306e-1021-d207",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "type": "atLeast",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "includeChildForces": true,
-                    "repeats": 1,
-                    "conditions": [
-                      {
-                        "type": "before",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "any",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "self",
-                        "childId": "662e-14c3-c894-e830",
-                        "shared": true,
-                        "childName": "Corsair Skyreavers"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
           }
         ],
         "constraints": [
@@ -135736,7 +135829,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "D3",
+                "$text": "2",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -135756,7 +135849,7 @@
                 "typeId": "9ead-8a10-520-de15"
               },
               {
-                "$text": "2D6",
+                "$text": "D6+4",
                 "name": "D",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
@@ -137013,7 +137106,7 @@
               {
                 "name": "Detachment Points",
                 "typeId": "82ae-1066-5107-6ae0",
-                "value": 3
+                "value": 2
               },
               {
                 "name": "Enhancements",
@@ -137240,7 +137333,7 @@
           {
             "rules": [
               {
-                "description": "At the start of the battle, Drukhari units from your army are winning the wager.\nEach time a Drukhari unit from your army destroys an enemy unit, Drukhari units from your army are winning the wager.\nEach time a Harlequins unit from your army destroys an enemy unit, Harlequin units from your army are winning the wager.\nWhile Drukhari units from your army are winning the wager, Harlequin units from your army are losing the wager, and vice versa.\nEach time a Drukhari or Harlequins model from your army makes an attack, if that model’s unit is winning the wager, re-roll a Hit roll of 1. If that model's unit is losing the wager, re‑roll a Hit roll of 1 and re‑roll a Wound roll of 1 instead.",
+                "description": "At the start of the battle, Drukhari units from your army are winning the wager.\n\nEach time a ^^**DRUKHARI**^^ unit from your army destroys an enemy unit, ^^**DRUKHARI**^^ units from your army are winning the wager.\n\nEach time a Harlequins unit from your army destroys an enemy unit, ^^**HARLEQUIN**^^ units from your army are winning the wager.\n\nWhile ^^**DRUKHARI**^^ units from your army are winning the wager, ^^**HARLEQUIN**^^ units from your army are losing the wager, and vice versa.\n\nEach time a ^^**DRUKHARI**^^ or ^^**HARLEQUINS**^^ model from your army makes an attack, if that model’s unit is winning the wager, re-roll a Hit roll of 1. If that model’s unit is losing the wager, re-roll a Hit roll of 1 and re-roll a Wound roll of 1 instead.\n\nHARLEQUINS\nYou can include Harlequins units in your army (see Codex: Aeldari). The combined points cost of such units depends on your battle size:\n\n- **Incursion:** Up to 500 pts\n\n- **Strike Force:** Up to 1000 pts\n\n- **Onslaught:** Up to 1500 pts\n\nNo ^^**HARLEQUINS**^^ models from your army can be your ^^**WARLORD**^^. If you select this Detachment, you cannot use the Corsairs and Travelling Players army rule.",
                 "name": "Callous Competition",
                 "id": "134d-1e4d-5f9c-2905",
                 "hidden": false
@@ -137313,7 +137406,7 @@
               {
                 "name": "Detachment Points",
                 "typeId": "82ae-1066-5107-6ae0",
-                "value": 3
+                "value": 2
               },
               {
                 "name": "Enhancements",
@@ -137323,10 +137416,10 @@
             ],
             "categoryLinks": [
               {
-                "name": "Purge the Foe",
+                "name": "Priority Assets",
                 "hidden": false,
-                "id": "97cf-f455-455f-b8b4",
-                "targetId": "6fe0-3dbe-f7e0-10bb",
+                "id": "a286-cd9d-466b-1fd7",
+                "targetId": "0936-9767-1cc7-52ae",
                 "primary": false
               }
             ]
@@ -137454,7 +137547,7 @@
             ],
             "rules": [
               {
-                "description": "In the Declare Battle Formations step you can set up ^^Asuryani Mounted^^ and ^^Vyper^^ units in Reserves.\nDuring the battle, such units can be set up on the battlefield as if they were arriving from Strategic Reserves. For the purposes of setting up ^^Asuyani Mounted^^ or ^^Vyper^^ units from your army on the battlefield, treat the current battle round number as being one higher than it actually is.\n\nIn addition, at the end of your opponent's turn, you can select a number of ^^Asuryani Mounted^^ or ^^Vyper^^ units from your army (excluding units within Engagement Range of one or more enemy units), then remove those units from the battlefield and place them into Strategic Reserves. The maximum number of units you can select depends on the battle size, as shown below:\n\n■ Incursion - 1\n■ Strike Force - 2\n■ Onslaught - 3\n\n\n^^Windriders^^ units from your army gain the ^^Battleline^^ keyword.",
+                "description": "In the Declare Battle Formations step you can set up Asuryani Mounted and Vyper units from your army in Reserves. During the battle, such units can be set up on the battlefield as if they were arriving from Strategic Reserves. For the purposes of setting up ^^**ASURYANI MOUNTED**^^ or ^^**VYPER**^^ units from your army on the battlefield, treat the current battle round number as being one higher than it actually is.\n\nIn addition, at the end of your opponent’s turn, you can select a number of ^^**ASURYANI MOUNTED**^^ or ^^**VYPER**^^ units from your army (excluding units within Engagement Range of one or more enemy units), then remove those units from the battlefield and place them into Strategic Reserves. The maximum number of units you can select depends on the battle size, as shown below.\n\n  **BATTLE SIZE** **NUMBER OF UNITS**\n Incursion **1**\n Strike Force **2**\n Onslaught **3**\n\nKEYWORDS\nWindriders units from your army gain the ^^**BATTLELINE**^^ keyword.",
                 "name": "Ride the Wind",
                 "id": "00f2-44cb-95e5-5143",
                 "hidden": false
@@ -137719,7 +137812,7 @@
           {
             "rules": [
               {
-                "description": "Each time a **^^Harlequins^^** model from your army makes a Charge move, it can move through enemy models.",
+                "description": "Each time a Harlequins model from your army makes a Charge move, it can move through enemy models.\n\nTRAVELLING PLAYERS\n\n- Troupe units from your army gain the ^^**BATTLELINE**^^ keyword and ^^**TROUPE**^^ models in those units have an Objective Control characteristic of 2.\n\n- You can include up to three of each of the following models in your army: Death Jester, Shadowseer, Troupe Master.\n\n- When mustering your army, you can select a friendly HARLEQUINS CHARACTER model to be your ^^**WARLORD**^^.",
                 "name": "Acrobatic Onslaught",
                 "id": "162a-db5f-15c7-30b7",
                 "hidden": false
@@ -137885,7 +137978,7 @@
             ],
             "rules": [
               {
-                "description": "**Lethal Intent**\nAt the end of your opponent’s Shooting phase, if one or more **YNNARI** units from your army were destroyed this phase, select one **YNNARI INFANTRY** or **YNNARI MOUNTED** unit from your army that was within 6\" of your destroyed unit. That unit can make a **normal move** of up to D6+1.\n\n**Lethal Surge**\nOnce per turn, when a **YNNARI** unit from your army performs the Fade Back Agile Manouvre, it can make a **surge move** of up to D6+1\" instead of a **normal move**.\n\n**Lethal Reprisal**\nAt the start of the Fight phase, select one Ynnari unit from your army (excluding Titanic units) that is below its Starting Strength. Until the end of the phase, that unit has the Fights First ability.",
+                "description": "You can use the following rules:\n\n Lethal Intent\n\nAt the end of your opponent’s Shooting phase, if one or more YNNARI units from your army were **destroyed** this phase, select one YNNARI INFANTRY or YNNARI MOUNTED unit from your army that was within 6\" of your destroyed unit. That unit can make a **normal move** of up to 7\".\n\n Lethal Surge\n\nOnce per turn, when a YNNARI unit from your army performs the Fade Back Agile Manouvre, it can make a **surge move** of up to D6+1\" instead of a **normal move**.\n\n Lethal Reprisal\n\nAt the start of the Fight phase, select one YNNARI unit from your army (excluding ^^**TITANIC**^^ units) that is below its Starting Strength. Until the end of the phase, that unit has the **Fights First** ability.\n\nSERVANTS OF THE WHISPERING GOD\n\n- You can include Ynnari units in your army, even though they do not have the ^^**ASURYANI**^^ Faction keyword.\n\n- Asuryani units (excluding Epic Heroes) from your army gain the ^^**YNNARI**^^ keyword.\n\n- You must include Yvraine and/or The Yncarne in your army, and one of those models must be your ^^**WARLORD**^^.",
                 "name": "Strength From Death",
                 "id": "8d75-16ba-0739-1355",
                 "hidden": false
@@ -137968,7 +138061,7 @@
           {
             "rules": [
               {
-                "description": "At the start of the first battle round, you generate Fate dice by rolling a number of D6 based on the battle size, as shown below. Keep your Fate dice to one side - this is your Fate dice pool.\n\n\n■ Incursion - 3\n■ Strike Force - 6\n■ Onslaught - 9\n\n\nEach time you use one of the detachment Stratagems, if your Fate dice pool contains one or more Fate dice showing the corresponding value in the table below, you can discard one of those corresponding Fate dice. If you do, reduce the CP cost of that usage of that Stratagem by 1CP.\n\n\n\n\n■ Presentiment of Dread - 1\n■ Forewarned - 2\n■ Unshrouded Truth - 3\n■ Fate Inescapable - 4\n\n■ Isha's Fury - 5\n■ Psychic Shield - 6",
+                "description": "At the start of the first battle round, you generate Fate dice by rolling a number of D6 based on the battle size, as shown below. Keep your Fate dice to one side - this is your Fate dice pool.\n\n  **BATTLE SIZE** **NUMBER OF D6**\n Incursion **3**\n Strike Force **6**\n Onslaught **9**\n\nEach time you use one of the Stratagems below, if your Fate dice pool contains one or more Fate dice showing the corresponding value in the table below, you can discard one of those corresponding Fate dice. If you do, reduce the CP cost of that usage of that Stratagem by 1CP.\n\n  **STRATAGEM** **FATE DICE VALUE**\n Presentiment of Dread **1**\n Forewarned **2**\n Unshrouded Truth **3**\n Fate Inescapable **4**\n Isha’s Fury **5**\n Psychic Shield **6**",
                 "name": "Strands of Fate",
                 "id": "c1b1-0f17-65d1-89b5",
                 "hidden": false
@@ -138486,7 +138579,7 @@
           {
             "rules": [
               {
-                "description": "Weapons equipped by ^^**Harlequins Mounted**^^ and ^^**Harlequins Vehicle**^^ models from your army have the [^^**SUSTAINED HITS 1**^^] ability. Each time a Harlequins unit from your army disembarks from a Transport, until the end of the turn, that unit’s weapons have the [^^**SUSTAINED HITS 1**^^] ability.",
+                "description": "Weapons equipped by Harlequins Mounted and Harlequins Vehicle models from your army have the [SUSTAINED HITS 1] ability.\n\nEach time a Harlequins unit from your army disembarks from a Transport, until the end of the turn, that unit’s weapons have the [SUSTAINED HITS 1] ability.\n\nTRAVELLING PLAYERS\n\n- Troupe units from your army gain the ^^**BATTLELINE**^^ keyword, and ^^**TROUPE**^^ models in those units have an Objective Control characteristic of 2.\n\n- You can include up to three of each of the following models in your army: Death Jester, Shadowseer, Troupe Master.\n\n- When mustering your army, you can select a friendly HARLEQUINS CHARACTER model to be your ^^**WARLORD**^^.",
                 "name": "Boons of the Brood",
                 "id": "f364-f7a6-30b8-8181",
                 "hidden": false
@@ -138616,7 +138709,7 @@
                 "hidden": false
               },
               {
-                "description": "Each time you add an ^^**Anhrathe**^^ unit to your army, it can be given up to one Corsair Enhancement (see right). Each Corsair Enhancement included in your army must be unique. If a unit is given a Corsair Enhancement, you must increase the points cost of that unit by the amount shown (see Munitorum Field Manual). If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
+                "description": "Each time you add an Anhrathe unit to your army, it can be given up to one Corsair Enhancement. Each Corsair Enhancement included in your army must be unique. If a unit is given a Corsair Enhancement, you must increase the points cost of that unit by the amount shown. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
                 "name": "Veterans of the Void",
                 "id": "a2a3-0f67-58ac-5575",
                 "hidden": false
@@ -138716,7 +138809,7 @@
                 "hidden": false
               },
               {
-                "description": "Each time you add an ^^**Anhrathe**^^ unit to your army, it can be given up to one Corsair Enhancement (see right). Each Corsair Enhancement included in your army must be unique. If a unit is given a Corsair Enhancement, you must increase the points cost of that unit by the amount shown (see Munitorum Field Manual). If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
+                "description": "Each time you add an Anhrathe unit to your army, it can be given up to one Corsair Enhancement. Each Corsair Enhancement included in your army must be unique. If a unit is given a Corsair Enhancement, you must increase the points cost of that unit by the amount shown. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
                 "name": "Veterans of the Void",
                 "id": "e0d9-917c-35a0-3539",
                 "hidden": false
@@ -139115,7 +139208,7 @@
             ],
             "rules": [
               {
-                "description": "Friendly **WYCH CULT** units' melee attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]**.\n\nThis **detachment** has the **WYCH CULT** tag and cannot be taken with another **WYCH CULT detachment**.",
+                "description": "Friendly **WYCH CULT** units' melee attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]**.\n\nIf a friendly **WYCH CULT** unit made a charge move this turn, that unit’s melee attacks have **+1 S**.\n\nThis **detachment** has the **WYCH CULT** tag and cannot be taken with another **WYCH CULT detachment**.",
                 "name": "Exacting Cruelty",
                 "id": "4075-171a-38ab-65d5",
                 "hidden": false
@@ -139225,7 +139318,7 @@
             ],
             "rules": [
               {
-                "description": "Friendly **BLADES FOR HIRE/KABAL** units’ ranged attacks have **[SUSTAINED HITS 1: non-MONSTER/VEHICLE]**.\n\nThis **detachment** has the **KABAL** tag and cannot be taken with another **KABAL detachment**.",
+                "description": "Friendly **BLADES FOR HIRE/KABAL** units’ ranged attacks have **[SUSTAINED HITS 1: non-MONSTER/VEHICLE]**.\n\nIf a friendly **BLADES FOR HIRE/KABAL** unit made a charge move this turn, that unit’s melee attacks have **+1 S**.\n\nThis **detachment** has the **KABAL** tag and cannot be taken with another **KABAL detachment**.",
                 "name": "Contracted Harvest",
                 "id": "c164-a394-c3c9-75ca",
                 "hidden": false
@@ -139335,7 +139428,7 @@
             ],
             "rules": [
               {
-                "description": "Attacks that target friendly **CRONOS/TALOS** units with a **S** greater than that unit’s **T** have ‑1 to **wound rolls**.\n\n\nThis **detachment** has the **COVENS** tag and cannot be taken with another **COVENS detachment**.",
+                "description": "Friendly **CRONOS/TALOS** units have **+2 T**.\n\nIf a friendly **HAEMONCULUS COVENS** unit made a charge move this turn, that unit’s melee attacks have **+1 S**.\n\nThis **detachment** has the **COVENS** tag and cannot be taken with another **COVENS detachment**.",
                 "name": "Darkest Artifice",
                 "id": "f006-88d9-7920-5932",
                 "hidden": false
@@ -146248,7 +146341,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "**^^Archon^^** model only. At the start of your Command phase, if the bearer is on the battlefield, you can do one of the following:\nSpend 1 Pain token and gain 1CP.\nRoll one D6: on a 4+, you gain 1CP.",
+                        "$text": "**^^Archon^^** model only.\nThis unit’s ranged attacks have **[ASSAULT]**.\nWhen this unit is selected to make an advance/fall‑back move, that advance/fall‑back move does not prevent this unit from being:\n- Eligible to shoot.\n- Eligible to declare a charge.\n- Eligible to start an action.",
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
@@ -149786,7 +149879,7 @@
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ],
-                    "name": "Master Repugnomancer [Aura]",
+                    "name": "Master Repugnomancer (Aura)",
                     "typeId": "9cc3-6d83-4dd3-9b64",
                     "typeName": "Abilities",
                     "hidden": false,
@@ -149873,7 +149966,7 @@
                 ],
                 "type": "upgrade",
                 "import": true,
-                "name": "Master Repugnomancer [Aura]",
+                "name": "Master Repugnomancer (Aura)",
                 "hidden": false,
                 "id": "2cb1-da69-7c94-4bd2"
               }
@@ -153048,10 +153141,10 @@
                       {
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573",
-                        "$text": "This hollow black stone is worn as warrior jewellery. The sinister organism that lurks within it can detect those who intend malice to its bearer and punishes them by lashing their psyches with its psi-barbs.\n\nSUCCUBUS model only. Enemy units cannot target this unit with snap shooting attacks."
+                        "$text": "This Succubus possesses an instinct for outmanoeuvring their rivals, taking the stunning lead in every raid and ensuring they have the pick of the choicest opponents.\n\nSUCCUBUS model only. This unit has Scouts 8\"."
                       }
                     ],
-                    "name": "Periapt of Torments",
+                    "name": "Prelude Performer",
                     "typeId": "9cc3-6d83-4dd3-9b64",
                     "typeName": "Abilities",
                     "hidden": false,
@@ -153147,7 +153240,7 @@
                 ],
                 "type": "upgrade",
                 "import": true,
-                "name": "Periapt of Torments",
+                "name": "Prelude Performer",
                 "hidden": false,
                 "id": "c8af-ef33-9ff2-d116"
               }
@@ -153234,7 +153327,7 @@
                       {
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573",
-                        "$text": "So absolute is this war leader's self-belief, so monstrous their ego, that it is virtually a weapon in its own right. Drukhari are drawn in their wake, unable to resist the charismatic certitude they exude. Enemies, meanwhile, give ground and lose heart beneath their witheringly contemptuous glare.\n\nARCHON model only. This unit has +1 Ld and OC."
+                        "$text": "So absolute is this war leader's self-belief, so monstrous their ego, that it is virtually a weapon in its own right. Drukhari are drawn in their wake, unable to resist the charismatic certitude they exude. Enemies, meanwhile, give ground and lose heart beneath their witheringly contemptuous glare.\n\nARCHON model only. This unit has:\n\n- +1 **Ld** and **OC**."
                       }
                     ],
                     "name": "Towering Arrogance",
@@ -168126,7 +168219,7 @@
               {
                 "type": "upgrade",
                 "import": true,
-                "name": "Assassin's Eye",
+                "name": "Assassins' Eye",
                 "hidden": false,
                 "id": "38a3-11a3-eb1e-78a7",
                 "constraints": [
@@ -168151,7 +168244,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Assassin's Eye",
+                    "name": "Assassins' Eye",
                     "typeId": "9cc3-6d83-4dd3-9b64",
                     "typeName": "Abilities",
                     "hidden": false,
@@ -169294,13 +169387,13 @@
     ],
     "sharedRules": [
       {
-        "description": "If your Army Faction is **^^Asuryani^^**, at the start of the battle round, you receive a number of Battle Focus tokens based on the battle size, as shown below:\n\n■ Incursion - 2\n■ Strike Force - 4\n■ Onslaught - 6\n\nEach time one of the triggers shown in the Agile Manoeuvres section of your codex occurs, you can spend one Battle focus token to enable the relevant eligible unit to perform that Agile Manoeuvre. A unit is eligible to perform an Agile Manoeuvre if it has this ability and has not already performed an Agile Manoeuvre in the same phase. Unless otherwise stated, you cannot trigger the same Agile Manoeuvre more than once per phase. At the end of the battle round, all unspent Battle Focus tokens are lost.",
+        "description": "If your Army Faction is Asuryani, at the start of the battle round, you receive a number of Battle Focus tokens based on the battle size, as shown in the table below.\n\n  **BATTLE SIZE** **BATTLE FOCUS TOKENS**\n Incursion **2**\n Strike Force **4**\n Onslaught **6**\n\nEach time one of the triggers shown in the Agile Manoeuvres section below occurs, you can spend one Battle Focus token to enable the relevant eligible unit to perform that Agile Manoeuvre. A unit is eligible to perform an Agile Manoeuvre if it has this ability and has not already performed an Agile Manoeuvre in the same phase. Unless otherwise stated, you cannot trigger the same Agile Manoeuvre more than once per phase. At the end of the battle round, all unspent Battle Focus tokens are lost.\n\nAGILE MANOEUVRES\n SWIFT AS THE WIND\n\nTRIGGER: When an eligible unit from your army is selected to make a **Normal**, **Advance** or **Fall Back move**. You can trigger this Agile Manoeuvre more than once per phase (provided a different unit performs it each time).\n\nEFFECT: Until the end of the phase, add 2\" to the Move characteristic of models in that unit.\n\n FLITTING SHADOWS\n\nTRIGGER: When an eligible unit from your army is selected to make a **Normal**, **Advance** or **Fall Back move**, is set up on the battlefield, or **declares a charge**.\n\nEFFECT: Until the end of the turn, enemy units cannot use the **Fire Overwatch** Stratagem to shoot at that unit.\n\n STAR ENGINES\n\nTRIGGER: When an eligible VEHICLE unit from your army is selected to make a **Normal move**.\n\nEFFECT: Until the end of the phase, add D6+1\" to the Move characteristic of models in that unit.\n\n SUDDEN STRIKE\n\nTRIGGER: When an eligible unit from your army ends a charge move.\n\nEFFECT: Until the end of the turn, each time a model in that unit makes a Pile-in or **Consolidation move**, it can move up to 6\" instead of up to 3\".\n\n OPPORTUNITY SEIZED\n\nTRIGGER: When an enemy unit ends a **Fall Back move**.\n\nEFFECT: One eligible unit from your army (excluding TITANIC units) that started the phase within **Engagement Range** of that enemy unit can make a **Normal move** of up to D6+1\".\n\n FADE BACK\n\nTRIGGER: In your opponent’s Shooting phase, just after an enemy unit has shot.\n\nEFFECT: One eligible unit from your army (excluding TITANIC units) that was hit by one or more of those attacks can make a **Normal move** of up to D6+1\".",
         "id": "c324-e193-e23c-7d2e",
         "name": "Battle Focus",
         "hidden": false
       },
       {
-        "description": "All **^^Drukhari^^** units have a Pain ability, tagged with the word 'Pain'. Pain abilities only apply to a unit while it is Empowered. If your Army Faction is **^^Drukhari^^**, you can Empower units from your army with Pain abilities by spending Pain tokens (see below).\n\n**GAINING PAIN TOKENS**\n\nIf your Army Faction is **^^Drukhari^^**, you gain Pain tokens as follows:\n■ 1 Pain token at the start of your Command phase.\n■ 1 Pain token each time an enemy unit is destroyed.\n■ 1 Pain token each time an enemy unit fails a Battle-shock test.\n\nEach time you gain a Pain token, keep it to one side – this is your Pain token pool. Each time you spend a Pain token, reduce your Pain token pool by the same amount.\n\n**EMPOWERED THROUGH PAIN**\n\nEach Pain ability will state when you can spend Pain tokens to Empower that unit. When you do, until the end of the phase, that unit is Empowered and all Pain abilities it has take effect. While an Attached unit is Empowered, the Pain abilities of all Leader and Bodyguard units in that unit take effect - you do not need to spend additional Pain tokens to activate each of those Pain abilities.",
+        "description": "Pain Abilities\nAll Drukhari units have a Pain ability, tagged with the word ‘Pain’. Pain abilities only apply to a unit while it is Empowered. If your Army Faction is ^^**DRUKHARI**^^, you can Empower units from your army with Pain abilities by spending Pain tokens (see below).\n\n**Designer’s Note:** You can also spend Pain tokens to activate additional effects in certain other rules such as Enhancements and Stratagems.\n\nGaining Pain Tokens\nIf your Army Faction is ^^**DRUKHARI**^^, you gain Pain tokens as follows:\n\n- **2 Pain tokens** at the start of the battle.\n\n- **1 Pain token** at the start of your Command phase.\n\n- **1 Pain token** each time an enemy unit is destroyed.\n\n- **1 Pain token** each time an enemy unit fails a Battle-shock test.\n\nEach time you gain a Pain token, keep it to one side - this is your Pain token pool. Each time you spend a Pain token, reduce your Pain token pool by the same amount.\n\nEmpowered Through Pain\nEach Pain ability will state when you can spend Pain tokens to Empower that unit. When you do, until the end of the phase, that unit is Empowered and all Pain abilities it has take effect. While an Attached unit is Empowered, the Pain abilities of all Leader and Bodyguard units in that unit take effect - you do not need to spend additional Pain tokens to activate each of those Pain abilities.\n\n**Example:** At the start of your Charge phase, you spend 1 Pain token to Empower a unit of Wyches. The unit becomes Empowered, and so its Acrobatic Gladiators ability takes effect until the end of the phase. A Succubus is leading the unit, and so its Lithe Agility ability also takes effect until the end of the phase (no additional Pain token is required to activate that ability as well).",
         "name": "Power from Pain",
         "hidden": false,
         "id": "5e02-2ddc-f55-e6dd"

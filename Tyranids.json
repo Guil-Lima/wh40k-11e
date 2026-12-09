@@ -905,6 +905,13 @@
             "type": "profile",
             "id": "b482-7059-4d45-669e",
             "targetId": "384f-e5ff-31a2-1295"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "1c84-3907-0a92-53b9",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -1642,13 +1649,13 @@
           {
             "characteristics": [
               {
-                "$text": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
             "id": "ba65-9542-51dd-8200",
-            "name": "Hive Commander",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -1738,6 +1745,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "22f0-b5e7-a994-1727",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -2342,7 +2356,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 85
           }
         ],
         "modifierGroups": [
@@ -2647,7 +2661,7 @@
                         "typeId": "41a0-1301-112a-e2f2"
                       },
                       {
-                        "$text": "2",
+                        "$text": "3",
                         "name": "D",
                         "typeId": "3254-9fe6-d824-513e"
                       },
@@ -2913,7 +2927,7 @@
                     "typeId": "2337-daa1-6682-b110"
                   },
                   {
-                    "$text": "3+",
+                    "$text": "2+",
                     "name": "WS",
                     "typeId": "95d1-95f-45b4-11d6"
                   },
@@ -2957,7 +2971,7 @@
                     "typeId": "2337-daa1-6682-b110"
                   },
                   {
-                    "$text": "3+",
+                    "$text": "2+",
                     "name": "WS",
                     "typeId": "95d1-95f-45b4-11d6"
                   },
@@ -2972,7 +2986,7 @@
                     "typeId": "41a0-1301-112a-e2f2"
                   },
                   {
-                    "$text": "1",
+                    "$text": "2",
                     "name": "D",
                     "typeId": "3254-9fe6-d824-513e"
                   },
@@ -3008,7 +3022,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 140
           }
         ],
         "entryLinks": [
@@ -11741,13 +11755,13 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 85
           }
         ],
         "modifiers": [
           {
             "type": "set",
-            "value": 110,
+            "value": 140,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -11815,7 +11829,7 @@
           {
             "characteristics": [
               {
-                "$text": "Friendly TYRANIDS units within 6\" of this unit have Stealth.",
+                "$text": "While a friendly ^^**TYRANIDS**^^ unit is within 6\" of this unit, that unit is **shrouded**:\n- While a unit is **shrouded**, when an enemy unit is selected to shoot, friendly **shrouded** units more than 12\" from that enemy unit have Stealth until that unit has shot.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -13687,7 +13701,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 30
+                "value": 0
               }
             ],
             "constraints": [
@@ -13723,7 +13737,8 @@
             "import": true,
             "name": "Mucolid Spore",
             "hidden": false,
-            "id": "65ba-c344-5752-c9c8"
+            "id": "65ba-c344-5752-c9c8",
+            "modifiers": []
           }
         ],
         "infoLinks": [
@@ -13828,7 +13843,33 @@
         "import": true,
         "name": "Mucolid Spores",
         "hidden": false,
-        "id": "707a-9de8-f75b-41c5"
+        "id": "707a-9de8-f75b-41c5",
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 30
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 60,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "707a-9de8-f75b-41c5",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          }
+        ]
       },
       {
         "infoLinks": [
@@ -14120,7 +14161,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 145
           },
           {
             "name": "Crusade Points",
@@ -14433,7 +14474,7 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "9",
+                        "$text": "10",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
@@ -14723,7 +14764,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 40
+                "value": 0
               }
             ],
             "constraints": [
@@ -14967,7 +15008,8 @@
             "name": "Biovore",
             "hidden": false,
             "id": "dd57-9c1f-d425-6711",
-            "sortIndex": 2
+            "sortIndex": 2,
+            "modifiers": []
           }
         ],
         "infoLinks": [
@@ -15246,7 +15288,43 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 20
+            "value": 60
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 100,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "3f2c-85ec-d83c-4a2f",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 140,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 3,
+                "field": "selections",
+                "scope": "3f2c-85ec-d83c-4a2f",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
           }
         ]
       },
@@ -15362,7 +15440,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 90
+                "value": 0
               },
               {
                 "name": "Crusade Points",
@@ -15571,7 +15649,7 @@
                                     "typeId": "2337-daa1-6682-b110"
                                   },
                                   {
-                                    "$text": "4+",
+                                    "$text": "3+",
                                     "name": "WS",
                                     "typeId": "95d1-95f-45b4-11d6"
                                   },
@@ -15715,7 +15793,7 @@
                                     "typeId": "9896-9419-16a1-92fc"
                                   },
                                   {
-                                    "$text": "D3",
+                                    "$text": "2",
                                     "name": "A",
                                     "typeId": "3bb-c35f-f54-fb08"
                                   },
@@ -15725,22 +15803,22 @@
                                     "typeId": "94d-8a98-cf90-183e"
                                   },
                                   {
-                                    "$text": "9",
+                                    "$text": "12",
                                     "name": "S",
                                     "typeId": "2229-f494-25db-c5d3"
                                   },
                                   {
-                                    "$text": "-2",
+                                    "$text": "-3",
                                     "name": "AP",
                                     "typeId": "9ead-8a10-520-de15"
                                   },
                                   {
-                                    "$text": "3",
+                                    "$text": "D3+3",
                                     "name": "D",
                                     "typeId": "a354-c1c8-a745-f9e3"
                                   },
                                   {
-                                    "$text": "Blast",
+                                    "$text": "-",
                                     "name": "Keywords",
                                     "typeId": "7f1b-8591-2fcf-d01c"
                                   }
@@ -15750,15 +15828,6 @@
                                 "typeName": "Ranged Weapons",
                                 "hidden": false,
                                 "id": "8b57-47e1-431c-548"
-                              }
-                            ],
-                            "infoLinks": [
-                              {
-                                "name": "Blast",
-                                "id": "544b-9be8-872d-d9ab",
-                                "hidden": false,
-                                "type": "rule",
-                                "targetId": "6c1f-1cf7-ff25-c99e"
                               }
                             ],
                             "entryLinks": [
@@ -15796,7 +15865,7 @@
                                     "typeId": "9896-9419-16a1-92fc"
                                   },
                                   {
-                                    "$text": "D6+1",
+                                    "$text": "4",
                                     "name": "A",
                                     "typeId": "3bb-c35f-f54-fb08"
                                   },
@@ -15806,12 +15875,12 @@
                                     "typeId": "94d-8a98-cf90-183e"
                                   },
                                   {
-                                    "$text": "7",
+                                    "$text": "8",
                                     "name": "S",
                                     "typeId": "2229-f494-25db-c5d3"
                                   },
                                   {
-                                    "$text": "-1",
+                                    "$text": "-2",
                                     "name": "AP",
                                     "typeId": "9ead-8a10-520-de15"
                                   },
@@ -15821,7 +15890,7 @@
                                     "typeId": "a354-c1c8-a745-f9e3"
                                   },
                                   {
-                                    "$text": "Blast",
+                                    "$text": "Blast 2",
                                     "name": "Keywords",
                                     "typeId": "7f1b-8591-2fcf-d01c"
                                   }
@@ -15831,15 +15900,6 @@
                                 "typeName": "Ranged Weapons",
                                 "hidden": false,
                                 "id": "1692-c1a8-692a-7ca"
-                              }
-                            ],
-                            "infoLinks": [
-                              {
-                                "name": "Blast",
-                                "id": "c57-8ac7-6064-9762",
-                                "hidden": false,
-                                "type": "rule",
-                                "targetId": "6c1f-1cf7-ff25-c99e"
                               }
                             ],
                             "entryLinks": [
@@ -15856,7 +15916,16 @@
                             "import": true,
                             "name": "Stranglethorn cannon",
                             "hidden": false,
-                            "id": "db68-3a0d-122e-9337"
+                            "id": "db68-3a0d-122e-9337",
+                            "infoLinks": [
+                              {
+                                "name": "Blast",
+                                "hidden": false,
+                                "type": "rule",
+                                "id": "576a-9a88-1cc6-680f",
+                                "targetId": "6c1f-1cf7-ff25-c99e"
+                              }
+                            ]
                           },
                           {
                             "profiles": [
@@ -15873,7 +15942,7 @@
                                     "typeId": "2337-daa1-6682-b110"
                                   },
                                   {
-                                    "$text": "4+",
+                                    "$text": "3+",
                                     "name": "WS",
                                     "typeId": "95d1-95f-45b4-11d6"
                                   },
@@ -16160,7 +16229,8 @@
             "name": "Carnifex",
             "hidden": false,
             "id": "92a2-7511-1173-a696",
-            "sortIndex": 2
+            "sortIndex": 2,
+            "modifiers": []
           }
         ],
         "infoLinks": [
@@ -16237,6 +16307,15 @@
             "type": "selectionEntryGroup",
             "targetId": "2fa5-0a8d-013e-fc12",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "18de-53f8-3762-20a2",
+            "type": "selectionEntryGroup",
+            "targetId": "paaa-8856-a358-91fb",
+            "sortIndex": 4
           }
         ],
         "modifierGroups": [
@@ -16460,7 +16539,33 @@
         "import": true,
         "name": "Carnifexes",
         "hidden": false,
-        "id": "9efd-5564-f0f5-21ea"
+        "id": "9efd-5564-f0f5-21ea",
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 90
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 180,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "9efd-5564-f0f5-21ea",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          }
+        ]
       },
       {
         "profiles": [
@@ -16583,7 +16688,7 @@
                 "typeId": "2337-daa1-6682-b110"
               },
               {
-                "$text": "4+",
+                "$text": "3+",
                 "name": "WS",
                 "typeId": "95d1-95f-45b4-11d6"
               },
@@ -19814,22 +19919,22 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "D6+1",
+                            "$text": "4",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
-                            "$text": "2+",
+                            "$text": "4+",
                             "name": "BS",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "7",
+                            "$text": "8",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-1",
+                            "$text": "-2",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -19839,7 +19944,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Blast, Twin-linked",
+                            "$text": "Blast 2, Twin-linked",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -19853,18 +19958,18 @@
                     ],
                     "infoLinks": [
                       {
-                        "name": "Blast",
-                        "id": "4e61-2ee8-eff3-ccd8",
-                        "hidden": false,
-                        "type": "rule",
-                        "targetId": "6c1f-1cf7-ff25-c99e"
-                      },
-                      {
                         "name": "Twin-linked",
                         "id": "f47d-11e1-4680-23c2",
                         "hidden": false,
                         "type": "rule",
                         "targetId": "cf93-ad4d-2f08-a79d"
+                      },
+                      {
+                        "name": "Blast",
+                        "hidden": false,
+                        "type": "rule",
+                        "id": "5c09-a119-36b9-d9de",
+                        "targetId": "6c1f-1cf7-ff25-c99e"
                       }
                     ],
                     "entryLinks": [
@@ -19893,32 +19998,32 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "D3",
+                            "$text": "2",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
-                            "$text": "3+",
+                            "$text": "4+",
                             "name": "BS",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "9",
+                            "$text": "12",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-2",
+                            "$text": "-3",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
-                            "$text": "3",
+                            "$text": "D3+3",
                             "name": "D",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Blast, Twin-linked",
+                            "$text": "Twin-linked",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -19937,13 +20042,6 @@
                         "hidden": false,
                         "type": "rule",
                         "targetId": "cf93-ad4d-2f08-a79d"
-                      },
-                      {
-                        "name": "Blast",
-                        "id": "8546-d3cc-1457-9c60",
-                        "hidden": false,
-                        "type": "rule",
-                        "targetId": "6c1f-1cf7-ff25-c99e"
                       }
                     ],
                     "entryLinks": [
@@ -20101,7 +20199,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 185
+            "value": 175
           }
         ],
         "modifierGroups": [
@@ -25036,7 +25134,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 80
           }
         ],
         "categoryLinks": [
@@ -25180,7 +25278,7 @@
                                 "typeId": "95d1-95f-45b4-11d6"
                               },
                               {
-                                "$text": "4",
+                                "$text": "6",
                                 "name": "S",
                                 "typeId": "ab33-d393-96ce-ccba"
                               },
@@ -25322,6 +25420,9 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 150,
+            "field": "51b2-306e-1021-d207",
             "conditions": [
               {
                 "type": "atLeast",
@@ -25330,13 +25431,10 @@
                 "scope": "853e-48b8-4cc5-3704",
                 "childId": "model",
                 "shared": true,
-                "id": "52ff-9693-18ed-8ce1",
-                "includeChildSelections": true
+                "includeChildSelections": true,
+                "includeChildForces": true
               }
-            ],
-            "type": "set",
-            "value": 140,
-            "field": "51b2-306e-1021-d207"
+            ]
           },
           {
             "type": "increment",
@@ -28000,7 +28098,7 @@
         "modifiers": [
           {
             "type": "increment",
-            "value": 20,
+            "value": 40,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -28974,7 +29072,7 @@
         "modifiers": [
           {
             "type": "increment",
-            "value": 20,
+            "value": 30,
             "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
@@ -29897,18 +29995,18 @@
             "targetId": "86aa-437f-260b-5cad"
           },
           {
-            "name": "Will of the Hive Mind",
-            "id": "66ae-5330-e14a-6f07",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "13-98c1-d481-eb95"
-          },
-          {
             "name": "Leader",
             "id": "ca22-f570-1167-42b4",
             "hidden": false,
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Strategic Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "0a7c-bcc5-35f6-f0a2",
+            "targetId": "d4d5-4375-0e91-c7d0"
           }
         ],
         "categoryLinks": [
@@ -30494,6 +30592,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "c13f-316a-bbdf-74fd"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "a3d9-9ce0-6021-306b"
           }
         ],
         "modifierGroups": [

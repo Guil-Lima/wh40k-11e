@@ -2321,6 +2321,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "58b2-cb6d-83ce-9447",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [
@@ -3176,6 +3184,14 @@
             "id": "9d37-1fee-f411-b521",
             "type": "selectionEntry",
             "targetId": "caa-f869-3cbd-b48e"
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "61a2-94bb-78cd-af14",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "selectionEntryGroups": [
@@ -8010,7 +8026,7 @@
                               {
                                 "name": "pts",
                                 "typeId": "51b2-306e-1021-d207",
-                                "value": 5
+                                "value": 0
                               }
                             ]
                           },
@@ -8053,7 +8069,14 @@
                             "import": true,
                             "name": "Storm Shield",
                             "hidden": false,
-                            "id": "faa1-ac05-3a27-fa9e"
+                            "id": "faa1-ac05-3a27-fa9e",
+                            "costs": [
+                              {
+                                "name": "pts",
+                                "typeId": "51b2-306e-1021-d207",
+                                "value": 10
+                              }
+                            ]
                           }
                         ],
                         "type": "upgrade",
@@ -8810,7 +8833,7 @@
                               {
                                 "name": "pts",
                                 "typeId": "51b2-306e-1021-d207",
-                                "value": 5
+                                "value": 0
                               }
                             ]
                           },
@@ -8853,7 +8876,14 @@
                             "import": true,
                             "name": "Storm Shield",
                             "hidden": false,
-                            "id": "8ad7-4a78-859d-2305"
+                            "id": "8ad7-4a78-859d-2305",
+                            "costs": [
+                              {
+                                "name": "pts",
+                                "typeId": "51b2-306e-1021-d207",
+                                "value": 10
+                              }
+                            ]
                           }
                         ],
                         "type": "upgrade",
@@ -9115,7 +9145,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 380,
+            "value": 400,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -9131,44 +9161,45 @@
             ]
           },
           {
+            "type": "increment",
+            "value": 40,
+            "field": "51b2-306e-1021-d207",
             "conditionGroups": [
               {
+                "type": "and",
                 "localConditionGroups": [
                   {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
                     "conditions": [
                       {
-                        "childId": "any",
+                        "type": "before",
+                        "value": 1,
                         "field": "selections",
                         "scope": "self",
+                        "childId": "self",
                         "shared": true,
-                        "type": "before",
-                        "value": 1
+                        "childName": "self"
                       },
                       {
-                        "childId": "390e-706b-a059-378b",
-                        "childName": "Deathwatch Terminator Squad",
+                        "type": "instanceOf",
+                        "value": 1,
                         "field": "selections",
                         "scope": "self",
+                        "childId": "390e-706b-a059-378b",
                         "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
+                        "childName": "Deathwatch Terminator Squad"
                       }
-                    ],
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 2
+                    ]
                   }
-                ],
-                "type": "and"
+                ]
               }
-            ],
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 40
+            ]
           }
         ],
         "constraints": [
@@ -9218,6 +9249,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "84c8-3d89-cf86-c9bc",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [
@@ -11507,6 +11546,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "0698-1a31-343b-ab93",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [
@@ -13530,6 +13577,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "5f30-47ee-2abc-698e",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [
@@ -16314,6 +16369,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "cf21-bff1-0193-cd42",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [
@@ -18745,6 +18808,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "0142-2161-1a6e-1718",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [
@@ -19785,7 +19856,16 @@
                 "import": true,
                 "name": "Intercessor w/ heavy bolt pistol and Jump Pack",
                 "hidden": false,
-                "id": "13c9-7b74-3736-15b4"
+                "id": "13c9-7b74-3736-15b4",
+                "categoryLinks": [
+                  {
+                    "name": "Tacticus",
+                    "hidden": false,
+                    "id": "1246-f863-f64a-7567",
+                    "targetId": "5179-8ede-45e3-49a2",
+                    "primary": false
+                  }
+                ]
               },
               {
                 "entryLinks": [
@@ -20062,6 +20142,15 @@
                 ],
                 "constraints": [
                   {
+                    "type": "min",
+                    "value": 5,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "8db5-24e6-4813-31bc-min",
+                    "includeChildSelections": false
+                  },
+                  {
                     "type": "max",
                     "value": 5,
                     "field": "selections",
@@ -20121,7 +20210,16 @@
                 "import": true,
                 "name": "Heavy Intercessor w/ Jump Pack",
                 "hidden": false,
-                "id": "d773-5ee0-d647-efaa"
+                "id": "d773-5ee0-d647-efaa",
+                "categoryLinks": [
+                  {
+                    "name": "Gravis",
+                    "hidden": false,
+                    "id": "2b07-9a91-0a08-0fc4",
+                    "targetId": "81f0-f40e-c36c-5a30",
+                    "primary": false
+                  }
+                ]
               },
               {
                 "entryLinks": [
@@ -20260,7 +20358,16 @@
                 "import": true,
                 "name": "Intercessor w/ plasma pistol and Jump Pack",
                 "hidden": false,
-                "id": "cd78-e267-5f72-a2a2"
+                "id": "cd78-e267-5f72-a2a2",
+                "categoryLinks": [
+                  {
+                    "name": "Tacticus",
+                    "hidden": false,
+                    "id": "7481-f6c3-97f7-9a57",
+                    "targetId": "5179-8ede-45e3-49a2",
+                    "primary": false
+                  }
+                ]
               }
             ],
             "name": "Unit Composition",
@@ -20370,6 +20477,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "75be-6894-597c-5d0a",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [
@@ -21339,6 +21454,14 @@
             "id": "9e7d-58bc-71d9-9d85",
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698"
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "5475-a6f0-780e-2c4a",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "costs": [
