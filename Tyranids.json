@@ -1701,6 +1701,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "99ef-a339-35c2-ec3"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Hive Commander",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "96c8-43e7-9f02-6af0"
           }
         ],
         "infoLinks": [
@@ -2661,7 +2675,7 @@
                         "typeId": "41a0-1301-112a-e2f2"
                       },
                       {
-                        "$text": "3",
+                        "$text": "2",
                         "name": "D",
                         "typeId": "3254-9fe6-d824-513e"
                       },
@@ -2927,7 +2941,7 @@
                     "typeId": "2337-daa1-6682-b110"
                   },
                   {
-                    "$text": "2+",
+                    "$text": "3+",
                     "name": "WS",
                     "typeId": "95d1-95f-45b4-11d6"
                   },
@@ -2971,7 +2985,7 @@
                     "typeId": "2337-daa1-6682-b110"
                   },
                   {
-                    "$text": "2+",
+                    "$text": "3+",
                     "name": "WS",
                     "typeId": "95d1-95f-45b4-11d6"
                   },
@@ -2986,7 +3000,7 @@
                     "typeId": "41a0-1301-112a-e2f2"
                   },
                   {
-                    "$text": "2",
+                    "$text": "1",
                     "name": "D",
                     "typeId": "3254-9fe6-d824-513e"
                   },
@@ -7960,6 +7974,12 @@
             "hidden": false,
             "targetId": "d1d8-6ae0-1be7-e9e",
             "primary": false
+          },
+          {
+            "targetId": "b927-8eeb-7cc3-8dec",
+            "id": "4f77-7356-fbd9-19e2",
+            "primary": false,
+            "name": "Frame"
           }
         ],
         "costs": [
@@ -11829,7 +11849,7 @@
           {
             "characteristics": [
               {
-                "$text": "While a friendly ^^**TYRANIDS**^^ unit is within 6\" of this unit, that unit is **shrouded**:\n- While a unit is **shrouded**, when an enemy unit is selected to shoot, friendly **shrouded** units more than 12\" from that enemy unit have Stealth until that unit has shot.",
+                "$text": "Friendly TYRANIDS units within 6\" of this unit have Stealth.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -14474,7 +14494,7 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "10",
+                        "$text": "9",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
@@ -15649,7 +15669,7 @@
                                     "typeId": "2337-daa1-6682-b110"
                                   },
                                   {
-                                    "$text": "3+",
+                                    "$text": "4+",
                                     "name": "WS",
                                     "typeId": "95d1-95f-45b4-11d6"
                                   },
@@ -15793,7 +15813,7 @@
                                     "typeId": "9896-9419-16a1-92fc"
                                   },
                                   {
-                                    "$text": "2",
+                                    "$text": "D3",
                                     "name": "A",
                                     "typeId": "3bb-c35f-f54-fb08"
                                   },
@@ -15803,22 +15823,22 @@
                                     "typeId": "94d-8a98-cf90-183e"
                                   },
                                   {
-                                    "$text": "12",
+                                    "$text": "9",
                                     "name": "S",
                                     "typeId": "2229-f494-25db-c5d3"
                                   },
                                   {
-                                    "$text": "-3",
+                                    "$text": "-2",
                                     "name": "AP",
                                     "typeId": "9ead-8a10-520-de15"
                                   },
                                   {
-                                    "$text": "D3+3",
+                                    "$text": "3",
                                     "name": "D",
                                     "typeId": "a354-c1c8-a745-f9e3"
                                   },
                                   {
-                                    "$text": "-",
+                                    "$text": "Blast",
                                     "name": "Keywords",
                                     "typeId": "7f1b-8591-2fcf-d01c"
                                   }
@@ -15853,7 +15873,14 @@
                             "import": true,
                             "name": "Heavy venom cannon",
                             "hidden": false,
-                            "id": "d568-3cc-7adf-fa4e"
+                            "id": "d568-3cc-7adf-fa4e",
+                            "costs": [
+                              {
+                                "name": "pts",
+                                "typeId": "51b2-306e-1021-d207",
+                                "value": 5
+                              }
+                            ]
                           },
                           {
                             "profiles": [
@@ -15865,7 +15892,7 @@
                                     "typeId": "9896-9419-16a1-92fc"
                                   },
                                   {
-                                    "$text": "4",
+                                    "$text": "D6+1",
                                     "name": "A",
                                     "typeId": "3bb-c35f-f54-fb08"
                                   },
@@ -15875,12 +15902,12 @@
                                     "typeId": "94d-8a98-cf90-183e"
                                   },
                                   {
-                                    "$text": "8",
+                                    "$text": "7",
                                     "name": "S",
                                     "typeId": "2229-f494-25db-c5d3"
                                   },
                                   {
-                                    "$text": "-2",
+                                    "$text": "-1",
                                     "name": "AP",
                                     "typeId": "9ead-8a10-520-de15"
                                   },
@@ -15942,7 +15969,7 @@
                                     "typeId": "2337-daa1-6682-b110"
                                   },
                                   {
-                                    "$text": "3+",
+                                    "$text": "4+",
                                     "name": "WS",
                                     "typeId": "95d1-95f-45b4-11d6"
                                   },
@@ -16688,7 +16715,7 @@
                 "typeId": "2337-daa1-6682-b110"
               },
               {
-                "$text": "3+",
+                "$text": "4+",
                 "name": "WS",
                 "typeId": "95d1-95f-45b4-11d6"
               },
@@ -18243,6 +18270,12 @@
             "id": "dd07-acf2-fd40-36e6",
             "primary": false,
             "name": "Tyrannofex"
+          },
+          {
+            "targetId": "b927-8eeb-7cc3-8dec",
+            "id": "fd48-e587-23fc-4a40",
+            "primary": false,
+            "name": "Frame"
           }
         ],
         "constraints": [
@@ -19919,22 +19952,22 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "4",
+                            "$text": "D6+1",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
-                            "$text": "4+",
+                            "$text": "2+",
                             "name": "BS",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "8",
+                            "$text": "7",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-2",
+                            "$text": "-1",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -19998,32 +20031,32 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "2",
+                            "$text": "D3",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
-                            "$text": "4+",
+                            "$text": "3+",
                             "name": "BS",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "12",
+                            "$text": "9",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-3",
+                            "$text": "-2",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
-                            "$text": "D3+3",
+                            "$text": "3",
                             "name": "D",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Twin-linked",
+                            "$text": "Blast, Twin-linked",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -30174,7 +30207,14 @@
                     "id": "1435-6320-71bc-dcfd",
                     "collective": false,
                     "targetId": "1504-4096-b992-65c3",
-                    "type": "selectionEntry"
+                    "type": "selectionEntry",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 10
+                      }
+                    ]
                   },
                   {
                     "constraints": [
@@ -30443,7 +30483,14 @@
                     "id": "c352-60ee-2742-dba2",
                     "collective": false,
                     "targetId": "1504-4096-b992-65c3",
-                    "type": "selectionEntry"
+                    "type": "selectionEntry",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 10
+                      }
+                    ]
                   }
                 ],
                 "name": "Monstrous Scything Talons",
@@ -30606,6 +30653,20 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "a3d9-9ce0-6021-306b"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "Once per battle round, one model from your army with this ability can use it when a friendly TYRANIDS unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP.",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "name": "Will of the Hive Mind",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "f9c9-8832-cf73-6182"
           }
         ],
         "modifierGroups": [
