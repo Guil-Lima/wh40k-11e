@@ -11581,20 +11581,6 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "48cf-9858-89c4-f598"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "If a Captain model from your army with the Leader ability can be attached to Assault Intercessors with Jump Packs, it can be attached to this unit instead.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Attached Unit",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "62ff-e5e0-9783-7024"
           }
         ],
         "selectionEntryGroups": [
@@ -11639,70 +11625,6 @@
                                 "typeId": "ab33-d393-96ce-ccba"
                               },
                               {
-                                "$text": "-3",
-                                "name": "AP",
-                                "typeId": "41a0-1301-112a-e2f2"
-                              },
-                              {
-                                "$text": "2",
-                                "name": "D",
-                                "typeId": "3254-9fe6-d824-513e"
-                              },
-                              {
-                                "$text": "-",
-                                "name": "Keywords",
-                                "typeId": "893f-9000-ccf7-648e"
-                              }
-                            ],
-                            "name": "Encarmine Blade",
-                            "typeId": "8a40-4aaa-c780-9046",
-                            "typeName": "Melee Weapons",
-                            "hidden": false,
-                            "id": "5315-e49c-146b-c157"
-                          }
-                        ],
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "ee95-57e8-bed1-6e2c",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          }
-                        ],
-                        "type": "upgrade",
-                        "import": true,
-                        "name": "Encarmine Blade",
-                        "hidden": false,
-                        "id": "8776-3451-c6e-aa6c",
-                        "collective": false
-                      },
-                      {
-                        "profiles": [
-                          {
-                            "characteristics": [
-                              {
-                                "$text": "Melee",
-                                "name": "Range",
-                                "typeId": "914c-b413-91e3-a132"
-                              },
-                              {
-                                "$text": "4",
-                                "name": "A",
-                                "typeId": "2337-daa1-6682-b110"
-                              },
-                              {
-                                "$text": "2+",
-                                "name": "WS",
-                                "typeId": "95d1-95f-45b4-11d6"
-                              },
-                              {
-                                "$text": "6",
-                                "name": "S",
-                                "typeId": "ab33-d393-96ce-ccba"
-                              },
-                              {
                                 "$text": "-2",
                                 "name": "AP",
                                 "typeId": "41a0-1301-112a-e2f2"
@@ -11718,7 +11640,7 @@
                                 "typeId": "893f-9000-ccf7-648e"
                               }
                             ],
-                            "name": "Encarmine Spear",
+                            "name": "Encarmine Weapon",
                             "typeId": "8a40-4aaa-c780-9046",
                             "typeName": "Melee Weapons",
                             "hidden": false,
@@ -11746,7 +11668,7 @@
                         ],
                         "type": "upgrade",
                         "import": true,
-                        "name": "Encarmine Spear",
+                        "name": "Encarmine Weapon",
                         "hidden": false,
                         "id": "e116-2740-11c0-34ed",
                         "collective": false
@@ -11775,7 +11697,7 @@
                     "name": "Melee Weapon",
                     "id": "6ddc-8f45-ecd6-1db6",
                     "hidden": false,
-                    "defaultSelectionEntryId": "8776-3451-c6e-aa6c"
+                    "defaultSelectionEntryId": "e116-2740-11c0-34ed"
                   },
                   {
                     "constraints": [
@@ -11895,15 +11817,7 @@
                             "id": "13c6-39cb-bc57-3ee0"
                           }
                         ],
-                        "infoLinks": [
-                          {
-                            "name": "Pistol",
-                            "id": "7d61-e571-3ea4-9365",
-                            "hidden": false,
-                            "type": "rule",
-                            "targetId": "8bf7-8812-923d-29e4"
-                          }
-                        ],
+                        "infoLinks": [],
                         "entryLinks": [
                           {
                             "import": true,
@@ -11973,25 +11887,6 @@
                         "name": "InSv",
                         "typeId": "55a7-5b54-c60d-11dc",
                         "$text": "4+"
-                      }
-                    ],
-                    "modifiers": [
-                      {
-                        "conditions": [
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "parent",
-                            "childId": "8352-c4fb-89d7-30d6",
-                            "shared": true,
-                            "includeChildForces": false,
-                            "includeChildSelections": true
-                          }
-                        ],
-                        "type": "set",
-                        "value": 2,
-                        "field": "bef7-942a-1a23-59f8"
                       }
                     ],
                     "name": "Sanguinary Guard",
@@ -12095,52 +11990,7 @@
             ]
           }
         ],
-        "selectionEntries": [
-          {
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "ace6-aa7e-6c4b-25ed"
-              }
-            ],
-            "profiles": [
-              {
-                "characteristics": [
-                  {
-                    "$text": "Add 1 to the Objective Control characteristic of models in the bearer’s unit.",
-                    "name": "Description",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ],
-                "name": "Sanguinary Banner",
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "hidden": false,
-                "id": "a344-31d1-3cec-1aa4"
-              }
-            ],
-            "associations": [
-              {
-                "min": 1,
-                "max": 1,
-                "scope": "parent",
-                "childId": "8e33-50a5-d053-ee15",
-                "name": "Sanguinary Banner",
-                "id": "9621-656a-ffa9-4744"
-              }
-            ],
-            "type": "upgrade",
-            "import": true,
-            "name": "Sanguinary Banner",
-            "hidden": false,
-            "id": "8352-c4fb-89d7-30d6",
-            "sortIndex": 2
-          }
-        ],
+        "selectionEntries": [],
         "infoLinks": [
           {
             "name": "Deep Strike",
