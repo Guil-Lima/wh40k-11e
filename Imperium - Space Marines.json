@@ -29103,7 +29103,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "4",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
@@ -29118,12 +29118,12 @@
                             "typeId": "ab33-d393-96ce-ccba"
                           },
                           {
-                            "$text": "-1",
+                            "$text": "-2",
                             "name": "AP",
                             "typeId": "41a0-1301-112a-e2f2"
                           },
                           {
-                            "$text": "1",
+                            "$text": "2",
                             "name": "D",
                             "typeId": "3254-9fe6-d824-513e"
                           },
@@ -29133,13 +29133,20 @@
                             "typeId": "893f-9000-ccf7-648e"
                           }
                         ],
-                        "name": "Vanguard Veteran Weapon",
+                        "name": "Master-crafted power weapon",
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
                         "hidden": false,
-                        "id": "ca66-54e3-a097-55b0"
+                        "id": "00b8-162d-86af-1baa"
                       }
                     ],
+                    "infoLinks": [],
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Master-crafted power weapon",
+                    "hidden": false,
+                    "id": "42f8-de32-104e-a2a6",
+                    "collective": true,
                     "constraints": [
                       {
                         "type": "min",
@@ -29147,7 +29154,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "a516-284-62ac-8257"
+                        "id": "0487-8d48-d7ba-4862"
                       },
                       {
                         "type": "max",
@@ -29155,15 +29162,9 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "9343-e602-e906-688b"
+                        "id": "8b25-6f30-e3b9-4a60"
                       }
-                    ],
-                    "type": "upgrade",
-                    "import": true,
-                    "name": "Vanguard Veteran Weapon",
-                    "hidden": false,
-                    "id": "4fab-9370-8ba1-b1bc",
-                    "collective": true
+                    ]
                   }
                 ],
                 "selectionEntryGroups": [
@@ -29174,23 +29175,23 @@
                           {
                             "characteristics": [
                               {
-                                "$text": "The bearer has a 4+ invulnerable save",
+                                "$text": "This model has a 5+ invulnerable save.",
                                 "name": "Description",
                                 "typeId": "9b8f-694b-e5e-b573"
                               }
                             ],
-                            "name": "Storm Shield",
+                            "name": "Combat Shield",
                             "typeId": "9cc3-6d83-4dd3-9b64",
                             "typeName": "Abilities",
                             "hidden": false,
-                            "id": "339c-cd8-dc87-ad2b"
+                            "id": "5183-edd2-c6c2-7e02"
                           }
                         ],
                         "type": "upgrade",
                         "import": true,
-                        "name": "Storm Shield",
+                        "name": "Combat Shield",
                         "hidden": false,
-                        "id": "d696-6426-c95b-30e4"
+                        "id": "fbf4-62e5-5f31-ea49"
                       }
                     ],
                     "constraints": [
@@ -29214,49 +29215,55 @@
                     "entryLinks": [
                       {
                         "import": true,
+                        "name": "Heavy Bolt Pistol",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "275b-5aaa-fe05-2396",
+                        "targetId": "83a1-feb8-d495-aa28"
+                      },
+                      {
+                        "import": true,
                         "name": "Plasma pistol",
                         "hidden": false,
                         "type": "selectionEntry",
-                        "id": "21a2-c26f-42dd-99be",
-                        "targetId": "25c2-104f-fa0c-809e"
-                      },
-                      {
-                        "import": true,
-                        "name": "Inferno Pistol",
-                        "hidden": false,
-                        "type": "selectionEntry",
-                        "id": "36e4-2755-1409-b487",
-                        "targetId": "d8bf-e17f-d6fa-b7e8"
-                      },
-                      {
-                        "import": true,
-                        "name": "Hand flamer",
-                        "hidden": false,
-                        "type": "selectionEntry",
-                        "id": "22ee-1d48-f002-f934",
-                        "targetId": "9dc6-6ad8-818e-db2e"
-                      },
-                      {
-                        "import": true,
-                        "name": "Bolt pistol",
-                        "hidden": false,
-                        "id": "c252-ce95-be5e-ac20",
-                        "type": "selectionEntry",
-                        "targetId": "18b0-8c2-173f-5"
-                      },
-                      {
-                        "import": true,
-                        "name": "Grav-pistol",
-                        "hidden": false,
-                        "id": "80cd-8bf0-6305-4e04",
-                        "type": "selectionEntry",
-                        "targetId": "5c5f-bb5a-eb8a-5460"
+                        "id": "a4a8-f44e-69aa-0d3e",
+                        "targetId": "25c2-104f-fa0c-809e",
+                        "constraints": [
+                          {
+                            "type": "max",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "9e9c-bf4d-2d40-be82",
+                            "shared": true,
+                            "id": "de88-b78e-ea30-d7b8",
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "modifiers": [
+                          {
+                            "type": "set",
+                            "value": 4,
+                            "field": "de88-b78e-ea30-d7b8",
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 10,
+                                "field": "selections",
+                                "scope": "9e9c-bf4d-2d40-be82",
+                                "childId": "model",
+                                "shared": true,
+                                "includeChildSelections": true,
+                                "includeChildForces": true
+                              }
+                            ]
+                          }
+                        ]
                       }
                     ],
                     "name": "Pistol Option",
                     "hidden": false,
                     "id": "1afc-6f0a-4423-db37",
-                    "defaultSelectionEntryId": "fcfb-fd68-abbc-3ed3"
+                    "defaultSelectionEntryId": "275b-5aaa-fe05-2396"
                   }
                 ],
                 "profiles": [
@@ -29332,24 +29339,6 @@
                 ],
                 "entryLinks": [
                   {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "56d4-bf98-0ff9-ed04",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Vanguard Veteran Weapon",
-                    "hidden": false,
-                    "type": "selectionEntry",
-                    "id": "5eaa-19f1-e3b2-8652",
-                    "targetId": "4fab-9370-8ba1-b1bc"
-                  },
-                  {
                     "import": true,
                     "name": "Terminator Honours upgrade",
                     "hidden": false,
@@ -29366,23 +29355,167 @@
                           {
                             "characteristics": [
                               {
-                                "$text": "The bearer has a 4+ invulnerable save",
-                                "name": "Description",
-                                "typeId": "9b8f-694b-e5e-b573"
+                                "$text": "Melee",
+                                "name": "Range",
+                                "typeId": "914c-b413-91e3-a132"
+                              },
+                              {
+                                "$text": "3",
+                                "name": "A",
+                                "typeId": "2337-daa1-6682-b110"
+                              },
+                              {
+                                "$text": "3+",
+                                "name": "WS",
+                                "typeId": "95d1-95f-45b4-11d6"
+                              },
+                              {
+                                "$text": "6",
+                                "name": "S",
+                                "typeId": "ab33-d393-96ce-ccba"
+                              },
+                              {
+                                "$text": "-2",
+                                "name": "AP",
+                                "typeId": "41a0-1301-112a-e2f2"
+                              },
+                              {
+                                "$text": "2",
+                                "name": "D",
+                                "typeId": "3254-9fe6-d824-513e"
+                              },
+                              {
+                                "$text": "Cleave 1, Lethal Hits: Non-monster/vehicle",
+                                "name": "Keywords",
+                                "typeId": "893f-9000-ccf7-648e"
                               }
                             ],
-                            "name": "Storm Shield",
-                            "typeId": "9cc3-6d83-4dd3-9b64",
-                            "typeName": "Abilities",
+                            "name": "Relic blade",
+                            "typeId": "8a40-4aaa-c780-9046",
+                            "typeName": "Melee Weapons",
                             "hidden": false,
-                            "id": "fc35-3484-8187-d7f5"
+                            "id": "f01a-2753-33e4-ce03"
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "name": "Cleave",
+                            "id": "c946-84e8-3244-4851",
+                            "hidden": false,
+                            "type": "rule",
+                            "targetId": "bf16-5d16-4725-f912"
+                          },
+                          {
+                            "name": "Lethal Hits",
+                            "id": "967d-bd1b-6914-e250",
+                            "hidden": false,
+                            "type": "rule",
+                            "targetId": "d1d1-611e-5191-1095"
                           }
                         ],
                         "type": "upgrade",
                         "import": true,
-                        "name": "Storm Shield",
+                        "name": "Relic blade",
                         "hidden": false,
-                        "id": "29e1-5f2e-8d3a-8c4"
+                        "id": "f492-6f1e-21ff-5c92",
+                        "collective": false,
+                        "entryLinks": [
+                          {
+                            "import": true,
+                            "name": "Weapon Modifications",
+                            "hidden": false,
+                            "id": "ab90-8dec-ed97-582b",
+                            "type": "selectionEntryGroup",
+                            "targetId": "f9da-852a-d7f0-92e9"
+                          }
+                        ]
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Power fist",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "cd65-02c5-8d40-5c20",
+                        "targetId": "f8d8-7e77-4b71-faac",
+                        "entryLinks": [
+                          {
+                            "import": true,
+                            "name": "Weapon Modifications",
+                            "hidden": false,
+                            "id": "674f-6adc-1e00-f90f",
+                            "type": "selectionEntryGroup",
+                            "targetId": "f9da-852a-d7f0-92e9"
+                          }
+                        ]
+                      },
+                      {
+                        "import": true,
+                        "name": "Thunder Hammer",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "a986-ae6f-6456-2a0c",
+                        "targetId": "4913-96d4-2b1f-2c21",
+                        "entryLinks": [
+                          {
+                            "import": true,
+                            "name": "Weapon Modifications",
+                            "hidden": false,
+                            "id": "d3dd-a2f1-02f6-6120",
+                            "type": "selectionEntryGroup",
+                            "targetId": "f9da-852a-d7f0-92e9"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "e430-7788-9b5a-47b0"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "e088-c4fb-a287-7591"
+                      }
+                    ],
+                    "name": "Melee Weapon",
+                    "hidden": false,
+                    "id": "7e63-cf28-87b5-f431",
+                    "defaultSelectionEntryId": "f492-6f1e-21ff-5c92"
+                  },
+                  {
+                    "selectionEntries": [
+                      {
+                        "profiles": [
+                          {
+                            "characteristics": [
+                              {
+                                "$text": "This model has a 5+ invulnerable save.",
+                                "name": "Description",
+                                "typeId": "9b8f-694b-e5e-b573"
+                              }
+                            ],
+                            "name": "Combat Shield",
+                            "typeId": "9cc3-6d83-4dd3-9b64",
+                            "typeName": "Abilities",
+                            "hidden": false,
+                            "id": "1e0f-8e1e-2265-72f6"
+                          }
+                        ],
+                        "type": "upgrade",
+                        "import": true,
+                        "name": "Combat Shield",
+                        "hidden": false,
+                        "id": "ff18-e2ca-a228-dbe0"
                       }
                     ],
                     "constraints": [
@@ -29405,100 +29538,46 @@
                     ],
                     "entryLinks": [
                       {
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "cc63-2cb2-1978-3ce2",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          }
-                        ],
                         "import": true,
-                        "name": "Bolt pistol",
+                        "name": "Heavy Bolt Pistol",
                         "hidden": false,
                         "type": "selectionEntry",
-                        "id": "3920-2e53-55d7-7b50",
-                        "targetId": "18b0-8c2-173f-5"
-                      },
-                      {
+                        "id": "9bab-4735-e1e2-353d",
+                        "targetId": "83a1-feb8-d495-aa28",
                         "entryLinks": [
                           {
                             "import": true,
                             "name": "Weapon Modifications",
                             "hidden": false,
-                            "id": "0868-1bed-65f7-e453",
+                            "id": "cc42-08be-36cf-8e9d",
                             "type": "selectionEntryGroup",
                             "targetId": "f9da-852a-d7f0-92e9"
                           }
-                        ],
+                        ]
+                      },
+                      {
                         "import": true,
                         "name": "Plasma pistol",
                         "hidden": false,
                         "type": "selectionEntry",
-                        "id": "78d7-5800-5cb-80f7",
-                        "targetId": "25c2-104f-fa0c-809e"
-                      },
-                      {
+                        "id": "4f7e-1bd1-5431-a3bf",
+                        "targetId": "25c2-104f-fa0c-809e",
                         "entryLinks": [
                           {
                             "import": true,
                             "name": "Weapon Modifications",
                             "hidden": false,
-                            "id": "72cf-42be-0a0d-898e",
+                            "id": "8cb5-9ada-e683-471e",
                             "type": "selectionEntryGroup",
                             "targetId": "f9da-852a-d7f0-92e9"
                           }
-                        ],
-                        "import": true,
-                        "name": "Inferno Pistol",
-                        "hidden": false,
-                        "type": "selectionEntry",
-                        "id": "d98-bf8b-7aed-fd6a",
-                        "targetId": "d8bf-e17f-d6fa-b7e8"
-                      },
-                      {
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "3b6a-fcea-405b-6bc6",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          }
-                        ],
-                        "import": true,
-                        "name": "Hand flamer",
-                        "hidden": false,
-                        "type": "selectionEntry",
-                        "id": "e2d-9908-69c-497a",
-                        "targetId": "9dc6-6ad8-818e-db2e"
-                      },
-                      {
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "b723-c8b1-584b-e72e",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          }
-                        ],
-                        "import": true,
-                        "name": "Grav-pistol",
-                        "hidden": false,
-                        "id": "1adf-6ccb-75ab-a0f5",
-                        "type": "selectionEntry",
-                        "targetId": "5c5f-bb5a-eb8a-5460"
+                        ]
                       }
                     ],
                     "name": "Pistol Option",
                     "hidden": false,
                     "id": "6f57-8789-8362-12e6",
-                    "defaultSelectionEntryId": "3920-2e53-55d7-7b50"
+                    "defaultSelectionEntryId": "9bab-4735-e1e2-353d"
                   }
                 ],
                 "profiles": [
@@ -30213,24 +30292,6 @@
                 ],
                 "entryLinks": [
                   {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "fda6-daba-8332-74e5",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Vanguard Veteran Weapon",
-                    "hidden": false,
-                    "type": "selectionEntry",
-                    "id": "6dc9-3494-9724-c104",
-                    "targetId": "4fab-9370-8ba1-b1bc"
-                  },
-                  {
                     "import": true,
                     "name": "Terminator Honours upgrade",
                     "hidden": false,
@@ -30432,7 +30493,91 @@
                 "import": true,
                 "name": "Vanguard Veteran Sergeant",
                 "hidden": false,
-                "id": "6942-e38d-5ae0-be75"
+                "id": "6942-e38d-5ae0-be75",
+                "selectionEntries": [
+                  {
+                    "profiles": [
+                      {
+                        "characteristics": [
+                          {
+                            "$text": "Melee",
+                            "name": "Range",
+                            "typeId": "914c-b413-91e3-a132"
+                          },
+                          {
+                            "$text": "4",
+                            "name": "A",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "$text": "3+",
+                            "name": "WS",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "$text": "5",
+                            "name": "S",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "$text": "-1",
+                            "name": "AP",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "$text": "1",
+                            "name": "D",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "$text": "-",
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e"
+                          }
+                        ],
+                        "name": "Vanguard Veteran Weapon",
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "hidden": false,
+                        "id": "f651-9ca4-20ef-7ecc"
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "c4f1-e176-15da-7451"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "d89e-630c-d6d1-83af"
+                      }
+                    ],
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Vanguard Veteran Weapon",
+                    "hidden": false,
+                    "id": "aece-36c4-9440-ed8d",
+                    "collective": true,
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "fda6-daba-8332-74e5",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "infoLinks": [
@@ -35618,7 +35763,7 @@
                         "hidden": false,
                         "type": "selectionEntry",
                         "id": "746c-316c-aa8a-f3aa",
-                        "targetId": "50dd-3e76-d993-4d1a"
+                        "targetId": "0159-213e-e784-9535"
                       },
                       {
                         "entryLinks": [
@@ -35636,7 +35781,7 @@
                         "hidden": false,
                         "type": "selectionEntry",
                         "id": "499-b887-3f96-4465",
-                        "targetId": "5a2-c6a5-9b4b-605f",
+                        "targetId": "c7a1-528f-d344-4d8a",
                         "costs": [
                           {
                             "name": "pts",
@@ -35891,7 +36036,7 @@
                     "hidden": false,
                     "type": "selectionEntry",
                     "id": "788f-f47c-b061-5401",
-                    "targetId": "cb6c-970e-444a-3ec3",
+                    "targetId": "ca81-3e56-4ab6-c52f",
                     "costs": [
                       {
                         "name": "pts",
@@ -36112,7 +36257,7 @@
                         "hidden": false,
                         "type": "selectionEntry",
                         "id": "3c30-e2f9-b246-61c1",
-                        "targetId": "5a2-c6a5-9b4b-605f",
+                        "targetId": "c7a1-528f-d344-4d8a",
                         "costs": [
                           {
                             "name": "pts",
@@ -62526,11 +62671,11 @@
                       }
                     ],
                     "import": true,
-                    "name": "Close combat weapon",
+                    "name": "Ceramite fists",
                     "hidden": false,
                     "type": "selectionEntry",
                     "id": "7e6f-89f4-9e86-af28",
-                    "targetId": "6c7d-af5b-482-6fbe"
+                    "targetId": "6451-fc8c-4af5-7d19"
                   },
                   {
                     "entryLinks": [
@@ -62687,11 +62832,11 @@
                       }
                     ],
                     "import": true,
-                    "name": "Close combat weapon",
+                    "name": "Ceramite fists",
                     "hidden": false,
                     "type": "selectionEntry",
                     "id": "a42b-9b01-bdc5-66eb",
-                    "targetId": "6c7d-af5b-482-6fbe"
+                    "targetId": "6451-fc8c-4af5-7d19"
                   },
                   {
                     "constraints": [
@@ -62827,7 +62972,7 @@
                     "hidden": false,
                     "type": "selectionEntry",
                     "id": "ff9c-5c7d-78d-f0d7",
-                    "targetId": "59c-91b5-f87b-1395"
+                    "targetId": "30d7-2781-846c-6c4b"
                   },
                   {
                     "constraints": [
@@ -62849,11 +62994,11 @@
                       }
                     ],
                     "import": true,
-                    "name": "Close combat weapon",
+                    "name": "Ceramite fists",
                     "hidden": false,
                     "type": "selectionEntry",
                     "id": "59bb-ed84-ce7d-68ad",
-                    "targetId": "6c7d-af5b-482-6fbe"
+                    "targetId": "6451-fc8c-4af5-7d19"
                   },
                   {
                     "constraints": [
@@ -132689,11 +132834,55 @@
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ],
-            "name": "Melta rifle",
+            "name": "➤ Melta rifle",
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
             "id": "98e7-e26d-8e58-51e5"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "18\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "1",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "2+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "12",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-3",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "D3+2",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Hunter: Monster/Vehicle, Melta 2",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "➤ Melta rifle - hunter",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "c08a-5d8a-b5de-3020"
           }
         ],
         "infoLinks": [
@@ -132710,6 +132899,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "7cdb-fb99-44a9-8849"
+          },
+          {
+            "name": "Hunter",
+            "id": "2a4b-0823-e163-177a",
+            "hidden": false,
+            "type": "rule",
+            "targetId": "ced1-617a-a1f7-977a"
           }
         ],
         "categoryLinks": [
@@ -139400,6 +139596,487 @@
             "sortIndex": 2
           }
         ]
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "Melee",
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "$text": "2",
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "$text": "4+",
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "$text": "8",
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "$text": "-2",
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "$text": "2",
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "$text": "-",
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ],
+            "name": "➤ Chainfist - standard",
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "hidden": false,
+            "id": "3dd9-29ce-aa5b-3818"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "Melee",
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "$text": "3",
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "$text": "3+",
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "$text": "12",
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "$text": "-2",
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "$text": "3",
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "$text": "Hunter: Monster/Vehicle",
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ],
+            "name": "➤ Chainfist - hunter",
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "hidden": false,
+            "id": "7cff-7222-ff54-c0b3"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Hunter",
+            "id": "2037-0333-a686-add8",
+            "hidden": false,
+            "type": "rule",
+            "targetId": "ced1-617a-a1f7-977a"
+          }
+        ],
+        "comment": "11e Hunter profiles",
+        "categoryLinks": [
+          {
+            "name": "Melee Weapon",
+            "hidden": false,
+            "id": "12bb-6385-f6ba-07f5",
+            "targetId": "ccdd-3987-11ed-90cd",
+            "primary": false
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Chainfist",
+        "hidden": false,
+        "id": "c7a1-528f-d344-4d8a",
+        "collective": false
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "Melee",
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "$text": "2",
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "$text": "4+",
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "$text": "8",
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "$text": "-2",
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "$text": "2",
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "$text": "-",
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ],
+            "name": "➤ Chainfist - standard",
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "hidden": false,
+            "id": "92cc-bfcf-eabe-707a"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "Melee",
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "$text": "3",
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "$text": "3+",
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "$text": "12",
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "$text": "-2",
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "$text": "3",
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "$text": "Hunter: Monster/Vehicle",
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ],
+            "name": "➤ Chainfist - hunter",
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "hidden": false,
+            "id": "d7d6-74a3-ca56-37cc"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Hunter",
+            "id": "beac-1c5a-cd97-c9f9",
+            "hidden": false,
+            "type": "rule",
+            "targetId": "ced1-617a-a1f7-977a"
+          }
+        ],
+        "comment": "11e Hunter profiles",
+        "type": "upgrade",
+        "import": true,
+        "name": "Chainfist",
+        "hidden": false,
+        "id": "ca81-3e56-4ab6-c52f",
+        "collective": true
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "Melee",
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "$text": "5",
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "$text": "3+",
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "$text": "5",
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "$text": "-2",
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "$text": "-",
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ],
+            "name": "Power weapon",
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "hidden": false,
+            "id": "ac7b-61d4-94df-ace8"
+          }
+        ],
+        "comment": "A4 WS 3+ Collective 11e clone of 50dd-3e76-d993-4d1a",
+        "categoryLinks": [
+          {
+            "name": "Melee Weapon",
+            "hidden": false,
+            "id": "3ef3-6d73-cd8d-4cb3",
+            "targetId": "ccdd-3987-11ed-90cd",
+            "primary": false
+          },
+          {
+            "name": "Power Weapon",
+            "hidden": false,
+            "id": "a2c3-dcf5-eb91-dba6",
+            "targetId": "72a2-ff76-451c-9d12",
+            "primary": false
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Power weapon",
+        "hidden": false,
+        "id": "0159-213e-e784-9535",
+        "collective": true
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "18\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "2",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "10",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-3",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "D3+2",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Melta 3",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "➤ Multi-melta",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "be86-f9a6-8da1-e1cc"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "18\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "2",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "2+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "12",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-3",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "D3+2",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Hunter: Monster/Vehicle, Melta 3",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "➤ Multi-melta - hunter",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "1f95-b6e4-b55c-c853"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Heavy",
+            "hidden": false,
+            "type": "rule",
+            "id": "fcb1-be68-564d-5a05",
+            "targetId": "1202-10a8-78e9-4c67"
+          },
+          {
+            "name": "Melta",
+            "hidden": false,
+            "type": "rule",
+            "id": "1ed3-8074-f191-7327",
+            "targetId": "7cdb-fb99-44a9-8849"
+          },
+          {
+            "name": "Hunter",
+            "id": "b709-4938-db1a-6c9d",
+            "hidden": false,
+            "type": "rule",
+            "targetId": "ced1-617a-a1f7-977a"
+          }
+        ],
+        "comment": "Heavy 11e clone of 59c-91b5-f87b-1395",
+        "type": "upgrade",
+        "import": true,
+        "name": "Multi-melta",
+        "hidden": false,
+        "id": "30d7-2781-846c-6c4b"
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "Melee",
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "$text": "3",
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "$text": "3+",
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "$text": "5",
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "$text": "0",
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "$text": "-",
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ],
+            "name": "Ceramite fists",
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "hidden": false,
+            "id": "1fce-943b-c697-28ca"
+          }
+        ],
+        "comment": "A3 WS 3+ Collective 11e clone of 6c7d-af5b-482-6fbe",
+        "categoryLinks": [
+          {
+            "name": "Melee Weapon",
+            "hidden": false,
+            "id": "b63d-c89e-b6a7-dd52",
+            "targetId": "ccdd-3987-11ed-90cd",
+            "primary": false
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Ceramite fists",
+        "hidden": false,
+        "id": "6451-fc8c-4af5-7d19",
+        "collective": true
       }
     ],
     "sharedProfiles": [
