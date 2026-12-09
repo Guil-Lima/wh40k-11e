@@ -1452,7 +1452,55 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "model"
+        "type": "model",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "6f16-4b18-4b6f-bf6d",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "9ce8-7a63-15c3-0347",
+                    "childName": "Gargoyles",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "5815-871c-9260-287a",
+                    "childName": "Tyranid Warriors with Melee Bio-Weapons",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a125-b6fb-2945-56a",
+                    "childName": "Tyranid Warriors with Ranged Bio-Weapons",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -3537,6 +3585,36 @@
                         "childName": "Hyperadapted Raveners"
                       }
                     ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "eb19-2c32-adba-994d",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "3f5-f7d6-1ce8-e6b9",
+                    "childName": "Raveners",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -11234,7 +11312,46 @@
         "import": true,
         "name": "Node Organism [Crucible]",
         "hidden": false,
-        "id": "527c-d3c6-c620-c7c6"
+        "id": "527c-d3c6-c620-c7c6",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "6cbe-9ecf-d9d0-13ad",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "5815-871c-9260-287a",
+                    "childName": "Tyranid Warriors with Melee Bio-Weapons",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a125-b6fb-2945-56a",
+                    "childName": "Tyranid Warriors with Ranged Bio-Weapons",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "infoLinks": [
@@ -11933,7 +12050,46 @@
         "import": true,
         "name": "Prime Organism [Crucible]",
         "hidden": false,
-        "id": "6f46-0c77-acd0-3f5d"
+        "id": "6f46-0c77-acd0-3f5d",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "621b-8fcb-d650-0a52",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "9efd-5564-f0f5-21ea",
+                    "childName": "Carnifexes",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "1645-5407-92c8-1441",
+                    "childName": "Tyrant Guard",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "infoLinks": [

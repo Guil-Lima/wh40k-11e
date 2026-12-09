@@ -3606,7 +3606,37 @@
         "import": true,
         "name": "Beastboss",
         "hidden": false,
-        "id": "5a5d-c5a4-39b8-4a3f"
+        "id": "5a5d-c5a4-39b8-4a3f",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "43bf-cfc2-d2df-c51d",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "b7c3-d00e-daf2-76fb",
+                    "childName": "Beast Snagga Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -4402,6 +4432,36 @@
                         "childName": "Beastboss on Squigosaur"
                       }
                     ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "d314-e6b0-c511-4e71",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "6a83-8e1f-63ef-50c3",
+                    "childName": "Squighog Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -5701,7 +5761,46 @@
         "import": true,
         "name": "Big Mek in Mega Armour",
         "hidden": false,
-        "id": "95e9-6da3-5e75-2566"
+        "id": "95e9-6da3-5e75-2566",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "ec94-1005-7240-362d",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "7067-34f4-5272-e05f",
+                    "childName": "Meganobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b37a-8686-db2c-8cbd",
+                    "childName": "Mek Gunz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "profiles": [
@@ -6752,7 +6851,73 @@
         "import": true,
         "name": "Big Mek with Kustom Force Field [Legends]",
         "hidden": false,
-        "id": "e1b6-48a1-2598-7cae"
+        "id": "e1b6-48a1-2598-7cae",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "734e-f1a1-40c0-a769",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "e3b1-1240-2476-cd86",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "71b2-e955-6588-87f4",
+                    "childName": "Burna Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dadc-d370-ef10-853c",
+                    "childName": "Tankbustas",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3bff-9fad-2d11-7866",
+                    "childName": "Lootas",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b16a-7132-3f8a-abe5",
+                    "childName": "Nobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -7674,6 +7839,72 @@
                         "childName": "Big Mek with Shokk Attack Gun"
                       }
                     ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "05fc-ab0b-3edc-c2a7",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "e3b1-1240-2476-cd86",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3bff-9fad-2d11-7866",
+                    "childName": "Lootas",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b37a-8686-db2c-8cbd",
+                    "childName": "Mek Gunz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b16a-7132-3f8a-abe5",
+                    "childName": "Nobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dadc-d370-ef10-853c",
+                    "childName": "Tankbustas",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -10170,7 +10401,37 @@
         "import": true,
         "name": "Boss Snikrot",
         "hidden": false,
-        "id": "e651-5901-35e5-dc35"
+        "id": "e651-5901-35e5-dc35",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "3592-cb00-46fa-6a6c",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "303-267f-e45c-6aa9",
+                    "childName": "Kommandos",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "comment": "BS4+",
@@ -10638,7 +10899,37 @@
         "import": true,
         "name": "Boss Zagstruk [Legends]",
         "hidden": false,
-        "id": "ec71-71e2-6601-31b8"
+        "id": "ec71-71e2-6601-31b8",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "a8e2-4ddc-4204-39e3",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "4adf-8249-c6b2-dd4f",
+                    "childName": "Stormboyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -16319,7 +16610,37 @@
         "import": true,
         "name": "Deffkilla Wartrike",
         "hidden": false,
-        "id": "ca85-1d18-dc30-d64e"
+        "id": "ca85-1d18-dc30-d64e",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "eceb-9379-a1a9-0f0e",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "83a7-ea20-ed9-d14a",
+                    "childName": "Warbikers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -18825,7 +19146,55 @@
         "import": true,
         "name": "Ghazghkull Thraka",
         "hidden": false,
-        "id": "4ea0-6b70-c17c-bc00"
+        "id": "4ea0-6b70-c17c-bc00",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "62bc-025a-29c2-065c",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "e3b1-1240-2476-cd86",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7067-34f4-5272-e05f",
+                    "childName": "Meganobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b16a-7132-3f8a-abe5",
+                    "childName": "Nobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -22025,7 +22394,37 @@
         "import": true,
         "name": "Kaptin Badrukk [Legends]",
         "hidden": false,
-        "id": "ffa6-66d3-dfa5-557e"
+        "id": "ffa6-66d3-dfa5-557e",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "ca38-4a4b-679a-17ab",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "1de9-b138-28a1-9c4b",
+                    "childName": "Flash Gitz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -27394,7 +27793,73 @@
         "import": true,
         "name": "Mad Dok Grotsnik [Legends]",
         "hidden": false,
-        "id": "7d51-e2a3-aab6-f7de"
+        "id": "7d51-e2a3-aab6-f7de",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "1451-82b3-ae92-d312",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "e3b1-1240-2476-cd86",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "71b2-e955-6588-87f4",
+                    "childName": "Burna Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dadc-d370-ef10-853c",
+                    "childName": "Tankbustas",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3bff-9fad-2d11-7866",
+                    "childName": "Lootas",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b16a-7132-3f8a-abe5",
+                    "childName": "Nobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -30777,7 +31242,82 @@
         "import": true,
         "name": "Mek",
         "hidden": false,
-        "id": "3b2-8c11-616a-1005"
+        "id": "3b2-8c11-616a-1005",
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "42d9-bb88-7207-e2e1",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "e3b1-1240-2476-cd86",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "1de9-b138-28a1-9c4b",
+                    "childName": "Flash Gitz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3bff-9fad-2d11-7866",
+                    "childName": "Lootas",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b37a-8686-db2c-8cbd",
+                    "childName": "Mek Gunz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b16a-7132-3f8a-abe5",
+                    "childName": "Nobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dadc-d370-ef10-853c",
+                    "childName": "Tankbustas",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -33567,7 +34107,37 @@
         "import": true,
         "name": "Mozrog Skragbad",
         "hidden": false,
-        "id": "b42b-ea0-38f1-6300"
+        "id": "b42b-ea0-38f1-6300",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "2f1a-eb94-0e87-6145",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "6a83-8e1f-63ef-50c3",
+                    "childName": "Squighog Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -34121,7 +34691,46 @@
         "import": true,
         "name": "Bannernob",
         "hidden": false,
-        "id": "3b35-92f5-bd1a-af8d"
+        "id": "3b35-92f5-bd1a-af8d",
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "fdba-e618-5332-f775",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "e3b1-1240-2476-cd86",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b16a-7132-3f8a-abe5",
+                    "childName": "Nobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -36432,6 +37041,73 @@
               }
             ]
           }
+        ],
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "62bb-46b9-00d9-21ee",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "b7c3-d00e-daf2-76fb",
+                    "childName": "Beast Snagga Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6a83-8e1f-63ef-50c3",
+                    "childName": "Squighog Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Leading",
+            "id": "1560-1c7d-77b8-85d4",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "b7c3-d00e-daf2-76fb",
+                    "childName": "Beast Snagga Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -37319,7 +37995,91 @@
         "import": true,
         "name": "Painboy",
         "hidden": false,
-        "id": "7669-1442-2c0b-e0c9"
+        "id": "7669-1442-2c0b-e0c9",
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "0295-7420-c72f-b5a6",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "e3b1-1240-2476-cd86",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a596-3d99-257e-0ea1",
+                    "childName": "Breaka Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "71b2-e955-6588-87f4",
+                    "childName": "Burna Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "1de9-b138-28a1-9c4b",
+                    "childName": "Flash Gitz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3bff-9fad-2d11-7866",
+                    "childName": "Lootas",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b16a-7132-3f8a-abe5",
+                    "childName": "Nobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dadc-d370-ef10-853c",
+                    "childName": "Tankbustas",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -37398,7 +38158,7 @@
                 "$text": "6+"
               }
             ],
-            "name": "Rukkatrukk Squigbuggy",
+            "name": "Rukkatrukk Squigbuggies",
             "typeId": "c547-1836-d8a-ff4f",
             "typeName": "Unit",
             "hidden": false,
@@ -37761,7 +38521,7 @@
         ],
         "type": "unit",
         "import": true,
-        "name": "Rukkatrukk Squigbuggy",
+        "name": "Rukkatrukk Squigbuggies",
         "hidden": false,
         "id": "a856-30b7-e56d-57db",
         "modifiers": [
@@ -45388,7 +46148,55 @@
         "import": true,
         "name": "Warboss",
         "hidden": false,
-        "id": "2efc-c4b3-2ecc-5a37"
+        "id": "2efc-c4b3-2ecc-5a37",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "6df9-207e-3ad2-557d",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "e3b1-1240-2476-cd86",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a596-3d99-257e-0ea1",
+                    "childName": "Breaka Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b16a-7132-3f8a-abe5",
+                    "childName": "Nobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -46405,6 +47213,36 @@
                         "childName": "Warboss in Mega Armour"
                       }
                     ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "63b2-5130-a12f-c399",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "7067-34f4-5272-e05f",
+                    "childName": "Meganobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -48264,7 +49102,74 @@
         "import": true,
         "name": "Weirdboy",
         "hidden": false,
-        "id": "260d-9ce4-ea1f-a957"
+        "id": "260d-9ce4-ea1f-a957",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "2ab6-26c9-0310-6750",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "e3b1-1240-2476-cd86",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Supporting",
+            "id": "d348-d0c7-7786-9583",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "b7c3-d00e-daf2-76fb",
+                    "childName": "Beast Snagga Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "e3b1-1240-2476-cd86",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -49115,7 +50020,37 @@
         "import": true,
         "name": "Wurrboy",
         "hidden": false,
-        "id": "290-ff5a-b14f-e432"
+        "id": "290-ff5a-b14f-e432",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "1ddc-21fe-2806-b6da",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "b7c3-d00e-daf2-76fb",
+                    "childName": "Beast Snagga Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -49742,7 +50677,37 @@
         "import": true,
         "name": "Zodgrod Wortsnagga",
         "hidden": false,
-        "id": "ce45-db08-3795-18a9"
+        "id": "ce45-db08-3795-18a9",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "52fa-1e50-d14b-4779",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "de8f-24f9-c543-92b7",
+                    "childName": "Gretchin",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -57190,7 +58155,37 @@
         "import": true,
         "name": "Warboss on Warbike [Legends]",
         "hidden": false,
-        "id": "6aed-92bb-49d6-12da"
+        "id": "6aed-92bb-49d6-12da",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "f45e-5bad-bf01-0d7f",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "83a7-ea20-ed9-d14a",
+                    "childName": "Warbikers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -59130,7 +60125,37 @@
         "import": true,
         "name": "Da Red Gobbo [Legends]",
         "hidden": false,
-        "id": "a43d-27a9-7d83-42e4"
+        "id": "a43d-27a9-7d83-42e4",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "5f3a-9981-090d-5741",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "de8f-24f9-c543-92b7",
+                    "childName": "Gretchin",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -59728,7 +60753,37 @@
         "import": true,
         "name": "Painboy on Warbike [Legends]",
         "hidden": false,
-        "id": "4852-225b-c426-c9b5"
+        "id": "4852-225b-c426-c9b5",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "a664-8b6b-ab66-dae2",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "83a7-ea20-ed9-d14a",
+                    "childName": "Warbikers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "profiles": [
@@ -60729,7 +61784,7 @@
         ],
         "type": "unit",
         "import": true,
-        "name": "Wartrakk",
+        "name": "Wartrakks",
         "hidden": false,
         "id": "9e51-a749-18ba-2ea4",
         "costs": [
@@ -70312,7 +71367,37 @@
         "import": true,
         "name": "Big Mek on Warbike [Legends]",
         "hidden": false,
-        "id": "8b2-ca6b-b00c-d64c"
+        "id": "8b2-ca6b-b00c-d64c",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "e8bc-305e-f504-72be",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "83a7-ea20-ed9-d14a",
+                    "childName": "Warbikers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "comment": "BS5+",
@@ -71823,7 +72908,46 @@
         "import": true,
         "name": "Ufthak Blackhawk [Legends]",
         "hidden": false,
-        "id": "21c1-62d6-9682-4fb6"
+        "id": "21c1-62d6-9682-4fb6",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "05dc-0980-8cfd-4552",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "e3b1-1240-2476-cd86",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b16a-7132-3f8a-abe5",
+                    "childName": "Nobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -72795,6 +73919,90 @@
                         "childName": "Big Mek"
                       }
                     ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "9d14-a424-ad47-2a57",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "e3b1-1240-2476-cd86",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a596-3d99-257e-0ea1",
+                    "childName": "Breaka Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "1de9-b138-28a1-9c4b",
+                    "childName": "Flash Gitz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3bff-9fad-2d11-7866",
+                    "childName": "Lootas",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b37a-8686-db2c-8cbd",
+                    "childName": "Mek Gunz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b16a-7132-3f8a-abe5",
+                    "childName": "Nobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dadc-d370-ef10-853c",
+                    "childName": "Tankbustas",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -79372,7 +80580,46 @@
         "import": true,
         "name": "Hordeboss [Crucible]",
         "hidden": false,
-        "id": "2ba9-e97a-909d-3ac5"
+        "id": "2ba9-e97a-909d-3ac5",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "a629-1474-f6c8-8a81",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "e3b1-1240-2476-cd86",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b16a-7132-3f8a-abe5",
+                    "childName": "Nobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "profiles": [
@@ -80837,7 +82084,55 @@
         "import": true,
         "name": "Warphead [Crucible]",
         "hidden": false,
-        "id": "54de-2004-bbc1-3ac6"
+        "id": "54de-2004-bbc1-3ac6",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "376e-09fe-62bc-b6c3",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "e3b1-1240-2476-cd86",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b16a-7132-3f8a-abe5",
+                    "childName": "Nobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "de8f-24f9-c543-92b7",
+                    "childName": "Gretchin",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "infoLinks": [
@@ -81503,7 +82798,37 @@
         "import": true,
         "name": "Upstart Gretchin [Crucible]",
         "hidden": false,
-        "id": "6a69-8e75-49ae-408f"
+        "id": "6a69-8e75-49ae-408f",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "3ba5-504c-82e0-a5a6",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "de8f-24f9-c543-92b7",
+                    "childName": "Gretchin",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -82974,7 +84299,55 @@
         "import": true,
         "name": "Bigboss",
         "hidden": false,
-        "id": "181e-be55-d9c6-2b69"
+        "id": "181e-be55-d9c6-2b69",
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "075e-74aa-80f3-fbce",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "e3b1-1240-2476-cd86",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a596-3d99-257e-0ea1",
+                    "childName": "Breaka Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b16a-7132-3f8a-abe5",
+                    "childName": "Nobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "comment": "A5 S4",
@@ -103174,7 +104547,7 @@
       },
       {
         "import": true,
-        "name": "Rukkatrukk Squigbuggy",
+        "name": "Rukkatrukk Squigbuggies",
         "hidden": false,
         "type": "selectionEntry",
         "id": "29e4-80d1-2f8c-75db",
@@ -103406,7 +104779,7 @@
       },
       {
         "import": true,
-        "name": "Wartrakk",
+        "name": "Wartrakks",
         "hidden": false,
         "type": "selectionEntry",
         "id": "ecf3-eb15-5d42-173d",
