@@ -518,7 +518,64 @@
         "import": true,
         "name": "Iron Father Feirros",
         "hidden": false,
-        "id": "6c9d-4ec3-69dd-90b2"
+        "id": "6c9d-4ec3-69dd-90b2",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "293a-9d58-3f92-dfba",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "129d-2da5-66f3-f4ec",
+                    "childName": "Aggressor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3bc7-8328-a080-3958",
+                    "childName": "Eradicator Squad with Heavy Bolters",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "c570-c6ba-c9dc-5a44",
+                    "childName": "Eradicator Squad with Melta Rifles",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7324-e591-939b-b675",
+                    "childName": "Heavy Intercessor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -946,7 +1003,46 @@
         "import": true,
         "name": "Caanok Var",
         "hidden": false,
-        "id": "efbb-2823-7b70-5a7a"
+        "id": "efbb-2823-7b70-5a7a",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "6087-6754-db2d-b5de",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "ae9a-10e3-8091-20",
+                    "childName": "Terminator Assault Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4808-a80b-309a-7933",
+                    "childName": "Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "categoryEntries": [

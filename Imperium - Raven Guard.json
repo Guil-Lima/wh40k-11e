@@ -526,7 +526,46 @@
         "import": true,
         "name": "Kayvaan Shrike",
         "hidden": false,
-        "id": "339f-9776-243d-69a6"
+        "id": "339f-9776-243d-69a6",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "fa7a-e78b-d5b0-cb62",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "cdd9-efda-95-e7b2",
+                    "childName": "Assault Intercessors with Jump Packs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "9e9c-bf4d-2d40-be82",
+                    "childName": "Vanguard Veteran Squad with Jump Packs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "profiles": [

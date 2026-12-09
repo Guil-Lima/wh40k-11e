@@ -7285,7 +7285,46 @@
         "import": true,
         "name": "Cadian Castellan",
         "hidden": false,
-        "id": "2b49-4d03-aaf5-3532"
+        "id": "2b49-4d03-aaf5-3532",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "249d-d282-2bb3-98db",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "a2aa-7688-dcb1-4132",
+                    "childName": "Cadian Shock Troops",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "abe4-ca71-d5a7-3883",
+                    "childName": "Kasrkin",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -9059,7 +9098,37 @@
         "import": true,
         "name": "Cadian Command Squad",
         "hidden": false,
-        "id": "4d28-f2a7-67c1-eb2e"
+        "id": "4d28-f2a7-67c1-eb2e",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "ea7d-b65b-5deb-a9a9",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "a2aa-7688-dcb1-4132",
+                    "childName": "Cadian Shock Troops",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "modifiers": [
@@ -13116,7 +13185,91 @@
         "import": true,
         "name": "Commissar",
         "hidden": false,
-        "id": "a979-5b21-dc69-b949"
+        "id": "a979-5b21-dc69-b949",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "cf45-7be4-04c9-cf0d",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "a2aa-7688-dcb1-4132",
+                    "childName": "Cadian Shock Troops",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "fe5a-764e-37ed-7cef",
+                    "childName": "Catachan Jungle Fighters",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a25-2a0c-87d2-3ea6",
+                    "childName": "Death Korps Grenadier Squad [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ade0-fa44-d4cf-4fc8",
+                    "childName": "Death Korps of Krieg",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "abe4-ca71-d5a7-3883",
+                    "childName": "Kasrkin",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3e90-9359-2aaa-205e",
+                    "childName": "Krieg Combat Engineers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "679b-f37f-2388-748",
+                    "childName": "Tempestus Scions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -24095,7 +24248,37 @@
         "import": true,
         "name": "‘Iron Hand’ Straken [Legends]",
         "hidden": false,
-        "id": "913f-3cb6-fb80-7f6a"
+        "id": "913f-3cb6-fb80-7f6a",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "d9cc-cb04-335c-2e35",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "fe5a-764e-37ed-7cef",
+                    "childName": "Catachan Jungle Fighters",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -30164,7 +30347,100 @@
         "import": true,
         "name": "Lord Solar Leontus",
         "hidden": false,
-        "id": "a9d-55c1-3d24-fa25"
+        "id": "a9d-55c1-3d24-fa25",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "4c06-1d2d-9375-1270",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "2299-bed9-3e-2b60",
+                    "childName": "Attilan Rough Riders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a2aa-7688-dcb1-4132",
+                    "childName": "Cadian Shock Troops",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "fe5a-764e-37ed-7cef",
+                    "childName": "Catachan Jungle Fighters",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a25-2a0c-87d2-3ea6",
+                    "childName": "Death Korps Grenadier Squad [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ade0-fa44-d4cf-4fc8",
+                    "childName": "Death Korps of Krieg",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f1a-7c78-ffdc-bf5b",
+                    "childName": "Death Riders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "abe4-ca71-d5a7-3883",
+                    "childName": "Kasrkin",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3e90-9359-2aaa-205e",
+                    "childName": "Krieg Combat Engineers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -32423,7 +32699,37 @@
         "import": true,
         "name": "Militarum Tempestus Command Squad",
         "hidden": false,
-        "id": "497-36ad-8ecb-f7c7"
+        "id": "497-36ad-8ecb-f7c7",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "424c-04d3-198a-a04c",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "679b-f37f-2388-748",
+                    "childName": "Tempestus Scions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -36518,6 +36824,90 @@
             "type": "rule",
             "targetId": "9bf4-280f-bbe2-6fbb"
           }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "98ac-d2fb-969e-9ade",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "a2aa-7688-dcb1-4132",
+                    "childName": "Cadian Shock Troops",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "fe5a-764e-37ed-7cef",
+                    "childName": "Catachan Jungle Fighters",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a25-2a0c-87d2-3ea6",
+                    "childName": "Death Korps Grenadier Squad [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ade0-fa44-d4cf-4fc8",
+                    "childName": "Death Korps of Krieg",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "abe4-ca71-d5a7-3883",
+                    "childName": "Kasrkin",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3e90-9359-2aaa-205e",
+                    "childName": "Krieg Combat Engineers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "679b-f37f-2388-748",
+                    "childName": "Tempestus Scions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -38110,7 +38500,73 @@
         "import": true,
         "name": "Tech-Priest Enginseer",
         "hidden": false,
-        "id": "f556-a33d-dc90-d6fc"
+        "id": "f556-a33d-dc90-d6fc",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "02e4-7df3-19d7-01ab",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "a2aa-7688-dcb1-4132",
+                    "childName": "Cadian Shock Troops",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "fe5a-764e-37ed-7cef",
+                    "childName": "Catachan Jungle Fighters",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ade0-fa44-d4cf-4fc8",
+                    "childName": "Death Korps of Krieg",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "abe4-ca71-d5a7-3883",
+                    "childName": "Kasrkin",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3e90-9359-2aaa-205e",
+                    "childName": "Krieg Combat Engineers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -40547,7 +41003,37 @@
         "import": true,
         "name": "Sergeant Harker [Legends]",
         "hidden": false,
-        "id": "a8d5-81f9-96a0-fd12"
+        "id": "a8d5-81f9-96a0-fd12",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "1455-5d4d-fdbd-439f",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "fe5a-764e-37ed-7cef",
+                    "childName": "Catachan Jungle Fighters",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -49092,7 +49578,46 @@
         "import": true,
         "name": "Ursula Creed",
         "hidden": false,
-        "id": "b6b2-9971-ec0c-349e"
+        "id": "b6b2-9971-ec0c-349e",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "93d3-4713-4cd1-8764",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "a2aa-7688-dcb1-4132",
+                    "childName": "Cadian Shock Troops",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "abe4-ca71-d5a7-3883",
+                    "childName": "Kasrkin",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -85034,6 +85559,54 @@
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
           }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "f027-1753-f9d3-7425",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "8a25-2a0c-87d2-3ea6",
+                    "childName": "Death Korps Grenadier Squad [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ade0-fa44-d4cf-4fc8",
+                    "childName": "Death Korps of Krieg",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3e90-9359-2aaa-205e",
+                    "childName": "Krieg Combat Engineers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -91763,7 +92336,37 @@
         "import": true,
         "name": "Death Rider Commissar [Legends]",
         "hidden": false,
-        "id": "d58c-e97f-5062-d9e1"
+        "id": "d58c-e97f-5062-d9e1",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "2d74-9f4c-5b28-cd48",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "f1a-7c78-ffdc-bf5b",
+                    "childName": "Death Riders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -105988,7 +106591,55 @@
         "import": true,
         "name": "Krieg Command Squad",
         "hidden": false,
-        "id": "fbcd-274b-0196-b4f6"
+        "id": "fbcd-274b-0196-b4f6",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "ce0e-c13f-118c-3b7d",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "8a25-2a0c-87d2-3ea6",
+                    "childName": "Death Korps Grenadier Squad [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ade0-fa44-d4cf-4fc8",
+                    "childName": "Death Korps of Krieg",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3e90-9359-2aaa-205e",
+                    "childName": "Krieg Combat Engineers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -106511,7 +107162,37 @@
         "import": true,
         "name": "Lord Marshal Dreir",
         "hidden": false,
-        "id": "9033-d07c-3e1c-f6f0"
+        "id": "9033-d07c-3e1c-f6f0",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "bac8-d275-3419-490d",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "f1a-7c78-ffdc-bf5b",
+                    "childName": "Death Riders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -108796,7 +109477,37 @@
         "import": true,
         "name": "Catachan Command Squad",
         "hidden": false,
-        "id": "7d22-9fb6-a7e0-c21b"
+        "id": "7d22-9fb6-a7e0-c21b",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "e91a-0684-ecc9-6e04",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "fe5a-764e-37ed-7cef",
+                    "childName": "Catachan Jungle Fighters",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -110760,7 +111471,91 @@
         "import": true,
         "name": "Ministorum Priest",
         "hidden": false,
-        "id": "ba72-7b05-33c9-a1c0"
+        "id": "ba72-7b05-33c9-a1c0",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "68f8-cc2f-5ea1-a3c3",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "a2aa-7688-dcb1-4132",
+                    "childName": "Cadian Shock Troops",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "fe5a-764e-37ed-7cef",
+                    "childName": "Catachan Jungle Fighters",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a25-2a0c-87d2-3ea6",
+                    "childName": "Death Korps Grenadier Squad [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ade0-fa44-d4cf-4fc8",
+                    "childName": "Death Korps of Krieg",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "abe4-ca71-d5a7-3883",
+                    "childName": "Kasrkin",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3e90-9359-2aaa-205e",
+                    "childName": "Krieg Combat Engineers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "679b-f37f-2388-748",
+                    "childName": "Tempestus Scions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "profiles": [
@@ -116523,7 +117318,37 @@
         "import": true,
         "name": "Provisionally Prepared [Legends]",
         "hidden": false,
-        "id": "f4d1-cea9-f487-4501"
+        "id": "f4d1-cea9-f487-4501",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "c2fd-6277-16d3-470c",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "8293-a070-2c87-de30",
+                    "childName": "Ratlings",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -117623,6 +118448,36 @@
             "type": "selectionEntryGroup",
             "targetId": "paaa-8856-a358-91fb",
             "sortIndex": 4
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "e5f7-293b-725a-e7c6",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "a2aa-7688-dcb1-4132",
+                    "childName": "Cadian Shock Troops",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -118835,7 +119690,55 @@
         "import": true,
         "name": "Front-line Commander [Crucible]",
         "hidden": false,
-        "id": "4fc5-184d-b305-3551"
+        "id": "4fc5-184d-b305-3551",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "e314-9f97-0512-312e",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "abe4-ca71-d5a7-3883",
+                    "childName": "Kasrkin",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3e90-9359-2aaa-205e",
+                    "childName": "Krieg Combat Engineers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "679b-f37f-2388-748",
+                    "childName": "Tempestus Scions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "profiles": [
@@ -119852,7 +120755,46 @@
         "import": true,
         "name": "Augmented Bone 'Ead [Crucible]",
         "hidden": false,
-        "id": "7280-8daf-312a-b01d"
+        "id": "7280-8daf-312a-b01d",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "213a-aba1-8a41-7248",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "37ad-63e5-1786-87cf",
+                    "childName": "Bullgryn Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "c9eb-2007-af01-a853",
+                    "childName": "Ogryn Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "infoLinks": [
@@ -120481,7 +121423,46 @@
         "import": true,
         "name": "Sentinel Commander [Crucible]",
         "hidden": false,
-        "id": "a040-9715-5d3a-52af"
+        "id": "a040-9715-5d3a-52af",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "a904-6a6d-d6ff-55f7",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "7e34-20cf-1149-74a1",
+                    "childName": "Armoured Sentinels",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4424-a6ec-6d9e-a936",
+                    "childName": "Scout Sentinels",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "modifiers": [
@@ -121267,7 +122248,91 @@
         "import": true,
         "name": "Commissar Yarrick",
         "hidden": false,
-        "id": "3962-1fa9-7088-aedd"
+        "id": "3962-1fa9-7088-aedd",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "88cb-d3a3-41d7-9cb5",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "a2aa-7688-dcb1-4132",
+                    "childName": "Cadian Shock Troops",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "fe5a-764e-37ed-7cef",
+                    "childName": "Catachan Jungle Fighters",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a25-2a0c-87d2-3ea6",
+                    "childName": "Death Korps Grenadier Squad [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ade0-fa44-d4cf-4fc8",
+                    "childName": "Death Korps of Krieg",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "abe4-ca71-d5a7-3883",
+                    "childName": "Kasrkin",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3e90-9359-2aaa-205e",
+                    "childName": "Krieg Combat Engineers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "679b-f37f-2388-748",
+                    "childName": "Tempestus Scions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -122585,7 +123650,91 @@
         "import": true,
         "name": "Commissar Graves on Foot",
         "hidden": false,
-        "id": "d624-2be1-87a3-41ca"
+        "id": "d624-2be1-87a3-41ca",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "2b4c-f287-b95f-ecd1",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "a2aa-7688-dcb1-4132",
+                    "childName": "Cadian Shock Troops",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "fe5a-764e-37ed-7cef",
+                    "childName": "Catachan Jungle Fighters",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a25-2a0c-87d2-3ea6",
+                    "childName": "Death Korps Grenadier Squad [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ade0-fa44-d4cf-4fc8",
+                    "childName": "Death Korps of Krieg",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "abe4-ca71-d5a7-3883",
+                    "childName": "Kasrkin",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3e90-9359-2aaa-205e",
+                    "childName": "Krieg Combat Engineers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "679b-f37f-2388-748",
+                    "childName": "Tempestus Scions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [

@@ -1824,6 +1824,36 @@
               }
             ]
           }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "5482-cba1-847b-3e42",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "f51d-bc51-f301-9dee",
+                    "childName": "Aberrants",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -5369,7 +5399,64 @@
         "import": true,
         "name": "Acolyte Iconward",
         "hidden": false,
-        "id": "e367-b2cb-d22a-b17c"
+        "id": "e367-b2cb-d22a-b17c",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "c52d-7c31-3743-155f",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "04cc-6196-1755-ad58",
+                    "childName": "Acolyte Hybrids with Autopistols",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a197-f6c3-5d4a-5326",
+                    "childName": "Acolyte Hybrids with Hand Flamers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a84-a8fd-977e-9118",
+                    "childName": "Hybrid Metamorphs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b5d2-8681-6bba-f05b",
+                    "childName": "Neophyte Hybrids",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -8355,7 +8442,73 @@
         "import": true,
         "name": "Biophagus",
         "hidden": false,
-        "id": "725f-8a41-dc78-52f5"
+        "id": "725f-8a41-dc78-52f5",
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "3142-8113-1b1b-98de",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "f51d-bc51-f301-9dee",
+                    "childName": "Aberrants",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "04cc-6196-1755-ad58",
+                    "childName": "Acolyte Hybrids with Autopistols",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a197-f6c3-5d4a-5326",
+                    "childName": "Acolyte Hybrids with Hand Flamers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a84-a8fd-977e-9118",
+                    "childName": "Hybrid Metamorphs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b5d2-8681-6bba-f05b",
+                    "childName": "Neophyte Hybrids",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -9093,7 +9246,64 @@
         "import": true,
         "name": "Clamavus",
         "hidden": false,
-        "id": "5543-973a-cd2e-c941"
+        "id": "5543-973a-cd2e-c941",
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "7f71-f45c-afd4-f480",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "04cc-6196-1755-ad58",
+                    "childName": "Acolyte Hybrids with Autopistols",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a197-f6c3-5d4a-5326",
+                    "childName": "Acolyte Hybrids with Hand Flamers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a84-a8fd-977e-9118",
+                    "childName": "Hybrid Metamorphs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b5d2-8681-6bba-f05b",
+                    "childName": "Neophyte Hybrids",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -13199,7 +13409,37 @@
         "import": true,
         "name": "Jackal Alphus",
         "hidden": false,
-        "id": "6426-ca59-402a-d399"
+        "id": "6426-ca59-402a-d399",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "c12d-738f-a62d-723c",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "3a81-2b84-bf4c-4f85",
+                    "childName": "Atalan Jackals",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -14802,7 +15042,64 @@
         "import": true,
         "name": "Locus",
         "hidden": false,
-        "id": "51e8-dac1-561a-aaa9"
+        "id": "51e8-dac1-561a-aaa9",
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "46d7-25b3-e0fa-fe8e",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "04cc-6196-1755-ad58",
+                    "childName": "Acolyte Hybrids with Autopistols",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a197-f6c3-5d4a-5326",
+                    "childName": "Acolyte Hybrids with Hand Flamers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a84-a8fd-977e-9118",
+                    "childName": "Hybrid Metamorphs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b5d2-8681-6bba-f05b",
+                    "childName": "Neophyte Hybrids",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -15525,7 +15822,64 @@
         "import": true,
         "name": "Magus",
         "hidden": false,
-        "id": "4f4-2157-2cb5-8bb"
+        "id": "4f4-2157-2cb5-8bb",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "2130-e7b9-69d3-bcec",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "04cc-6196-1755-ad58",
+                    "childName": "Acolyte Hybrids with Autopistols",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a197-f6c3-5d4a-5326",
+                    "childName": "Acolyte Hybrids with Hand Flamers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a84-a8fd-977e-9118",
+                    "childName": "Hybrid Metamorphs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b5d2-8681-6bba-f05b",
+                    "childName": "Neophyte Hybrids",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -18760,7 +19114,64 @@
         "import": true,
         "name": "Nexos",
         "hidden": false,
-        "id": "55c7-90e0-419-44f9"
+        "id": "55c7-90e0-419-44f9",
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "0c6d-8105-c6ad-2330",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "04cc-6196-1755-ad58",
+                    "childName": "Acolyte Hybrids with Autopistols",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a197-f6c3-5d4a-5326",
+                    "childName": "Acolyte Hybrids with Hand Flamers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a84-a8fd-977e-9118",
+                    "childName": "Hybrid Metamorphs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b5d2-8681-6bba-f05b",
+                    "childName": "Neophyte Hybrids",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -19491,7 +19902,37 @@
         "import": true,
         "name": "Patriarch",
         "hidden": false,
-        "id": "2a91-a18e-bd08-fa66"
+        "id": "2a91-a18e-bd08-fa66",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "3b75-b9e1-eb0a-e0b2",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "965b-496a-3a1b-22a8",
+                    "childName": "Purestrain Genestealers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -20286,7 +20727,64 @@
         "import": true,
         "name": "Primus",
         "hidden": false,
-        "id": "30e9-42fa-3a6e-e8ef"
+        "id": "30e9-42fa-3a6e-e8ef",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "f6f6-9d54-3232-7646",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "04cc-6196-1755-ad58",
+                    "childName": "Acolyte Hybrids with Autopistols",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a197-f6c3-5d4a-5326",
+                    "childName": "Acolyte Hybrids with Hand Flamers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a84-a8fd-977e-9118",
+                    "childName": "Hybrid Metamorphs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b5d2-8681-6bba-f05b",
+                    "childName": "Neophyte Hybrids",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -25084,7 +25582,64 @@
         "import": true,
         "name": "Benefictus",
         "hidden": false,
-        "id": "908a-9fd8-2270-8dbd"
+        "id": "908a-9fd8-2270-8dbd",
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "f9c6-e257-8b54-9523",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "04cc-6196-1755-ad58",
+                    "childName": "Acolyte Hybrids with Autopistols",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a197-f6c3-5d4a-5326",
+                    "childName": "Acolyte Hybrids with Hand Flamers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a84-a8fd-977e-9118",
+                    "childName": "Hybrid Metamorphs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b5d2-8681-6bba-f05b",
+                    "childName": "Neophyte Hybrids",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -27054,7 +27609,64 @@
         "import": true,
         "name": "Cult Insurrectionist [Crucible]",
         "hidden": false,
-        "id": "0f8d-ba1b-c2cf-c8e7"
+        "id": "0f8d-ba1b-c2cf-c8e7",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "bab5-2fe2-8841-fb6f",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "a197-f6c3-5d4a-5326",
+                    "childName": "Acolyte Hybrids with Hand Flamers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "04cc-6196-1755-ad58",
+                    "childName": "Acolyte Hybrids with Autopistols",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a84-a8fd-977e-9118",
+                    "childName": "Hybrid Metamorphs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b5d2-8681-6bba-f05b",
+                    "childName": "Neophyte Hybrids",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "infoLinks": [
@@ -27710,7 +28322,64 @@
         "import": true,
         "name": "Cult Guerrilla [Crucible]",
         "hidden": false,
-        "id": "5138-978e-c8e6-b90c"
+        "id": "5138-978e-c8e6-b90c",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "f091-6b3d-c127-77c3",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "a197-f6c3-5d4a-5326",
+                    "childName": "Acolyte Hybrids with Hand Flamers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "04cc-6196-1755-ad58",
+                    "childName": "Acolyte Hybrids with Autopistols",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a84-a8fd-977e-9118",
+                    "childName": "Hybrid Metamorphs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b5d2-8681-6bba-f05b",
+                    "childName": "Neophyte Hybrids",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "infoLinks": [
@@ -28344,7 +29013,64 @@
         "import": true,
         "name": "Voice of the Patriarch [Crucible]",
         "hidden": false,
-        "id": "678c-b59c-f85d-0a43"
+        "id": "678c-b59c-f85d-0a43",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "0392-3b89-e310-efc9",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "a197-f6c3-5d4a-5326",
+                    "childName": "Acolyte Hybrids with Hand Flamers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "04cc-6196-1755-ad58",
+                    "childName": "Acolyte Hybrids with Autopistols",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8a84-a8fd-977e-9118",
+                    "childName": "Hybrid Metamorphs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b5d2-8681-6bba-f05b",
+                    "childName": "Neophyte Hybrids",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "profiles": [

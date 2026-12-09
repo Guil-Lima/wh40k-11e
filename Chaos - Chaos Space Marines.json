@@ -12189,7 +12189,46 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "model"
+        "type": "model",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "7900-e579-1f0f-0e5b",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "203d-c50f-a438-4982",
+                    "childName": "Chaos Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4e85-615b-5d49-dfa4",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -12730,7 +12769,37 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "model"
+        "type": "model",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "fae2-1af2-4ba0-5e0b",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "acb5-dbf2-e3a6-ad94",
+                    "childName": "Raptors",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -13180,7 +13249,64 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "model"
+        "type": "model",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "2fec-eb87-97b9-11be",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "203d-c50f-a438-4982",
+                    "childName": "Chaos Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4e85-615b-5d49-dfa4",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "615-e6bf-cfd2-9384",
+                    "childName": "Legionaries",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2078-97ce-8793-3382",
+                    "childName": "Red Corsairs Raiders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -15731,7 +15857,91 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "unit"
+        "type": "unit",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "8c43-38ef-9689-f2c9",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "23aa-b45a-6d5d-e92b",
+                    "childName": "Accursed Cultists",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4e85-615b-5d49-dfa4",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "1267-78f1-7774-859",
+                    "childName": "Cultist Mob",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "478-9d24-e5c8-c6f7",
+                    "childName": "Cultist Mob with Firearms [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "615-e6bf-cfd2-9384",
+                    "childName": "Legionaries",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "9238-473a-54ee-6b0e",
+                    "childName": "Negavolt Cultists [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2078-97ce-8793-3382",
+                    "childName": "Red Corsairs Raiders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "profiles": [
@@ -17130,6 +17340,72 @@
               }
             ]
           }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "7956-4c63-8a28-2015",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "4e85-615b-5d49-dfa4",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "615-e6bf-cfd2-9384",
+                    "childName": "Legionaries",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f666-1f5d-0c20-06c1",
+                    "childName": "Nemesis Claw",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "cb1-5bcf-9e36-8136",
+                    "childName": "Possessed",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2078-97ce-8793-3382",
+                    "childName": "Red Corsairs Raiders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -18111,6 +18387,63 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
+              }
+            ]
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "7bcb-e69e-4167-4130",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "4e85-615b-5d49-dfa4",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "615-e6bf-cfd2-9384",
+                    "childName": "Legionaries",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f666-1f5d-0c20-06c1",
+                    "childName": "Nemesis Claw",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2078-97ce-8793-3382",
+                    "childName": "Red Corsairs Raiders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -19330,6 +19663,36 @@
               }
             ]
           }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "6bce-a68a-7af1-4654",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "203d-c50f-a438-4982",
+                    "childName": "Chaos Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -19950,6 +20313,63 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
+              }
+            ]
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "c8e5-bb20-38ef-2381",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "4e85-615b-5d49-dfa4",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "615-e6bf-cfd2-9384",
+                    "childName": "Legionaries",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f666-1f5d-0c20-06c1",
+                    "childName": "Nemesis Claw",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2078-97ce-8793-3382",
+                    "childName": "Red Corsairs Raiders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -20858,6 +21278,36 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
+              }
+            ]
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "423e-aa4a-b9b4-1da4",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "203d-c50f-a438-4982",
+                    "childName": "Chaos Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -23117,6 +23567,72 @@
               }
             ]
           }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "e1ce-f30e-78fc-b565",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "4e85-615b-5d49-dfa4",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "946c-d784-c8be-f21",
+                    "childName": "Havocs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "615-e6bf-cfd2-9384",
+                    "childName": "Legionaries",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f666-1f5d-0c20-06c1",
+                    "childName": "Nemesis Claw",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2078-97ce-8793-3382",
+                    "childName": "Red Corsairs Raiders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -23805,7 +24321,46 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "model"
+        "type": "model",
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "d755-73a7-b131-dd21",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "4e85-615b-5d49-dfa4",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "615-e6bf-cfd2-9384",
+                    "childName": "Legionaries",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -24827,6 +25382,99 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
+              }
+            ]
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "b68a-604c-e238-2610",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "23aa-b45a-6d5d-e92b",
+                    "childName": "Accursed Cultists",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4e85-615b-5d49-dfa4",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "1267-78f1-7774-859",
+                    "childName": "Cultist Mob",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "478-9d24-e5c8-c6f7",
+                    "childName": "Cultist Mob with Firearms [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "615-e6bf-cfd2-9384",
+                    "childName": "Legionaries",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "9238-473a-54ee-6b0e",
+                    "childName": "Negavolt Cultists [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f666-1f5d-0c20-06c1",
+                    "childName": "Nemesis Claw",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2078-97ce-8793-3382",
+                    "childName": "Red Corsairs Raiders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -26547,6 +27195,63 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
+              }
+            ]
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "981a-b4a1-f824-36d5",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "23aa-b45a-6d5d-e92b",
+                    "childName": "Accursed Cultists",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "1267-78f1-7774-859",
+                    "childName": "Cultist Mob",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "478-9d24-e5c8-c6f7",
+                    "childName": "Cultist Mob with Firearms [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "9238-473a-54ee-6b0e",
+                    "childName": "Negavolt Cultists [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -33980,6 +34685,63 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
+              }
+            ]
+          }
+        ],
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "426b-dd9d-3cb0-7e36",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "4e85-615b-5d49-dfa4",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "615-e6bf-cfd2-9384",
+                    "childName": "Legionaries",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f666-1f5d-0c20-06c1",
+                    "childName": "Nemesis Claw",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2078-97ce-8793-3382",
+                    "childName": "Red Corsairs Raiders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -50430,6 +51192,36 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
+              }
+            ]
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "2819-96ca-56fd-26c0",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "8dc5-4dcb-d77f-7d23",
+                    "childName": "Traitor Guardsmen Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -68912,7 +69704,46 @@
         "import": true,
         "name": "Sorcerer on Disc of Tzeentch [Legends]",
         "hidden": false,
-        "id": "5205-d436-bedd-e3df"
+        "id": "5205-d436-bedd-e3df",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "d4c4-7ecb-bc51-a4c6",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "4e85-615b-5d49-dfa4",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "615-e6bf-cfd2-9384",
+                    "childName": "Legionaries",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -70067,7 +70898,46 @@
         "import": true,
         "name": "Sorcerer on Palanquin of Nurgle [Legends]",
         "hidden": false,
-        "id": "c8b4-e13c-1a3a-7b55"
+        "id": "c8b4-e13c-1a3a-7b55",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "2a08-d06e-d139-c22d",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "4e85-615b-5d49-dfa4",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "615-e6bf-cfd2-9384",
+                    "childName": "Legionaries",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -71550,7 +72420,46 @@
         "import": true,
         "name": "Chaos Lord on Palanquin of Nurgle [Legends]",
         "hidden": false,
-        "id": "2af2-8812-7aa9-3db7"
+        "id": "2af2-8812-7aa9-3db7",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "e139-cdd0-382c-019a",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "4e85-615b-5d49-dfa4",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "615-e6bf-cfd2-9384",
+                    "childName": "Legionaries",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -72915,7 +73824,46 @@
         "import": true,
         "name": "Chaos Lord on Disc of Tzeentch [Legends]",
         "hidden": false,
-        "id": "7456-b122-14c3-eca9"
+        "id": "7456-b122-14c3-eca9",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "c5a4-36df-eaef-b0f4",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "4e85-615b-5d49-dfa4",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "615-e6bf-cfd2-9384",
+                    "childName": "Legionaries",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -74403,7 +75351,37 @@
         "import": true,
         "name": "Chaos Lord on Juggernaut [Legends]",
         "hidden": false,
-        "id": "dceb-1d2c-40be-e591"
+        "id": "dceb-1d2c-40be-e591",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "b706-28ea-854c-f02e",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "7373-47b7-11a3-2b48",
+                    "childName": "Chaos Bikers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -75897,7 +76875,37 @@
         "import": true,
         "name": "Chaos Lord on Steed of Slaanesh [Legends]",
         "hidden": false,
-        "id": "349b-6e2d-e554-f2c6"
+        "id": "349b-6e2d-e554-f2c6",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "0364-9c9b-ead6-3cc0",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "7373-47b7-11a3-2b48",
+                    "childName": "Chaos Bikers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -77133,7 +78141,37 @@
         "import": true,
         "name": "Sorcerer on Steed of Slaanesh [Legends]",
         "hidden": false,
-        "id": "13b0-de3a-650c-d352"
+        "id": "13b0-de3a-650c-d352",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "f671-1b7e-f127-6bf4",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "7373-47b7-11a3-2b48",
+                    "childName": "Chaos Bikers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -79525,7 +80563,46 @@
         "import": true,
         "name": "Renegade Enforcer [Legends]",
         "hidden": false,
-        "id": "5b66-39e6-aeb5-8011"
+        "id": "5b66-39e6-aeb5-8011",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "22ad-ffb0-b321-a1d5",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "8dc5-4dcb-d77f-7d23",
+                    "childName": "Traitor Guardsmen Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "9df-7c70-84d2-e095",
+                    "childName": "Renegade Heavy Weapons Squad [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -83595,7 +84672,64 @@
         "import": true,
         "name": "Rogue Psyker [Legends]",
         "hidden": false,
-        "id": "c0f9-d16c-6caf-5b95"
+        "id": "c0f9-d16c-6caf-5b95",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "329a-8d85-c16c-f231",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "23aa-b45a-6d5d-e92b",
+                    "childName": "Accursed Cultists",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "1267-78f1-7774-859",
+                    "childName": "Cultist Mob",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "478-9d24-e5c8-c6f7",
+                    "childName": "Cultist Mob with Firearms [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "9238-473a-54ee-6b0e",
+                    "childName": "Negavolt Cultists [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -85381,7 +86515,37 @@
         "import": true,
         "name": "Sorcerer on Bike [Legends]",
         "hidden": false,
-        "id": "af6f-7c4e-ec78-858e"
+        "id": "af6f-7c4e-ec78-858e",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "6084-7799-dea1-2538",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "7373-47b7-11a3-2b48",
+                    "childName": "Chaos Bikers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "infoLinks": [
@@ -87541,7 +88705,37 @@
         "import": true,
         "name": "Chaos Lord on Bike [Legends]",
         "hidden": false,
-        "id": "2dfd-2e5f-53f2-b695"
+        "id": "2dfd-2e5f-53f2-b695",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "bf08-91d4-b182-d2d7",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "7373-47b7-11a3-2b48",
+                    "childName": "Chaos Bikers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "infoLinks": [
@@ -89551,6 +90745,36 @@
               }
             ]
           }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "9cd7-556b-5d95-9593",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "acb5-dbf2-e3a6-ad94",
+                    "childName": "Raptors",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -90279,6 +91503,63 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
+              }
+            ]
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "0f22-d358-70f2-ad25",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "23aa-b45a-6d5d-e92b",
+                    "childName": "Accursed Cultists",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "1267-78f1-7774-859",
+                    "childName": "Cultist Mob",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "478-9d24-e5c8-c6f7",
+                    "childName": "Cultist Mob with Firearms [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "9238-473a-54ee-6b0e",
+                    "childName": "Negavolt Cultists [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -97601,7 +98882,55 @@
         "import": true,
         "name": "Masters of the Maelstrom",
         "hidden": false,
-        "id": "a998-9dce-fbab-8d32"
+        "id": "a998-9dce-fbab-8d32",
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "bb7f-d5eb-069c-83af",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "4e85-615b-5d49-dfa4",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "615-e6bf-cfd2-9384",
+                    "childName": "Legionaries",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2078-97ce-8793-3382",
+                    "childName": "Red Corsairs Raiders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -99895,6 +101224,63 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
+              }
+            ]
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "ae28-0343-e0d8-b81b",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "4e85-615b-5d49-dfa4",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "615-e6bf-cfd2-9384",
+                    "childName": "Legionaries",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f666-1f5d-0c20-06c1",
+                    "childName": "Nemesis Claw",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2078-97ce-8793-3382",
+                    "childName": "Red Corsairs Raiders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -104412,6 +105798,54 @@
             "name": "Enhancements",
             "typeId": "f759-1bc4-cb3a-f0d2",
             "value": 0
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "d24d-6921-bf13-caf0",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "203d-c50f-a438-4982",
+                    "childName": "Chaos Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7299-5b5-2b56-ef50",
+                    "childName": "Mutilators",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2311-fa63-364-22a3",
+                    "childName": "Obliterators",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

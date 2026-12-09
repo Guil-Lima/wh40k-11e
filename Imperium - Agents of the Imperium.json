@@ -3765,7 +3765,46 @@
         "import": true,
         "name": "Rogue Trader Entourage",
         "hidden": false,
-        "id": "9360-d8b2-cd92-9e7f"
+        "id": "9360-d8b2-cd92-9e7f",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "a59c-4c60-ec24-ed9e",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "24d5-9987-4d2-b42b",
+                    "childName": "Imperial Navy Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3953-4e12-fe7b-97e9",
+                    "childName": "Voidsmen-at-Arms",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -11428,7 +11467,82 @@
         "import": true,
         "name": "Inquisitor Draxus",
         "hidden": false,
-        "id": "f3a6-de9-584e-c394"
+        "id": "f3a6-de9-584e-c394",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "f270-508a-3466-5249",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "b040-ce24-7e1a-c903",
+                    "childName": "Aquila Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ec63-524d-55a-3065",
+                    "childName": "Exaction Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "24d5-9987-4d2-b42b",
+                    "childName": "Imperial Navy Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4469-7239-717e-9abd",
+                    "childName": "Inquisitorial Agents",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6db9-cede-3810-f1f0",
+                    "childName": "Subductor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "d44c-5cde-cb79-3ec3",
+                    "childName": "Vigilant Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -11992,7 +12106,82 @@
         "import": true,
         "name": "Inquisitor Coteaz",
         "hidden": false,
-        "id": "264a-fc24-3a98-31dc"
+        "id": "264a-fc24-3a98-31dc",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "1d96-c347-c346-1abc",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "ec63-524d-55a-3065",
+                    "childName": "Exaction Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "15c0-9294-7eb8-f3a7",
+                    "childName": "Grey Knights Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "24d5-9987-4d2-b42b",
+                    "childName": "Imperial Navy Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4469-7239-717e-9abd",
+                    "childName": "Inquisitorial Agents",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6db9-cede-3810-f1f0",
+                    "childName": "Subductor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "d44c-5cde-cb79-3ec3",
+                    "childName": "Vigilant Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -12538,7 +12727,91 @@
         "import": true,
         "name": "Inquisitor Greyfax",
         "hidden": false,
-        "id": "6e0e-b9a2-f53d-ad0e"
+        "id": "6e0e-b9a2-f53d-ad0e",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "3bb2-3140-8c21-aa5e",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "ec63-524d-55a-3065",
+                    "childName": "Exaction Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "24d5-9987-4d2-b42b",
+                    "childName": "Imperial Navy Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4469-7239-717e-9abd",
+                    "childName": "Inquisitorial Agents",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4e74-3710-7a66-9d6c",
+                    "childName": "Sanctifiers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "73fc-a193-7da1-d9c4",
+                    "childName": "Sisters of Battle Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6db9-cede-3810-f1f0",
+                    "childName": "Subductor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "d44c-5cde-cb79-3ec3",
+                    "childName": "Vigilant Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -14180,7 +14453,109 @@
         "import": true,
         "name": "Inquisitor",
         "hidden": false,
-        "id": "3e57-b15c-5580-1de1"
+        "id": "3e57-b15c-5580-1de1",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "056b-a548-1ce3-2494",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "b040-ce24-7e1a-c903",
+                    "childName": "Aquila Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ec63-524d-55a-3065",
+                    "childName": "Exaction Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "15c0-9294-7eb8-f3a7",
+                    "childName": "Grey Knights Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "24d5-9987-4d2-b42b",
+                    "childName": "Imperial Navy Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4469-7239-717e-9abd",
+                    "childName": "Inquisitorial Agents",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4e74-3710-7a66-9d6c",
+                    "childName": "Sanctifiers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "73fc-a193-7da1-d9c4",
+                    "childName": "Sisters of Battle Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6db9-cede-3810-f1f0",
+                    "childName": "Subductor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "d44c-5cde-cb79-3ec3",
+                    "childName": "Vigilant Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -14715,7 +15090,136 @@
         "import": true,
         "name": "Inquisitor Eisenhorn [Legends]",
         "hidden": false,
-        "id": "d4d2-5f39-6a24-60ab"
+        "id": "d4d2-5f39-6a24-60ab",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "8d07-47d1-d8c2-d476",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "fac5-a242-951a-e1b2",
+                    "childName": "Daemonhost [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0744-61ce-619d-ffe1",
+                    "childName": "Deathwatch Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0b74-440c-ee1d-ca50",
+                    "childName": "Deathwatch Terminator Squad [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ec63-524d-55a-3065",
+                    "childName": "Exaction Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "edce-f61c-8029-897f",
+                    "childName": "Fortis Kill Team [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "24d5-9987-4d2-b42b",
+                    "childName": "Imperial Navy Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "c538-aaf0-5788-5c07",
+                    "childName": "Indomitor Kill Team [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4469-7239-717e-9abd",
+                    "childName": "Inquisitorial Agents",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4681-2af4-acf9-2bce",
+                    "childName": "Proteus Kill Team [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f527-0a42-15b4-1924",
+                    "childName": "Spectrus Kill Team [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6db9-cede-3810-f1f0",
+                    "childName": "Subductor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "d44c-5cde-cb79-3ec3",
+                    "childName": "Vigilant Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -15715,7 +16219,46 @@
         "import": true,
         "name": "Neyam Shai Murad [Legends]",
         "hidden": false,
-        "id": "c50a-8-694-6fa6"
+        "id": "c50a-8-694-6fa6",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "e26f-cff7-9b92-30e8",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "24d5-9987-4d2-b42b",
+                    "childName": "Imperial Navy Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3953-4e12-fe7b-97e9",
+                    "childName": "Voidsmen-at-Arms",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -16160,7 +16703,46 @@
         "import": true,
         "name": "Janus Draik [Legends]",
         "hidden": false,
-        "id": "a8a5-f886-c09e-a6f2"
+        "id": "a8a5-f886-c09e-a6f2",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "3951-fe59-15ab-7fed",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "24d5-9987-4d2-b42b",
+                    "childName": "Imperial Navy Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3953-4e12-fe7b-97e9",
+                    "childName": "Voidsmen-at-Arms",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -19207,7 +19789,145 @@
         "import": true,
         "name": "Inquisitor in Terminator Armour [Legends]",
         "hidden": false,
-        "id": "c29e-e398-9588-7f30"
+        "id": "c29e-e398-9588-7f30",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "4534-9352-d943-bc6e",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "0744-61ce-619d-ffe1",
+                    "childName": "Deathwatch Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0b74-440c-ee1d-ca50",
+                    "childName": "Deathwatch Terminator Squad [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ec63-524d-55a-3065",
+                    "childName": "Exaction Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "edce-f61c-8029-897f",
+                    "childName": "Fortis Kill Team [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "15c0-9294-7eb8-f3a7",
+                    "childName": "Grey Knights Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "24d5-9987-4d2-b42b",
+                    "childName": "Imperial Navy Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "c538-aaf0-5788-5c07",
+                    "childName": "Indomitor Kill Team [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4469-7239-717e-9abd",
+                    "childName": "Inquisitorial Agents",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4681-2af4-acf9-2bce",
+                    "childName": "Proteus Kill Team [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "73fc-a193-7da1-d9c4",
+                    "childName": "Sisters of Battle Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f527-0a42-15b4-1924",
+                    "childName": "Spectrus Kill Team [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6db9-cede-3810-f1f0",
+                    "childName": "Subductor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "d44c-5cde-cb79-3ec3",
+                    "childName": "Vigilant Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "constraints": [
@@ -20477,7 +21197,46 @@
         "import": true,
         "name": "Navigator",
         "hidden": false,
-        "id": "55cf-8d86-affd-bc9b"
+        "id": "55cf-8d86-affd-bc9b",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "758c-4cda-4204-8e3e",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "24d5-9987-4d2-b42b",
+                    "childName": "Imperial Navy Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3953-4e12-fe7b-97e9",
+                    "childName": "Voidsmen-at-Arms",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -21374,6 +22133,90 @@
                 "childId": "b0ae-12a5-c84-ea45",
                 "shared": true,
                 "includeChildSelections": true
+              }
+            ]
+          }
+        ],
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "7fc7-fb5a-8479-b723",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "ec63-524d-55a-3065",
+                    "childName": "Exaction Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "24d5-9987-4d2-b42b",
+                    "childName": "Imperial Navy Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4469-7239-717e-9abd",
+                    "childName": "Inquisitorial Agents",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4e74-3710-7a66-9d6c",
+                    "childName": "Sanctifiers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "73fc-a193-7da1-d9c4",
+                    "childName": "Sisters of Battle Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6db9-cede-3810-f1f0",
+                    "childName": "Subductor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "d44c-5cde-cb79-3ec3",
+                    "childName": "Vigilant Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -31365,7 +32208,37 @@
         "import": true,
         "name": "Jokaero Weaponsmith [Legends]",
         "hidden": false,
-        "id": "bd54-3e9f-3f7d-ad5a"
+        "id": "bd54-3e9f-3f7d-ad5a",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "767c-324d-2d46-5a86",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "4469-7239-717e-9abd",
+                    "childName": "Inquisitorial Agents",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -50759,7 +51632,91 @@
         "hidden": false,
         "id": "f158-1e0b-585b-bf40",
         "publicationId": "4115-3627-e608-39f6",
-        "page": 9
+        "page": 9,
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "d590-6b9a-4134-6d0f",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "b040-ce24-7e1a-c903",
+                    "childName": "Aquila Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0744-61ce-619d-ffe1",
+                    "childName": "Deathwatch Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0b74-440c-ee1d-ca50",
+                    "childName": "Deathwatch Terminator Squad [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "edce-f61c-8029-897f",
+                    "childName": "Fortis Kill Team [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "c538-aaf0-5788-5c07",
+                    "childName": "Indomitor Kill Team [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4681-2af4-acf9-2bce",
+                    "childName": "Proteus Kill Team [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f527-0a42-15b4-1924",
+                    "childName": "Spectrus Kill Team [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -51523,7 +52480,91 @@
         "hidden": false,
         "id": "cfa5-df26-a886-9975",
         "publicationId": "4115-3627-e608-39f6",
-        "page": 7
+        "page": 7,
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "6ad0-ae68-49fb-217f",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "b040-ce24-7e1a-c903",
+                    "childName": "Aquila Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0744-61ce-619d-ffe1",
+                    "childName": "Deathwatch Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0b74-440c-ee1d-ca50",
+                    "childName": "Deathwatch Terminator Squad [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "edce-f61c-8029-897f",
+                    "childName": "Fortis Kill Team [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "c538-aaf0-5788-5c07",
+                    "childName": "Indomitor Kill Team [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4681-2af4-acf9-2bce",
+                    "childName": "Proteus Kill Team [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f527-0a42-15b4-1924",
+                    "childName": "Spectrus Kill Team [Legends]",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "profiles": [
@@ -56768,7 +57809,82 @@
         "import": true,
         "name": "Inquisitor Ostromandeus [Legends]",
         "hidden": false,
-        "id": "6315-d3e6-aa1c-69e4"
+        "id": "6315-d3e6-aa1c-69e4",
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "d7c3-166b-0fd6-93b9",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "ec63-524d-55a-3065",
+                    "childName": "Exaction Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "24d5-9987-4d2-b42b",
+                    "childName": "Imperial Navy Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4469-7239-717e-9abd",
+                    "childName": "Inquisitorial Agents",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "73fc-a193-7da1-d9c4",
+                    "childName": "Sisters of Battle Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6db9-cede-3810-f1f0",
+                    "childName": "Subductor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "d44c-5cde-cb79-3ec3",
+                    "childName": "Vigilant Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "comment": "Aquila Kill Team",
