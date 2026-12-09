@@ -82328,6 +82328,32 @@
     "gameSystemRevision": 1,
     "revision": 137,
     "battleScribeVersion": 2.03,
-    "type": "catalogue"
+    "type": "catalogue",
+    "infoLinks": [
+      {
+        "name": "Assigned Agents",
+        "hidden": false,
+        "type": "rule",
+        "id": "c621-2463-8462-b36a",
+        "targetId": "58c1-ec7a-74f5-26b9",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "conditions": [
+              {
+                "type": "notInstanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "b00-cd86-4b4c-97ba",
+                "shared": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

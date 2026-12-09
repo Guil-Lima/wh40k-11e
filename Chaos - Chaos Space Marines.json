@@ -130497,6 +130497,32 @@
     "library": false,
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
-    "type": "catalogue"
+    "type": "catalogue",
+    "infoLinks": [
+      {
+        "name": "Dark Pacts",
+        "hidden": false,
+        "type": "rule",
+        "id": "fdb1-08c1-04b3-c25c",
+        "targetId": "fd69-68cc-5d63-c84d",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "conditions": [
+              {
+                "type": "notInstanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "c8da-e875-58f7-f6d6",
+                "shared": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

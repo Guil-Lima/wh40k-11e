@@ -56179,6 +56179,32 @@
           }
         ]
       }
+    ],
+    "infoLinks": [
+      {
+        "name": "Doctrina Imperatives",
+        "hidden": false,
+        "type": "rule",
+        "id": "3463-ae23-0cd6-5661",
+        "targetId": "7a21-a958-e47d-5c0d",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "conditions": [
+              {
+                "type": "notInstanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "77b9-2f66-3f9b-5cf3",
+                "shared": true
+              }
+            ]
+          }
+        ]
+      }
     ]
   }
 }
