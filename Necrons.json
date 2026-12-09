@@ -59205,7 +59205,7 @@
       {
         "type": "model",
         "import": true,
-        "name": "Tomb Citadel Walls",
+        "name": "Tomb Citadel Walls [Legends]",
         "hidden": false,
         "id": "d3ee-bc80-1eea-6463",
         "costs": [
@@ -59855,6 +59855,25 @@
                 ]
               }
             ]
+          }
+        ],
+        "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ]
       },
@@ -62759,7 +62778,7 @@
       },
       {
         "import": true,
-        "name": "Tomb Citadel Walls",
+        "name": "Tomb Citadel Walls [Legends]",
         "hidden": false,
         "id": "e85f-821f-e245-1bc1",
         "type": "selectionEntry",

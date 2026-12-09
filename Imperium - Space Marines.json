@@ -951,7 +951,7 @@
       },
       {
         "import": true,
-        "name": "Centurion Assault Squad",
+        "name": "Centurion Assault Squad [Legends]",
         "hidden": false,
         "type": "selectionEntry",
         "id": "61b4-2eed-923d-90b1",
@@ -959,7 +959,7 @@
       },
       {
         "import": true,
-        "name": "Centurion Devastator Squad",
+        "name": "Centurion Devastator Squad [Legends]",
         "hidden": false,
         "type": "selectionEntry",
         "id": "4b75-80fc-e858-ff91",
@@ -1007,7 +1007,7 @@
       },
       {
         "import": true,
-        "name": "Dreadnought",
+        "name": "Dreadnought [Legends]",
         "hidden": false,
         "type": "selectionEntry",
         "id": "2d11-749e-9510-6657",
@@ -1071,7 +1071,7 @@
       },
       {
         "import": true,
-        "name": "Hammerfall Bunker",
+        "name": "Hammerfall Bunker [Legends]",
         "hidden": false,
         "type": "selectionEntry",
         "id": "75dd-d7a5-f45c-f90c",
@@ -1379,7 +1379,7 @@
       },
       {
         "import": true,
-        "name": "Predator Annihilator",
+        "name": "Predator Annihilator [Legends]",
         "hidden": false,
         "type": "selectionEntry",
         "id": "57a1-1350-9b3c-9452",
@@ -1411,7 +1411,7 @@
       },
       {
         "import": true,
-        "name": "Predator Destructor",
+        "name": "Predator Destructor [Legends]",
         "hidden": false,
         "type": "selectionEntry",
         "id": "90c2-1ed5-bebf-73e8",
@@ -1540,7 +1540,7 @@
       },
       {
         "import": true,
-        "name": "Whirlwind",
+        "name": "Whirlwind [Legends]",
         "hidden": false,
         "type": "selectionEntry",
         "id": "ebdf-f4d8-e8bd-2bb7",
@@ -1666,7 +1666,7 @@
       },
       {
         "import": true,
-        "name": "Vindicator",
+        "name": "Vindicator [Legends]",
         "hidden": false,
         "type": "selectionEntry",
         "id": "ac92-1f43-46e4-bfa7",
@@ -38885,6 +38885,40 @@
         ],
         "modifiers": [
           {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          },
+          {
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 0,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "470a-6daa-9014-12df",
+                "shared": true,
+                "includeChildSelections": false,
+                "includeChildForces": false
+              }
+            ],
+            "type": "add",
+            "value": "e9c7-1590-1bda-bf7f",
+            "field": "category"
+          },
+          {
             "type": "set",
             "value": 300,
             "field": "51b2-306e-1021-d207",
@@ -39164,7 +39198,7 @@
         ],
         "type": "unit",
         "import": true,
-        "name": "Centurion Assault Squad",
+        "name": "Centurion Assault Squad [Legends]",
         "hidden": false,
         "id": "2a8a-522d-51e4-3abc"
       },
@@ -39894,6 +39928,40 @@
         ],
         "modifiers": [
           {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          },
+          {
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 0,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "470a-6daa-9014-12df",
+                "shared": true,
+                "includeChildSelections": false,
+                "includeChildForces": false
+              }
+            ],
+            "type": "add",
+            "value": "e9c7-1590-1bda-bf7f",
+            "field": "category"
+          },
+          {
             "type": "set",
             "value": 350,
             "field": "51b2-306e-1021-d207",
@@ -40168,7 +40236,7 @@
         ],
         "type": "unit",
         "import": true,
-        "name": "Centurion Devastator Squad",
+        "name": "Centurion Devastator Squad [Legends]",
         "hidden": false,
         "id": "6ba0-cede-e278-f86b"
       },
@@ -41929,6 +41997,23 @@
           {
             "conditions": [
               {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          },
+          {
+            "conditions": [
+              {
                 "type": "instanceOf",
                 "value": 0,
                 "field": "selections",
@@ -42152,7 +42237,7 @@
         ],
         "type": "model",
         "import": true,
-        "name": "Dreadnought",
+        "name": "Dreadnought [Legends]",
         "hidden": false,
         "id": "d204-13c6-dab1-ecdc"
       },
@@ -69182,6 +69267,23 @@
         ],
         "modifiers": [
           {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          },
+          {
             "type": "increment",
             "value": 20,
             "field": "51b2-306e-1021-d207",
@@ -69243,7 +69345,7 @@
         ],
         "type": "model",
         "import": true,
-        "name": "Whirlwind",
+        "name": "Whirlwind [Legends]",
         "hidden": false,
         "id": "ae85-3e33-217d-7413"
       },
@@ -69989,6 +70091,23 @@
         ],
         "modifiers": [
           {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          },
+          {
             "type": "increment",
             "value": 10,
             "field": "51b2-306e-1021-d207",
@@ -70050,7 +70169,7 @@
         ],
         "type": "model",
         "import": true,
-        "name": "Predator Destructor",
+        "name": "Predator Destructor [Legends]",
         "hidden": false,
         "id": "d4c8-dd6a-cd7a-ccc3"
       },
@@ -70832,6 +70951,23 @@
         ],
         "modifiers": [
           {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          },
+          {
             "type": "increment",
             "value": 10,
             "field": "51b2-306e-1021-d207",
@@ -70893,7 +71029,7 @@
         ],
         "type": "model",
         "import": true,
-        "name": "Predator Annihilator",
+        "name": "Predator Annihilator [Legends]",
         "hidden": false,
         "id": "31a-6c3e-5843-4023"
       },
@@ -74033,6 +74169,23 @@
         ],
         "modifiers": [
           {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          },
+          {
             "type": "increment",
             "value": 15,
             "field": "51b2-306e-1021-d207",
@@ -74094,7 +74247,7 @@
         ],
         "type": "model",
         "import": true,
-        "name": "Vindicator",
+        "name": "Vindicator [Legends]",
         "hidden": false,
         "id": "cb6d-201f-4888-3027"
       },
@@ -84720,9 +84873,28 @@
         ],
         "type": "model",
         "import": true,
-        "name": "Hammerfall Bunker",
+        "name": "Hammerfall Bunker [Legends]",
         "hidden": false,
-        "id": "5882-9143-e7c5-ac11"
+        "id": "5882-9143-e7c5-ac11",
+        "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          }
+        ]
       },
       {
         "categoryLinks": [
