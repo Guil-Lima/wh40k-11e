@@ -21636,72 +21636,6 @@
             "value": 0
           }
         ],
-        "selectionEntryGroups": [
-          {
-            "constraints": [
-              {
-                "type": "min",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "80c2-c2b4-e6f7-8e45"
-              },
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "bf8b-5549-cf2a-23f5"
-              }
-            ],
-            "entryLinks": [
-              {
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "c30a-d2ac-ce40-1b81",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9",
-                    "flatten": false
-                  }
-                ],
-                "import": true,
-                "name": "Twin heavy bolter",
-                "hidden": false,
-                "type": "selectionEntry",
-                "id": "8106-4848-82fb-ac14",
-                "targetId": "f1a6-b394-5bc5-a3cb"
-              },
-              {
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "743f-47b7-03c2-441b",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9",
-                    "flatten": false
-                  }
-                ],
-                "import": true,
-                "name": "Twin lascannon",
-                "hidden": false,
-                "type": "selectionEntry",
-                "id": "4e39-d17d-8a5b-f86a",
-                "targetId": "c36c-6247-f673-fe00"
-              }
-            ],
-            "name": "Wargear",
-            "hidden": false,
-            "id": "d901-b201-cb70-3197",
-            "defaultSelectionEntryId": "8106-4848-82fb-ac14"
-          }
-        ],
         "modifiers": [
           {
             "type": "set",
@@ -21756,7 +21690,7 @@
             "field": "hidden"
           }
         ],
-        "type": "model",
+        "type": "unit",
         "import": true,
         "name": "Tarantula Sentry Battery [Legends]",
         "hidden": false,
@@ -21775,6 +21709,99 @@
             "hidden": false,
             "type": "rule",
             "targetId": "f26c-4b28-aaea-40cf"
+          }
+        ],
+        "selectionEntries": [
+          {
+            "type": "model",
+            "import": true,
+            "name": "Tarantula Sentry Battery",
+            "hidden": false,
+            "id": "4ed6-980d-e82b-6420",
+            "selectionEntryGroups": [
+              {
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "80c2-c2b4-e6f7-8e45"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "bf8b-5549-cf2a-23f5"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "c30a-d2ac-ce40-1b81",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9",
+                        "flatten": false
+                      }
+                    ],
+                    "import": true,
+                    "name": "Twin heavy bolter",
+                    "hidden": false,
+                    "type": "selectionEntry",
+                    "id": "8106-4848-82fb-ac14",
+                    "targetId": "f1a6-b394-5bc5-a3cb"
+                  },
+                  {
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "743f-47b7-03c2-441b",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9",
+                        "flatten": false
+                      }
+                    ],
+                    "import": true,
+                    "name": "Twin lascannon",
+                    "hidden": false,
+                    "type": "selectionEntry",
+                    "id": "4e39-d17d-8a5b-f86a",
+                    "targetId": "c36c-6247-f673-fe00"
+                  }
+                ],
+                "name": "Wargear",
+                "hidden": false,
+                "id": "d901-b201-cb70-3197",
+                "defaultSelectionEntryId": "8106-4848-82fb-ac14"
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "06ef-6379-8316-da2e"
+              },
+              {
+                "type": "max",
+                "value": 3,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "6f7d-4329-eded-b927"
+              }
+            ]
           }
         ]
       },

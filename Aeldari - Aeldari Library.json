@@ -19809,7 +19809,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model can be attached to the following unit:\n■ Windriders",
+                "$text": "This model can be attached to the following units:\n■ Warlock Skyrunners\n■ Windriders",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -47507,10 +47507,10 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model can be attached to the following units:\n- **^^Guardian Defenders^^**\n- **^^Storm Guardians^^**\n\nYou can attach this model to a unit, even if one **^^Autarch^^** or **^^Farseer^^** model has already been attached to it. If you do, and that Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths."
+                "$text": "This model can be attached to the following units:\n■ Guardian Defenders\n■ Storm Guardians\n\nYou can attach this model to a unit, even if one **^^Autarch^^** or **^^Farseer^^** model has already been attached to it. If you do, and that Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths."
               }
             ],
-            "name": "Leader",
+            "name": "Support",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -52044,7 +52044,34 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "model"
+        "type": "unit",
+        "selectionEntries": [
+          {
+            "type": "model",
+            "import": true,
+            "name": "Webway Gate",
+            "hidden": false,
+            "id": "1972-4221-48db-a3e4",
+            "constraints": [
+              {
+                "type": "min",
+                "value": 2,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "997a-7d7a-6049-4b91"
+              },
+              {
+                "type": "max",
+                "value": 2,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "b6de-f813-f5e4-0506"
+              }
+            ]
+          }
+        ]
       },
       {
         "profiles": [
@@ -58500,7 +58527,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model can be attached to the following units:\n■ Hand of the Archon\n■ Incubi\n■ Kabalite Warriors"
+                "$text": "This model can be attached to the following units:\n■ Court of the Archon\n■ Hand of the Archon\n■ Incubi\n■ Kabalite Warriors"
               }
             ],
             "name": "Leader",

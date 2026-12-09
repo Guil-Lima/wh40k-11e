@@ -35349,7 +35349,14 @@
                         "hidden": false,
                         "type": "selectionEntry",
                         "id": "499-b887-3f96-4465",
-                        "targetId": "5a2-c6a5-9b4b-605f"
+                        "targetId": "5a2-c6a5-9b4b-605f",
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          }
+                        ]
                       },
                       {
                         "entryLinks": [
@@ -35597,7 +35604,14 @@
                     "hidden": false,
                     "type": "selectionEntry",
                     "id": "788f-f47c-b061-5401",
-                    "targetId": "cb6c-970e-444a-3ec3"
+                    "targetId": "cb6c-970e-444a-3ec3",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 5
+                      }
+                    ]
                   }
                 ],
                 "constraints": [
@@ -35811,7 +35825,14 @@
                         "hidden": false,
                         "type": "selectionEntry",
                         "id": "3c30-e2f9-b246-61c1",
-                        "targetId": "5a2-c6a5-9b4b-605f"
+                        "targetId": "5a2-c6a5-9b4b-605f",
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          }
+                        ]
                       },
                       {
                         "import": true,
@@ -49387,6 +49408,32 @@
         "entryLinks": [
           {
             "import": true,
+            "name": "Invader ATV",
+            "hidden": false,
+            "type": "selectionEntry",
+            "id": "a4b7-b0b5-4c99-4235",
+            "targetId": "22b7-ca24-a17c-db64",
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "556e-877b-feb1-8218"
+              },
+              {
+                "type": "max",
+                "value": 2,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "bb37-1028-603f-f2a1"
+              }
+            ]
+          },
+          {
+            "import": true,
             "name": "Crusade",
             "hidden": false,
             "id": "5a6d-c109-3e44-2ac7",
@@ -49401,188 +49448,6 @@
             "id": "e6f7-caf6-bf2b-9e91",
             "type": "selectionEntryGroup",
             "targetId": "14e6-c641-201b-6355"
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "entryLinks": [
-              {
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "8c97-ee2d-a137-da7d"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "114d-9969-ef33-3f1c"
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "0c59-53ce-fa1d-8dd8",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "import": true,
-                "name": "Bolt pistol",
-                "hidden": false,
-                "id": "8b02-bd1a-1c87-d2d3",
-                "type": "selectionEntry",
-                "targetId": "18b0-8c2-173f-5"
-              },
-              {
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "1df2-a932-22f7-964f"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "7fe3-3b11-43e-ae66"
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "05cd-ca98-b326-9043",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "import": true,
-                "name": "Twin bolt rifle",
-                "hidden": false,
-                "id": "d207-ffe7-b4a1-a222",
-                "type": "selectionEntry",
-                "targetId": "3451-a59-ad9d-cc65"
-              },
-              {
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "b93c-a688-0bff-c321",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "52e3-3e13-fb51-4a03"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "f0cb-a3a5-1d9c-8ad9"
-                  }
-                ],
-                "import": true,
-                "name": "Close combat weapon",
-                "hidden": false,
-                "id": "c101-bec7-83f1-def7",
-                "type": "selectionEntry",
-                "targetId": "3f91-0cab-f770-21d9"
-              }
-            ],
-            "selectionEntryGroups": [
-              {
-                "entryLinks": [
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "229d-348d-4bc8-68ff",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Onslaught gatling cannon",
-                    "hidden": false,
-                    "id": "4eea-127b-7896-5141",
-                    "type": "selectionEntry",
-                    "targetId": "fd4b-f2e0-dee3-ba0c"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "5d76-0411-4827-642f",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Multi-melta",
-                    "hidden": false,
-                    "id": "b440-75d0-9e95-486a",
-                    "type": "selectionEntry",
-                    "targetId": "395-4b75-b9b2-7a5c"
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "32ef-818e-8873-e142"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "d77e-c17f-c338-93c0"
-                  }
-                ],
-                "name": "Weapon Option",
-                "id": "f1f6-718e-222f-9ed5",
-                "hidden": false,
-                "defaultSelectionEntryId": "4eea-127b-7896-5141"
-              }
-            ],
-            "name": "Wargear",
-            "id": "692c-f7be-75d4-ba2d",
-            "hidden": false,
-            "sortIndex": 2
           }
         ],
         "infoLinks": [
@@ -49910,7 +49775,7 @@
             "type": "and"
           }
         ],
-        "type": "model",
+        "type": "unit",
         "import": true,
         "name": "Invader ATV",
         "hidden": false,
@@ -50491,8 +50356,15 @@
             "hidden": false,
             "type": "selectionEntry",
             "id": "eb06-eea4-a9d6-dba5",
-            "targetId": "8d7b-3dfe-7b91-2490",
-            "sortIndex": 3
+            "targetId": "22b7-ca24-a17c-db64",
+            "sortIndex": 3,
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 65
+              }
+            ]
           },
           {
             "import": true,
@@ -61366,7 +61238,14 @@
                         "hidden": false,
                         "type": "selectionEntry",
                         "id": "4088-5114-c292-f780",
-                        "targetId": "631b-bd1f-e76a-e166"
+                        "targetId": "631b-bd1f-e76a-e166",
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          }
+                        ]
                       }
                     ],
                     "selectionEntries": [
@@ -61649,7 +61528,14 @@
                         "hidden": false,
                         "id": "16fa-a678-e50a-dbcb",
                         "type": "selectionEntry",
-                        "targetId": "631b-bd1f-e76a-e166"
+                        "targetId": "631b-bd1f-e76a-e166",
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          }
+                        ]
                       }
                     ],
                     "name": "Weapon Option",
@@ -80265,7 +80151,14 @@
                     "import": true,
                     "name": "Ironhail Skytalon Array",
                     "hidden": false,
-                    "id": "fbf-df4e-2337-4a47"
+                    "id": "fbf-df4e-2337-4a47",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 5
+                      }
+                    ]
                   }
                 ],
                 "constraints": [
@@ -80295,7 +80188,14 @@
                     "hidden": false,
                     "id": "b190-a25c-f543-fbee",
                     "type": "selectionEntry",
-                    "targetId": "85a1-c939-4855-aa58"
+                    "targetId": "85a1-c939-4855-aa58",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 5
+                      }
+                    ]
                   }
                 ],
                 "name": "Option",
@@ -84885,7 +84785,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model can be attached to the following units:\n\n■ Bike Squad\n■ Outrider Squad",
+                "$text": "This model can be attached to the following units:\n■ Outrider Squad\n■ Ravenwing Black Knights",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -86499,7 +86399,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model can be attached to the following units:\n■ ASSAULT INTERCESSOR SQUAD\n■ BLADEGUARD VETERAN SQUAD\n■ COMPANY HEROES\n■ CRUSADER SQUAD\n■ DEATHWATCH VETERANS\n■ DECIMUS KILL TEAM\n■ DESOLATION SQUAD\n■ FORTIS KILL TEAM\n■ HELLBLASTER SQUAD\n■ INFERNUS SQUAD\n■ INNER CIRCLE COMPANIONS\n■ INTERCESSOR SQUAD\n■ STERNGUARD VETERAN SQUAD\n■ SWORD BRETHREN SQUAD\n■ VANGUARD VETERAN SQUAD",
+                "$text": "This model can be attached to the following units:\n■ Assault Intercessor Squad\n■ Bladeguard Veteran Squad\n■ Company Heroes\n■ Crusader Squad\n■ Deathwatch Veterans\n■ Decimus Kill Team\n■ Desolation Squad\n■ Fortis Kill Team\n■ Hellblaster Squad\n■ Infernus Squad\n■ Inner Circle Companions\n■ Intercessor Squad\n■ Sternguard Veteran Squad\n■ Sword Brethren Squad",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -97897,7 +97797,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model can be attached to the following units:\n■ ASSAULT INTERCESSOR SQUAD\n■ CRUSADER SQUAD\n■ DEATHWATCH VETERANS\n■ DECIMUS KILL TEAM\n■ DESOLATION SQUAD\n■ FORTIS KILL TEAM\n■ HELLBLASTER SQUAD\n■ INFERNUS SQUAD\n■ INNER CIRCLE COMPANIONS\n■ INTERCESSOR SQUAD\n■ STERNGUARD VETERAN SQUAD\n■ SWORD BRETHREN SQUAD\n■ VANGUARD VETERAN SQUAD",
+                "$text": "This model can be attached to the following units:\n■ Assault Intercessor Squad\n■ Crusader Squad\n■ Deathwatch Veterans\n■ Decimus Kill Team\n■ Desolation Squad\n■ Fortis Kill Team\n■ Hellblaster Squad\n■ Infernus Squad\n■ Inner Circle Companions\n■ Intercessor Squad\n■ Sternguard Veteran Squad\n■ Sword Brethren Squad",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -101925,7 +101825,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model can be attached to the following units:\n■ ASSAULT INTERCESSOR SQUAD\n■ BLADEGUARD VETERAN SQUAD\n■ CRUSADER SQUAD\n■ DEATHWATCH VETERANS\n■ DECIMUS KILL TEAM\n■ FORTIS KILL TEAM\n■ INFERNUS SQUAD\n■ INNER CIRCLE COMPANIONS\n■ INTERCESSOR SQUAD\n■ STERNGUARD VETERAN SQUAD\n■ SWORD BRETHREN SQUAD\n■ VANGUARD VETERAN SQUAD",
+                "$text": "This model can be attached to the following units:\n■ Assault Intercessor Squad\n■ Bladeguard Veteran Squad\n■ Crusader Squad\n■ Deathwatch Veterans\n■ Decimus Kill Team\n■ Fortis Kill Team\n■ Infernus Squad\n■ Inner Circle Companions\n■ Intercessor Squad\n■ Sternguard Veteran Squad\n■ Sword Brethren Squad",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -135397,7 +135297,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 2,
+                    "value": 5,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -135730,7 +135630,7 @@
               },
               {
                 "type": "max",
-                "value": 3,
+                "value": 6,
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -136286,6 +136186,202 @@
                 ]
               }
             ]
+          }
+        ]
+      },
+      {
+        "type": "model",
+        "import": true,
+        "name": "Invader ATV",
+        "hidden": false,
+        "id": "22b7-ca24-a17c-db64",
+        "selectionEntryGroups": [
+          {
+            "entryLinks": [
+              {
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "8c97-ee2d-a137-da7d"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "114d-9969-ef33-3f1c"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Modifications",
+                    "hidden": false,
+                    "id": "0c59-53ce-fa1d-8dd8",
+                    "type": "selectionEntryGroup",
+                    "targetId": "f9da-852a-d7f0-92e9"
+                  }
+                ],
+                "import": true,
+                "name": "Bolt pistol",
+                "hidden": false,
+                "id": "8b02-bd1a-1c87-d2d3",
+                "type": "selectionEntry",
+                "targetId": "18b0-8c2-173f-5"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "1df2-a932-22f7-964f"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "7fe3-3b11-43e-ae66"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Modifications",
+                    "hidden": false,
+                    "id": "05cd-ca98-b326-9043",
+                    "type": "selectionEntryGroup",
+                    "targetId": "f9da-852a-d7f0-92e9"
+                  }
+                ],
+                "import": true,
+                "name": "Twin bolt rifle",
+                "hidden": false,
+                "id": "d207-ffe7-b4a1-a222",
+                "type": "selectionEntry",
+                "targetId": "3451-a59-ad9d-cc65"
+              },
+              {
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Modifications",
+                    "hidden": false,
+                    "id": "b93c-a688-0bff-c321",
+                    "type": "selectionEntryGroup",
+                    "targetId": "f9da-852a-d7f0-92e9"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "52e3-3e13-fb51-4a03"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "f0cb-a3a5-1d9c-8ad9"
+                  }
+                ],
+                "import": true,
+                "name": "Close combat weapon",
+                "hidden": false,
+                "id": "c101-bec7-83f1-def7",
+                "type": "selectionEntry",
+                "targetId": "3f91-0cab-f770-21d9"
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "entryLinks": [
+                  {
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "229d-348d-4bc8-68ff",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ],
+                    "import": true,
+                    "name": "Onslaught gatling cannon",
+                    "hidden": false,
+                    "id": "4eea-127b-7896-5141",
+                    "type": "selectionEntry",
+                    "targetId": "fd4b-f2e0-dee3-ba0c"
+                  },
+                  {
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "5d76-0411-4827-642f",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ],
+                    "import": true,
+                    "name": "Multi-melta",
+                    "hidden": false,
+                    "id": "b440-75d0-9e95-486a",
+                    "type": "selectionEntry",
+                    "targetId": "395-4b75-b9b2-7a5c",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 5
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "32ef-818e-8873-e142"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "d77e-c17f-c338-93c0"
+                  }
+                ],
+                "name": "Weapon Option",
+                "id": "f1f6-718e-222f-9ed5",
+                "hidden": false,
+                "defaultSelectionEntryId": "4eea-127b-7896-5141"
+              }
+            ],
+            "name": "Wargear",
+            "id": "692c-f7be-75d4-ba2d",
+            "hidden": false,
+            "sortIndex": 2
           }
         ]
       }

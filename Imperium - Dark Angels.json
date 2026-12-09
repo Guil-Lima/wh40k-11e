@@ -720,7 +720,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model can be attached to the following units:\n■ Terminator Assault Squad\n■ Terminator Squad\n■ Deathwing Knights\n■ Deathwing Terminator Squad",
+                "$text": "This model can be attached to the following units:\n■ Deathwing Command Squad\n■ Deathwing Knights\n■ Deathwing Terminator Squad\n■ Terminator Assault Squad\n■ Terminator Squad",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -1016,6 +1016,13 @@
             "type": "rule",
             "id": "57eb-5450-2d6e-9db7",
             "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Leader",
+            "hidden": false,
+            "type": "rule",
+            "id": "df7f-b540-58f6-5803",
+            "targetId": "b4dd-3e1f-41cb-218f"
           }
         ],
         "selectionEntryGroups": [
@@ -12693,7 +12700,14 @@
                     "name": "Chainfist",
                     "hidden": false,
                     "id": "d0b6-8300-650a-694a",
-                    "collective": true
+                    "collective": true,
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 5
+                      }
+                    ]
                   }
                 ],
                 "type": "model",
@@ -13099,7 +13113,14 @@
                         "name": "Chainfist",
                         "hidden": false,
                         "id": "5f78-8439-35f4-89e",
-                        "collective": false
+                        "collective": false,
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          }
+                        ]
                       }
                     ],
                     "constraints": [
@@ -15149,12 +15170,12 @@
           {
             "characteristics": [
               {
-                "$text": "This unit can be attached to the following units:\n■ Deathwing Command Squad\n■ Deathwing Terminator Squad\n\n■ Relic Terminator Squad\n■ Terminator Assault Squad\n■ Terminator Squad",
+                "$text": "This model can be attached to the following units:\n■ Deathwing Command Squad",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Leader",
+            "name": "Support",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -15204,6 +15225,13 @@
             "id": "fc46-bc5e-f440-edcf",
             "type": "rule",
             "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Support",
+            "hidden": false,
+            "type": "rule",
+            "id": "dc5f-b4a0-f52f-e57c",
+            "targetId": "3342-2180-9c5d-925f"
           }
         ],
         "entryLinks": [

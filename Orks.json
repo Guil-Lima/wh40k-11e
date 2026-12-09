@@ -18049,20 +18049,6 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "b9f9-2ce8-71b9-b218"
-          },
-          {
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573",
-                "$text": "In your Movement phase, you can select a number of friendly ORKS units equal to or less than the current battle round number. Those units are riled up until the start of your next turn.\nPlace one Makari token next to the unit, removing it after this ability is used."
-              }
-            ],
-            "name": "Makari, Hoist Dat Banner! (Once per battle, per army)",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "a429-f32e-01c2-401c"
           }
         ],
         "categoryLinks": [
@@ -18396,173 +18382,6 @@
             "name": "Ghazghkull Thraka",
             "hidden": false,
             "id": "de55-e326-8a31-d7b0"
-          },
-          {
-            "constraints": [
-              {
-                "type": "min",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "ce48-1e2d-d854-81ad"
-              },
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "d49e-debc-24cf-558b"
-              }
-            ],
-            "profiles": [
-              {
-                "characteristics": [
-                  {
-                    "name": "M",
-                    "typeId": "e703-ecb6-5ce7-aec1",
-                    "$text": "8\""
-                  },
-                  {
-                    "name": "T",
-                    "typeId": "d29d-cf75-fc2d-34a4",
-                    "$text": "10"
-                  },
-                  {
-                    "name": "Sv",
-                    "typeId": "450-a17e-9d5e-29da",
-                    "$text": "2+"
-                  },
-                  {
-                    "name": "W",
-                    "typeId": "750a-a2ec-90d3-21fe",
-                    "$text": "16"
-                  },
-                  {
-                    "name": "LD",
-                    "typeId": "58d2-b879-49c7-43bc",
-                    "$text": "6+"
-                  },
-                  {
-                    "name": "OC",
-                    "typeId": "bef7-942a-1a23-59f8",
-                    "$text": "4"
-                  },
-                  {
-                    "name": "InSv",
-                    "typeId": "55a7-5b54-c60d-11dc",
-                    "$text": "4+"
-                  }
-                ],
-                "name": "Makari",
-                "typeId": "c547-1836-d8a-ff4f",
-                "typeName": "Unit",
-                "hidden": false,
-                "id": "7390-c7b6-f131-4cc2"
-              },
-              {
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "You cannot re-roll invulnerable saving throws made for this model."
-                  }
-                ],
-                "name": "Invulnerable Save (2+*)",
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "hidden": false,
-                "id": "4f84-fb39-6ffe-dc16"
-              }
-            ],
-            "selectionEntries": [
-              {
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "4831-8377-19c2-c9a0"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "465-7fc8-f559-edb5"
-                  }
-                ],
-                "profiles": [
-                  {
-                    "characteristics": [
-                      {
-                        "$text": "Melee",
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132"
-                      },
-                      {
-                        "$text": "1",
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110"
-                      },
-                      {
-                        "$text": "4+",
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6"
-                      },
-                      {
-                        "$text": "3",
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba"
-                      },
-                      {
-                        "$text": "0",
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2"
-                      },
-                      {
-                        "$text": "1",
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e"
-                      },
-                      {
-                        "$text": "Devastating Wounds",
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e"
-                      }
-                    ],
-                    "name": "Makari’s stabba",
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "hidden": false,
-                    "id": "7758-d06f-5fe6-54ff"
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "name": "Devastating Wounds",
-                    "hidden": false,
-                    "type": "rule",
-                    "id": "93c7-a4cf-7357-4917",
-                    "targetId": "be1e-ac8e-1e2c-3528"
-                  }
-                ],
-                "type": "upgrade",
-                "import": true,
-                "name": "Makari’s stabba",
-                "hidden": false,
-                "id": "b945-fe7f-ecf3-a719"
-              }
-            ],
-            "type": "model",
-            "import": true,
-            "name": "Makari",
-            "hidden": false,
-            "id": "369e-6b73-1d48-2abf"
           }
         ],
         "costs": [
@@ -19970,7 +19789,7 @@
                     "constraints": [
                       {
                         "type": "min",
-                        "value": 1,
+                        "value": 0,
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -19978,7 +19797,7 @@
                       },
                       {
                         "type": "max",
-                        "value": 1,
+                        "value": 0,
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -19995,7 +19814,7 @@
                 ],
                 "type": "upgrade",
                 "import": true,
-                "name": "1 Runtherd and 10 Gretchin",
+                "name": "10 Gretchin",
                 "hidden": false,
                 "id": "d682-30b9-55d8-8445"
               },
@@ -20031,7 +19850,7 @@
                     "constraints": [
                       {
                         "type": "min",
-                        "value": 2,
+                        "value": 0,
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -20039,7 +19858,7 @@
                       },
                       {
                         "type": "max",
-                        "value": 2,
+                        "value": 0,
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -20080,7 +19899,7 @@
                 ],
                 "type": "upgrade",
                 "import": true,
-                "name": "2 Runtherds and 20 Gretchin",
+                "name": "20 Gretchin",
                 "hidden": false,
                 "id": "299b-56b8-c175-8691"
               }
@@ -30189,7 +30008,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model can be attached to the following units:\n■ BOYZ\n■ FLASH GITZ\n■ MEK GUNZ\n■ NOBZ\n■ TANKBUSTAS"
+                "$text": "This model can be attached to the following units:\n■ Boyz\n■ Flash Gitz\n■ Lootas\n■ Mek Gunz\n■ Nobz\n■ Tankbustas"
               }
             ],
             "name": "Support",
@@ -33797,7 +33616,7 @@
             "id": "78af-6f75-6e3c-843e"
           },
           {
-            "name": "Leader",
+            "name": "Support",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -33806,7 +33625,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model can be attached to the following units: \n- **BOYZ**\n- **BREAKA BOYZ**\n- **BURNA BOYZ**\n- **FLASH GITZ**\n- **LOOTAS**\n- **NOBZ**\n- **TANKBUSTAS**"
+                "$text": "This model can be attached to the following units:\n■ Boyz\n■ Nobz"
               }
             ]
           }
@@ -36694,7 +36513,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model can be attached to the following units:\n■ BOYZ\n■ BREAKA BOYZ\n■ FLASH GITZ\n■ NOBZ\n■ TANKBUSTAS"
+                "$text": "This model can be attached to the following units:\n■ Boyz\n■ Breaka Boyz\n■ Burna Boyz\n■ Flash Gitz\n■ Lootas\n■ Nobz\n■ Tankbustas"
               }
             ],
             "name": "Support",
@@ -37643,248 +37462,6 @@
             "value": 0
           }
         ],
-        "selectionEntryGroups": [
-          {
-            "entryLinks": [
-              {
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "589b-7bd8-d098-d66a"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "6a74-4c4d-f8c-2c15"
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "68b5-6810-b96f-33c8",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "import": true,
-                "name": "Saw blades",
-                "hidden": false,
-                "id": "33be-89d1-e894-e8ca",
-                "type": "selectionEntry",
-                "targetId": "ac5-f391-e379-5b99"
-              }
-            ],
-            "selectionEntries": [
-              {
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "7751-2cd0-307e-a93d"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "9c86-c8de-424d-240e"
-                  }
-                ],
-                "profiles": [
-                  {
-                    "characteristics": [
-                      {
-                        "$text": "12\"",
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc"
-                      },
-                      {
-                        "$text": "2",
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08"
-                      },
-                      {
-                        "$text": "5+",
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e"
-                      },
-                      {
-                        "$text": "4",
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3"
-                      },
-                      {
-                        "$text": "0",
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15"
-                      },
-                      {
-                        "$text": "1",
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3"
-                      },
-                      {
-                        "$text": "Assault",
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c"
-                      }
-                    ],
-                    "name": "Sawn-off shotgun",
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "hidden": false,
-                    "id": "4400-805c-8e50-1d8a"
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "name": "Assault",
-                    "id": "917b-73af-9776-a96e",
-                    "hidden": false,
-                    "type": "rule",
-                    "targetId": "fc8a-8c24-bae9-cc1c"
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "99e9-08a7-ae1b-6ee6",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "type": "upgrade",
-                "import": true,
-                "name": "Sawn-off shotgun",
-                "hidden": false,
-                "id": "612-a936-747-bddd"
-              },
-              {
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "8e03-18f0-c0f-245d"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "4d91-50c1-13a6-666d"
-                  }
-                ],
-                "profiles": [
-                  {
-                    "characteristics": [
-                      {
-                        "$text": "36\"",
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc"
-                      },
-                      {
-                        "$text": "D6+6",
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08"
-                      },
-                      {
-                        "$text": "5+",
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e"
-                      },
-                      {
-                        "$text": "5",
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3"
-                      },
-                      {
-                        "$text": "-1",
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15"
-                      },
-                      {
-                        "$text": "2",
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3"
-                      },
-                      {
-                        "$text": "Blast, Ignores Cover, Indirect Fire",
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c"
-                      }
-                    ],
-                    "name": "Squig launchas",
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "hidden": false,
-                    "id": "e54-f8c5-8a29-d8a6"
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "name": "Blast",
-                    "id": "48d0-df03-65ba-2508",
-                    "hidden": false,
-                    "type": "rule",
-                    "targetId": "6c1f-1cf7-ff25-c99e"
-                  },
-                  {
-                    "name": "Indirect Fire",
-                    "id": "612e-5060-1912-d03d",
-                    "hidden": false,
-                    "type": "rule",
-                    "targetId": "4ddd-4e29-acdd-5e6d"
-                  },
-                  {
-                    "name": "Ignores Cover",
-                    "id": "f5d8-f2fa-9cdb-f6d7",
-                    "hidden": false,
-                    "type": "rule",
-                    "targetId": "4640-43e7-30b-215a"
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "8d97-e155-239d-65f7",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "type": "upgrade",
-                "import": true,
-                "name": "Squig launchas",
-                "hidden": false,
-                "id": "83de-e506-3087-6bc5"
-              }
-            ],
-            "name": "Wargear",
-            "id": "b497-901a-24ed-3b28",
-            "hidden": false,
-            "sortIndex": 2
-          }
-        ],
         "modifierGroups": [
           {
             "comment": "Crusade modifiers",
@@ -38102,7 +37679,7 @@
             "type": "and"
           }
         ],
-        "type": "model",
+        "type": "unit",
         "import": true,
         "name": "Rukkatrukk Squigbuggy",
         "hidden": false,
@@ -38122,6 +37699,275 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "type": "model",
+            "import": true,
+            "name": "Rukkatrukk Squigbuggy",
+            "hidden": false,
+            "id": "b1bf-47f1-651a-86ec",
+            "selectionEntryGroups": [
+              {
+                "entryLinks": [
+                  {
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "589b-7bd8-d098-d66a"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "6a74-4c4d-f8c-2c15"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "68b5-6810-b96f-33c8",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ],
+                    "import": true,
+                    "name": "Saw blades",
+                    "hidden": false,
+                    "id": "33be-89d1-e894-e8ca",
+                    "type": "selectionEntry",
+                    "targetId": "ac5-f391-e379-5b99"
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "7751-2cd0-307e-a93d"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "9c86-c8de-424d-240e"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "characteristics": [
+                          {
+                            "$text": "12\"",
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "$text": "2",
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "$text": "5+",
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "$text": "4",
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "$text": "0",
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "$text": "1",
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "$text": "Assault",
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ],
+                        "name": "Sawn-off shotgun",
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "hidden": false,
+                        "id": "4400-805c-8e50-1d8a"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Assault",
+                        "id": "917b-73af-9776-a96e",
+                        "hidden": false,
+                        "type": "rule",
+                        "targetId": "fc8a-8c24-bae9-cc1c"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "99e9-08a7-ae1b-6ee6",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ],
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Sawn-off shotgun",
+                    "hidden": false,
+                    "id": "612-a936-747-bddd"
+                  },
+                  {
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "8e03-18f0-c0f-245d"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "4d91-50c1-13a6-666d"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "characteristics": [
+                          {
+                            "$text": "36\"",
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "$text": "D6+6",
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "$text": "5+",
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "$text": "5",
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "$text": "-1",
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "$text": "2",
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "$text": "Blast, Ignores Cover, Indirect Fire",
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ],
+                        "name": "Squig launchas",
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "hidden": false,
+                        "id": "e54-f8c5-8a29-d8a6"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Blast",
+                        "id": "48d0-df03-65ba-2508",
+                        "hidden": false,
+                        "type": "rule",
+                        "targetId": "6c1f-1cf7-ff25-c99e"
+                      },
+                      {
+                        "name": "Indirect Fire",
+                        "id": "612e-5060-1912-d03d",
+                        "hidden": false,
+                        "type": "rule",
+                        "targetId": "4ddd-4e29-acdd-5e6d"
+                      },
+                      {
+                        "name": "Ignores Cover",
+                        "id": "f5d8-f2fa-9cdb-f6d7",
+                        "hidden": false,
+                        "type": "rule",
+                        "targetId": "4640-43e7-30b-215a"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "8d97-e155-239d-65f7",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ],
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Squig launchas",
+                    "hidden": false,
+                    "id": "83de-e506-3087-6bc5"
+                  }
+                ],
+                "name": "Wargear",
+                "id": "b497-901a-24ed-3b28",
+                "hidden": false,
+                "sortIndex": 2
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "c012-3d59-1ba4-0836"
+              },
+              {
+                "type": "max",
+                "value": 2,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "b1c8-c282-5096-43c2"
               }
             ]
           }
@@ -56995,7 +56841,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model can be attached to the following units:\n- **^^Warbikers^^**\n- **^^Nobz On Warbikes^^**"
+                "$text": "This model can be attached to the following units:\n■ Warbikers"
               }
             ]
           }
@@ -60530,172 +60376,6 @@
             "targetId": "37c-6ef9-277-9091"
           }
         ],
-        "selectionEntryGroups": [
-          {
-            "selectionEntries": [
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Choppas",
-                "hidden": false,
-                "id": "3967-b9c5-36c0-6eac",
-                "profiles": [
-                  {
-                    "name": "Kustom Choppa",
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "hidden": false,
-                    "id": "a343-2ffe-d153-1a4c",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "4"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": ""
-                      }
-                    ]
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "4ddf-419b-7b7a-31bc",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "72a2-301e-4904-0f4b"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "f41e-5166-7ab5-2b07"
-                  }
-                ]
-              }
-            ],
-            "name": "Wargear",
-            "hidden": false,
-            "id": "1ee6-966f-445b-c1d8",
-            "defaultSelectionEntryId": "29dc-3128-a272-807f",
-            "sortIndex": 2,
-            "entryLinks": [
-              {
-                "import": true,
-                "name": "Rokkit launcha",
-                "hidden": false,
-                "id": "f198-a2d8-92db-6bf8",
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "dee3-fdd1-94a8-099e",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "143a-b1ea-e3a0-43ed"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "05bf-250e-367e-9b6d"
-                  }
-                ],
-                "type": "selectionEntry",
-                "targetId": "3f62-4655-f148-baff"
-              },
-              {
-                "import": true,
-                "name": "Kustom shoota",
-                "hidden": false,
-                "id": "9840-68fa-a2b4-1f04",
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "fbd0-e903-2b84-2bea",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "f246-0e7c-b61b-b33a"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "5456-7452-1c33-2678"
-                  }
-                ],
-                "type": "selectionEntry",
-                "targetId": "3d2f-5a70-0d67-bce8"
-              }
-            ]
-          }
-        ],
         "categoryLinks": [
           {
             "targetId": "14a0-40c9-2748-ae6e",
@@ -60950,7 +60630,7 @@
             "type": "and"
           }
         ],
-        "type": "model",
+        "type": "unit",
         "import": true,
         "name": "Wartrakk",
         "hidden": false,
@@ -60977,6 +60657,199 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "type": "model",
+            "import": true,
+            "name": "Wartrakk",
+            "hidden": false,
+            "id": "3366-7fa1-1daf-3e7b",
+            "selectionEntryGroups": [
+              {
+                "selectionEntries": [
+                  {
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Choppas",
+                    "hidden": false,
+                    "id": "3967-b9c5-36c0-6eac",
+                    "profiles": [
+                      {
+                        "name": "Kustom Choppa",
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "hidden": false,
+                        "id": "a343-2ffe-d153-1a4c",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "914c-b413-91e3-a132",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "2337-daa1-6682-b110",
+                            "$text": "4"
+                          },
+                          {
+                            "name": "WS",
+                            "typeId": "95d1-95f-45b4-11d6",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "ab33-d393-96ce-ccba",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "41a0-1301-112a-e2f2",
+                            "$text": "-2"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "3254-9fe6-d824-513e",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": ""
+                          }
+                        ]
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "4ddf-419b-7b7a-31bc",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "72a2-301e-4904-0f4b"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "f41e-5166-7ab5-2b07"
+                      }
+                    ]
+                  }
+                ],
+                "name": "Wargear",
+                "hidden": false,
+                "id": "1ee6-966f-445b-c1d8",
+                "defaultSelectionEntryId": "29dc-3128-a272-807f",
+                "sortIndex": 2,
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Rokkit launcha",
+                    "hidden": false,
+                    "id": "f198-a2d8-92db-6bf8",
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "dee3-fdd1-94a8-099e",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "143a-b1ea-e3a0-43ed"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "05bf-250e-367e-9b6d"
+                      }
+                    ],
+                    "type": "selectionEntry",
+                    "targetId": "3f62-4655-f148-baff"
+                  },
+                  {
+                    "import": true,
+                    "name": "Kustom shoota",
+                    "hidden": false,
+                    "id": "9840-68fa-a2b4-1f04",
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Weapon Modifications",
+                        "hidden": false,
+                        "id": "fbd0-e903-2b84-2bea",
+                        "type": "selectionEntryGroup",
+                        "targetId": "f9da-852a-d7f0-92e9"
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "f246-0e7c-b61b-b33a"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "5456-7452-1c33-2678"
+                      }
+                    ],
+                    "type": "selectionEntry",
+                    "targetId": "3d2f-5a70-0d67-bce8"
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "6fa5-7b99-aa29-a03e"
+              },
+              {
+                "type": "max",
+                "value": 2,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "cedc-d6eb-74a6-5224"
               }
             ]
           }
@@ -73611,7 +73484,7 @@
         "type": "model",
         "import": true,
         "name": "Runtherd",
-        "hidden": false,
+        "hidden": true,
         "id": "552d-6c0d-80e8-ac32"
       },
       {
@@ -82454,7 +82327,7 @@
             "id": "6825-59bc-af03-4a19"
           },
           {
-            "name": "Leader",
+            "name": "Support",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -82463,7 +82336,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model can be attached to the following units: \n- **BOYZ**\n- **BREAKA BOYZ**\n- **NOBZ**"
+                "$text": "This model can be attached to the following units:\n■ Boyz\n■ Breaka Boyz\n■ Nobz"
               }
             ]
           },
@@ -82498,11 +82371,11 @@
             "targetId": "1897-c22c-9597-12b1"
           },
           {
-            "name": "Leader",
+            "name": "Support",
             "id": "222c-a904-5d40-24e7",
             "hidden": false,
             "type": "rule",
-            "targetId": "b4dd-3e1f-41cb-218f"
+            "targetId": "3342-2180-9c5d-925f"
           }
         ],
         "selectionEntryGroups": [
