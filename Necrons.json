@@ -17660,6 +17660,26 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "replace",
+            "arg": "^-$",
+            "position": 1,
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "append",
+            "value": "Lethal Hits",
+            "field": "893f-9000-ccf7-648e",
+            "join": ", ",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "skipIfPresent": "Lethal Hits",
+            "comment": "leader-effect"
           }
         ],
         "associations": [
