@@ -4978,6 +4978,28 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "replace",
+            "arg": "^-$",
+            "position": 1,
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "append",
+            "value": "Assault",
+            "field": "7f1b-8591-2fcf-d01c",
+            "join": ", ",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "skipIfPresent": "Assault",
+            "comment": "leader-effect"
+          }
         ]
       },
       {
@@ -54321,6 +54343,28 @@
                 ]
               }
             ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "replace",
+            "arg": "^-$",
+            "position": 1,
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "append",
+            "value": "Sustained Hits 1",
+            "field": "893f-9000-ccf7-648e",
+            "join": ", ",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "skipIfPresent": "Sustained Hits",
+            "comment": "leader-effect"
           }
         ]
       },
