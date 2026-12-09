@@ -21,6 +21,13 @@
         "id": "339c-6e85-c0f3-ccd6",
         "targetId": "b00-cd86-4b4c-97ba",
         "importRootEntries": true
+      },
+      {
+        "type": "catalogue",
+        "name": "Imperium - Deathwatch",
+        "id": "5adb-7cdf-d1bf-425e",
+        "targetId": "f89b-84e0-6e3b-f1e2",
+        "importRootEntries": false
       }
     ],
     "sharedSelectionEntries": [
@@ -41044,6 +41051,968 @@
         "id": "1058-f2e6-8f32-7483",
         "type": "selectionEntry",
         "targetId": "ee6b-3815-3a1a-6458"
+      },
+      {
+        "import": true,
+        "name": "Deathwatch Terminator Squad",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "6230-1f06-0cb3-9212",
+        "targetId": "390e-706b-a059-378b",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "66ab-476a-134e-ec7b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "b169-ff89-b05e-3884",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "a077-e1c9-f8f0-d38",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "6cb-912c-c43-210b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "2544-5189-7806-30f3",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "c679-f252-32b1-ebcc",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "e90c-9791-7992-cfa7",
+            "includeChildForces": true
+          }
+        ]
+      },
+      {
+        "import": true,
+        "name": "Deathwatch Veterans",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "9aba-34b5-0542-c086",
+        "targetId": "66ab-476a-134e-ec7b",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "390e-706b-a059-378b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "b169-ff89-b05e-3884",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "a077-e1c9-f8f0-d38",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "6cb-912c-c43-210b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "2544-5189-7806-30f3",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "c679-f252-32b1-ebcc",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "97f4-e0a3-ade5-94ff",
+            "includeChildForces": true
+          }
+        ]
+      },
+      {
+        "import": true,
+        "name": "Decimus Kill Team",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "0a9c-7e66-0a70-7503",
+        "targetId": "b169-ff89-b05e-3884",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "390e-706b-a059-378b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "66ab-476a-134e-ec7b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "a077-e1c9-f8f0-d38",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "6cb-912c-c43-210b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "2544-5189-7806-30f3",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "c679-f252-32b1-ebcc",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "dbcb-4f5e-a691-4217",
+            "includeChildForces": true
+          }
+        ]
+      },
+      {
+        "import": true,
+        "name": "Fortis Kill Team",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "f13f-5553-f479-2bf9",
+        "targetId": "a077-e1c9-f8f0-d38",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "390e-706b-a059-378b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "66ab-476a-134e-ec7b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "b169-ff89-b05e-3884",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "6cb-912c-c43-210b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "2544-5189-7806-30f3",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "c679-f252-32b1-ebcc",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "5e36-6cff-eb28-27b6",
+            "includeChildForces": true
+          }
+        ]
+      },
+      {
+        "import": true,
+        "name": "Indomitor Kill Team",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "2f74-2e18-670b-2c9f",
+        "targetId": "6cb-912c-c43-210b",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "390e-706b-a059-378b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "66ab-476a-134e-ec7b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "b169-ff89-b05e-3884",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "a077-e1c9-f8f0-d38",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "2544-5189-7806-30f3",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "c679-f252-32b1-ebcc",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "9451-64be-df41-96d2",
+            "includeChildForces": true
+          }
+        ]
+      },
+      {
+        "import": true,
+        "name": "Spectrus Kill Team",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "4752-5024-559a-b971",
+        "targetId": "2544-5189-7806-30f3",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "390e-706b-a059-378b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "66ab-476a-134e-ec7b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "b169-ff89-b05e-3884",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "a077-e1c9-f8f0-d38",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "6cb-912c-c43-210b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "c679-f252-32b1-ebcc",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "103e-12a3-af36-705f",
+            "includeChildForces": true
+          }
+        ]
+      },
+      {
+        "import": true,
+        "name": "Talonstrike Kill Team",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "4de2-89ea-2398-9520",
+        "targetId": "c679-f252-32b1-ebcc",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "390e-706b-a059-378b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "66ab-476a-134e-ec7b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "b169-ff89-b05e-3884",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "a077-e1c9-f8f0-d38",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "6cb-912c-c43-210b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "2544-5189-7806-30f3",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "56ef-273d-0100-2204",
+            "includeChildForces": true
+          }
+        ]
+      },
+      {
+        "import": true,
+        "name": "Watch Master",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "a9ee-13b2-ec8c-1707",
+        "targetId": "f7c3-45d2-a7ac-d8bc",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "3d7c-2de-31ea-b028",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "5d71-7f23-ec91-5285",
+            "includeChildForces": true
+          }
+        ]
+      },
+      {
+        "import": true,
+        "name": "Watch Captain Artemis",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "f9b5-5f12-3739-6998",
+        "targetId": "3d7c-2de-31ea-b028",
+        "comment": "Deathwatch Support ally",
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "needs Deathwatch Support",
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "802f-57f2-1cd8-d09e",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": true,
+            "field": "hidden",
+            "comment": "one kill team / one character",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "f7c3-45d2-a7ac-d8bc",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "dcea-026d-ac78-3ec6",
+            "includeChildForces": true
+          }
+        ]
       }
     ],
     "sharedInfoGroups": [
