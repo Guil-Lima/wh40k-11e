@@ -14885,64 +14885,6 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
-          },
-          {
-            "conditions": [
-              {
-                "field": "selections",
-                "scope": "918b-c9ed-7af7-74df",
-                "value": 3,
-                "percentValue": false,
-                "shared": true,
-                "includeChildSelections": true,
-                "includeChildForces": true,
-                "childId": "model",
-                "type": "atLeast"
-              }
-            ],
-            "type": "set",
-            "field": "51b2-306e-1021-d207",
-            "value": 330
-          },
-          {
-            "conditionGroups": [
-              {
-                "localConditionGroups": [
-                  {
-                    "conditions": [
-                      {
-                        "childId": "any",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "before",
-                        "value": 1
-                      },
-                      {
-                        "childId": "918b-c9ed-7af7-74df",
-                        "childName": "Vertus Praetors",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ],
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ],
-                "type": "and"
-              }
-            ],
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 20
           }
         ]
       },
