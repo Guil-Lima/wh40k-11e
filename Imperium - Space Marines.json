@@ -50616,6 +50616,52 @@
             "type": "set",
             "value": 6,
             "field": "c378-0802-7a7d-6dde"
+          },
+          {
+            "type": "add",
+            "value": "For every 3 models in this unit, only 1 model can have a Plasma pistol",
+            "field": "error",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "type": "greaterThan",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "self",
+                    "childId": "25c2-104f-fa0c-809e",
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "type": "lessThan",
+                    "value": 5,
+                    "field": "selections",
+                    "scope": "self",
+                    "childId": "d210-e1d4-4d3-e692",
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "value": "For every 3 models in this unit, only 1 model can have a Plasma pistol",
+            "field": "error",
+            "conditions": [
+              {
+                "type": "greaterThan",
+                "value": 2,
+                "field": "selections",
+                "scope": "self",
+                "childId": "25c2-104f-fa0c-809e",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "profiles": [
