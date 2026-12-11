@@ -190,6 +190,16 @@
         "name": "Burrower",
         "id": "7dcd-38cd-5892-32b5",
         "hidden": false
+      },
+      {
+        "id": "316f-aa62-2018-aca2",
+        "name": "Maleceptor",
+        "hidden": false
+      },
+      {
+        "id": "9422-f69b-0252-fc05",
+        "name": "Biovores",
+        "hidden": false
       }
     ],
     "entryLinks": [
@@ -4556,7 +4566,7 @@
               }
             ],
             "id": "1be5-8ccf-3d43-2b32",
-            "name": "Adaptive Instincts",
+            "name": "Adaptive Instincts (Once per turn, per unit)",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -5634,305 +5644,7 @@
                     "value": 0
                   }
                 ],
-                "selectionEntryGroups": [
-                  {
-                    "constraints": [
-                      {
-                        "field": "selections",
-                        "scope": "parent",
-                        "value": 1,
-                        "percentValue": false,
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "includeChildForces": false,
-                        "id": "68b0-b718-2173-614b",
-                        "type": "min"
-                      },
-                      {
-                        "field": "selections",
-                        "scope": "parent",
-                        "value": 1,
-                        "percentValue": false,
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "includeChildForces": false,
-                        "id": "10ca-c78e-479-3a2d",
-                        "type": "max"
-                      }
-                    ],
-                    "selectionEntries": [
-                      {
-                        "profiles": [
-                          {
-                            "characteristics": [
-                              {
-                                "$text": "18\"",
-                                "name": "Range",
-                                "typeId": "9896-9419-16a1-92fc"
-                              },
-                              {
-                                "$text": "1",
-                                "name": "A",
-                                "typeId": "3bb-c35f-f54-fb08"
-                              },
-                              {
-                                "$text": "4+",
-                                "name": "BS",
-                                "typeId": "94d-8a98-cf90-183e"
-                              },
-                              {
-                                "$text": "5",
-                                "name": "S",
-                                "typeId": "2229-f494-25db-c5d3"
-                              },
-                              {
-                                "$text": "0",
-                                "name": "AP",
-                                "typeId": "9ead-8a10-520-de15"
-                              },
-                              {
-                                "$text": "1",
-                                "name": "D",
-                                "typeId": "a354-c1c8-a745-f9e3"
-                              },
-                              {
-                                "$text": "Assault",
-                                "name": "Keywords",
-                                "typeId": "7f1b-8591-2fcf-d01c"
-                              }
-                            ],
-                            "id": "2266-dc23-d46-d265",
-                            "name": "Fleshborer",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons"
-                          }
-                        ],
-                        "infoLinks": [
-                          {
-                            "id": "8cd4-53fd-35c3-754c",
-                            "name": "Assault",
-                            "hidden": false,
-                            "targetId": "fc8a-8c24-bae9-cc1c",
-                            "type": "rule"
-                          }
-                        ],
-                        "constraints": [
-                          {
-                            "field": "selections",
-                            "scope": "parent",
-                            "value": 1,
-                            "percentValue": false,
-                            "shared": true,
-                            "includeChildSelections": true,
-                            "includeChildForces": false,
-                            "id": "10ca-c78e-479-3a2d",
-                            "type": "max"
-                          }
-                        ],
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "7684-4cd0-4aa6-7269",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          }
-                        ],
-                        "id": "d66a-eb66-bb41-acce",
-                        "name": "Fleshborer",
-                        "hidden": false,
-                        "collective": true,
-                        "import": true,
-                        "type": "upgrade"
-                      },
-                      {
-                        "profiles": [
-                          {
-                            "characteristics": [
-                              {
-                                "$text": "12\"",
-                                "name": "Range",
-                                "typeId": "9896-9419-16a1-92fc"
-                              },
-                              {
-                                "$text": "2",
-                                "name": "A",
-                                "typeId": "3bb-c35f-f54-fb08"
-                              },
-                              {
-                                "$text": "4+",
-                                "name": "BS",
-                                "typeId": "94d-8a98-cf90-183e"
-                              },
-                              {
-                                "$text": "3",
-                                "name": "S",
-                                "typeId": "2229-f494-25db-c5d3"
-                              },
-                              {
-                                "$text": "0",
-                                "name": "AP",
-                                "typeId": "9ead-8a10-520-de15"
-                              },
-                              {
-                                "$text": "1",
-                                "name": "D",
-                                "typeId": "a354-c1c8-a745-f9e3"
-                              },
-                              {
-                                "$text": "assault, pistol, twin-linked",
-                                "name": "Keywords",
-                                "typeId": "7f1b-8591-2fcf-d01c"
-                              }
-                            ],
-                            "id": "5706-4241-5044-27d",
-                            "name": "Termagant spinefists",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons"
-                          }
-                        ],
-                        "infoLinks": [
-                          {
-                            "id": "7f5-fe6e-5808-f26f",
-                            "name": "Assault",
-                            "hidden": false,
-                            "targetId": "fc8a-8c24-bae9-cc1c",
-                            "type": "rule"
-                          },
-                          {
-                            "id": "4bfa-d81-b5d2-b80c",
-                            "name": "Pistol",
-                            "hidden": false,
-                            "targetId": "8bf7-8812-923d-29e4",
-                            "type": "rule"
-                          },
-                          {
-                            "id": "54ed-2836-fa0b-c614",
-                            "name": "Twin-linked",
-                            "hidden": false,
-                            "targetId": "cf93-ad4d-2f08-a79d",
-                            "type": "rule"
-                          }
-                        ],
-                        "constraints": [
-                          {
-                            "field": "selections",
-                            "scope": "parent",
-                            "value": 1,
-                            "percentValue": false,
-                            "shared": true,
-                            "includeChildSelections": true,
-                            "includeChildForces": false,
-                            "id": "10ca-c78e-479-3a2d",
-                            "type": "max"
-                          }
-                        ],
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "72ae-712b-bf75-609b",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          }
-                        ],
-                        "id": "9c0-e0b9-9c51-3734",
-                        "name": "Termagant spinefist",
-                        "hidden": false,
-                        "collective": true,
-                        "import": true,
-                        "type": "upgrade"
-                      },
-                      {
-                        "profiles": [
-                          {
-                            "characteristics": [
-                              {
-                                "$text": "18\"",
-                                "name": "Range",
-                                "typeId": "9896-9419-16a1-92fc"
-                              },
-                              {
-                                "$text": "2",
-                                "name": "A",
-                                "typeId": "3bb-c35f-f54-fb08"
-                              },
-                              {
-                                "$text": "4+",
-                                "name": "BS",
-                                "typeId": "94d-8a98-cf90-183e"
-                              },
-                              {
-                                "$text": "4",
-                                "name": "S",
-                                "typeId": "2229-f494-25db-c5d3"
-                              },
-                              {
-                                "$text": "0",
-                                "name": "AP",
-                                "typeId": "9ead-8a10-520-de15"
-                              },
-                              {
-                                "$text": "1",
-                                "name": "D",
-                                "typeId": "a354-c1c8-a745-f9e3"
-                              },
-                              {
-                                "$text": "-",
-                                "name": "Keywords",
-                                "typeId": "7f1b-8591-2fcf-d01c"
-                              }
-                            ],
-                            "id": "e705-8008-6ee1-4ab5",
-                            "name": "Termagant devourer",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons"
-                          }
-                        ],
-                        "constraints": [
-                          {
-                            "field": "selections",
-                            "scope": "parent",
-                            "value": 1,
-                            "percentValue": false,
-                            "shared": true,
-                            "includeChildSelections": true,
-                            "includeChildForces": false,
-                            "id": "10ca-c78e-479-3a2d",
-                            "type": "max"
-                          }
-                        ],
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "aab3-19ad-eaaf-6c56",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          }
-                        ],
-                        "id": "ea8c-9f0c-41e4-7481",
-                        "name": "Termagant devourer",
-                        "hidden": false,
-                        "collective": true,
-                        "import": true,
-                        "type": "upgrade"
-                      }
-                    ],
-                    "id": "cf5c-57e-88b7-596d",
-                    "name": "Weapons",
-                    "hidden": false,
-                    "collective": false,
-                    "import": true,
-                    "defaultSelectionEntryId": "d66a-eb66-bb41-acce"
-                  }
-                ],
+                "selectionEntryGroups": [],
                 "infoLinks": [
                   {
                     "name": "Termagants",
@@ -6770,6 +6482,303 @@
             "id": "c5f1-c0f9-d37a-9d75",
             "defaultSelectionEntryId": "5c17-dcfb-6d07-1b12",
             "sortIndex": 3
+          },
+          {
+            "constraints": [
+              {
+                "field": "selections",
+                "scope": "parent",
+                "value": 1,
+                "percentValue": false,
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": false,
+                "id": "68b0-b718-2173-614b",
+                "type": "min"
+              },
+              {
+                "field": "selections",
+                "scope": "parent",
+                "value": 1,
+                "percentValue": false,
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": false,
+                "id": "10ca-c78e-479-3a2d",
+                "type": "max"
+              }
+            ],
+            "selectionEntries": [
+              {
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "18\"",
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "$text": "1",
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "$text": "4+",
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "$text": "5",
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "$text": "0",
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "$text": "1",
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "$text": "Assault",
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ],
+                    "id": "2266-dc23-d46-d265",
+                    "name": "Fleshborer",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons"
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "8cd4-53fd-35c3-754c",
+                    "name": "Assault",
+                    "hidden": false,
+                    "targetId": "fc8a-8c24-bae9-cc1c",
+                    "type": "rule"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "field": "selections",
+                    "scope": "parent",
+                    "value": 1,
+                    "percentValue": false,
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "id": "10ca-c78e-479-3a2d",
+                    "type": "max"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Modifications",
+                    "hidden": false,
+                    "id": "7684-4cd0-4aa6-7269",
+                    "type": "selectionEntryGroup",
+                    "targetId": "f9da-852a-d7f0-92e9"
+                  }
+                ],
+                "id": "d66a-eb66-bb41-acce",
+                "name": "Fleshborer",
+                "hidden": false,
+                "collective": true,
+                "import": true,
+                "type": "upgrade"
+              },
+              {
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "12\"",
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "$text": "2",
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "$text": "4+",
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "$text": "3",
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "$text": "0",
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "$text": "1",
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "$text": "assault, pistol, twin-linked",
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ],
+                    "id": "5706-4241-5044-27d",
+                    "name": "Termagant spinefists",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons"
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "7f5-fe6e-5808-f26f",
+                    "name": "Assault",
+                    "hidden": false,
+                    "targetId": "fc8a-8c24-bae9-cc1c",
+                    "type": "rule"
+                  },
+                  {
+                    "id": "4bfa-d81-b5d2-b80c",
+                    "name": "Pistol",
+                    "hidden": false,
+                    "targetId": "8bf7-8812-923d-29e4",
+                    "type": "rule"
+                  },
+                  {
+                    "id": "54ed-2836-fa0b-c614",
+                    "name": "Twin-linked",
+                    "hidden": false,
+                    "targetId": "cf93-ad4d-2f08-a79d",
+                    "type": "rule"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "field": "selections",
+                    "scope": "parent",
+                    "value": 1,
+                    "percentValue": false,
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "id": "10ca-c78e-479-3a2d",
+                    "type": "max"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Modifications",
+                    "hidden": false,
+                    "id": "72ae-712b-bf75-609b",
+                    "type": "selectionEntryGroup",
+                    "targetId": "f9da-852a-d7f0-92e9"
+                  }
+                ],
+                "id": "9c0-e0b9-9c51-3734",
+                "name": "Termagant spinefist",
+                "hidden": false,
+                "collective": true,
+                "import": true,
+                "type": "upgrade"
+              },
+              {
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "18\"",
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "$text": "2",
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "$text": "4+",
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "$text": "4",
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "$text": "0",
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "$text": "1",
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "$text": "-",
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ],
+                    "id": "e705-8008-6ee1-4ab5",
+                    "name": "Termagant devourer",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "field": "selections",
+                    "scope": "parent",
+                    "value": 1,
+                    "percentValue": false,
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "id": "10ca-c78e-479-3a2d",
+                    "type": "max"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Modifications",
+                    "hidden": false,
+                    "id": "aab3-19ad-eaaf-6c56",
+                    "type": "selectionEntryGroup",
+                    "targetId": "f9da-852a-d7f0-92e9"
+                  }
+                ],
+                "id": "ea8c-9f0c-41e4-7481",
+                "name": "Termagant devourer",
+                "hidden": false,
+                "collective": true,
+                "import": true,
+                "type": "upgrade"
+              }
+            ],
+            "id": "cf5c-57e-88b7-596d",
+            "name": "Weapons",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "defaultSelectionEntryId": "d66a-eb66-bb41-acce"
           }
         ],
         "modifierGroups": [
@@ -10017,6 +10026,13 @@
             "id": "76d3-fb35-7e96-3ec5",
             "primary": false,
             "name": "Synapse"
+          },
+          {
+            "id": "efb9-75dd-f482-fedb",
+            "name": "Maleceptor",
+            "hidden": false,
+            "targetId": "316f-aa62-2018-aca2",
+            "primary": false
           }
         ],
         "constraints": [
@@ -14903,6 +14919,13 @@
             "id": "b140-1dc8-22d9-ee9e",
             "primary": false,
             "name": "Faction: Tyranids"
+          },
+          {
+            "id": "835f-f60d-f7c5-6a58",
+            "name": "Biovores",
+            "hidden": false,
+            "targetId": "9422-f69b-0252-fc05",
+            "primary": false
           }
         ],
         "constraints": [
@@ -22620,6 +22643,13 @@
             "type": "profile",
             "id": "eb36-da06-6f49-8b33",
             "targetId": "50cc-aa66-ffc8-61c7"
+          },
+          {
+            "name": "Synapse",
+            "hidden": false,
+            "type": "rule",
+            "id": "b9a8-55b7-5448-f687",
+            "targetId": "86aa-437f-260b-5cad"
           }
         ],
         "profiles": [
@@ -23217,6 +23247,13 @@
             "type": "rule",
             "id": "bb8a-1f09-b2b-e1bc",
             "targetId": "b68a-5ded-65ac-98c"
+          },
+          {
+            "name": "Synapse",
+            "hidden": false,
+            "type": "rule",
+            "id": "8ad9-a9db-ce2d-3bdb",
+            "targetId": "86aa-437f-260b-5cad"
           }
         ],
         "profiles": [
@@ -26052,6 +26089,13 @@
             "type": "profile",
             "id": "798-f429-148-64e3",
             "targetId": "384f-e5ff-31a2-1295"
+          },
+          {
+            "name": "Synapse",
+            "hidden": false,
+            "type": "rule",
+            "id": "514e-bd44-10cc-0023",
+            "targetId": "86aa-437f-260b-5cad"
           }
         ],
         "profiles": [
@@ -26102,7 +26146,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model fights, after it has resolved its attacks, if one or more enemy models (excluding Vehicle models) were destroyed as the result of those attacks, this model regains up to D3 mortal wounds.",
+                "$text": "Each time this model fights, after it has resolved its attacks, if one or more enemy models (excluding VEHICLE models) were destroyed as the result of those attacks, this model regains up to D3 wounds.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -26993,6 +27037,13 @@
             "type": "rule",
             "id": "ac5a-3844-c128-8a6b",
             "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Synapse",
+            "hidden": false,
+            "type": "rule",
+            "id": "2efd-00eb-33f1-e242",
+            "targetId": "86aa-437f-260b-5cad"
           }
         ],
         "modifiers": [
@@ -27177,6 +27228,13 @@
             "id": "12d9-2bf9-ce97-6966",
             "primary": false,
             "name": "Synapse"
+          },
+          {
+            "id": "58db-deb3-5a66-ccda",
+            "name": "Malanthrope",
+            "hidden": false,
+            "targetId": "a634-9edf-3a8-b3f1",
+            "primary": false
           }
         ],
         "infoLinks": [
@@ -27214,6 +27272,20 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Shadow in the Warp",
+            "hidden": false,
+            "type": "rule",
+            "id": "d137-8133-6b37-bb7c",
+            "targetId": "395b-a159-b293-27aa"
+          },
+          {
+            "name": "Synapse",
+            "hidden": false,
+            "type": "rule",
+            "id": "0bf5-45c6-b04a-47a8",
+            "targetId": "86aa-437f-260b-5cad"
           }
         ],
         "entryLinks": [
@@ -27540,7 +27612,7 @@
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
-                        "$text": "4",
+                        "$text": "4+",
                         "name": "WS",
                         "typeId": "95d1-95f-45b4-11d6"
                       },
@@ -31197,7 +31269,7 @@
                 "$text": "In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was **destroyed** by those attacks, this unit can make a **surge move** of up to D6\"."
               }
             ],
-            "name": "Aggressive Leader‑beast",
+            "name": "Aggressive Leader-beast",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
