@@ -624,6 +624,16 @@
         "name": "Thunderhawk",
         "hidden": false,
         "id": "pa45-9329-ae47-f865"
+      },
+      {
+        "id": "f69d-eec0-8d1b-00e9",
+        "name": "Jump Packs",
+        "hidden": false
+      },
+      {
+        "id": "fa46-16ee-1d8d-35ea",
+        "name": "Hell Blade",
+        "hidden": false
       }
     ],
     "entryLinks": [
@@ -15998,11 +16008,11 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a stratagem, you can use this ability. If you do increase the CP cost of tht use of that stratagem by 1CP."
+                "$text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a stratagem, you can use this ability. If you do increase the CP cost of that use of that stratagem by 1CP."
               }
             ],
             "id": "b637-21a9-85e9-61a0",
-            "name": "Agent of Discord (Aura)",
+            "name": "Agent of Discord",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -27329,7 +27339,7 @@
               }
             ],
             "id": "efec-e7-c922-1489",
-            "name": "Chaos icon",
+            "name": "Chaos Icon",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -40406,6 +40416,13 @@
             "id": "d8b4-1472-3a37-f624",
             "targetId": "5a61-81ac-eb7c-a87e",
             "primary": false
+          },
+          {
+            "id": "c5dc-0703-173e-1869",
+            "name": "Jump Packs",
+            "hidden": false,
+            "targetId": "f69d-eec0-8d1b-00e9",
+            "primary": false
           }
         ],
         "selectionEntries": [
@@ -42301,6 +42318,13 @@
             "hidden": false,
             "id": "68e8-0271-2043-5cd5",
             "targetId": "5a61-81ac-eb7c-a87e",
+            "primary": false
+          },
+          {
+            "id": "ee29-0430-f1fb-d44d",
+            "name": "Jump Packs",
+            "hidden": false,
+            "targetId": "f69d-eec0-8d1b-00e9",
             "primary": false
           }
         ],
@@ -45037,11 +45061,11 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "(Once per battle, per unit): In your Shooting phase, when this unit is **selected to shoot**, you can use this ability. If you do, this unit's ranged attacks have **[INDIRECT FIRE]**."
+                "$text": "In your shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have [INDIRECT FIRE]."
               }
             ],
             "id": "1d0e-bd07-97ab-6322",
-            "name": "Warp Rift Firepower",
+            "name": "Warp Rift Firepower (Once per battle, per unit)",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -50824,7 +50848,7 @@
                   {
                     "name": "InSv",
                     "typeId": "55a7-5b54-c60d-11dc",
-                    "$text": "5+"
+                    "$text": ""
                   }
                 ],
                 "id": "e25-ac82-96d1-5b61",
@@ -59340,7 +59364,7 @@
               }
             ],
             "id": "a644-3be-2811-84d9",
-            "name": "Self-repair",
+            "name": "Self Repair",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -62798,7 +62822,16 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "unit"
+        "type": "unit",
+        "infoLinks": [
+          {
+            "name": "Blessings of Khorne",
+            "hidden": false,
+            "type": "rule",
+            "id": "b8c1-7d35-c11f-2c42",
+            "targetId": "e68b-b42f-6f7c-4670"
+          }
+        ]
       },
       {
         "constraints": [
@@ -64846,7 +64879,16 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "unit"
+        "type": "unit",
+        "infoLinks": [
+          {
+            "name": "Cabal of Sorcerers",
+            "hidden": false,
+            "type": "rule",
+            "id": "4661-dae8-f732-3342",
+            "targetId": "b280-6105-5358-ba2e"
+          }
+        ]
       },
       {
         "modifiers": [
@@ -66210,7 +66252,7 @@
                             "typeId": "9b8f-694b-e5e-b573"
                           }
                         ],
-                        "name": "Icon of Despair",
+                        "name": "Icon of Despair (Aura)",
                         "typeId": "9cc3-6d83-4dd3-9b64",
                         "typeName": "Abilities",
                         "hidden": false,
@@ -66924,7 +66966,16 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "unit"
+        "type": "unit",
+        "infoLinks": [
+          {
+            "name": "Nurgle's Gift (Aura)",
+            "hidden": false,
+            "type": "rule",
+            "id": "dbaa-e956-c915-f219",
+            "targetId": "ea42-7d15-fd81-73d6"
+          }
+        ]
       },
       {
         "constraints": [
@@ -67404,7 +67455,7 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "20+\""
+                "$text": "-"
               },
               {
                 "name": "T",
@@ -67429,7 +67480,7 @@
               {
                 "name": "OC",
                 "typeId": "bef7-942a-1a23-59f8",
-                "$text": "0"
+                "$text": "-"
               },
               {
                 "name": "InSv",
@@ -67987,6 +68038,13 @@
             "id": "a5fe-1953-14ed-e19c",
             "primary": false,
             "name": "Faction: Heretic Astartes"
+          },
+          {
+            "id": "aafb-ff45-02e5-6ff8",
+            "name": "Hell Blade",
+            "hidden": false,
+            "targetId": "fa46-16ee-1d8d-35ea",
+            "primary": false
           }
         ],
         "profiles": [
@@ -67995,7 +68053,7 @@
               {
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "20+\""
+                "$text": "-"
               },
               {
                 "name": "T",
@@ -68020,7 +68078,7 @@
               {
                 "name": "OC",
                 "typeId": "bef7-942a-1a23-59f8",
-                "$text": "0"
+                "$text": "-"
               },
               {
                 "name": "InSv",
@@ -68921,12 +68979,12 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "6",
+                            "$text": "4",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
-                            "$text": "2+",
+                            "$text": "3+",
                             "name": "WS",
                             "typeId": "95d1-95f-45b4-11d6"
                           },
@@ -69106,12 +69164,12 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "5",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
-                            "$text": "2+",
+                            "$text": "3+",
                             "name": "WS",
                             "typeId": "95d1-95f-45b4-11d6"
                           },
@@ -70289,12 +70347,12 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "6",
+                            "$text": "4",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
-                            "$text": "2+",
+                            "$text": "3+",
                             "name": "WS",
                             "typeId": "95d1-95f-45b4-11d6"
                           },
@@ -70474,12 +70532,12 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "5",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
-                            "$text": "2+",
+                            "$text": "3+",
                             "name": "WS",
                             "typeId": "95d1-95f-45b4-11d6"
                           },
@@ -75812,7 +75870,7 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "3",
+                        "$text": "2",
                         "name": "A",
                         "typeId": "2337-daa1-6682-b110"
                       },
@@ -77285,12 +77343,12 @@
                         "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "$text": "3",
+                        "$text": "2",
                         "name": "A",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
-                        "$text": "4+",
+                        "$text": "3+",
                         "name": "WS",
                         "typeId": "95d1-95f-45b4-11d6"
                       },
@@ -77418,12 +77476,12 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "6",
+                            "$text": "4",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
-                            "$text": "2+",
+                            "$text": "3+",
                             "name": "WS",
                             "typeId": "95d1-95f-45b4-11d6"
                           },
@@ -77603,12 +77661,12 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "5",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
-                            "$text": "2+",
+                            "$text": "3+",
                             "name": "WS",
                             "typeId": "95d1-95f-45b4-11d6"
                           },
@@ -80299,7 +80357,7 @@
                       {
                         "characteristics": [
                           {
-                            "$text": "18\"",
+                            "$text": "12\"",
                             "name": "Range",
                             "typeId": "9896-9419-16a1-92fc"
                           },
@@ -85792,12 +85850,12 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "6",
+                            "$text": "4",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
-                            "$text": "2+",
+                            "$text": "3+",
                             "name": "WS",
                             "typeId": "95d1-95f-45b4-11d6"
                           },
@@ -85977,12 +86035,12 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "5",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
-                            "$text": "2+",
+                            "$text": "3+",
                             "name": "WS",
                             "typeId": "95d1-95f-45b4-11d6"
                           },
@@ -87122,6 +87180,13 @@
             "hidden": false,
             "id": "3c5f-5be4-b29e-4848",
             "targetId": "4026-8a3e-9922-eec",
+            "primary": false
+          },
+          {
+            "id": "8c2f-dd45-a7e9-3f30",
+            "name": "Beasts",
+            "hidden": false,
+            "targetId": "47c9-3257-7961-2e6b",
             "primary": false
           }
         ],
@@ -91836,7 +91901,7 @@
           {
             "characteristics": [
               {
-                "$text": "At the end of your Command phase, if this unit is within range of an objective marker  you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.",
+                "$text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -95227,7 +95292,7 @@
                             "typeId": "9b8f-694b-e5e-b573"
                           }
                         ],
-                        "name": "Voice eater",
+                        "name": "Voice Eater",
                         "typeId": "9cc3-6d83-4dd3-9b64",
                         "typeName": "Abilities",
                         "hidden": false,
@@ -96855,7 +96920,16 @@
         "name": "Noise Marines",
         "hidden": false,
         "id": "371f-09ee-951e-88b3",
-        "collective": false
+        "collective": false,
+        "infoLinks": [
+          {
+            "name": "Thrill Seekers",
+            "hidden": false,
+            "type": "rule",
+            "id": "c735-c5b0-6f4a-585b",
+            "targetId": "1674-23e6-eacf-9624"
+          }
+        ]
       },
       {
         "comment": "Collective",
@@ -106648,6 +106722,29 @@
               }
             ]
           }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "hidden": false,
+            "type": "rule",
+            "id": "bbcd-4b6d-f1eb-9b63",
+            "targetId": "b68a-5ded-65ac-98c",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "D3",
+                "field": "name"
+              }
+            ]
+          },
+          {
+            "name": "Dark Pacts",
+            "hidden": false,
+            "type": "rule",
+            "id": "a0f5-d428-5b90-7787",
+            "targetId": "fd69-68cc-5d63-c84d"
+          }
         ]
       },
       {
@@ -107029,6 +107126,36 @@
               }
             ]
           }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "hidden": false,
+            "type": "rule",
+            "id": "11d8-2d22-86fd-66cf",
+            "targetId": "b68a-5ded-65ac-98c",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "1",
+                "field": "name"
+              }
+            ]
+          },
+          {
+            "name": "Deep Strike",
+            "hidden": false,
+            "type": "rule",
+            "id": "1ddc-89bc-7764-2153",
+            "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Dark Pacts",
+            "hidden": false,
+            "type": "rule",
+            "id": "8b45-b4d6-332d-03d2",
+            "targetId": "fd69-68cc-5d63-c84d"
+          }
         ]
       },
       {
@@ -107267,6 +107394,36 @@
                 "includeChildForces": true
               }
             ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "hidden": false,
+            "type": "rule",
+            "id": "d021-74c4-27fb-3d7a",
+            "targetId": "b68a-5ded-65ac-98c",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "1",
+                "field": "name"
+              }
+            ]
+          },
+          {
+            "name": "Deep Strike",
+            "hidden": false,
+            "type": "rule",
+            "id": "a5bb-0910-f812-9df4",
+            "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Dark Pacts",
+            "hidden": false,
+            "type": "rule",
+            "id": "34c8-7343-0af8-b3f7",
+            "targetId": "fd69-68cc-5d63-c84d"
           }
         ]
       },
@@ -107654,6 +107811,29 @@
                 "includeChildForces": true
               }
             ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "hidden": false,
+            "type": "rule",
+            "id": "66a3-d07a-7767-ccf6",
+            "targetId": "b68a-5ded-65ac-98c",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "D3",
+                "field": "name"
+              }
+            ]
+          },
+          {
+            "name": "Dark Pacts",
+            "hidden": false,
+            "type": "rule",
+            "id": "3a27-3586-d419-9ed6",
+            "targetId": "fd69-68cc-5d63-c84d"
           }
         ]
       },
@@ -108218,6 +108398,29 @@
               }
             ]
           }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "hidden": false,
+            "type": "rule",
+            "id": "40c8-f338-96b2-5f9a",
+            "targetId": "b68a-5ded-65ac-98c",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "D6+2",
+                "field": "name"
+              }
+            ]
+          },
+          {
+            "name": "Dark Pacts",
+            "hidden": false,
+            "type": "rule",
+            "id": "ed3a-4188-470a-2296",
+            "targetId": "fd69-68cc-5d63-c84d"
+          }
         ]
       },
       {
@@ -108632,6 +108835,29 @@
                 "includeChildForces": true
               }
             ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "hidden": false,
+            "type": "rule",
+            "id": "2ec2-b73f-ded5-d410",
+            "targetId": "b68a-5ded-65ac-98c",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "D6+2",
+                "field": "name"
+              }
+            ]
+          },
+          {
+            "name": "Dark Pacts",
+            "hidden": false,
+            "type": "rule",
+            "id": "96b8-7d97-73f9-c16b",
+            "targetId": "fd69-68cc-5d63-c84d"
           }
         ]
       },
@@ -109105,6 +109331,36 @@
               }
             ]
           }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deep Strike",
+            "hidden": false,
+            "type": "rule",
+            "id": "5f20-020c-be32-e507",
+            "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Deadly Demise",
+            "hidden": false,
+            "type": "rule",
+            "id": "7062-3895-1fb8-9f4f",
+            "targetId": "b68a-5ded-65ac-98c",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "D6+2",
+                "field": "name"
+              }
+            ]
+          },
+          {
+            "name": "Dark Pacts",
+            "hidden": false,
+            "type": "rule",
+            "id": "cb4d-09d9-4cc4-164a",
+            "targetId": "fd69-68cc-5d63-c84d"
+          }
         ]
       },
       {
@@ -109196,7 +109452,7 @@
             ]
           },
           {
-            "name": "Thunderhawk Cluster Bombs (Wargear)",
+            "name": "Thunderhawk Cluster Bombs",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -109738,6 +109994,36 @@
                 "includeChildForces": true
               }
             ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "hidden": false,
+            "type": "rule",
+            "id": "f57a-6451-cbc1-1910",
+            "targetId": "b68a-5ded-65ac-98c",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "D6+2",
+                "field": "name"
+              }
+            ]
+          },
+          {
+            "name": "Hover",
+            "hidden": false,
+            "type": "rule",
+            "id": "3940-e899-31eb-79af",
+            "targetId": "eec5-5f54-9c03-c305"
+          },
+          {
+            "name": "Dark Pacts",
+            "hidden": false,
+            "type": "rule",
+            "id": "bdce-2d7c-901c-f6b5",
+            "targetId": "fd69-68cc-5d63-c84d"
           }
         ]
       },
