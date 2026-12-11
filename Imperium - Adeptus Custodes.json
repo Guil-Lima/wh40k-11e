@@ -831,6 +831,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Daughters of the Abyss",
+            "hidden": false,
+            "type": "rule",
+            "id": "a942-f546-88df-243f",
+            "targetId": "767b-756e-0c62-8148"
           }
         ],
         "categoryLinks": [
@@ -1320,6 +1327,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "b935-a1eb-e648-4ff3",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -1968,6 +1982,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Daughters of the Abyss",
+            "hidden": false,
+            "type": "rule",
+            "id": "4a04-ae44-c934-c4ce",
+            "targetId": "767b-756e-0c62-8148"
           }
         ],
         "categoryLinks": [
@@ -2709,6 +2730,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "b075-c5b2-2c8e-1fbb",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -3505,6 +3533,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "56eb-1047-2a89-e0c7",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -3987,7 +4022,52 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "unit"
+        "type": "unit",
+        "selectionEntries": [
+          {
+            "id": "8700-5c77-6952-f80a",
+            "name": "Vexilla",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "253c-7ee2-32f0-cd2c"
+              }
+            ],
+            "infoLinks": [
+              {
+                "id": "a8ff-6657-47de-0d62",
+                "name": "Vexilla",
+                "hidden": false,
+                "targetId": "ac43-e2b3-63cb-ecb2",
+                "type": "profile"
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "bef7-942a-1a23-59f8",
+                "scope": "unit",
+                "affects": "self.entries.recursive.profiles.Unit"
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ]
+          }
+        ]
       },
       {
         "modifiers": [
@@ -4175,6 +4255,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "4bc9-bd22-988b-82fa",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -4249,144 +4336,7 @@
                     "value": 0
                   }
                 ],
-                "selectionEntries": [
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "978b-a802-e6a2-4766-min"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "978b-a802-e6a2-4766-max"
-                      }
-                    ],
-                    "profiles": [
-                      {
-                        "characteristics": [
-                          {
-                            "$text": "Melee",
-                            "name": "Range",
-                            "typeId": "914c-b413-91e3-a132"
-                          },
-                          {
-                            "$text": "6",
-                            "name": "A",
-                            "typeId": "2337-daa1-6682-b110"
-                          },
-                          {
-                            "$text": "2+",
-                            "name": "WS",
-                            "typeId": "95d1-95f-45b4-11d6"
-                          },
-                          {
-                            "$text": "8",
-                            "name": "S",
-                            "typeId": "ab33-d393-96ce-ccba"
-                          },
-                          {
-                            "$text": "-2",
-                            "name": "AP",
-                            "typeId": "41a0-1301-112a-e2f2"
-                          },
-                          {
-                            "$text": "2",
-                            "name": "D",
-                            "typeId": "3254-9fe6-d824-513e"
-                          },
-                          {
-                            "$text": "-",
-                            "name": "Keywords",
-                            "typeId": "893f-9000-ccf7-648e"
-                          }
-                        ],
-                        "id": "987-7629-8fda-88f8",
-                        "name": "Guardian Spear",
-                        "hidden": false,
-                        "typeId": "8a40-4aaa-c780-9046",
-                        "typeName": "Melee Weapons"
-                      },
-                      {
-                        "characteristics": [
-                          {
-                            "$text": "24\"",
-                            "name": "Range",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "$text": "2",
-                            "name": "A",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "$text": "2+",
-                            "name": "BS",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "$text": "5",
-                            "name": "S",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "$text": "-1",
-                            "name": "AP",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "$text": "2",
-                            "name": "D",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "$text": "Assault, Rapid Fire 2",
-                            "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ],
-                        "id": "277-79d8-5124-f932",
-                        "name": "Guardian Spear",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons"
-                      }
-                    ],
-                    "infoLinks": [
-                      {
-                        "name": "Assault",
-                        "hidden": false,
-                        "type": "rule",
-                        "id": "616-2d8d-d6ac-9ca3",
-                        "targetId": "fc8a-8c24-bae9-cc1c"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "aa03-9b20-c8de-e836",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9",
-                        "flatten": false
-                      }
-                    ],
-                    "type": "upgrade",
-                    "import": true,
-                    "name": "Guardian Spear",
-                    "hidden": false,
-                    "id": "ab4a-1a4f-5898-70db",
-                    "collective": true
-                  }
-                ],
+                "selectionEntries": [],
                 "constraints": [
                   {
                     "field": "selections",
@@ -4401,443 +4351,14 @@
                   }
                 ],
                 "id": "5195-95e9-6317-18ef",
-                "name": "Custodian Warden (Guardian Spear)",
+                "name": "Custodian Warden",
                 "hidden": false,
                 "collective": false,
                 "import": true,
                 "type": "model"
               },
               {
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 0
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "profiles": [
-                      {
-                        "characteristics": [
-                          {
-                            "$text": "Melee",
-                            "name": "Range",
-                            "typeId": "914c-b413-91e3-a132"
-                          },
-                          {
-                            "$text": "3",
-                            "name": "A",
-                            "typeId": "2337-daa1-6682-b110"
-                          },
-                          {
-                            "$text": "2+",
-                            "name": "WS",
-                            "typeId": "95d1-95f-45b4-11d6"
-                          },
-                          {
-                            "$text": "10",
-                            "name": "S",
-                            "typeId": "ab33-d393-96ce-ccba"
-                          },
-                          {
-                            "$text": "-2",
-                            "name": "AP",
-                            "typeId": "41a0-1301-112a-e2f2"
-                          },
-                          {
-                            "$text": "4",
-                            "name": "D",
-                            "typeId": "3254-9fe6-d824-513e"
-                          },
-                          {
-                            "$text": "-",
-                            "name": "Keywords",
-                            "typeId": "893f-9000-ccf7-648e"
-                          }
-                        ],
-                        "id": "644d-df58-5b9b-31c2",
-                        "name": "Castellan axe",
-                        "hidden": false,
-                        "typeId": "8a40-4aaa-c780-9046",
-                        "typeName": "Melee Weapons"
-                      },
-                      {
-                        "characteristics": [
-                          {
-                            "$text": "24\"",
-                            "name": "Range",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "$text": "2",
-                            "name": "A",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "$text": "2+",
-                            "name": "BS",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "$text": "5",
-                            "name": "S",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "$text": "-1",
-                            "name": "AP",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "$text": "2",
-                            "name": "D",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "$text": "Assault, Rapid Fire 2",
-                            "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ],
-                        "id": "6f60-2244-c2fa-e57f",
-                        "name": "Castellan axe",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons"
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "9e32-c090-190f-310f-min"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "9e32-c090-190f-310f-max"
-                      }
-                    ],
-                    "infoLinks": [
-                      {
-                        "name": "Assault",
-                        "hidden": false,
-                        "type": "rule",
-                        "id": "740f-87fd-35ba-dd70",
-                        "targetId": "fc8a-8c24-bae9-cc1c"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "16ba-771c-371c-e237",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9",
-                        "flatten": false
-                      }
-                    ],
-                    "type": "upgrade",
-                    "import": true,
-                    "name": "Castellan Axe",
-                    "hidden": false,
-                    "id": "696c-b986-138f-37d5",
-                    "collective": true
-                  }
-                ],
-                "constraints": [
-                  {
-                    "field": "selections",
-                    "scope": "parent",
-                    "value": 3,
-                    "percentValue": false,
-                    "shared": true,
-                    "includeChildSelections": false,
-                    "includeChildForces": false,
-                    "id": "deee-5c30-a308-34a2",
-                    "type": "max"
-                  }
-                ],
-                "id": "4a80-c791-9d9f-30c6",
-                "name": "Custodian Warden (Castellan axe)",
-                "hidden": false,
-                "collective": false,
-                "import": true,
-                "type": "model"
-              },
-              {
-                "selectionEntryGroups": [
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "c9fb-5b41-b28-367c-min"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "c9fb-5b41-b28-367c-max"
-                      }
-                    ],
-                    "selectionEntries": [
-                      {
-                        "profiles": [
-                          {
-                            "characteristics": [
-                              {
-                                "$text": "Melee",
-                                "name": "Range",
-                                "typeId": "914c-b413-91e3-a132"
-                              },
-                              {
-                                "$text": "6",
-                                "name": "A",
-                                "typeId": "2337-daa1-6682-b110"
-                              },
-                              {
-                                "$text": "2+",
-                                "name": "WS",
-                                "typeId": "95d1-95f-45b4-11d6"
-                              },
-                              {
-                                "$text": "8",
-                                "name": "S",
-                                "typeId": "ab33-d393-96ce-ccba"
-                              },
-                              {
-                                "$text": "-2",
-                                "name": "AP",
-                                "typeId": "41a0-1301-112a-e2f2"
-                              },
-                              {
-                                "$text": "2",
-                                "name": "D",
-                                "typeId": "3254-9fe6-d824-513e"
-                              },
-                              {
-                                "$text": "-",
-                                "name": "Keywords",
-                                "typeId": "893f-9000-ccf7-648e"
-                              }
-                            ],
-                            "id": "3850-bccf-c7b9-be2a",
-                            "name": "Guardian Spear",
-                            "hidden": false,
-                            "typeId": "8a40-4aaa-c780-9046",
-                            "typeName": "Melee Weapons"
-                          },
-                          {
-                            "characteristics": [
-                              {
-                                "$text": "24\"",
-                                "name": "Range",
-                                "typeId": "9896-9419-16a1-92fc"
-                              },
-                              {
-                                "$text": "2",
-                                "name": "A",
-                                "typeId": "3bb-c35f-f54-fb08"
-                              },
-                              {
-                                "$text": "2+",
-                                "name": "BS",
-                                "typeId": "94d-8a98-cf90-183e"
-                              },
-                              {
-                                "$text": "5",
-                                "name": "S",
-                                "typeId": "2229-f494-25db-c5d3"
-                              },
-                              {
-                                "$text": "-1",
-                                "name": "AP",
-                                "typeId": "9ead-8a10-520-de15"
-                              },
-                              {
-                                "$text": "2",
-                                "name": "D",
-                                "typeId": "a354-c1c8-a745-f9e3"
-                              },
-                              {
-                                "$text": "Assault, Rapid Fire 2",
-                                "name": "Keywords",
-                                "typeId": "7f1b-8591-2fcf-d01c"
-                              }
-                            ],
-                            "id": "96c0-6c1d-79da-6fdc",
-                            "name": "Guardian Spear",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons"
-                          }
-                        ],
-                        "infoLinks": [
-                          {
-                            "name": "Assault",
-                            "hidden": false,
-                            "type": "rule",
-                            "id": "fa6f-4f56-d0e0-d873",
-                            "targetId": "fc8a-8c24-bae9-cc1c"
-                          }
-                        ],
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "6f6c-ed60-d4e2-5b37",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "flatten": false
-                          }
-                        ],
-                        "type": "upgrade",
-                        "import": true,
-                        "name": "Guardian Spear",
-                        "hidden": false,
-                        "id": "9269-d5ba-f2a-c30f",
-                        "collective": true
-                      },
-                      {
-                        "profiles": [
-                          {
-                            "characteristics": [
-                              {
-                                "$text": "Melee",
-                                "name": "Range",
-                                "typeId": "914c-b413-91e3-a132"
-                              },
-                              {
-                                "$text": "3",
-                                "name": "A",
-                                "typeId": "2337-daa1-6682-b110"
-                              },
-                              {
-                                "$text": "2+",
-                                "name": "WS",
-                                "typeId": "95d1-95f-45b4-11d6"
-                              },
-                              {
-                                "$text": "10",
-                                "name": "S",
-                                "typeId": "ab33-d393-96ce-ccba"
-                              },
-                              {
-                                "$text": "-2",
-                                "name": "AP",
-                                "typeId": "41a0-1301-112a-e2f2"
-                              },
-                              {
-                                "$text": "4",
-                                "name": "D",
-                                "typeId": "3254-9fe6-d824-513e"
-                              },
-                              {
-                                "$text": "-",
-                                "name": "Keywords",
-                                "typeId": "893f-9000-ccf7-648e"
-                              }
-                            ],
-                            "id": "aee0-7afd-b405-a8a3",
-                            "name": "Castellan axe",
-                            "hidden": false,
-                            "typeId": "8a40-4aaa-c780-9046",
-                            "typeName": "Melee Weapons"
-                          },
-                          {
-                            "characteristics": [
-                              {
-                                "$text": "24\"",
-                                "name": "Range",
-                                "typeId": "9896-9419-16a1-92fc"
-                              },
-                              {
-                                "$text": "2",
-                                "name": "A",
-                                "typeId": "3bb-c35f-f54-fb08"
-                              },
-                              {
-                                "$text": "2+",
-                                "name": "BS",
-                                "typeId": "94d-8a98-cf90-183e"
-                              },
-                              {
-                                "$text": "5",
-                                "name": "S",
-                                "typeId": "2229-f494-25db-c5d3"
-                              },
-                              {
-                                "$text": "-1",
-                                "name": "AP",
-                                "typeId": "9ead-8a10-520-de15"
-                              },
-                              {
-                                "$text": "2",
-                                "name": "D",
-                                "typeId": "a354-c1c8-a745-f9e3"
-                              },
-                              {
-                                "$text": "Assault, Rapid Fire 2",
-                                "name": "Keywords",
-                                "typeId": "7f1b-8591-2fcf-d01c"
-                              }
-                            ],
-                            "id": "f7e2-74e5-e3e0-1f7",
-                            "name": "Castellan axe",
-                            "hidden": false,
-                            "typeId": "f77d-b953-8fa4-b762",
-                            "typeName": "Ranged Weapons"
-                          }
-                        ],
-                        "infoLinks": [
-                          {
-                            "name": "Assault",
-                            "hidden": false,
-                            "type": "rule",
-                            "id": "3a3-1e80-aa47-1844",
-                            "targetId": "fc8a-8c24-bae9-cc1c"
-                          }
-                        ],
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "9633-8464-3bcf-981f",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "flatten": false
-                          }
-                        ],
-                        "type": "upgrade",
-                        "import": true,
-                        "name": "Castellan Axe",
-                        "hidden": false,
-                        "id": "3b38-fa2c-6bc7-f457",
-                        "collective": true
-                      }
-                    ],
-                    "name": "Weapon",
-                    "hidden": false,
-                    "id": "e0fc-e1e9-eb95-5da8",
-                    "defaultSelectionEntryId": "9269-d5ba-f2a-c30f"
-                  }
-                ],
+                "selectionEntryGroups": [],
                 "constraints": [
                   {
                     "type": "max",
@@ -4905,6 +4426,268 @@
             "import": true,
             "defaultSelectionEntryId": "5195-95e9-6317-18ef",
             "sortIndex": 2
+          },
+          {
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "c9fb-5b41-b28-367c-min"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "c9fb-5b41-b28-367c-max"
+              }
+            ],
+            "selectionEntries": [
+              {
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "Melee",
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132"
+                      },
+                      {
+                        "$text": "6",
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110"
+                      },
+                      {
+                        "$text": "2+",
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6"
+                      },
+                      {
+                        "$text": "8",
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba"
+                      },
+                      {
+                        "$text": "-2",
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2"
+                      },
+                      {
+                        "$text": "2",
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e"
+                      },
+                      {
+                        "$text": "-",
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e"
+                      }
+                    ],
+                    "id": "3850-bccf-c7b9-be2a",
+                    "name": "Guardian Spear",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons"
+                  },
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "24\"",
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "$text": "2",
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "$text": "2+",
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "$text": "5",
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "$text": "-1",
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "$text": "2",
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "$text": "Assault, Rapid Fire 2",
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ],
+                    "id": "96c0-6c1d-79da-6fdc",
+                    "name": "Guardian Spear",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons"
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Assault",
+                    "hidden": false,
+                    "type": "rule",
+                    "id": "fa6f-4f56-d0e0-d873",
+                    "targetId": "fc8a-8c24-bae9-cc1c"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Modifications",
+                    "hidden": false,
+                    "id": "6f6c-ed60-d4e2-5b37",
+                    "type": "selectionEntryGroup",
+                    "targetId": "f9da-852a-d7f0-92e9",
+                    "flatten": false
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Guardian Spear",
+                "hidden": false,
+                "id": "9269-d5ba-f2a-c30f",
+                "collective": true
+              },
+              {
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "Melee",
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132"
+                      },
+                      {
+                        "$text": "3",
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110"
+                      },
+                      {
+                        "$text": "2+",
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6"
+                      },
+                      {
+                        "$text": "10",
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba"
+                      },
+                      {
+                        "$text": "-2",
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2"
+                      },
+                      {
+                        "$text": "4",
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e"
+                      },
+                      {
+                        "$text": "-",
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e"
+                      }
+                    ],
+                    "id": "aee0-7afd-b405-a8a3",
+                    "name": "Castellan axe",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons"
+                  },
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "24\"",
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "$text": "2",
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "$text": "2+",
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "$text": "5",
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "$text": "-1",
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "$text": "2",
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "$text": "Assault, Rapid Fire 2",
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ],
+                    "id": "f7e2-74e5-e3e0-1f7",
+                    "name": "Castellan axe",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons"
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Assault",
+                    "hidden": false,
+                    "type": "rule",
+                    "id": "3a3-1e80-aa47-1844",
+                    "targetId": "fc8a-8c24-bae9-cc1c"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Modifications",
+                    "hidden": false,
+                    "id": "9633-8464-3bcf-981f",
+                    "type": "selectionEntryGroup",
+                    "targetId": "f9da-852a-d7f0-92e9",
+                    "flatten": false
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Castellan Axe",
+                "hidden": false,
+                "id": "3b38-fa2c-6bc7-f457",
+                "collective": true
+              }
+            ],
+            "name": "Weapon",
+            "hidden": false,
+            "id": "e0fc-e1e9-eb95-5da8",
+            "defaultSelectionEntryId": "9269-d5ba-f2a-c30f"
           }
         ],
         "costs": [
@@ -5312,7 +5095,7 @@
             "modifiers": [
               {
                 "type": "append",
-                "value": "6\"",
+                "value": "7\"",
                 "field": "name"
               }
             ],
@@ -5328,6 +5111,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Daughters of the Abyss",
+            "hidden": false,
+            "type": "rule",
+            "id": "af3c-fdef-5402-30a9",
+            "targetId": "767b-756e-0c62-8148"
           }
         ],
         "categoryLinks": [
@@ -6641,6 +6431,13 @@
             "hidden": false,
             "targetId": "9f28-4aea-2fe4-4239",
             "type": "profile"
+          },
+          {
+            "name": "Daughters of the Abyss",
+            "hidden": false,
+            "type": "rule",
+            "id": "245c-25a0-a46b-6fd8",
+            "targetId": "767b-756e-0c62-8148"
           }
         ],
         "categoryLinks": [
@@ -7065,12 +6862,12 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "0",
+                            "$text": "-1",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -7080,7 +6877,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Rapid Fire 1",
+                            "$text": "Anti-Psyker 4+, Assault, Rapid Fire 1",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -7534,6 +7331,20 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aquila Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "4859-1efb-1738-023d",
+            "targetId": "511e-6cd7-7ffb-285c"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "f594-e825-67de-68a8",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -8046,7 +7857,23 @@
                 "type": "selectionEntry",
                 "id": "88ce-eb13-4c3e-a36f",
                 "targetId": "f476-4225-170c-5dc0",
-                "constraints": []
+                "constraints": [],
+                "infoLinks": [
+                  {
+                    "id": "1a6d-6959-3748-329f",
+                    "name": "Praesidium Shield",
+                    "hidden": false,
+                    "targetId": "2184-10e8-fe1e-9731",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 35
+                  }
+                ]
               },
               {
                 "import": true,
@@ -8055,7 +7882,23 @@
                 "type": "selectionEntry",
                 "id": "16d3-a33d-e30e-ff46",
                 "targetId": "c76e-e748-7c96-7e13",
-                "constraints": []
+                "constraints": [],
+                "infoLinks": [
+                  {
+                    "id": "bdf5-b38d-c515-a576",
+                    "name": "Praesidium Shield",
+                    "hidden": false,
+                    "targetId": "2184-10e8-fe1e-9731",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 35
+                  }
+                ]
               },
               {
                 "import": true,
@@ -8197,6 +8040,20 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "dfef-d525-606b-7b68",
+            "targetId": "66bc-a5d0-8364-e313"
+          },
+          {
+            "name": "Aquila Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "b679-c1fe-e1cf-38e5",
+            "targetId": "511e-6cd7-7ffb-285c"
           }
         ],
         "categoryLinks": [
@@ -9168,6 +9025,27 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Deep Strike",
+            "hidden": false,
+            "type": "rule",
+            "id": "53a4-4714-fcb4-5231",
+            "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "1f29-f20e-099c-b3a0",
+            "targetId": "66bc-a5d0-8364-e313"
+          },
+          {
+            "name": "Aquila Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "e363-c34f-854e-29d8",
+            "targetId": "511e-6cd7-7ffb-285c"
           }
         ],
         "categoryLinks": [
@@ -10114,7 +9992,7 @@
               }
             ],
             "id": "0d01-a562-a398-9775",
-            "name": "Moment Shackle",
+            "name": "Moment Shackle (Once per battle, per army)",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -10176,6 +10054,20 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "da70-cb60-4618-f669",
+            "targetId": "66bc-a5d0-8364-e313"
+          },
+          {
+            "name": "Aquila Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "66c1-6de9-73d8-4392",
+            "targetId": "511e-6cd7-7ffb-285c"
           }
         ],
         "categoryLinks": [
@@ -10688,7 +10580,7 @@
               }
             ],
             "id": "f775-c5a7-e958-0496",
-            "name": "Hero of Lion's Gate",
+            "name": "Hero of Lion's Gate (Once per battle, per unit)",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -10736,6 +10628,20 @@
             "hidden": false,
             "type": "rule",
             "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "6892-0d89-1050-265b",
+            "targetId": "66bc-a5d0-8364-e313"
+          },
+          {
+            "name": "Aquila Commander",
+            "hidden": false,
+            "type": "rule",
+            "id": "4812-3116-61fd-7605",
+            "targetId": "511e-6cd7-7ffb-285c"
           }
         ],
         "categoryLinks": [
@@ -11126,7 +11032,7 @@
               }
             ],
             "id": "afc2-2959-a417-e071",
-            "name": "Unyielding Ancient",
+            "name": "Unyielding Ancient (Once per battle, per unit)",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -11144,7 +11050,7 @@
             "modifiers": [
               {
                 "type": "append",
-                "value": 1,
+                "value": "D3",
                 "field": "name"
               }
             ],
@@ -11160,6 +11066,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "b5ef-f2b9-9c0e-0684",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -12071,6 +11984,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "33a1-ead1-ebff-dab2",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -13178,6 +13098,20 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Deep Strike",
+            "hidden": false,
+            "type": "rule",
+            "id": "4ba4-5944-64ae-e5e5",
+            "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "7ad9-8d50-a37e-5305",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -13351,98 +13285,6 @@
                     "hidden": false,
                     "id": "e71e-8669-3d94-cc18",
                     "collective": true
-                  },
-                  {
-                    "profiles": [
-                      {
-                        "characteristics": [
-                          {
-                            "$text": "24\"",
-                            "name": "Range",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "$text": "2",
-                            "name": "A",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "$text": "2+",
-                            "name": "BS",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "$text": "10",
-                            "name": "S",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "$text": "-2",
-                            "name": "AP",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "$text": "D3+2",
-                            "name": "D",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "$text": "-",
-                            "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ],
-                        "id": "6c0b-7636-6b86-c919",
-                        "name": "Salvo launcher",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons"
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "c924-2f2b-7171-125c-min"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "c924-2f2b-7171-125c-max"
-                      }
-                    ],
-                    "infoLinks": [
-                      {
-                        "name": "Twin-linked",
-                        "id": "af09-5cfb-15c4-0546",
-                        "hidden": false,
-                        "type": "rule",
-                        "targetId": "cf93-ad4d-2f08-a79d"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "58d5-a64c-1103-ec2d",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9",
-                        "flatten": false
-                      }
-                    ],
-                    "type": "upgrade",
-                    "import": true,
-                    "name": "Salvo launcher",
-                    "hidden": false,
-                    "id": "267-1ad2-6f36-20c1",
-                    "collective": true
                   }
                 ],
                 "constraints": [
@@ -13459,228 +13301,7 @@
                   }
                 ],
                 "id": "6e14-a825-faf0-b220",
-                "name": "Vertus Praetor (Salvo Launcher)",
-                "hidden": false,
-                "collective": false,
-                "import": true,
-                "type": "model"
-              },
-              {
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 0
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "profiles": [
-                      {
-                        "characteristics": [
-                          {
-                            "$text": "Melee",
-                            "name": "Range",
-                            "typeId": "914c-b413-91e3-a132"
-                          },
-                          {
-                            "$text": "6",
-                            "name": "A",
-                            "typeId": "2337-daa1-6682-b110"
-                          },
-                          {
-                            "$text": "2+",
-                            "name": "WS",
-                            "typeId": "95d1-95f-45b4-11d6"
-                          },
-                          {
-                            "$text": "8",
-                            "name": "S",
-                            "typeId": "ab33-d393-96ce-ccba"
-                          },
-                          {
-                            "$text": "-2",
-                            "name": "AP",
-                            "typeId": "41a0-1301-112a-e2f2"
-                          },
-                          {
-                            "$text": "2",
-                            "name": "D",
-                            "typeId": "3254-9fe6-d824-513e"
-                          },
-                          {
-                            "$text": "Lance",
-                            "name": "Keywords",
-                            "typeId": "893f-9000-ccf7-648e"
-                          }
-                        ],
-                        "id": "e2f-fbab-14cc-dc6f",
-                        "name": "Interceptor lance",
-                        "hidden": false,
-                        "typeId": "8a40-4aaa-c780-9046",
-                        "typeName": "Melee Weapons"
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "c463-54ed-a2b2-160d"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "f1d8-2106-bd78-b91"
-                      }
-                    ],
-                    "infoLinks": [
-                      {
-                        "name": "Lance",
-                        "hidden": false,
-                        "type": "rule",
-                        "id": "b0-2fa8-16ec-f597",
-                        "targetId": "2ebc-abdf-8129-6c57"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "7ba0-676e-4b1a-128c",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9",
-                        "flatten": false
-                      }
-                    ],
-                    "type": "upgrade",
-                    "import": true,
-                    "name": "Interceptor lance",
-                    "hidden": false,
-                    "id": "5d80-129-8ba7-4730",
-                    "collective": true
-                  },
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "2af7-8a1d-2ddb-93b1-min"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "2af7-8a1d-2ddb-93b1-max"
-                      }
-                    ],
-                    "profiles": [
-                      {
-                        "characteristics": [
-                          {
-                            "$text": "18\"",
-                            "name": "Range",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "$text": "3",
-                            "name": "A",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "$text": "2+",
-                            "name": "BS",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "$text": "5",
-                            "name": "S",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "$text": "-1",
-                            "name": "AP",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "$text": "2",
-                            "name": "D",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "$text": "Rapid Fire 3, Twin-linked",
-                            "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ],
-                        "id": "240c-c401-9cab-99eb",
-                        "name": "Hurricane Bolter",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons"
-                      }
-                    ],
-                    "infoLinks": [
-                      {
-                        "name": "Rapid Fire",
-                        "hidden": false,
-                        "type": "rule",
-                        "id": "9ad6-a280-b390-5ae7",
-                        "targetId": "c5c8-8b58-b8b6-7786"
-                      },
-                      {
-                        "name": "Twin-linked",
-                        "hidden": false,
-                        "type": "rule",
-                        "id": "47d9-d8e4-b6bb-bccc",
-                        "targetId": "cf93-ad4d-2f08-a79d"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "089b-1be6-ea5f-32ab",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9",
-                        "flatten": false
-                      }
-                    ],
-                    "type": "upgrade",
-                    "import": true,
-                    "name": "Vertus hurricane bolter",
-                    "hidden": false,
-                    "id": "5b3c-81c3-2c57-53fa",
-                    "collective": true
-                  }
-                ],
-                "constraints": [
-                  {
-                    "field": "selections",
-                    "scope": "parent",
-                    "value": 3,
-                    "percentValue": false,
-                    "shared": true,
-                    "includeChildSelections": false,
-                    "includeChildForces": false,
-                    "id": "e1ea-e87b-3059-b20b",
-                    "type": "max"
-                  }
-                ],
-                "id": "5bd5-bca3-6228-ef17",
-                "name": "Vertus Praetor (Hurricane Bolter)",
+                "name": "Vertus Praetor",
                 "hidden": false,
                 "collective": false,
                 "import": true,
@@ -13694,6 +13315,209 @@
             "import": true,
             "defaultSelectionEntryId": "6e14-a825-faf0-b220",
             "sortIndex": 2
+          },
+          {
+            "name": "Weapon",
+            "id": "163d-b8d4-b63d-afcf",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "defaultSelectionEntryId": "267-1ad2-6f36-20c1",
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "9a7e-887e-64b8-55cb"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "90e9-1efe-42ad-80a7"
+              }
+            ],
+            "selectionEntries": [
+              {
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "24\"",
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "$text": "2",
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "$text": "2+",
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "$text": "10",
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "$text": "-2",
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "$text": "D3+2",
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "$text": "-",
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ],
+                    "id": "6c0b-7636-6b86-c919",
+                    "name": "Salvo launcher",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "d690-c65d-3425-ad43"
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Twin-linked",
+                    "id": "af09-5cfb-15c4-0546",
+                    "hidden": false,
+                    "type": "rule",
+                    "targetId": "cf93-ad4d-2f08-a79d"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Modifications",
+                    "hidden": false,
+                    "id": "58d5-a64c-1103-ec2d",
+                    "type": "selectionEntryGroup",
+                    "targetId": "f9da-852a-d7f0-92e9",
+                    "flatten": false
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Salvo launcher",
+                "hidden": false,
+                "id": "267-1ad2-6f36-20c1",
+                "collective": true
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "6826-1f01-7929-d6f7"
+                  }
+                ],
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "18\"",
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "$text": "3",
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "$text": "2+",
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "$text": "5",
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "$text": "-1",
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "$text": "2",
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "$text": "Rapid Fire 3, Twin-linked",
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ],
+                    "id": "240c-c401-9cab-99eb",
+                    "name": "Hurricane Bolter",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons"
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Rapid Fire",
+                    "hidden": false,
+                    "type": "rule",
+                    "id": "9ad6-a280-b390-5ae7",
+                    "targetId": "c5c8-8b58-b8b6-7786"
+                  },
+                  {
+                    "name": "Twin-linked",
+                    "hidden": false,
+                    "type": "rule",
+                    "id": "47d9-d8e4-b6bb-bccc",
+                    "targetId": "cf93-ad4d-2f08-a79d"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Modifications",
+                    "hidden": false,
+                    "id": "089b-1be6-ea5f-32ab",
+                    "type": "selectionEntryGroup",
+                    "targetId": "f9da-852a-d7f0-92e9",
+                    "flatten": false
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Vertus hurricane bolter",
+                "hidden": false,
+                "id": "5b3c-81c3-2c57-53fa",
+                "collective": true
+              }
+            ]
           }
         ],
         "costs": [
@@ -13804,6 +13628,64 @@
         "import": true,
         "type": "unit",
         "modifiers": [
+          {
+            "type": "set",
+            "value": 330,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 3,
+                "field": "selections",
+                "scope": "918b-c9ed-7af7-74df",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "increment",
+            "value": 20,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "918b-c9ed-7af7-74df",
+                        "shared": true,
+                        "childName": "Custodian Wardens"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "type": "set",
             "value": 2,
@@ -14059,6 +13941,13 @@
             "hidden": false,
             "targetId": "9f28-4aea-2fe4-4239",
             "type": "profile"
+          },
+          {
+            "name": "Daughters of the Abyss",
+            "hidden": false,
+            "type": "rule",
+            "id": "3431-ffa8-6d25-0ad5",
+            "targetId": "767b-756e-0c62-8148"
           }
         ],
         "categoryLinks": [
@@ -14379,7 +14268,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "2",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
@@ -14404,7 +14293,7 @@
                             "typeId": "3254-9fe6-d824-513e"
                           },
                           {
-                            "$text": "Anti-Psyker 5+, Devastating Wounds",
+                            "$text": "Anti-Psyker 5+, Devastating Wounds: Psyker",
                             "name": "Keywords",
                             "typeId": "893f-9000-ccf7-648e"
                           }
@@ -14898,7 +14787,7 @@
             "modifiers": [
               {
                 "type": "append",
-                "value": "6\"",
+                "value": "7\"",
                 "field": "name"
               }
             ],
@@ -14921,6 +14810,13 @@
             "hidden": false,
             "targetId": "9f28-4aea-2fe4-4239",
             "type": "profile"
+          },
+          {
+            "name": "Daughters of the Abyss",
+            "hidden": false,
+            "type": "rule",
+            "id": "c543-ac2b-65b6-badb",
+            "targetId": "767b-756e-0c62-8148"
           }
         ],
         "categoryLinks": [
@@ -16426,13 +16322,13 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle, at the start of your Shooting phase, this unit can use this ability. If it does, until the end of the phase, ranged weapons equipped by models in this unit have the Devastating Wounds ability.",
+                "$text": "In your Shooting phase, you can use this ability. If you do, this unit’s ranged attacks have [DEVASTATING WOUNDS].",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
             "id": "85d7-f209-acae-3353",
-            "name": "Disintegration Beams",
+            "name": "Disintegration Beams (Once per battle, per unit)",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -16440,7 +16336,7 @@
           {
             "characteristics": [
               {
-                "$text": "In your Shooting phase, after this unit has shot, select one enemy unit (excluding MONSTERS and VEHICLES) hit by one or more of those attacks. Until the start of your next turn, while this unit is on the battlefield. that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the hit roll.",
+                "$text": "In your Shooting phase, after this unit has shot, you can select one enemy non-MONSTER/VEHICLE unit hit by those attacks. That unit is suppressed until the start of your next turn:\n■ While a unit is suppressed, that unit’s attacks have -1 to hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -16473,6 +16369,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "f507-e4c0-39c8-4c20",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -16502,6 +16405,13 @@
             "name": "Sagittarum Custodians",
             "hidden": false,
             "targetId": "48b1-935f-d394-5370",
+            "primary": false
+          },
+          {
+            "id": "9ecf-5bc7-ccee-6b01",
+            "name": "Trusted Sentinel",
+            "hidden": false,
+            "targetId": "aff5-a789-fc21-e6e2",
             "primary": false
           }
         ],
@@ -16537,32 +16447,32 @@
                   {
                     "name": "M",
                     "typeId": "e703-ecb6-5ce7-aec1",
-                    "$text": "6\""
+                    "$text": "8\""
                   },
                   {
                     "name": "T",
                     "typeId": "d29d-cf75-fc2d-34a4",
-                    "$text": "6"
+                    "$text": "7"
                   },
                   {
                     "name": "Sv",
                     "typeId": "450-a17e-9d5e-29da",
-                    "$text": ""
+                    "$text": "2+"
                   },
                   {
                     "name": "W",
                     "typeId": "750a-a2ec-90d3-21fe",
-                    "$text": "3"
+                    "$text": "5"
                   },
                   {
                     "name": "LD",
                     "typeId": "58d2-b879-49c7-43bc",
-                    "$text": "6+"
+                    "$text": "5+"
                   },
                   {
                     "name": "OC",
                     "typeId": "bef7-942a-1a23-59f8",
-                    "$text": "2"
+                    "$text": "3"
                   },
                   {
                     "name": "InSv",
@@ -16605,12 +16515,12 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "5",
+                        "$text": "7",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "-1",
+                        "$text": "-2",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
@@ -16697,7 +16607,7 @@
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "5",
+                        "$text": "6",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
@@ -19957,7 +19867,7 @@
             "modifiers": [
               {
                 "type": "append",
-                "value": 1,
+                "value": "D3",
                 "field": "name"
               }
             ],
@@ -19973,6 +19883,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "df10-5dd8-4e34-cecc",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -20671,7 +20588,7 @@
             "modifiers": [
               {
                 "type": "append",
-                "value": 1,
+                "value": "D3",
                 "field": "name"
               }
             ],
@@ -20687,6 +20604,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "6186-e7b4-fc21-2e6a",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -21665,7 +21589,7 @@
             "modifiers": [
               {
                 "type": "append",
-                "value": "D3",
+                "value": "1",
                 "field": "name"
               }
             ],
@@ -21681,6 +21605,20 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Deep Strike",
+            "hidden": false,
+            "type": "rule",
+            "id": "d969-a10f-bc1b-08a8",
+            "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "ba9e-7b8b-b05d-2bb3",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -22264,6 +22202,20 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Deep Strike",
+            "hidden": false,
+            "type": "rule",
+            "id": "9296-2a8a-51e6-9d21",
+            "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "e06b-678b-1cb9-9082",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -22839,13 +22791,13 @@
           {
             "characteristics": [
               {
-                "$text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+                "$text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
             "id": "c0e2-de2c-19fb-6a94",
-            "name": "Damaged: 1-4 wounds remaining",
+            "name": "Damaged: 1-5 Wounds Remaining",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -22893,6 +22845,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "469f-5ee2-c1cb-3280",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -23791,13 +23750,13 @@
           {
             "characteristics": [
               {
-                "$text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+                "$text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
             "id": "d4ab-7165-234f-e7fc",
-            "name": "Damaged: 1-5 wounds remaining",
+            "name": "Damaged: 1-6 Wounds Remaining",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -23873,6 +23832,20 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Deep Strike",
+            "hidden": false,
+            "type": "rule",
+            "id": "6194-a688-2779-c7df",
+            "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "501b-bc50-0d5a-63ca",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -24509,6 +24482,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "eec5-5f54-9c03-c305"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "eb9a-1f1c-72d6-b2db",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -25300,7 +25280,7 @@
               }
             ],
             "id": "24b5-43b5-1537-2bd2",
-            "name": "Infernus Firebomb",
+            "name": "Infernus Firebombs",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -25355,6 +25335,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "1bc9-8156-03cb-2a62",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -30336,6 +30323,20 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Deep Strike",
+            "hidden": false,
+            "type": "rule",
+            "id": "a9d6-7719-c392-a12b",
+            "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "515a-bc35-b306-be21",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -31169,6 +31170,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "7e39-15d8-6eed-f617",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -31789,6 +31797,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "62c5-328c-0225-ac5d",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -32470,6 +32485,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "99a6-a194-c096-8d35",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -32987,7 +33009,52 @@
         "name": "Sentinel Guard Sodality",
         "collective": false,
         "import": true,
-        "type": "unit"
+        "type": "unit",
+        "selectionEntries": [
+          {
+            "id": "32e9-0deb-a2c1-48a0",
+            "name": "Vexilla",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "dfea-af5e-4c6e-fb1a"
+              }
+            ],
+            "infoLinks": [
+              {
+                "id": "53cf-2e34-66c1-c258",
+                "name": "Vexilla",
+                "hidden": false,
+                "targetId": "ac43-e2b3-63cb-ecb2",
+                "type": "profile"
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "bef7-942a-1a23-59f8",
+                "scope": "unit",
+                "affects": "self.entries.recursive.profiles.Unit"
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ]
+          }
+        ]
       },
       {
         "type": "upgrade",
@@ -33338,6 +33405,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "1d0d-0dd5-2428-44ec",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -34058,6 +34132,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "a367-f6aa-673a-e23f",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -34830,6 +34911,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "4af4-f2c0-c42a-3f62",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -35507,6 +35595,13 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "21d0-8502-acd3-4a90",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -36323,6 +36418,20 @@
             "hidden": false,
             "type": "infoGroup",
             "targetId": "1cd2-aeaf-6c00-ec0"
+          },
+          {
+            "name": "Deep Strike",
+            "hidden": false,
+            "type": "rule",
+            "id": "70b8-4bf2-c7fd-ff30",
+            "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Aegis of the Emperor",
+            "hidden": false,
+            "type": "rule",
+            "id": "01cd-a962-e7d5-0c34",
+            "targetId": "66bc-a5d0-8364-e313"
           }
         ],
         "categoryLinks": [
@@ -52243,6 +52352,24 @@
         "id": "e348-7090-3aff-ee2c",
         "name": "Martial Ka'tah",
         "hidden": false
+      },
+      {
+        "id": "66bc-a5d0-8364-e313",
+        "name": "Aegis of the Emperor",
+        "hidden": false,
+        "description": "Friendly Adeptus Custodes units with this ability have Feel No Pain 5+ against mortal wounds."
+      },
+      {
+        "id": "767b-756e-0c62-8148",
+        "name": "Daughters of the Abyss",
+        "hidden": false,
+        "description": "■ Friendly Anathema Psykana units with this ability have Feel No Pain 3+ against psychic attacks.\n■ Friendly ANATHEMA PSYKANA units with this ability have the following ability:\nPsychic Null (Aura): Friendly Adeptus Custodes units within 6\" of this unit have Feel No Pain 5+ against psychic attacks."
+      },
+      {
+        "id": "511e-6cd7-7ffb-285c",
+        "name": "Aquila Commander",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
       }
     ],
     "sharedProfiles": [
