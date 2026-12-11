@@ -1131,6 +1131,31 @@
         "id": "842c-2be9-4c31-4b27",
         "name": "Tantalus",
         "hidden": false
+      },
+      {
+        "id": "8279-e157-05b9-b1ef",
+        "name": "Exodite",
+        "hidden": false
+      },
+      {
+        "id": "4271-78ce-ea65-76a9",
+        "name": "Clanblade",
+        "hidden": false
+      },
+      {
+        "id": "d7af-c61e-0cc6-d756",
+        "name": "Stonesinger",
+        "hidden": false
+      },
+      {
+        "id": "564d-00e3-1afd-2abe",
+        "name": "Leystalker",
+        "hidden": false
+      },
+      {
+        "id": "205e-d5d5-0743-f478",
+        "name": "Dragon Knights",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
@@ -43091,97 +43116,6 @@
         "type": "model",
         "associations": [
           {
-            "name": "Leading",
-            "id": "7468-4475-7c4f-b161",
-            "action": "group",
-            "childId": "unit",
-            "childName": "unit",
-            "includeChildSelections": true,
-            "label": "Leader",
-            "max": 1,
-            "min": 0,
-            "scope": "force",
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "758b-bfd2-96ed-52b",
-                    "childName": "Corsair Reaver Band [Legends]",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "cc68-ad19-7285-7a11",
-                    "childName": "Corsair Voidreavers",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "cbb7-6669-a014-36fe",
-                    "childName": "Corsair Voidscarred",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "e78a-4442-4ed2-66bf",
-                    "childName": "Guardian Defenders",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "5452-c4a7-59fb-f05c",
-                    "childName": "Storm Guardians",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "5bf7-f905-8fab-43b4",
-                    "childName": "Ynnari Incubi",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "807b-0b72-5908-a3d4",
-                    "childName": "Ynnari Kabalite Warriors",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "36fd-7c3f-b728-c5d4",
-                    "childName": "Ynnari Wyches",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "name": "Supporting",
             "id": "5ee4-fa0e-1815-aa1e",
             "action": "group",
@@ -59912,8 +59846,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "b221-43a3-8bee-117c",
-                    "childName": "Court of the Archon [Legends]",
+                    "childId": "76ab-197c-bd41-181b",
+                    "childName": "Hand of the Archon",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -59932,6 +59866,15 @@
                   {
                     "childId": "d20b-783-ccf6-b29d",
                     "childName": "Kabalite Warriors",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b221-43a3-8bee-117c",
+                    "childName": "Court of the Archon [Legends]",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -125533,6 +125476,15 @@
                 "type": "or",
                 "conditions": [
                   {
+                    "childId": "76ab-197c-bd41-181b",
+                    "childName": "Hand of the Archon",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "1529-793d-481b-82bf",
                     "childName": "Incubi",
                     "field": "selections",
@@ -127743,7 +127695,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -127781,7 +127733,7 @@
             "value": 0
           }
         ],
-        "type": "upgrade",
+        "type": "unit",
         "import": true,
         "name": "Hand of the Archon",
         "hidden": false,
@@ -138441,6 +138393,2984 @@
                 "includeChildForces": true
               }
             ]
+          }
+        ]
+      },
+      {
+        "type": "model",
+        "import": true,
+        "name": "Clanblade",
+        "hidden": false,
+        "id": "3095-f92f-0e7e-3658",
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "name": "M",
+                "typeId": "e703-ecb6-5ce7-aec1",
+                "$text": "10\""
+              },
+              {
+                "name": "T",
+                "typeId": "d29d-cf75-fc2d-34a4",
+                "$text": "5"
+              },
+              {
+                "name": "Sv",
+                "typeId": "450-a17e-9d5e-29da",
+                "$text": "4+"
+              },
+              {
+                "name": "W",
+                "typeId": "750a-a2ec-90d3-21fe",
+                "$text": "4"
+              },
+              {
+                "name": "LD",
+                "typeId": "58d2-b879-49c7-43bc",
+                "$text": "6+"
+              },
+              {
+                "name": "OC",
+                "typeId": "bef7-942a-1a23-59f8",
+                "$text": "2"
+              },
+              {
+                "name": "InSv",
+                "typeId": "55a7-5b54-c60d-11dc",
+                "$text": "-"
+              }
+            ],
+            "id": "a6a5-71d0-b2fd-d8b5",
+            "name": "Clanblade",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This unit's melee attacks have [Sustained Hits 1]."
+              }
+            ],
+            "id": "315e-aede-384e-3494",
+            "name": "Blade of the Clans",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "When an enemy unit engaged with this unit is selected to make a fall-back move, that enemy unit must use the desperate escape mode. If that enemy unit is battle-shocked, -1 from those hazard rolls."
+              }
+            ],
+            "id": "30dc-9f5b-1691-75d0",
+            "name": "Cornered Prey",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model can be attached to the following units:\n■ Dragon Knights"
+              }
+            ],
+            "id": "2829-8301-e92d-84ce",
+            "name": "Leader",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Leader",
+            "hidden": false,
+            "type": "rule",
+            "id": "8a8b-0fb7-d3c6-1eff",
+            "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Battle Focus",
+            "hidden": false,
+            "type": "rule",
+            "id": "e4a8-b1a6-21a9-a6ee",
+            "targetId": "c324-e193-e23c-7d2e"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Character",
+            "hidden": false,
+            "id": "229c-4209-8299-437b",
+            "targetId": "9cfd-1c32-585f-7d5c",
+            "primary": true
+          },
+          {
+            "id": "022e-3c9b-b0d5-5bcc",
+            "name": "Faction: Asuryani",
+            "hidden": false,
+            "targetId": "4378-1827-4988-be4e",
+            "primary": false
+          },
+          {
+            "targetId": "e035-51fc-813a-1313",
+            "id": "951e-0efc-3386-fcfc",
+            "primary": false,
+            "name": "Aeldari"
+          },
+          {
+            "targetId": "9032-f917-9bc5-fd47",
+            "id": "5fed-dad7-43fe-e8c8",
+            "primary": false,
+            "name": "Ynnari"
+          },
+          {
+            "name": "Exodite",
+            "hidden": false,
+            "id": "065a-e176-5251-e99d",
+            "targetId": "8279-e157-05b9-b1ef",
+            "primary": false
+          },
+          {
+            "name": "Mobile",
+            "hidden": false,
+            "id": "d583-4091-3ca6-f7aa",
+            "targetId": "355c-0ee6-3cde-6c71",
+            "primary": false
+          },
+          {
+            "name": "Mounted",
+            "hidden": false,
+            "id": "c5b9-86d9-270f-fd49",
+            "targetId": "14a0-40c9-2748-ae6e",
+            "primary": false
+          },
+          {
+            "name": "Clanblade",
+            "hidden": false,
+            "id": "8cac-6ec1-cac9-06d6",
+            "targetId": "4271-78ce-ea65-76a9",
+            "primary": false
+          }
+        ],
+        "selectionEntries": [
+          {
+            "type": "upgrade",
+            "import": true,
+            "name": "Solar Carbine",
+            "hidden": false,
+            "collective": false,
+            "id": "c0ba-0458-617d-28ec",
+            "profiles": [
+              {
+                "characteristics": [
+                  {
+                    "$text": "18\"",
+                    "name": "Range",
+                    "typeId": "9896-9419-16a1-92fc"
+                  },
+                  {
+                    "$text": "2",
+                    "name": "A",
+                    "typeId": "3bb-c35f-f54-fb08"
+                  },
+                  {
+                    "$text": "3+",
+                    "name": "BS",
+                    "typeId": "94d-8a98-cf90-183e"
+                  },
+                  {
+                    "$text": "4",
+                    "name": "S",
+                    "typeId": "2229-f494-25db-c5d3"
+                  },
+                  {
+                    "$text": "0",
+                    "name": "AP",
+                    "typeId": "9ead-8a10-520-de15"
+                  },
+                  {
+                    "$text": "1",
+                    "name": "D",
+                    "typeId": "a354-c1c8-a745-f9e3"
+                  },
+                  {
+                    "$text": "Rapid Fire 2",
+                    "name": "Keywords",
+                    "typeId": "7f1b-8591-2fcf-d01c"
+                  }
+                ],
+                "id": "8c2f-457d-9b71-f130",
+                "name": "Solar Carbine",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons"
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "infoLinks": [
+              {
+                "name": "Rapid Fire",
+                "hidden": false,
+                "type": "rule",
+                "id": "8671-fcc1-fcfd-d753",
+                "targetId": "c5c8-8b58-b8b6-7786"
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "f042-20d8-ddf1-193f"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "b755-2fd6-bd10-b7b9"
+              }
+            ]
+          },
+          {
+            "type": "upgrade",
+            "import": true,
+            "name": "Drakesteed Fangs and Talons",
+            "hidden": false,
+            "collective": false,
+            "id": "195a-3760-a031-a7b0",
+            "profiles": [
+              {
+                "characteristics": [
+                  {
+                    "$text": "Melee",
+                    "name": "Range",
+                    "typeId": "914c-b413-91e3-a132"
+                  },
+                  {
+                    "$text": "3",
+                    "name": "A",
+                    "typeId": "2337-daa1-6682-b110"
+                  },
+                  {
+                    "$text": "3+",
+                    "name": "WS",
+                    "typeId": "95d1-95f-45b4-11d6"
+                  },
+                  {
+                    "$text": "5",
+                    "name": "S",
+                    "typeId": "ab33-d393-96ce-ccba"
+                  },
+                  {
+                    "$text": "-1",
+                    "name": "AP",
+                    "typeId": "41a0-1301-112a-e2f2"
+                  },
+                  {
+                    "$text": "1",
+                    "name": "D",
+                    "typeId": "3254-9fe6-d824-513e"
+                  },
+                  {
+                    "$text": "Extra Attacks",
+                    "name": "Keywords",
+                    "typeId": "893f-9000-ccf7-648e"
+                  }
+                ],
+                "id": "29dd-270f-20d4-3b77",
+                "name": "Drakesteed Fangs and Talons",
+                "hidden": false,
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons"
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "infoLinks": [
+              {
+                "name": "Extra Attacks",
+                "hidden": false,
+                "type": "rule",
+                "id": "0700-b6d5-5d11-eba0",
+                "targetId": "115b-79dc-f723-d761"
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "0a09-eac9-1ffc-3adb"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "c516-d056-1c45-e2ee"
+              }
+            ]
+          },
+          {
+            "type": "upgrade",
+            "import": true,
+            "name": "Moonblades",
+            "hidden": false,
+            "collective": false,
+            "id": "d429-3414-2602-e657",
+            "profiles": [
+              {
+                "characteristics": [
+                  {
+                    "$text": "Melee",
+                    "name": "Range",
+                    "typeId": "914c-b413-91e3-a132"
+                  },
+                  {
+                    "$text": "5",
+                    "name": "A",
+                    "typeId": "2337-daa1-6682-b110"
+                  },
+                  {
+                    "$text": "2+",
+                    "name": "WS",
+                    "typeId": "95d1-95f-45b4-11d6"
+                  },
+                  {
+                    "$text": "4",
+                    "name": "S",
+                    "typeId": "ab33-d393-96ce-ccba"
+                  },
+                  {
+                    "$text": "-2",
+                    "name": "AP",
+                    "typeId": "41a0-1301-112a-e2f2"
+                  },
+                  {
+                    "$text": "2",
+                    "name": "D",
+                    "typeId": "3254-9fe6-d824-513e"
+                  },
+                  {
+                    "$text": "Lethal Hits, Twin-linked",
+                    "name": "Keywords",
+                    "typeId": "893f-9000-ccf7-648e"
+                  }
+                ],
+                "id": "858e-fa49-3010-cae1",
+                "name": "Moonblades",
+                "hidden": false,
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons"
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "infoLinks": [
+              {
+                "name": "Lethal Hits",
+                "hidden": false,
+                "type": "rule",
+                "id": "6cc5-49e2-60fb-62f5",
+                "targetId": "d1d1-611e-5191-1095"
+              },
+              {
+                "name": "Twin-linked",
+                "hidden": false,
+                "type": "rule",
+                "id": "0ad6-78f3-56ff-b985",
+                "targetId": "cf93-ad4d-2f08-a79d"
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "86a1-b73d-809c-1dbd"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "6716-5d0c-95e6-aab5"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "id": "a5e2-8408-d5aa-b41c",
+            "name": "Warlord",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "targetId": "3f04-19ab-bfb0-6c67",
+            "type": "selectionEntry",
+            "sortIndex": 2
+          },
+          {
+            "import": true,
+            "name": "Crusade",
+            "hidden": false,
+            "id": "2232-afff-c0f9-2160",
+            "type": "selectionEntryGroup",
+            "targetId": "eef3-eae9-ce7c-7765",
+            "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Enhancements",
+            "hidden": false,
+            "id": "4dd1-d3ae-4839-22bc",
+            "type": "selectionEntryGroup",
+            "targetId": "4e2c-4ba5-749f-745a",
+            "sortIndex": 3
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "pa18-bb21-6aff-86bd",
+            "type": "selectionEntryGroup",
+            "targetId": "paaa-8856-a358-91fb",
+            "sortIndex": 4
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 70
+          },
+          {
+            "name": "Crusade Points",
+            "typeId": "b03b-c239-15a5-da55",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Battle Honours",
+            "typeId": "75bb-ded1-c86d-bdf0",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Experience",
+            "typeId": "a623-fe74-1d33-cddf",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Weapon Modifications",
+            "typeId": "716d-91b7-d55a-1022",
+            "value": 0
+          },
+          {
+            "name": "Blackstone Fragments",
+            "typeId": "ac6b-ced3-9b5e-9a6e",
+            "value": 0
+          },
+          {
+            "name": "Detachment Points",
+            "typeId": "82ae-1066-5107-6ae0",
+            "value": 0
+          },
+          {
+            "name": "Enhancements",
+            "typeId": "f759-1bc4-cb3a-f0d2",
+            "value": 0
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "8ae3-86e6-9a75-4ac0",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 6,
+            "field": "75bb-ded1-c86d-bdf0",
+            "scope": "self",
+            "shared": true,
+            "id": "3281-0067-a165-b033",
+            "includeChildSelections": false
+          },
+          {
+            "type": "max",
+            "value": 0,
+            "field": "716d-91b7-d55a-1022",
+            "scope": "self",
+            "shared": true,
+            "id": "9c5a-cf62-4b75-8ab0",
+            "includeChildSelections": true
+          },
+          {
+            "type": "min",
+            "value": 0,
+            "field": "716d-91b7-d55a-1022",
+            "scope": "self",
+            "shared": true,
+            "id": "3dd1-3941-1d0b-33fb",
+            "includeChildSelections": true
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "3383-201d-11d7-048a",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "fd9a-239c-bf33-e041",
+                    "childName": "Dragon Knights",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "model",
+        "import": true,
+        "name": "Stonesinger",
+        "hidden": false,
+        "id": "1afe-df10-01f7-2bb2",
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "name": "M",
+                "typeId": "e703-ecb6-5ce7-aec1",
+                "$text": "10\""
+              },
+              {
+                "name": "T",
+                "typeId": "d29d-cf75-fc2d-34a4",
+                "$text": "5"
+              },
+              {
+                "name": "Sv",
+                "typeId": "450-a17e-9d5e-29da",
+                "$text": "4+"
+              },
+              {
+                "name": "W",
+                "typeId": "750a-a2ec-90d3-21fe",
+                "$text": "4"
+              },
+              {
+                "name": "LD",
+                "typeId": "58d2-b879-49c7-43bc",
+                "$text": "7+"
+              },
+              {
+                "name": "OC",
+                "typeId": "bef7-942a-1a23-59f8",
+                "$text": "2"
+              },
+              {
+                "name": "InSv",
+                "typeId": "55a7-5b54-c60d-11dc",
+                "$text": "-"
+              }
+            ],
+            "id": "f2b8-b26f-e409-8cb5",
+            "name": "Stonesinger",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "At the end of your Fight phase, if this unit is not battle-shocked, you can use this ability. If you do, roll one D6:\n■ On a 1, this unit is battle-shocked.\n■ Select one visible enemy MONSTER/VEHICLE unit (excluding TITANIC units) within 18\" of this unit. That enemy unit is ensnared until the start of your next turn:\n■ While a unit is ensnared, that unit has -2\" M and cannot be pinned."
+              }
+            ],
+            "id": "f43d-dd32-7abb-0db2",
+            "name": "Elemental Ensnarement",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model can be attached to the following units:\n■ Dragon Knights"
+              }
+            ],
+            "id": "119e-dfb7-a367-0968",
+            "name": "Support",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Support",
+            "hidden": false,
+            "type": "rule",
+            "id": "2125-2811-7342-fc87",
+            "targetId": "3342-2180-9c5d-925f"
+          },
+          {
+            "name": "Battle Focus",
+            "hidden": false,
+            "type": "rule",
+            "id": "56fa-363c-c1af-d497",
+            "targetId": "c324-e193-e23c-7d2e"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Character",
+            "hidden": false,
+            "id": "7733-e8ec-fdb5-d451",
+            "targetId": "9cfd-1c32-585f-7d5c",
+            "primary": true
+          },
+          {
+            "id": "a16b-b654-2808-a189",
+            "name": "Faction: Asuryani",
+            "hidden": false,
+            "targetId": "4378-1827-4988-be4e",
+            "primary": false
+          },
+          {
+            "targetId": "e035-51fc-813a-1313",
+            "id": "0cd9-b288-0448-ca1c",
+            "primary": false,
+            "name": "Aeldari"
+          },
+          {
+            "targetId": "9032-f917-9bc5-fd47",
+            "id": "646b-c355-898d-f420",
+            "primary": false,
+            "name": "Ynnari"
+          },
+          {
+            "name": "Exodite",
+            "hidden": false,
+            "id": "2f0e-b329-7333-2131",
+            "targetId": "8279-e157-05b9-b1ef",
+            "primary": false
+          },
+          {
+            "name": "Mounted",
+            "hidden": false,
+            "id": "1135-f2cf-f304-369b",
+            "targetId": "14a0-40c9-2748-ae6e",
+            "primary": false
+          },
+          {
+            "name": "Mobile",
+            "hidden": false,
+            "id": "f8b6-22c0-7cd2-e0d0",
+            "targetId": "355c-0ee6-3cde-6c71",
+            "primary": false
+          },
+          {
+            "name": "Psyker",
+            "hidden": false,
+            "id": "3621-8231-83ad-150c",
+            "targetId": "13bf-2bee-3ae0-b414",
+            "primary": false
+          },
+          {
+            "name": "Stonesinger",
+            "hidden": false,
+            "id": "580f-5f10-c06a-acf5",
+            "targetId": "d7af-c61e-0cc6-d756",
+            "primary": false
+          }
+        ],
+        "selectionEntries": [
+          {
+            "type": "upgrade",
+            "import": true,
+            "name": "Song of Waning",
+            "hidden": false,
+            "collective": false,
+            "id": "776a-e6d9-9537-8da9",
+            "profiles": [
+              {
+                "characteristics": [
+                  {
+                    "$text": "24\"",
+                    "name": "Range",
+                    "typeId": "9896-9419-16a1-92fc"
+                  },
+                  {
+                    "$text": "3",
+                    "name": "A",
+                    "typeId": "3bb-c35f-f54-fb08"
+                  },
+                  {
+                    "$text": "3+",
+                    "name": "BS",
+                    "typeId": "94d-8a98-cf90-183e"
+                  },
+                  {
+                    "$text": "4",
+                    "name": "S",
+                    "typeId": "2229-f494-25db-c5d3"
+                  },
+                  {
+                    "$text": "-2",
+                    "name": "AP",
+                    "typeId": "9ead-8a10-520-de15"
+                  },
+                  {
+                    "$text": "3",
+                    "name": "D",
+                    "typeId": "a354-c1c8-a745-f9e3"
+                  },
+                  {
+                    "$text": "Anti-Monster/Vehicle 3+, Psychic",
+                    "name": "Keywords",
+                    "typeId": "7f1b-8591-2fcf-d01c"
+                  }
+                ],
+                "id": "505a-ca1f-637f-a50f",
+                "name": "Song of Waning",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons"
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "infoLinks": [
+              {
+                "name": "Anti",
+                "hidden": false,
+                "type": "rule",
+                "id": "4cef-2455-9a9c-4736",
+                "targetId": "4111-82e3-9444-e942"
+              },
+              {
+                "name": "Psychic",
+                "hidden": false,
+                "type": "rule",
+                "id": "5c94-1b5e-3da8-7c4a",
+                "targetId": "e9c4-2bb8-12ee-cd1b"
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "b112-361d-6fac-d988"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "c296-7d24-2c79-5a7e"
+              }
+            ]
+          },
+          {
+            "type": "upgrade",
+            "import": true,
+            "name": "Solar Carbine",
+            "hidden": false,
+            "collective": false,
+            "id": "aed3-6d28-1821-1e13",
+            "profiles": [
+              {
+                "characteristics": [
+                  {
+                    "$text": "18\"",
+                    "name": "Range",
+                    "typeId": "9896-9419-16a1-92fc"
+                  },
+                  {
+                    "$text": "2",
+                    "name": "A",
+                    "typeId": "3bb-c35f-f54-fb08"
+                  },
+                  {
+                    "$text": "3+",
+                    "name": "BS",
+                    "typeId": "94d-8a98-cf90-183e"
+                  },
+                  {
+                    "$text": "4",
+                    "name": "S",
+                    "typeId": "2229-f494-25db-c5d3"
+                  },
+                  {
+                    "$text": "0",
+                    "name": "AP",
+                    "typeId": "9ead-8a10-520-de15"
+                  },
+                  {
+                    "$text": "1",
+                    "name": "D",
+                    "typeId": "a354-c1c8-a745-f9e3"
+                  },
+                  {
+                    "$text": "Rapid Fire 2",
+                    "name": "Keywords",
+                    "typeId": "7f1b-8591-2fcf-d01c"
+                  }
+                ],
+                "id": "2abb-7d9c-6a9d-2886",
+                "name": "Solar Carbine",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons"
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "infoLinks": [
+              {
+                "name": "Rapid Fire",
+                "hidden": false,
+                "type": "rule",
+                "id": "a73b-286e-c4b2-121a",
+                "targetId": "c5c8-8b58-b8b6-7786"
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "48a4-cfc9-667f-39b8"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "3d87-bc6e-a104-81f9"
+              }
+            ]
+          },
+          {
+            "type": "upgrade",
+            "import": true,
+            "name": "Venomcrest Spit",
+            "hidden": false,
+            "collective": false,
+            "id": "3fd9-6ec1-e9de-60db",
+            "profiles": [
+              {
+                "characteristics": [
+                  {
+                    "$text": "12\"",
+                    "name": "Range",
+                    "typeId": "9896-9419-16a1-92fc"
+                  },
+                  {
+                    "$text": "3",
+                    "name": "A",
+                    "typeId": "3bb-c35f-f54-fb08"
+                  },
+                  {
+                    "$text": "N/A",
+                    "name": "BS",
+                    "typeId": "94d-8a98-cf90-183e"
+                  },
+                  {
+                    "$text": "3",
+                    "name": "S",
+                    "typeId": "2229-f494-25db-c5d3"
+                  },
+                  {
+                    "$text": "-2",
+                    "name": "AP",
+                    "typeId": "9ead-8a10-520-de15"
+                  },
+                  {
+                    "$text": "2",
+                    "name": "D",
+                    "typeId": "a354-c1c8-a745-f9e3"
+                  },
+                  {
+                    "$text": "Anti-Non-Monster/Vehicle 3+, Blast 1, Torrent",
+                    "name": "Keywords",
+                    "typeId": "7f1b-8591-2fcf-d01c"
+                  }
+                ],
+                "id": "7375-7c60-f948-c6ea",
+                "name": "Venomcrest Spit",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons"
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "infoLinks": [
+              {
+                "name": "Blast",
+                "hidden": false,
+                "type": "rule",
+                "id": "1ee7-440d-5b9c-1a60",
+                "targetId": "6c1f-1cf7-ff25-c99e"
+              },
+              {
+                "name": "Torrent",
+                "hidden": false,
+                "type": "rule",
+                "id": "5763-167e-6e4f-9ce8",
+                "targetId": "5edf-d619-23e0-9b56"
+              },
+              {
+                "name": "Anti",
+                "hidden": false,
+                "type": "rule",
+                "id": "bba4-4310-ecd3-663f",
+                "targetId": "4111-82e3-9444-e942"
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "4519-6537-ff8d-9d69"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "186a-f049-d3b1-7be0"
+              }
+            ]
+          },
+          {
+            "type": "upgrade",
+            "import": true,
+            "name": "Drakesteed Fangs and Talons",
+            "hidden": false,
+            "collective": false,
+            "id": "9150-6e63-bf94-1f13",
+            "profiles": [
+              {
+                "characteristics": [
+                  {
+                    "$text": "Melee",
+                    "name": "Range",
+                    "typeId": "914c-b413-91e3-a132"
+                  },
+                  {
+                    "$text": "3",
+                    "name": "A",
+                    "typeId": "2337-daa1-6682-b110"
+                  },
+                  {
+                    "$text": "3+",
+                    "name": "WS",
+                    "typeId": "95d1-95f-45b4-11d6"
+                  },
+                  {
+                    "$text": "5",
+                    "name": "S",
+                    "typeId": "ab33-d393-96ce-ccba"
+                  },
+                  {
+                    "$text": "-1",
+                    "name": "AP",
+                    "typeId": "41a0-1301-112a-e2f2"
+                  },
+                  {
+                    "$text": "1",
+                    "name": "D",
+                    "typeId": "3254-9fe6-d824-513e"
+                  },
+                  {
+                    "$text": "Extra Attacks",
+                    "name": "Keywords",
+                    "typeId": "893f-9000-ccf7-648e"
+                  }
+                ],
+                "id": "26db-91ab-bdef-0b89",
+                "name": "Drakesteed Fangs and Talons",
+                "hidden": false,
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons"
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "infoLinks": [
+              {
+                "name": "Extra Attacks",
+                "hidden": false,
+                "type": "rule",
+                "id": "baee-f71e-88ba-e528",
+                "targetId": "115b-79dc-f723-d761"
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "e1cf-1283-beea-cd8e"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "0655-ce45-b5b8-af09"
+              }
+            ]
+          },
+          {
+            "type": "upgrade",
+            "import": true,
+            "name": "Stone Stave",
+            "hidden": false,
+            "collective": false,
+            "id": "4cbf-29dd-3b5e-ef68",
+            "profiles": [
+              {
+                "characteristics": [
+                  {
+                    "$text": "Melee",
+                    "name": "Range",
+                    "typeId": "914c-b413-91e3-a132"
+                  },
+                  {
+                    "$text": "3",
+                    "name": "A",
+                    "typeId": "2337-daa1-6682-b110"
+                  },
+                  {
+                    "$text": "3+",
+                    "name": "WS",
+                    "typeId": "95d1-95f-45b4-11d6"
+                  },
+                  {
+                    "$text": "3",
+                    "name": "S",
+                    "typeId": "ab33-d393-96ce-ccba"
+                  },
+                  {
+                    "$text": "-1",
+                    "name": "AP",
+                    "typeId": "41a0-1301-112a-e2f2"
+                  },
+                  {
+                    "$text": "2",
+                    "name": "D",
+                    "typeId": "3254-9fe6-d824-513e"
+                  },
+                  {
+                    "$text": "Anti-Non-Monster/Vehicle 2+, Psychic",
+                    "name": "Keywords",
+                    "typeId": "893f-9000-ccf7-648e"
+                  }
+                ],
+                "id": "d297-76dc-ec26-c0e7",
+                "name": "Stone Stave",
+                "hidden": false,
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons"
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "infoLinks": [
+              {
+                "name": "Anti",
+                "hidden": false,
+                "type": "rule",
+                "id": "48bc-01bc-d80c-a620",
+                "targetId": "4111-82e3-9444-e942"
+              },
+              {
+                "name": "Psychic",
+                "hidden": false,
+                "type": "rule",
+                "id": "9b98-3cb1-40f5-cfb5",
+                "targetId": "e9c4-2bb8-12ee-cd1b"
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "8120-4e35-2a58-1112"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "f59a-a0e6-97d9-61da"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "id": "1708-8f7e-a202-6473",
+            "name": "Warlord",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "targetId": "3f04-19ab-bfb0-6c67",
+            "type": "selectionEntry",
+            "sortIndex": 2
+          },
+          {
+            "import": true,
+            "name": "Crusade",
+            "hidden": false,
+            "id": "36d6-0234-0190-32b9",
+            "type": "selectionEntryGroup",
+            "targetId": "eef3-eae9-ce7c-7765",
+            "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Enhancements",
+            "hidden": false,
+            "id": "bc29-8da5-e2e8-8d3a",
+            "type": "selectionEntryGroup",
+            "targetId": "4e2c-4ba5-749f-745a",
+            "sortIndex": 3
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "pa18-bb21-6aff-86bd",
+            "type": "selectionEntryGroup",
+            "targetId": "paaa-8856-a358-91fb",
+            "sortIndex": 4
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 55
+          },
+          {
+            "name": "Crusade Points",
+            "typeId": "b03b-c239-15a5-da55",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Battle Honours",
+            "typeId": "75bb-ded1-c86d-bdf0",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Experience",
+            "typeId": "a623-fe74-1d33-cddf",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Weapon Modifications",
+            "typeId": "716d-91b7-d55a-1022",
+            "value": 0
+          },
+          {
+            "name": "Blackstone Fragments",
+            "typeId": "ac6b-ced3-9b5e-9a6e",
+            "value": 0
+          },
+          {
+            "name": "Detachment Points",
+            "typeId": "82ae-1066-5107-6ae0",
+            "value": 0
+          },
+          {
+            "name": "Enhancements",
+            "typeId": "f759-1bc4-cb3a-f0d2",
+            "value": 0
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "2304-f53e-f8f0-ec43",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 6,
+            "field": "75bb-ded1-c86d-bdf0",
+            "scope": "self",
+            "shared": true,
+            "id": "d7b0-83b8-7925-9700",
+            "includeChildSelections": false
+          },
+          {
+            "type": "max",
+            "value": 0,
+            "field": "716d-91b7-d55a-1022",
+            "scope": "self",
+            "shared": true,
+            "id": "08c7-affe-561b-df8b",
+            "includeChildSelections": true
+          },
+          {
+            "type": "min",
+            "value": 0,
+            "field": "716d-91b7-d55a-1022",
+            "scope": "self",
+            "shared": true,
+            "id": "33cf-0f95-b0cb-60ad",
+            "includeChildSelections": true
+          }
+        ],
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "c188-402f-9f00-7d63",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "fd9a-239c-bf33-e041",
+                    "childName": "Dragon Knights",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "model",
+        "import": true,
+        "name": "Leystalker",
+        "hidden": false,
+        "id": "29a3-514e-058d-8d6b",
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "name": "M",
+                "typeId": "e703-ecb6-5ce7-aec1",
+                "$text": "10\""
+              },
+              {
+                "name": "T",
+                "typeId": "d29d-cf75-fc2d-34a4",
+                "$text": "5"
+              },
+              {
+                "name": "Sv",
+                "typeId": "450-a17e-9d5e-29da",
+                "$text": "4+"
+              },
+              {
+                "name": "W",
+                "typeId": "750a-a2ec-90d3-21fe",
+                "$text": "4"
+              },
+              {
+                "name": "LD",
+                "typeId": "58d2-b879-49c7-43bc",
+                "$text": "7+"
+              },
+              {
+                "name": "OC",
+                "typeId": "bef7-942a-1a23-59f8",
+                "$text": "2"
+              },
+              {
+                "name": "InSv",
+                "typeId": "55a7-5b54-c60d-11dc",
+                "$text": "-"
+              }
+            ],
+            "id": "2559-5d1e-644a-5056",
+            "name": "Leystalker",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Shooting phase, when this unit has shot, select one enemy unit (excluding MONSTER/VEHICLE units) hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll."
+              }
+            ],
+            "id": "739e-9b6c-b6f1-a903",
+            "name": "Panicked Quarry",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "When an enemy unit ends a move within 8\" of this unit, if this unit is unengaged or if that enemy unit ended that move engaged with this unit, you can use this ability. If you do, roll one D6:\n■ On a 3+, that enemy unit suffers 1 mortal wound.\n\nPlace one Drakolithe token next to the unit for each Drakolithe the unit is equipped with, removing one each time this ability is used."
+              }
+            ],
+            "id": "28f5-4690-657d-ea37",
+            "name": "Drakolithe (Once per battle, per token)",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Lone Operative",
+            "hidden": false,
+            "type": "rule",
+            "id": "faf7-86f7-cc27-4926",
+            "targetId": "a8a0-8fe7-898-e0f3"
+          },
+          {
+            "name": "Scouts",
+            "hidden": false,
+            "type": "rule",
+            "id": "b36c-6c43-c761-0552",
+            "targetId": "ada6-bac1-ffe0-d6f7",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "9\"",
+                "field": "name"
+              }
+            ]
+          },
+          {
+            "name": "Stealth",
+            "hidden": false,
+            "type": "rule",
+            "id": "9526-2144-37b0-631e",
+            "targetId": "bec5-4288-34a6-ccfa"
+          },
+          {
+            "name": "Battle Focus",
+            "hidden": false,
+            "type": "rule",
+            "id": "296d-635d-261a-0911",
+            "targetId": "c324-e193-e23c-7d2e"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Character",
+            "hidden": false,
+            "id": "71a5-4afc-3ae5-2da7",
+            "targetId": "9cfd-1c32-585f-7d5c",
+            "primary": true
+          },
+          {
+            "id": "9543-a5b1-e11d-3401",
+            "name": "Faction: Asuryani",
+            "hidden": false,
+            "targetId": "4378-1827-4988-be4e",
+            "primary": false
+          },
+          {
+            "targetId": "e035-51fc-813a-1313",
+            "id": "8d65-8aa7-2de9-82ea",
+            "primary": false,
+            "name": "Aeldari"
+          },
+          {
+            "targetId": "9032-f917-9bc5-fd47",
+            "id": "9ef6-e2c0-3548-d4c6",
+            "primary": false,
+            "name": "Ynnari"
+          },
+          {
+            "name": "Mounted",
+            "hidden": false,
+            "id": "205c-be8c-305f-b00b",
+            "targetId": "14a0-40c9-2748-ae6e",
+            "primary": false
+          },
+          {
+            "name": "Exodite",
+            "hidden": false,
+            "id": "f2ea-0e9c-dc75-aed3",
+            "targetId": "8279-e157-05b9-b1ef",
+            "primary": false
+          },
+          {
+            "name": "Mobile",
+            "hidden": false,
+            "id": "8c99-20ba-7a33-7e9c",
+            "targetId": "355c-0ee6-3cde-6c71",
+            "primary": false
+          },
+          {
+            "name": "Leystalker",
+            "hidden": false,
+            "id": "e100-ee51-acb6-5833",
+            "targetId": "564d-00e3-1afd-2abe",
+            "primary": false
+          }
+        ],
+        "selectionEntries": [
+          {
+            "type": "upgrade",
+            "import": true,
+            "name": "Long Rifle",
+            "hidden": false,
+            "collective": false,
+            "id": "a634-0d73-5fe9-e3b3",
+            "profiles": [
+              {
+                "characteristics": [
+                  {
+                    "$text": "36\"",
+                    "name": "Range",
+                    "typeId": "9896-9419-16a1-92fc"
+                  },
+                  {
+                    "$text": "2",
+                    "name": "A",
+                    "typeId": "3bb-c35f-f54-fb08"
+                  },
+                  {
+                    "$text": "2+",
+                    "name": "BS",
+                    "typeId": "94d-8a98-cf90-183e"
+                  },
+                  {
+                    "$text": "6",
+                    "name": "S",
+                    "typeId": "2229-f494-25db-c5d3"
+                  },
+                  {
+                    "$text": "-2",
+                    "name": "AP",
+                    "typeId": "9ead-8a10-520-de15"
+                  },
+                  {
+                    "$text": "3",
+                    "name": "D",
+                    "typeId": "a354-c1c8-a745-f9e3"
+                  },
+                  {
+                    "$text": "Devastating Wounds: Non-Monster/Vehicle, Precision",
+                    "name": "Keywords",
+                    "typeId": "7f1b-8591-2fcf-d01c"
+                  }
+                ],
+                "id": "399e-0b3d-496c-c013",
+                "name": "Long Rifle",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons"
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "infoLinks": [
+              {
+                "name": "Devastating Wounds",
+                "hidden": false,
+                "type": "rule",
+                "id": "390c-115d-d826-4a0b",
+                "targetId": "be1e-ac8e-1e2c-3528"
+              },
+              {
+                "name": "Precision",
+                "hidden": false,
+                "type": "rule",
+                "id": "fce5-c9b7-dac8-fa86",
+                "targetId": "9143-31ae-e0a6-6007"
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "25c2-c4fa-29e7-6714"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "7a2c-deb1-6b0f-437b"
+              }
+            ]
+          },
+          {
+            "type": "upgrade",
+            "import": true,
+            "name": "Drakesteed Fangs and Talons",
+            "hidden": false,
+            "collective": false,
+            "id": "fb8d-2e4b-c6aa-cbca",
+            "profiles": [
+              {
+                "characteristics": [
+                  {
+                    "$text": "Melee",
+                    "name": "Range",
+                    "typeId": "914c-b413-91e3-a132"
+                  },
+                  {
+                    "$text": "3",
+                    "name": "A",
+                    "typeId": "2337-daa1-6682-b110"
+                  },
+                  {
+                    "$text": "3+",
+                    "name": "WS",
+                    "typeId": "95d1-95f-45b4-11d6"
+                  },
+                  {
+                    "$text": "5",
+                    "name": "S",
+                    "typeId": "ab33-d393-96ce-ccba"
+                  },
+                  {
+                    "$text": "-1",
+                    "name": "AP",
+                    "typeId": "41a0-1301-112a-e2f2"
+                  },
+                  {
+                    "$text": "1",
+                    "name": "D",
+                    "typeId": "3254-9fe6-d824-513e"
+                  },
+                  {
+                    "$text": "Extra Attacks",
+                    "name": "Keywords",
+                    "typeId": "893f-9000-ccf7-648e"
+                  }
+                ],
+                "id": "5e98-a456-ed4e-1b3d",
+                "name": "Drakesteed Fangs and Talons",
+                "hidden": false,
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons"
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "infoLinks": [
+              {
+                "name": "Extra Attacks",
+                "hidden": false,
+                "type": "rule",
+                "id": "d2f5-68e2-57b4-1348",
+                "targetId": "115b-79dc-f723-d761"
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "01f2-b2c7-ecc3-1e6c"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "8e8c-d87d-9188-b63f"
+              }
+            ]
+          },
+          {
+            "type": "upgrade",
+            "import": true,
+            "name": "Hunting Blades",
+            "hidden": false,
+            "collective": false,
+            "id": "5cef-12b9-4354-861f",
+            "profiles": [
+              {
+                "characteristics": [
+                  {
+                    "$text": "Melee",
+                    "name": "Range",
+                    "typeId": "914c-b413-91e3-a132"
+                  },
+                  {
+                    "$text": "2",
+                    "name": "A",
+                    "typeId": "2337-daa1-6682-b110"
+                  },
+                  {
+                    "$text": "3+",
+                    "name": "WS",
+                    "typeId": "95d1-95f-45b4-11d6"
+                  },
+                  {
+                    "$text": "3",
+                    "name": "S",
+                    "typeId": "ab33-d393-96ce-ccba"
+                  },
+                  {
+                    "$text": "-1",
+                    "name": "AP",
+                    "typeId": "41a0-1301-112a-e2f2"
+                  },
+                  {
+                    "$text": "1",
+                    "name": "D",
+                    "typeId": "3254-9fe6-d824-513e"
+                  },
+                  {
+                    "$text": "-",
+                    "name": "Keywords",
+                    "typeId": "893f-9000-ccf7-648e"
+                  }
+                ],
+                "id": "7906-ce17-12aa-e57d",
+                "name": "Hunting Blades",
+                "hidden": false,
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons"
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "e967-99ea-c9ac-043e"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "026c-0b5f-f355-b3b7"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "id": "1a6c-99b8-75ce-b9ae",
+            "name": "Warlord",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "targetId": "3f04-19ab-bfb0-6c67",
+            "type": "selectionEntry",
+            "sortIndex": 2
+          },
+          {
+            "import": true,
+            "name": "Crusade",
+            "hidden": false,
+            "id": "21a2-401f-eda4-6b21",
+            "type": "selectionEntryGroup",
+            "targetId": "eef3-eae9-ce7c-7765",
+            "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Enhancements",
+            "hidden": false,
+            "id": "65b8-93c0-44d2-7400",
+            "type": "selectionEntryGroup",
+            "targetId": "4e2c-4ba5-749f-745a",
+            "sortIndex": 3
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "pa18-bb21-6aff-86bd",
+            "type": "selectionEntryGroup",
+            "targetId": "paaa-8856-a358-91fb",
+            "sortIndex": 4
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 75
+          },
+          {
+            "name": "Crusade Points",
+            "typeId": "b03b-c239-15a5-da55",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Battle Honours",
+            "typeId": "75bb-ded1-c86d-bdf0",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Experience",
+            "typeId": "a623-fe74-1d33-cddf",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Weapon Modifications",
+            "typeId": "716d-91b7-d55a-1022",
+            "value": 0
+          },
+          {
+            "name": "Blackstone Fragments",
+            "typeId": "ac6b-ced3-9b5e-9a6e",
+            "value": 0
+          },
+          {
+            "name": "Detachment Points",
+            "typeId": "82ae-1066-5107-6ae0",
+            "value": 0
+          },
+          {
+            "name": "Enhancements",
+            "typeId": "f759-1bc4-cb3a-f0d2",
+            "value": 0
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "a05e-7f3c-56e9-0b9f",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 6,
+            "field": "75bb-ded1-c86d-bdf0",
+            "scope": "self",
+            "shared": true,
+            "id": "4ba4-3c7c-6629-d9c8",
+            "includeChildSelections": false
+          },
+          {
+            "type": "max",
+            "value": 0,
+            "field": "716d-91b7-d55a-1022",
+            "scope": "self",
+            "shared": true,
+            "id": "1db0-6b78-d5ab-a517",
+            "includeChildSelections": true
+          },
+          {
+            "type": "min",
+            "value": 0,
+            "field": "716d-91b7-d55a-1022",
+            "scope": "self",
+            "shared": true,
+            "id": "b0f7-8807-611e-52d1",
+            "includeChildSelections": true
+          }
+        ]
+      },
+      {
+        "type": "unit",
+        "import": true,
+        "name": "Dragon Knights",
+        "hidden": false,
+        "id": "fd9a-239c-bf33-e041",
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "name": "M",
+                "typeId": "e703-ecb6-5ce7-aec1",
+                "$text": "10\""
+              },
+              {
+                "name": "T",
+                "typeId": "d29d-cf75-fc2d-34a4",
+                "$text": "5"
+              },
+              {
+                "name": "Sv",
+                "typeId": "450-a17e-9d5e-29da",
+                "$text": "4+"
+              },
+              {
+                "name": "W",
+                "typeId": "750a-a2ec-90d3-21fe",
+                "$text": "4"
+              },
+              {
+                "name": "LD",
+                "typeId": "58d2-b879-49c7-43bc",
+                "$text": "7+"
+              },
+              {
+                "name": "OC",
+                "typeId": "bef7-942a-1a23-59f8",
+                "$text": "2"
+              },
+              {
+                "name": "InSv",
+                "typeId": "55a7-5b54-c60d-11dc",
+                "$text": "-"
+              }
+            ],
+            "id": "3ad7-a565-714e-e4be",
+            "name": "Dragon Knights",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "When this unit is selected to make a fall-back move, that fall-back move does not prevent this unit from being eligible to shoot and eligible to declare a charge."
+              }
+            ],
+            "id": "458c-9114-a8e5-e7ee",
+            "name": "On the Hunt",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "When this unit is selected to fight, melee weapons equipped by unengaged models in this unit that are within 3\" of an enemy unit that is engaged with this unit can target that enemy unit."
+              }
+            ],
+            "id": "7796-10ee-bcb7-4416",
+            "name": "Agile Reach",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "When an enemy unit ends a move within 8\" of this unit, if this unit is unengaged or if that enemy unit ended that move engaged with this unit, you can use this ability. If you do, roll one D6:\n■ On a 3+, that enemy unit suffers 1 mortal wound.\n\nPlace one Drakolithe token next to the unit for each Drakolithe the unit is equipped with, removing one each time this ability is used."
+              }
+            ],
+            "id": "47cb-a24b-cae3-2912",
+            "name": "Drakolithe (Once per battle, per token)",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Battle Focus",
+            "hidden": false,
+            "type": "rule",
+            "id": "9dd2-20d9-50b2-852d",
+            "targetId": "c324-e193-e23c-7d2e"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Mounted",
+            "hidden": false,
+            "id": "04be-370c-beb7-dfd5",
+            "targetId": "14a0-40c9-2748-ae6e",
+            "primary": true
+          },
+          {
+            "id": "8688-57a0-3ae5-944a",
+            "name": "Faction: Asuryani",
+            "hidden": false,
+            "targetId": "4378-1827-4988-be4e",
+            "primary": false
+          },
+          {
+            "targetId": "e035-51fc-813a-1313",
+            "id": "e21a-5f2c-31c8-023a",
+            "primary": false,
+            "name": "Aeldari"
+          },
+          {
+            "targetId": "9032-f917-9bc5-fd47",
+            "id": "b134-c51f-9005-09c8",
+            "primary": false,
+            "name": "Ynnari"
+          },
+          {
+            "name": "Exodite",
+            "hidden": false,
+            "id": "1a63-697a-9c08-95ef",
+            "targetId": "8279-e157-05b9-b1ef",
+            "primary": false
+          },
+          {
+            "name": "Mobile",
+            "hidden": false,
+            "id": "9ac6-2bcd-b8df-0cda",
+            "targetId": "355c-0ee6-3cde-6c71",
+            "primary": false
+          },
+          {
+            "name": "Dragon Knights",
+            "hidden": false,
+            "id": "64c1-77ee-7d55-a183",
+            "targetId": "205e-d5d5-0743-f478",
+            "primary": false
+          }
+        ],
+        "selectionEntries": [
+          {
+            "type": "model",
+            "import": true,
+            "name": "Dragon Knight Leader",
+            "hidden": false,
+            "collective": false,
+            "id": "2838-eeef-0aab-8e1f",
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "selectionEntries": [
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Laser Lance",
+                "hidden": false,
+                "collective": false,
+                "id": "2e87-b902-639e-c9c0",
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "6\"",
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "$text": "1",
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "$text": "3+",
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "$text": "6",
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "$text": "-2",
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "$text": "3",
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "$text": "Assault",
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ],
+                    "id": "86b6-4f04-af8d-1ae1",
+                    "name": "Laser Lance",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons"
+                  },
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "Melee",
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132"
+                      },
+                      {
+                        "$text": "3",
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110"
+                      },
+                      {
+                        "$text": "3+",
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6"
+                      },
+                      {
+                        "$text": "6",
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba"
+                      },
+                      {
+                        "$text": "-2",
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2"
+                      },
+                      {
+                        "$text": "3",
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e"
+                      },
+                      {
+                        "$text": "Lance",
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e"
+                      }
+                    ],
+                    "id": "bb5b-c7fe-c8d9-f32a",
+                    "name": "Laser Lance",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Assault",
+                    "hidden": false,
+                    "type": "rule",
+                    "id": "f9cb-a7da-3112-afd2",
+                    "targetId": "fc8a-8c24-bae9-cc1c"
+                  },
+                  {
+                    "name": "Lance",
+                    "hidden": false,
+                    "type": "rule",
+                    "id": "8263-fed9-755d-29e7",
+                    "targetId": "2ebc-abdf-8129-6c57"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "3319-494d-3ea3-a910"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "387d-bcb2-2c20-6b86"
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Solar Carbine",
+                "hidden": false,
+                "collective": false,
+                "id": "8b52-314a-6207-a349",
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "18\"",
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "$text": "2",
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "$text": "3+",
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "$text": "4",
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "$text": "0",
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "$text": "1",
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "$text": "Rapid Fire 2",
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ],
+                    "id": "7e56-b235-f1a6-df1e",
+                    "name": "Solar Carbine",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Rapid Fire",
+                    "hidden": false,
+                    "type": "rule",
+                    "id": "3d41-e2a8-4780-6fea",
+                    "targetId": "c5c8-8b58-b8b6-7786"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "93fb-cd7c-c958-80e4"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "8e56-56c1-c3bb-098b"
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Drakesteed Fangs and Talons",
+                "hidden": false,
+                "collective": false,
+                "id": "1c45-aa54-9149-179d",
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "Melee",
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132"
+                      },
+                      {
+                        "$text": "3",
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110"
+                      },
+                      {
+                        "$text": "3+",
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6"
+                      },
+                      {
+                        "$text": "5",
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba"
+                      },
+                      {
+                        "$text": "-1",
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2"
+                      },
+                      {
+                        "$text": "1",
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e"
+                      },
+                      {
+                        "$text": "Extra Attacks",
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e"
+                      }
+                    ],
+                    "id": "a2b9-3404-7879-fb89",
+                    "name": "Drakesteed Fangs and Talons",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Extra Attacks",
+                    "hidden": false,
+                    "type": "rule",
+                    "id": "a740-2a78-a9aa-9dd6",
+                    "targetId": "115b-79dc-f723-d761"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "32e1-8591-caf3-a19a"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "42e0-ae5c-3761-65be"
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "b6d2-865e-b555-95d9"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "025d-6c59-c7a5-f221"
+              }
+            ]
+          },
+          {
+            "type": "model",
+            "import": true,
+            "name": "Dragon Knight",
+            "hidden": false,
+            "collective": false,
+            "id": "3d72-dbc3-da9a-c7f2",
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "selectionEntries": [
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Laser Lance",
+                "hidden": false,
+                "collective": false,
+                "id": "4991-f111-b46f-57a0",
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "6\"",
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "$text": "1",
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "$text": "3+",
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "$text": "6",
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "$text": "-2",
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "$text": "3",
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "$text": "Assault",
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ],
+                    "id": "7e3d-7ec7-32a7-aab9",
+                    "name": "Laser Lance",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons"
+                  },
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "Melee",
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132"
+                      },
+                      {
+                        "$text": "3",
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110"
+                      },
+                      {
+                        "$text": "3+",
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6"
+                      },
+                      {
+                        "$text": "6",
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba"
+                      },
+                      {
+                        "$text": "-2",
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2"
+                      },
+                      {
+                        "$text": "3",
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e"
+                      },
+                      {
+                        "$text": "Lance",
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e"
+                      }
+                    ],
+                    "id": "2d81-a8f4-4aa4-7b39",
+                    "name": "Laser Lance",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Assault",
+                    "hidden": false,
+                    "type": "rule",
+                    "id": "5a47-2547-532a-3af1",
+                    "targetId": "fc8a-8c24-bae9-cc1c"
+                  },
+                  {
+                    "name": "Lance",
+                    "hidden": false,
+                    "type": "rule",
+                    "id": "e3b1-d4e1-a0be-3807",
+                    "targetId": "2ebc-abdf-8129-6c57"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "45e3-25c9-1ef6-b7df"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "b90e-f222-3c25-e303"
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Solar Carbine",
+                "hidden": false,
+                "collective": false,
+                "id": "2262-70d7-714e-7dbb",
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "18\"",
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "$text": "2",
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "$text": "3+",
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "$text": "4",
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "$text": "0",
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "$text": "1",
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "$text": "Rapid Fire 2",
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ],
+                    "id": "d483-0f6e-ac02-d8de",
+                    "name": "Solar Carbine",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Rapid Fire",
+                    "hidden": false,
+                    "type": "rule",
+                    "id": "4bc0-0059-fd86-94ee",
+                    "targetId": "c5c8-8b58-b8b6-7786"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "e469-f372-368c-5b0d"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "a835-d403-dca8-a625"
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Drakesteed Fangs and Talons",
+                "hidden": false,
+                "collective": false,
+                "id": "4f1f-820c-ebe6-27d9",
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "Melee",
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132"
+                      },
+                      {
+                        "$text": "3",
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110"
+                      },
+                      {
+                        "$text": "3+",
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6"
+                      },
+                      {
+                        "$text": "5",
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba"
+                      },
+                      {
+                        "$text": "-1",
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2"
+                      },
+                      {
+                        "$text": "1",
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e"
+                      },
+                      {
+                        "$text": "Extra Attacks",
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e"
+                      }
+                    ],
+                    "id": "27f2-4a41-c980-3be0",
+                    "name": "Drakesteed Fangs and Talons",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Extra Attacks",
+                    "hidden": false,
+                    "type": "rule",
+                    "id": "49d5-22ca-3830-c3fb",
+                    "targetId": "115b-79dc-f723-d761"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ae97-c1f3-565f-e490"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "425f-bc1b-291b-03c7"
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 2,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "8c14-11be-e644-e661"
+              },
+              {
+                "type": "max",
+                "value": 5,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "8f8f-c188-1fa6-224e"
+              }
+            ]
+          },
+          {
+            "type": "upgrade",
+            "import": true,
+            "name": "Drakolithe",
+            "hidden": false,
+            "collective": false,
+            "id": "c718-8061-d397-abb5",
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 0,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "450a-47ec-279b-9ad6"
+              },
+              {
+                "type": "max",
+                "value": 2,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "d421-e043-5546-74ca"
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "value": 4,
+                "field": "d421-e043-5546-74ca",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 4,
+                    "field": "selections",
+                    "scope": "fd9a-239c-bf33-e041",
+                    "childId": "model",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "import": true,
+            "name": "Crusade",
+            "hidden": false,
+            "id": "3a1b-1b12-c20b-e9a8",
+            "type": "selectionEntryGroup",
+            "targetId": "eef3-eae9-ce7c-7765",
+            "sortIndex": 1
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "value": 180,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 4,
+                "field": "selections",
+                "scope": "fd9a-239c-bf33-e041",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "fd9a-239c-bf33-e041",
+                        "shared": true,
+                        "childName": "Dragon Knights"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Dragon Knights must have 3 or 6 models",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 3,
+                    "field": "selections",
+                    "scope": "self",
+                    "childId": "3d72-dbc3-da9a-c7f2",
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "type": "lessThan",
+                    "value": 5,
+                    "field": "selections",
+                    "scope": "self",
+                    "childId": "3d72-dbc3-da9a-c7f2",
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 85
+          }
+        ],
+        "constraints": [
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "c05b-04f8-f601-0d74",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "75bb-ded1-c86d-bdf0",
+            "scope": "self",
+            "shared": true,
+            "id": "ec56-5082-8319-8578",
+            "includeChildSelections": false
+          },
+          {
+            "type": "max",
+            "value": 0,
+            "field": "716d-91b7-d55a-1022",
+            "scope": "self",
+            "shared": true,
+            "id": "35ca-9ce7-4ea9-3784",
+            "includeChildSelections": true
+          },
+          {
+            "type": "min",
+            "value": 0,
+            "field": "716d-91b7-d55a-1022",
+            "scope": "self",
+            "shared": true,
+            "id": "a743-9fee-adbe-042a",
+            "includeChildSelections": true
           }
         ]
       }

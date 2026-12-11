@@ -1328,7 +1328,7 @@
       {
         "import": true,
         "name": "Khorne Soul Grinder",
-        "hidden": false,
+        "hidden": true,
         "type": "selectionEntry",
         "id": "98bd-6217-a3ac-b86a",
         "targetId": "8e9f-aa9-17f5-e2d3"
@@ -1344,7 +1344,7 @@
       {
         "import": true,
         "name": "Nurgle Soul Grinder",
-        "hidden": false,
+        "hidden": true,
         "type": "selectionEntry",
         "id": "6dd1-5717-67ef-5c43",
         "targetId": "137e-d9b8-e764-c7cd"
@@ -1504,7 +1504,7 @@
       {
         "import": true,
         "name": "Slaanesh Soul Grinder",
-        "hidden": false,
+        "hidden": true,
         "type": "selectionEntry",
         "id": "98e0-bfa4-7061-f9ea",
         "targetId": "5df-73b6-d758-14fc"
@@ -1584,7 +1584,7 @@
       {
         "import": true,
         "name": "Tzeentch Soul Grinder",
-        "hidden": false,
+        "hidden": true,
         "type": "selectionEntry",
         "id": "73ac-1752-3efd-100a",
         "targetId": "e1b1-146f-6f77-3a15"
@@ -1620,6 +1620,14 @@
         "id": "e87c-7137-de65-faeb",
         "type": "selectionEntry",
         "targetId": "3594-bf68-4a46-fbf8"
+      },
+      {
+        "import": true,
+        "name": "Soul Grinder",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "5acc-73cf-eaa4-6659",
+        "targetId": "06e7-93ac-4866-7778"
       }
     ],
     "sharedSelectionEntries": [
@@ -24401,7 +24409,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -44889,7 +44897,7 @@
           },
           {
             "type": "set",
-            "value": 190,
+            "value": 180,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -59088,6 +59096,1179 @@
         "name": "Immortal Champion [Crucible]",
         "hidden": false,
         "id": "3594-bf68-4a46-fbf8"
+      },
+      {
+        "constraints": [
+          {
+            "field": "selections",
+            "scope": "force",
+            "value": 3,
+            "percentValue": false,
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "id": "667b-9b7a-e057-b8d9",
+            "type": "max"
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "75bb-ded1-c86d-bdf0",
+            "scope": "self",
+            "shared": true,
+            "id": "311f-8834-0d39-3d8a",
+            "includeChildSelections": false
+          },
+          {
+            "type": "max",
+            "value": 0,
+            "field": "716d-91b7-d55a-1022",
+            "scope": "self",
+            "shared": true,
+            "id": "8285-fe9d-f520-5069",
+            "includeChildSelections": true
+          },
+          {
+            "type": "min",
+            "value": 0,
+            "field": "716d-91b7-d55a-1022",
+            "scope": "self",
+            "shared": true,
+            "id": "5657-c835-3f43-3aac",
+            "includeChildSelections": true
+          }
+        ],
+        "infoLinks": [
+          {
+            "modifiers": [
+              {
+                "type": "append",
+                "field": "name",
+                "value": "D3"
+              }
+            ],
+            "id": "5f5a-4127-b435-79d0",
+            "name": "Deadly Demise",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule"
+          },
+          {
+            "id": "7eea-50c7-465a-ae43",
+            "name": "The Shadow of Chaos",
+            "hidden": false,
+            "targetId": "a312-a2f1-e1c0-30ed",
+            "type": "rule"
+          },
+          {
+            "id": "c76c-eba1-dcb1-176b",
+            "name": "Warp Rifts",
+            "hidden": false,
+            "targetId": "877e-cc0c-8a1d-be46",
+            "type": "rule"
+          },
+          {
+            "id": "237b-9365-90eb-4dac",
+            "name": "Deep Strike",
+            "hidden": false,
+            "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule"
+          },
+          {
+            "name": "Scuttling Walker",
+            "hidden": false,
+            "type": "profile",
+            "id": "14c4-4102-f274-e5b5",
+            "targetId": "28f9-b1d9-4f70-1cd9"
+          },
+          {
+            "name": "Soul Grinder",
+            "hidden": false,
+            "type": "profile",
+            "id": "dc44-12cc-ba2b-dced",
+            "targetId": "9249-ebf9-e49d-ecf9"
+          },
+          {
+            "name": "Damaged: 1-5 wounds remaining",
+            "hidden": false,
+            "type": "profile",
+            "id": "48d0-74ce-87d6-ea3a",
+            "targetId": "c430-73bc-3ba9-3cb1"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "id": "ff8d-d9ae-8da1-b2d4",
+            "name": "Faction: Legiones Daemonica",
+            "hidden": false,
+            "targetId": "571f-ec3a-a5a2-751a",
+            "primary": false
+          },
+          {
+            "id": "606d-dd9c-d765-6fba",
+            "name": "Vehicle",
+            "hidden": false,
+            "targetId": "dbd4-63-af05-998",
+            "primary": true
+          },
+          {
+            "id": "b7a3-bfb8-c804-5718",
+            "name": "Walker",
+            "hidden": false,
+            "targetId": "6dda-e157-334d-e93a",
+            "primary": false
+          },
+          {
+            "id": "8c76-0535-50e4-dadf",
+            "name": "Chaos",
+            "hidden": false,
+            "targetId": "4c00-2578-faf5-6918",
+            "primary": false
+          },
+          {
+            "id": "7ad4-58a5-e91f-bfef",
+            "name": "Daemon",
+            "hidden": false,
+            "targetId": "9c0e-7e25-4580-e439",
+            "primary": false
+          },
+          {
+            "id": "7141-6e68-b02c-6298",
+            "name": "Soul Grinder",
+            "hidden": false,
+            "targetId": "76fd-2f64-2ec0-e4b1",
+            "primary": false
+          },
+          {
+            "name": "Shadow Legion",
+            "hidden": false,
+            "id": "ad1a-6bb8-ed7b-6433",
+            "targetId": "4df3-beae-010c-9087",
+            "primary": false
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 180
+          }
+        ],
+        "entryLinks": [
+          {
+            "import": true,
+            "name": "Crusade",
+            "hidden": false,
+            "id": "1c8a-12bf-fcf8-c7cd",
+            "type": "selectionEntryGroup",
+            "targetId": "82a2-545c-7f11-ed88",
+            "sortIndex": 1
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "increment",
+            "value": 15,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "06e7-93ac-4866-7778",
+                        "shared": true,
+                        "childName": "Soul Grinder"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "f5f9-1339-84bb-ae85",
+                "shared": true,
+                "id": "928b-229f-e78b-9806",
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          },
+          {
+            "conditions": [
+              {
+                "type": "notInstanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "primary-catalogue",
+                "childId": "d265-877b-e03d-30ca",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set-primary",
+            "value": "887b-ab87-92a2-20f5",
+            "field": "category"
+          },
+          {
+            "type": "set",
+            "value": 2,
+            "field": "ce1a-b146-af3-31aa",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "d62d-db22-4893-4bc0",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "1. Incursion (1000 Point limit)"
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "value": "4bd-5ee0-f179-2fc5",
+            "field": "category",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "self",
+                "childId": "2679-39ec-b0b2-8864",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "value": "2308-7f1a-2beb-1e16",
+            "field": "category",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "self",
+                "childId": "2679-39ec-b0b2-8864",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "value": "b188-114f-6ba5-79a1",
+            "field": "category",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "self",
+                "childId": "c429-9c83-a8e8-82e1",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "value": "6627-b134-a52f-c3db",
+            "field": "category",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "self",
+                "childId": "c429-9c83-a8e8-82e1",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "value": "ed0d-8e2a-225c-2340",
+            "field": "category",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "self",
+                "childId": "dfe1-a583-d61e-d3f7",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "value": "8e3c-5782-5118-b4b8",
+            "field": "category",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "self",
+                "childId": "dfe1-a583-d61e-d3f7",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "value": "b2a9-ede5-7a83-4da8",
+            "field": "category",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "self",
+                "childId": "a398-afb8-af33-af49",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "value": "8aa7-4f0e-f4ab-83a3",
+            "field": "category",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "self",
+                "childId": "a398-afb8-af33-af49",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "entryLinks": [
+              {
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Modifications",
+                    "hidden": false,
+                    "id": "358f-c829-057d-3d16",
+                    "type": "selectionEntryGroup",
+                    "targetId": "f9da-852a-d7f0-92e9"
+                  }
+                ],
+                "import": true,
+                "name": "Harvester cannon",
+                "hidden": false,
+                "id": "d1c4-7dc1-8ce2-d4bd",
+                "type": "selectionEntry",
+                "targetId": "416d-1da1-fc2c-174a"
+              },
+              {
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Modifications",
+                    "hidden": false,
+                    "id": "0c9b-4b3b-8f6f-4b21",
+                    "type": "selectionEntryGroup",
+                    "targetId": "f9da-852a-d7f0-92e9"
+                  }
+                ],
+                "import": true,
+                "name": "Iron claw",
+                "hidden": false,
+                "id": "f31f-71f3-b2ad-4926",
+                "type": "selectionEntry",
+                "targetId": "b83b-3b6-9aa7-5b3b"
+              },
+              {
+                "import": true,
+                "name": "Melee weapon",
+                "hidden": false,
+                "id": "00fb-ad6a-d40d-49d5",
+                "type": "selectionEntryGroup",
+                "targetId": "46db-d986-248b-bd2b"
+              }
+            ],
+            "selectionEntries": [],
+            "name": "Wargear",
+            "id": "27a3-74d0-afd1-87cb",
+            "hidden": false,
+            "sortIndex": 2,
+            "selectionEntryGroups": [
+              {
+                "name": "Daemonic Allegiance",
+                "hidden": false,
+                "collective": false,
+                "import": true,
+                "id": "1682-bdc6-95e3-5677",
+                "selectionEntries": [
+                  {
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Khorne",
+                    "hidden": false,
+                    "collective": false,
+                    "id": "2679-39ec-b0b2-8864",
+                    "selectionEntries": [
+                      {
+                        "constraints": [
+                          {
+                            "type": "min",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "de18-4a71-7bdc-d149"
+                          },
+                          {
+                            "type": "max",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "e0e3-76df-115f-e69d"
+                          }
+                        ],
+                        "profiles": [
+                          {
+                            "characteristics": [
+                              {
+                                "$text": "12\"",
+                                "name": "Range",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "$text": "2D6",
+                                "name": "A",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "$text": "N/A",
+                                "name": "BS",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "$text": "5",
+                                "name": "S",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "$text": "-1",
+                                "name": "AP",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "$text": "1",
+                                "name": "D",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "$text": "Ignores Cover, Torrent",
+                                "name": "Keywords",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ],
+                            "name": "Torrent of burning blood",
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "hidden": false,
+                            "id": "0548-bc6d-5f12-8906"
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "name": "Ignores Cover",
+                            "id": "4cf4-fead-b97a-e125",
+                            "hidden": false,
+                            "targetId": "4640-43e7-30b-215a",
+                            "type": "rule"
+                          },
+                          {
+                            "name": "Torrent",
+                            "id": "182f-4a34-0ac6-fa5b",
+                            "hidden": false,
+                            "targetId": "5edf-d619-23e0-9b56",
+                            "type": "rule"
+                          }
+                        ],
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 0
+                          }
+                        ],
+                        "entryLinks": [
+                          {
+                            "import": true,
+                            "name": "Weapon Modifications",
+                            "hidden": false,
+                            "id": "1108-08ac-644c-c571",
+                            "type": "selectionEntryGroup",
+                            "targetId": "f9da-852a-d7f0-92e9"
+                          }
+                        ],
+                        "categoryLinks": [
+                          {
+                            "name": "Attacks Dx Weapon",
+                            "hidden": false,
+                            "id": "fda6-e071-898c-fc8c",
+                            "targetId": "e993-e086-6de1-12af",
+                            "primary": false
+                          }
+                        ],
+                        "type": "upgrade",
+                        "import": true,
+                        "name": "Torrent of burning blood",
+                        "hidden": false,
+                        "id": "d49d-b149-d389-2fc8",
+                        "collective": false
+                      }
+                    ]
+                  },
+                  {
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Tzeentch",
+                    "hidden": false,
+                    "collective": false,
+                    "id": "c429-9c83-a8e8-82e1",
+                    "selectionEntries": [
+                      {
+                        "constraints": [
+                          {
+                            "type": "min",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "d1b2-4254-4802-4e49"
+                          },
+                          {
+                            "type": "max",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "d6b1-8b47-b83e-537d"
+                          }
+                        ],
+                        "profiles": [
+                          {
+                            "characteristics": [
+                              {
+                                "$text": "48\"",
+                                "name": "Range",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "$text": "D3",
+                                "name": "A",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "$text": "3+",
+                                "name": "BS",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "$text": "12",
+                                "name": "S",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "$text": "-2",
+                                "name": "AP",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "$text": "D6+2",
+                                "name": "D",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "$text": "Blast",
+                                "name": "Keywords",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ],
+                            "name": "Warp gaze",
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "hidden": false,
+                            "id": "d254-feca-9ea2-4443"
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "name": "Blast",
+                            "id": "6b55-4f32-e09f-2164",
+                            "hidden": false,
+                            "targetId": "6c1f-1cf7-ff25-c99e",
+                            "type": "rule"
+                          }
+                        ],
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 0
+                          }
+                        ],
+                        "entryLinks": [
+                          {
+                            "import": true,
+                            "name": "Weapon Modifications",
+                            "hidden": false,
+                            "id": "e107-4486-6691-cb0b",
+                            "type": "selectionEntryGroup",
+                            "targetId": "f9da-852a-d7f0-92e9"
+                          }
+                        ],
+                        "categoryLinks": [
+                          {
+                            "name": "Attacks Dx Weapon",
+                            "hidden": false,
+                            "id": "dd25-a1aa-4844-212c",
+                            "targetId": "e993-e086-6de1-12af",
+                            "primary": false
+                          }
+                        ],
+                        "type": "upgrade",
+                        "import": true,
+                        "name": "Warp gaze",
+                        "hidden": false,
+                        "id": "876e-9491-db95-5951",
+                        "collective": false
+                      }
+                    ]
+                  },
+                  {
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Nurgle",
+                    "hidden": false,
+                    "collective": false,
+                    "id": "dfe1-a583-d61e-d3f7",
+                    "selectionEntries": [
+                      {
+                        "constraints": [
+                          {
+                            "type": "min",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "e147-2374-4eec-d485"
+                          },
+                          {
+                            "type": "max",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "7a84-5ffa-7e7b-2bf0"
+                          }
+                        ],
+                        "profiles": [
+                          {
+                            "characteristics": [
+                              {
+                                "$text": "36\"",
+                                "name": "Range",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "$text": "D6+1",
+                                "name": "A",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "$text": "3+",
+                                "name": "BS",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "$text": "7",
+                                "name": "S",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "$text": "-1",
+                                "name": "AP",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "$text": "2",
+                                "name": "D",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "$text": "Blast, Indirect Fire, Lethal Hits",
+                                "name": "Keywords",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ],
+                            "name": "Phlegm bombardment",
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "hidden": false,
+                            "id": "63a5-2496-250c-6100"
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "name": "Blast",
+                            "id": "63f4-e057-7da1-051b",
+                            "hidden": false,
+                            "targetId": "6c1f-1cf7-ff25-c99e",
+                            "type": "rule"
+                          },
+                          {
+                            "name": "Indirect Fire",
+                            "id": "dbce-d690-93e7-5454",
+                            "hidden": false,
+                            "targetId": "4ddd-4e29-acdd-5e6d",
+                            "type": "rule"
+                          },
+                          {
+                            "name": "Lethal Hits",
+                            "id": "fc08-2397-edfd-bcd7",
+                            "hidden": false,
+                            "targetId": "d1d1-611e-5191-1095",
+                            "type": "rule"
+                          }
+                        ],
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 0
+                          }
+                        ],
+                        "entryLinks": [
+                          {
+                            "import": true,
+                            "name": "Weapon Modifications",
+                            "hidden": false,
+                            "id": "7379-6ef1-100a-d1a1",
+                            "type": "selectionEntryGroup",
+                            "targetId": "f9da-852a-d7f0-92e9"
+                          }
+                        ],
+                        "type": "upgrade",
+                        "import": true,
+                        "name": "Phlegm bombardment",
+                        "hidden": false,
+                        "id": "cb5d-57c7-8bb7-5ccf",
+                        "collective": false
+                      }
+                    ]
+                  },
+                  {
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Slaanesh",
+                    "hidden": false,
+                    "collective": false,
+                    "id": "a398-afb8-af33-af49",
+                    "selectionEntries": [
+                      {
+                        "constraints": [
+                          {
+                            "type": "min",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "65fb-1f78-5c87-70e5"
+                          },
+                          {
+                            "type": "max",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "a08f-d367-095e-25d5"
+                          }
+                        ],
+                        "profiles": [
+                          {
+                            "characteristics": [
+                              {
+                                "$text": "24\"",
+                                "name": "Range",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "$text": "6",
+                                "name": "A",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "$text": "3+",
+                                "name": "BS",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "$text": "9",
+                                "name": "S",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "$text": "-2",
+                                "name": "AP",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "$text": "2",
+                                "name": "D",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "$text": "Devastating Wounds, Sustained Hits 1",
+                                "name": "Keywords",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ],
+                            "name": "Scream of despair",
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "hidden": false,
+                            "id": "dda5-b7de-a305-c262"
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "name": "Devastating Wounds",
+                            "id": "b36b-036e-1bc0-b93b",
+                            "hidden": false,
+                            "targetId": "be1e-ac8e-1e2c-3528",
+                            "type": "rule"
+                          },
+                          {
+                            "name": "Sustained Hits",
+                            "id": "1fea-5895-83b1-957d",
+                            "hidden": false,
+                            "targetId": "1897-c22c-9597-12b1",
+                            "type": "rule"
+                          }
+                        ],
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 0
+                          }
+                        ],
+                        "entryLinks": [
+                          {
+                            "import": true,
+                            "name": "Weapon Modifications",
+                            "hidden": false,
+                            "id": "2a2d-23bc-67d2-d16a",
+                            "type": "selectionEntryGroup",
+                            "targetId": "f9da-852a-d7f0-92e9"
+                          }
+                        ],
+                        "type": "upgrade",
+                        "import": true,
+                        "name": "Scream of despair",
+                        "hidden": false,
+                        "id": "745d-352d-a96f-7969",
+                        "collective": false
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "3767-87bf-8884-fc62"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "aa62-ffe0-9245-5e78"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "self",
+                    "childId": "1511-18fe-f51e-7b9d",
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ],
+                "type": "set",
+                "value": 6,
+                "field": "a88c-4406-f222-f622"
+              },
+              {
+                "repeats": [
+                  {
+                    "value": 1,
+                    "repeats": 1,
+                    "field": "selections",
+                    "scope": "self",
+                    "childId": "d1a5-4297-168b-11cd",
+                    "shared": true,
+                    "roundUp": false,
+                    "includeChildSelections": true
+                  }
+                ],
+                "type": "increment",
+                "value": 2,
+                "field": "db42-1d62-aae9-2623"
+              },
+              {
+                "repeats": [
+                  {
+                    "value": 1,
+                    "repeats": 1,
+                    "field": "selections",
+                    "scope": "self",
+                    "childId": "d1a5-4297-168b-11cd",
+                    "shared": true,
+                    "roundUp": false,
+                    "includeChildSelections": true
+                  }
+                ],
+                "type": "increment",
+                "value": 2,
+                "field": "a232-7143-2cfe-9274"
+              },
+              {
+                "conditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "atMost",
+                        "value": 5,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "forces",
+                        "scope": "roster",
+                        "childId": "cac3-71d1-ea4b-795d",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      }
+                    ],
+                    "type": "and"
+                  }
+                ],
+                "type": "append",
+                "value": "(Battle-ready)",
+                "field": "name"
+              },
+              {
+                "conditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "greaterThan",
+                        "value": 5,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atMost",
+                        "value": 15,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "and"
+                  }
+                ],
+                "type": "append",
+                "value": "(Blooded)",
+                "field": "name"
+              },
+              {
+                "conditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "greaterThan",
+                        "value": 15,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atMost",
+                        "value": 30,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "and"
+                  }
+                ],
+                "type": "append",
+                "value": "(Battle-hardened)",
+                "field": "name"
+              },
+              {
+                "conditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "greaterThan",
+                        "value": 30,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atMost",
+                        "value": 50,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "and"
+                  }
+                ],
+                "type": "append",
+                "value": "(Heroic)",
+                "field": "name"
+              },
+              {
+                "conditions": [
+                  {
+                    "type": "greaterThan",
+                    "value": 50,
+                    "field": "selections",
+                    "scope": "self",
+                    "childId": "2dbf-4d49-5d74-85c9",
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ],
+                "type": "append",
+                "value": "(Legendary)",
+                "field": "name"
+              }
+            ],
+            "comment": "Crusade modifiers",
+            "type": "and"
+          }
+        ],
+        "id": "06e7-93ac-4866-7778",
+        "name": "Soul Grinder",
+        "publicationId": "e3ec-7a32-ae62-8727",
+        "page": "111-112",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "type": "model",
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword and the additional wargear stated for that keyword below:\n\nKHORNE – This model is additionally equipped with: torrent of burning blood\n\nTZEENTCH – This model is additionally equipped with: warp gaze\n\nNURGLE – This model is additionally equipped with: phlegm bombardment\n\nSLAANESH – This model is additionally equipped with: scream of despair",
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ],
+            "id": "d84d-4685-9f30-9bf6",
+            "name": "Daemonic Allegiance",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities"
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
