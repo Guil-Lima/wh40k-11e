@@ -5027,20 +5027,6 @@
           {
             "characteristics": [
               {
-                "$text": "This model can be attached to the following units:\n■ Prosecutors\n■ Vigilators\n■ Witchseekers",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "id": "101b-4770-32be-d3a2",
-            "name": "Leader",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities"
-          },
-          {
-            "characteristics": [
-              {
                 "$text": "■ This unit has +2\" M.\n■ This unit can re-roll advance rolls and charge rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
@@ -5085,13 +5071,6 @@
         ],
         "infoLinks": [
           {
-            "id": "cbe3-0a7b-ffd7-5d29",
-            "name": "Leader",
-            "hidden": false,
-            "targetId": "b4dd-3e1f-41cb-218f",
-            "type": "rule"
-          },
-          {
             "modifiers": [
               {
                 "type": "append",
@@ -5118,6 +5097,13 @@
             "type": "rule",
             "id": "af3c-fdef-5402-30a9",
             "targetId": "767b-756e-0c62-8148"
+          },
+          {
+            "name": "Support",
+            "hidden": false,
+            "type": "rule",
+            "id": "c79d-aece-6388-c7e9",
+            "targetId": "3342-2180-9c5d-925f"
           }
         ],
         "categoryLinks": [
@@ -43942,48 +43928,6 @@
             ],
             "modifiers": [
               {
-                "conditionGroups": [
-                  {
-                    "conditions": [
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "childId": "9177-5477-63dd-38d",
-                        "shared": true,
-                        "includeChildSelections": false,
-                        "includeChildForces": false
-                      },
-                      {
-                        "type": "notInstanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "shared": true,
-                        "includeChildSelections": false,
-                        "includeChildForces": false
-                      },
-                      {
-                        "type": "notInstanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "childId": "eea5-aeaf-bbf0-d5ee",
-                        "shared": true,
-                        "includeChildSelections": false,
-                        "includeChildForces": false
-                      }
-                    ],
-                    "type": "or"
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              },
-              {
                 "conditions": [
                   {
                     "type": "instanceOf",
@@ -43997,6 +43941,27 @@
                 "type": "set",
                 "value": 2,
                 "field": "b03b-c239-15a5-da55"
+              },
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "aff5-a789-fc21-e6e2",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "profiles": [
@@ -51859,6 +51824,29 @@
                     "typeId": "f759-1bc4-cb3a-f0d2",
                     "value": 1
                   }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "aff5-a789-fc21-e6e2",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
                 ]
               }
             ]
@@ -52010,7 +51998,7 @@
                             "value": 1,
                             "field": "selections",
                             "scope": "ancestor",
-                            "childId": "5615-e81a-633d-6a79",
+                            "childId": "740a-892c-8958-defa",
                             "shared": true
                           }
                         ],
@@ -52202,6 +52190,29 @@
                     "typeId": "f759-1bc4-cb3a-f0d2",
                     "value": 1
                   }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "4b86-59c1-8791-4d48",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
                 ]
               },
               {
@@ -52286,6 +52297,38 @@
                     "name": "Enhancements",
                     "typeId": "f759-1bc4-cb3a-f0d2",
                     "value": 1
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "4b86-59c1-8791-4d48",
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "75e8-57c4-40e3-1817",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
