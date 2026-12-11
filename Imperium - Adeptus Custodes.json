@@ -628,7 +628,7 @@
       },
       {
         "id": "eaef-5a15-5f45-570d",
-        "name": "Custodian Guard Sodality with Adrasite Spears",
+        "name": "Custodian Guard Sodality with Adrasite Spears [Legends]",
         "collective": false,
         "import": true,
         "targetId": "a13b-46b7-ac6c-2530",
@@ -637,7 +637,7 @@
       },
       {
         "id": "c5d1-8269-0eca-eed9",
-        "name": "Custodian Guard Sodality with Pyrithite Spears",
+        "name": "Custodian Guard Sodality with Pyrithite Spears [Legends]",
         "collective": false,
         "import": true,
         "targetId": "4d73-763a-3509-9104",
@@ -31598,11 +31598,28 @@
           }
         ],
         "id": "a13b-46b7-ac6c-2530",
-        "name": "Custodian Guard Sodality with Adrasite Spears",
+        "name": "Custodian Guard Sodality with Adrasite Spears [Legends]",
         "collective": false,
         "import": true,
         "type": "unit",
         "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          },
           {
             "type": "set",
             "value": 2,
@@ -32201,11 +32218,28 @@
           }
         ],
         "id": "4d73-763a-3509-9104",
-        "name": "Custodian Guard Sodality with Pyrithite Spears",
+        "name": "Custodian Guard Sodality with Pyrithite Spears [Legends]",
         "collective": false,
         "import": true,
         "type": "unit",
         "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          },
           {
             "type": "set",
             "value": 2,
