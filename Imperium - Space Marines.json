@@ -50199,32 +50199,6 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "32e9-b1d9-b473-3365"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "f5b6-af7e-36e-3056"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Heavy Bolt Pistol",
-                    "hidden": false,
-                    "type": "selectionEntry",
-                    "id": "6d82-544e-66eb-e910",
-                    "targetId": "83a1-feb8-d495-aa28"
-                  },
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
                         "id": "db99-ddf5-8df7-2e1c"
                       },
                       {
@@ -50242,6 +50216,79 @@
                     "type": "selectionEntry",
                     "id": "95e7-5670-24c7-e191",
                     "targetId": "f99d-97cb-7f69-e9fc"
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Pistol",
+                    "id": "7643-591a-6147-73a1",
+                    "hidden": false,
+                    "defaultSelectionEntryId": "6d82-544e-66eb-e910",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "0bd2-135e-b373-24cb"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "202e-dd9d-9775-1488"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Heavy Bolt Pistol",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "6d82-544e-66eb-e910",
+                        "targetId": "83a1-feb8-d495-aa28"
+                      },
+                      {
+                        "constraints": [
+                          {
+                            "type": "max",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "unit",
+                            "shared": true,
+                            "id": "50fd-cd77-2b12-9bc5",
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "modifiers": [
+                          {
+                            "type": "set",
+                            "value": 2,
+                            "field": "50fd-cd77-2b12-9bc5",
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 5,
+                                "field": "selections",
+                                "scope": "unit",
+                                "childId": "d210-e1d4-4d3-e692",
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
+                        ],
+                        "import": true,
+                        "name": "Plasma pistol",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "3888-a488-b865-f164",
+                        "targetId": "25c2-104f-fa0c-809e"
+                      }
+                    ]
                   }
                 ],
                 "constraints": [
@@ -50342,78 +50389,6 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "7615-81e5-8cd2-483e"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "9a96-6d70-7d8a-bf5c"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "c05a-d185-9071-f461",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Astartes Chainsword",
-                    "hidden": false,
-                    "type": "selectionEntry",
-                    "id": "6c57-6ffc-2df8-feb3",
-                    "targetId": "da3c-1a1f-60f5-6daf"
-                  },
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "32e9-b1d9-b473-3365"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "f5b6-af7e-36e-3056"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "d0e8-ba65-cdf8-8379",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Heavy Bolt Pistol",
-                    "hidden": false,
-                    "type": "selectionEntry",
-                    "id": "85e6-4cf5-52c3-d04d",
-                    "targetId": "83a1-feb8-d495-aa28"
-                  },
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
                         "id": "db99-ddf5-8df7-2e1c"
                       },
                       {
@@ -50449,6 +50424,179 @@
                     "id": "dcad-db32-2b76-6a70",
                     "type": "selectionEntry",
                     "targetId": "e7f9-66f5-9b9e-c587"
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Pistol",
+                    "id": "0b43-4783-f446-5ecb",
+                    "hidden": false,
+                    "defaultSelectionEntryId": "85e6-4cf5-52c3-d04d",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "fbf2-b270-8a8b-86a3"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "6be9-00bc-77f5-9fb5"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "entryLinks": [
+                          {
+                            "import": true,
+                            "name": "Weapon Modifications",
+                            "hidden": false,
+                            "id": "d0e8-ba65-cdf8-8379",
+                            "type": "selectionEntryGroup",
+                            "targetId": "f9da-852a-d7f0-92e9"
+                          }
+                        ],
+                        "import": true,
+                        "name": "Heavy Bolt Pistol",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "85e6-4cf5-52c3-d04d",
+                        "targetId": "83a1-feb8-d495-aa28"
+                      },
+                      {
+                        "constraints": [
+                          {
+                            "type": "max",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "unit",
+                            "shared": true,
+                            "id": "2e9d-5e1c-4005-8e02",
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "modifiers": [
+                          {
+                            "type": "set",
+                            "value": 2,
+                            "field": "2e9d-5e1c-4005-8e02",
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 5,
+                                "field": "selections",
+                                "scope": "unit",
+                                "childId": "d210-e1d4-4d3-e692",
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
+                        ],
+                        "entryLinks": [
+                          {
+                            "import": true,
+                            "name": "Weapon Modifications",
+                            "hidden": false,
+                            "id": "44b9-7ef7-8383-7835",
+                            "type": "selectionEntryGroup",
+                            "targetId": "f9da-852a-d7f0-92e9"
+                          }
+                        ],
+                        "import": true,
+                        "name": "Plasma pistol",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "20e1-9af0-467a-9011",
+                        "targetId": "25c2-104f-fa0c-809e"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Melee Weapon",
+                    "id": "3e57-938e-80f3-52cb",
+                    "hidden": false,
+                    "defaultSelectionEntryId": "6c57-6ffc-2df8-feb3",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "9fd9-dc50-23f7-632c"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "91eb-b7ae-c104-4ebe"
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "entryLinks": [
+                          {
+                            "import": true,
+                            "name": "Weapon Modifications",
+                            "hidden": false,
+                            "id": "c05a-d185-9071-f461",
+                            "type": "selectionEntryGroup",
+                            "targetId": "f9da-852a-d7f0-92e9"
+                          }
+                        ],
+                        "import": true,
+                        "name": "Astartes Chainsword",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "6c57-6ffc-2df8-feb3",
+                        "targetId": "da3c-1a1f-60f5-6daf"
+                      },
+                      {
+                        "entryLinks": [
+                          {
+                            "import": true,
+                            "name": "Weapon Modifications",
+                            "hidden": false,
+                            "id": "c8f1-0bde-e8b7-2e41",
+                            "type": "selectionEntryGroup",
+                            "targetId": "f9da-852a-d7f0-92e9"
+                          }
+                        ],
+                        "import": true,
+                        "name": "Power weapon",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "a470-c68b-8cbc-f15e",
+                        "targetId": "a7b6-eeb7-d0e4-b84c"
+                      },
+                      {
+                        "entryLinks": [
+                          {
+                            "import": true,
+                            "name": "Weapon Modifications",
+                            "hidden": false,
+                            "id": "120c-bad7-4546-8ca7",
+                            "type": "selectionEntryGroup",
+                            "targetId": "f9da-852a-d7f0-92e9"
+                          }
+                        ],
+                        "import": true,
+                        "name": "Thunder Hammer",
+                        "hidden": false,
+                        "type": "selectionEntry",
+                        "id": "8ef2-4328-0333-4f85",
+                        "targetId": "3acf-2a72-a5a2-84a2"
+                      }
+                    ]
                   }
                 ],
                 "profiles": [
@@ -50632,32 +50780,6 @@
           }
         ],
         "entryLinks": [
-          {
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "e4a4-ea58-4d47-8fff"
-              }
-            ],
-            "import": true,
-            "name": "Invader ATV",
-            "hidden": false,
-            "type": "selectionEntry",
-            "id": "eb06-eea4-a9d6-dba5",
-            "targetId": "22b7-ca24-a17c-db64",
-            "sortIndex": 3,
-            "costs": [
-              {
-                "name": "pts",
-                "typeId": "51b2-306e-1021-d207",
-                "value": 65
-              }
-            ]
-          },
           {
             "import": true,
             "name": "Crusade",
