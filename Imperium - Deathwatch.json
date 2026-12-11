@@ -4084,12 +4084,6 @@
             "name": "Vehicle"
           },
           {
-            "targetId": "63f1-e6e8-f6f6-a4f0",
-            "id": "2ef1-6a5b-bb79-4f6b",
-            "primary": false,
-            "name": "Aircraft"
-          },
-          {
             "targetId": "aff3-d6a3-2a95-9dc",
             "id": "801a-7444-3e40-1eee",
             "primary": false,
@@ -4119,6 +4113,13 @@
             "hidden": false,
             "id": "0d0a-eaea-4097-0493",
             "targetId": "d39c-9989-db7f-d815",
+            "primary": false
+          },
+          {
+            "id": "c137-990d-0711-e524",
+            "name": "Smoke",
+            "hidden": false,
+            "targetId": "6df-937-16bc-8c1a",
             "primary": false
           }
         ],
@@ -4248,7 +4249,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model has a transport capacity of 12 ADEPTUS ASTARTES INFANTRY or KILL TEAM models. Each JUMP PACK, GRAVIS or TERMINATOR model takes up the space of 2 models and each CENTURION model takes up the space of 3 models.",
+                "$text": "This model has a transport capacity of 12 DEATHWATCH INFANTRY models. Each GRAVIS/JUMP PACK/TERMINATOR model takes up the space of 2 models.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -4508,18 +4509,18 @@
                     ],
                     "infoLinks": [
                       {
-                        "name": "Devastating Wounds",
-                        "id": "c50a-ea11-f97e-69e5",
-                        "hidden": false,
-                        "type": "rule",
-                        "targetId": "be1e-ac8e-1e2c-3528"
-                      },
-                      {
                         "name": "Twin-linked",
                         "id": "da83-571b-220a-3aea",
                         "hidden": false,
                         "type": "rule",
                         "targetId": "cf93-ad4d-2f08-a79d"
+                      },
+                      {
+                        "name": "Sustained Hits",
+                        "hidden": false,
+                        "type": "rule",
+                        "id": "e706-608d-5e5d-79ac",
+                        "targetId": "1897-c22c-9597-12b1"
                       }
                     ],
                     "entryLinks": [
@@ -4937,6 +4938,14 @@
                         "scope": "parent",
                         "shared": true,
                         "id": "fdcf-7db4-3865-c9dd"
+                      },
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "e8d3-a8d6-3627-5ddf"
                       }
                     ],
                     "infoLinks": [
@@ -4997,7 +5006,7 @@
                     "type": "upgrade",
                     "import": true,
                     "name": "Infernum halo-launcher",
-                    "hidden": false,
+                    "hidden": true,
                     "id": "6faf-e154-4c67-f607",
                     "publicationId": "4115-3627-e608-39f6",
                     "page": 19
@@ -7669,7 +7678,7 @@
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "S",
                 "typeId": "ab33-d393-96ce-ccba"
               },
@@ -7689,7 +7698,7 @@
                 "typeId": "893f-9000-ccf7-648e"
               }
             ],
-            "name": "Close combat weapon",
+            "name": "Knives and Fists",
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
             "hidden": false,
@@ -7699,7 +7708,7 @@
         "comment": "3/3/4/0/1",
         "type": "upgrade",
         "import": true,
-        "name": "Close combat weapon",
+        "name": "Knives and Fists",
         "hidden": false,
         "id": "2078-20a8-181f-a708",
         "collective": true
@@ -7839,20 +7848,6 @@
             "id": "f1f4-4cb5-6192-b88b",
             "publicationId": "4115-3627-e608-39f6",
             "page": 7
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "If a CHARACTER unit from your army with the Leader ability can be attached to a TERMINATOR SQUAD, it can be attached to this unit instead.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Attached Unit",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "79ca-a242-bf33-a426"
           }
         ],
         "infoLinks": [
@@ -10304,12 +10299,20 @@
                 "constraints": [
                   {
                     "type": "max",
-                    "value": 4,
+                    "value": 2,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
                     "id": "6bd4-4d5e-3699-0192",
                     "includeChildSelections": false
+                  },
+                  {
+                    "type": "min",
+                    "value": 2,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "267c-4ba4-2048-415f"
                   }
                 ],
                 "name": "Kill Team Intercessor w/ plasma incinerator",
@@ -10356,34 +10359,6 @@
                         "type": "selectionEntry",
                         "targetId": "c23d-db22-8cc8-dda9",
                         "collective": false
-                      },
-                      {
-                        "constraints": [
-                          {
-                            "type": "min",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "id": "4c3c-36b9-52b4-3d6f",
-                            "includeChildSelections": false
-                          },
-                          {
-                            "type": "max",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "id": "7c9f-9c86-05d5-9fa1",
-                            "includeChildSelections": false
-                          }
-                        ],
-                        "import": true,
-                        "name": "Bolt pistol",
-                        "hidden": false,
-                        "id": "c8e8-42c1-17ae-1655",
-                        "type": "selectionEntry",
-                        "targetId": "18b0-8c2-173f-5"
                       },
                       {
                         "constraints": [
@@ -10464,7 +10439,7 @@
                     "constraints": [
                       {
                         "type": "max",
-                        "value": 2,
+                        "value": 1,
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -10498,34 +10473,6 @@
                         "type": "selectionEntry",
                         "targetId": "c23d-db22-8cc8-dda9",
                         "collective": false
-                      },
-                      {
-                        "constraints": [
-                          {
-                            "type": "min",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "id": "5152-ba28-40fb-e5f7",
-                            "includeChildSelections": false
-                          },
-                          {
-                            "type": "max",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "id": "72d0-79e0-9a9a-3b2d",
-                            "includeChildSelections": false
-                          }
-                        ],
-                        "import": true,
-                        "name": "Bolt pistol",
-                        "hidden": false,
-                        "id": "e243-f440-4e99-69d3",
-                        "type": "selectionEntry",
-                        "targetId": "18b0-8c2-173f-5"
                       },
                       {
                         "constraints": [
@@ -10669,7 +10616,7 @@
                     "constraints": [
                       {
                         "type": "max",
-                        "value": 2,
+                        "value": 1,
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -10703,34 +10650,6 @@
                         "type": "selectionEntry",
                         "targetId": "c23d-db22-8cc8-dda9",
                         "collective": false
-                      },
-                      {
-                        "constraints": [
-                          {
-                            "type": "min",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "id": "ae1a-7056-ec32-9326",
-                            "includeChildSelections": false
-                          },
-                          {
-                            "type": "max",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "id": "fb15-c4ae-9582-3d6a",
-                            "includeChildSelections": false
-                          }
-                        ],
-                        "import": true,
-                        "name": "Bolt pistol",
-                        "hidden": false,
-                        "id": "ef0c-c761-a7f1-56dd",
-                        "type": "selectionEntry",
-                        "targetId": "18b0-8c2-173f-5"
                       },
                       {
                         "constraints": [
@@ -10874,12 +10793,20 @@
                 "constraints": [
                   {
                     "type": "max",
-                    "value": 2,
+                    "value": 1,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
                     "id": "a5bc-84eb-5d5d-8004",
                     "includeChildSelections": false
+                  },
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "7d85-780d-766d-2f0c"
                   }
                 ],
                 "name": "Kill Team Intercessor w/ missile launcher",
@@ -10892,7 +10819,7 @@
                 "constraints": [
                   {
                     "type": "max",
-                    "value": 9,
+                    "value": 2,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -10900,7 +10827,7 @@
                   },
                   {
                     "type": "min",
-                    "value": 2,
+                    "value": 0,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -10981,24 +10908,6 @@
                     "id": "47a5-9e86-6347-9228",
                     "type": "selectionEntry",
                     "targetId": "ad6a-c679-52ea-6059"
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "repeats": [
-                      {
-                        "value": 1,
-                        "repeats": 1,
-                        "field": "selections",
-                        "scope": "a077-e1c9-f8f0-d38",
-                        "childId": "ed4e-ce7a-9fc6-4225",
-                        "shared": true,
-                        "roundUp": false
-                      }
-                    ],
-                    "type": "decrement",
-                    "value": 1,
-                    "field": "6daf-acfa-2263-6b64"
                   }
                 ],
                 "infoLinks": [
@@ -11178,11 +11087,19 @@
                 "constraints": [
                   {
                     "type": "max",
-                    "value": 4,
+                    "value": 2,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
                     "id": "4eb5-3701-0822-639e"
+                  },
+                  {
+                    "type": "min",
+                    "value": 2,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "7c25-9b17-2656-c12e"
                   }
                 ],
                 "entryLinks": [
@@ -11318,11 +11235,19 @@
                 "constraints": [
                   {
                     "type": "max",
-                    "value": 4,
+                    "value": 2,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
                     "id": "9b86-262d-68c4-3986"
+                  },
+                  {
+                    "type": "min",
+                    "value": 2,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "4d17-995f-b4ab-c664"
                   }
                 ],
                 "entryLinks": [
@@ -11448,22 +11373,6 @@
             "id": "cd92-208e-7559-9c9b",
             "publicationId": "4115-3627-e608-39f6",
             "page": 23
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "If a CHARACTER from your army with the Leader ability can be attached to an INTERCESSOR SQUAD, it can be attached to this unit instead.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Attached Unit",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "a226-1a6e-44f-6113",
-            "publicationId": "4115-3627-e608-39f6",
-            "page": 24
           }
         ],
         "constraints": [
@@ -12284,22 +12193,6 @@
             "id": "f8b6-3181-7e49-fb57",
             "publicationId": "4115-3627-e608-39f6",
             "page": 25
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "If a CHARACTER unit from your army can be attached to a HEAVY INTERCESSOR SQUAD, it can be attached to this unit instead.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Attached Unit",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "b8a4-e32-bbbb-4e78",
-            "publicationId": "4115-3627-e608-39f6",
-            "page": 24
           }
         ],
         "selectionEntryGroups": [
@@ -12683,6 +12576,14 @@
                     "shared": true,
                     "id": "587d-d902-4556-c97a",
                     "includeChildSelections": false
+                  },
+                  {
+                    "type": "min",
+                    "value": 3,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "bb8d-d587-3e23-43ff"
                   }
                 ],
                 "name": "Kill Team Heavy Intercessors w/ melta weapons",
@@ -13333,6 +13234,14 @@
                     "shared": true,
                     "id": "0d4c-bbc3-e669-c48f",
                     "includeChildSelections": false
+                  },
+                  {
+                    "type": "min",
+                    "value": 3,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "f7ac-35cf-6ca1-1a5a"
                   }
                 ],
                 "name": "Kill Team Heavy Intercessors w/ twin power fists",
@@ -13343,42 +13252,6 @@
                 "selectionEntries": [
                   {
                     "entryLinks": [
-                      {
-                        "constraints": [
-                          {
-                            "type": "min",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "id": "0657-3763-16f6-0400"
-                          },
-                          {
-                            "type": "max",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "id": "f6a3-8d8a-728f-8488"
-                          }
-                        ],
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "82df-6458-40fa-fd7b",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          }
-                        ],
-                        "import": true,
-                        "name": "Bolt pistol",
-                        "hidden": false,
-                        "id": "7a47-2296-2512-45e6",
-                        "type": "selectionEntry",
-                        "targetId": "18b0-8c2-173f-5"
-                      },
                       {
                         "constraints": [
                           {
@@ -13583,7 +13456,7 @@
                     "constraints": [
                       {
                         "type": "max",
-                        "value": 10,
+                        "value": 4,
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -13608,42 +13481,6 @@
                   },
                   {
                     "entryLinks": [
-                      {
-                        "constraints": [
-                          {
-                            "type": "min",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "id": "915c-8819-f315-dfe0"
-                          },
-                          {
-                            "type": "max",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "id": "1e8b-f4b2-5b5f-373c"
-                          }
-                        ],
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "c050-544a-cbcf-92be",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          }
-                        ],
-                        "import": true,
-                        "name": "Bolt pistol",
-                        "hidden": false,
-                        "id": "ff70-fa6d-3525-c08a",
-                        "type": "selectionEntry",
-                        "targetId": "18b0-8c2-173f-5"
-                      },
                       {
                         "constraints": [
                           {
@@ -13855,29 +13692,11 @@
                     "constraints": [
                       {
                         "type": "max",
-                        "value": 1,
+                        "value": 2,
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
                         "id": "e50b-84f7-c7a7-f71b"
-                      }
-                    ],
-                    "modifiers": [
-                      {
-                        "conditions": [
-                          {
-                            "type": "atLeast",
-                            "value": 10,
-                            "field": "selections",
-                            "scope": "6cb-912c-c43-210b",
-                            "childId": "model",
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ],
-                        "type": "set",
-                        "value": 2,
-                        "field": "e50b-84f7-c7a7-f71b"
                       }
                     ],
                     "type": "model",
@@ -13890,7 +13709,7 @@
                 "constraints": [
                   {
                     "type": "max",
-                    "value": 10,
+                    "value": 4,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -13899,7 +13718,7 @@
                   },
                   {
                     "type": "min",
-                    "value": 3,
+                    "value": 4,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -14416,22 +14235,6 @@
           {
             "characteristics": [
               {
-                "$text": "If a CHARACTER from your army with the Leader ability can be attached to an INFILTRATOR SQUAD, it can be attached to this unit instead. \nIf this unit has a Leader unit attached to it during the Declare Battle Formations step, that Leader unit gains the Infiltrators and Scouts 6\" abilities.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Attached Unit",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "e966-dcf9-893d-a8f8",
-            "publicationId": "4115-3627-e608-39f6",
-            "page": 24
-          },
-          {
-            "characteristics": [
-              {
                 "$text": "At the end of your opponent's Fight phase, if this unit is unengaged, you can place this unit in strategic reserves.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
@@ -14529,7 +14332,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 10,
+                    "value": 4,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -14717,24 +14520,6 @@
                     "targetId": "e7f9-66f5-9b9e-c587"
                   }
                 ],
-                "modifiers": [
-                  {
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "2544-5189-7806-30f3",
-                        "childId": "f1f0-4d9d-cb87-72cc",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ],
-                    "type": "decrement",
-                    "value": 1,
-                    "field": "d5c9-e2ee-a236-8504"
-                  }
-                ],
                 "type": "model",
                 "import": true,
                 "name": "Kill Team Infiltrator",
@@ -14796,11 +14581,19 @@
                 "constraints": [
                   {
                     "type": "max",
-                    "value": 4,
+                    "value": 2,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
                     "id": "3f48-59c9-95e6-134"
+                  },
+                  {
+                    "type": "min",
+                    "value": 2,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "7f06-5be0-9fcf-3f8c"
                   }
                 ],
                 "selectionEntries": [
@@ -15114,105 +14907,7 @@
                     "id": "b898-aea3-99f2-ab21"
                   }
                 ],
-                "selectionEntries": [
-                  {
-                    "constraints": [
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "8baf-afcd-ad06-592b"
-                      },
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "7ffc-371e-4959-64b8"
-                      }
-                    ],
-                    "profiles": [
-                      {
-                        "characteristics": [
-                          {
-                            "$text": "24\"",
-                            "name": "Range",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "$text": "2",
-                            "name": "A",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "$text": "3+",
-                            "name": "BS",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "$text": "5",
-                            "name": "S",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "$text": "-1",
-                            "name": "AP",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "$text": "1",
-                            "name": "D",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "$text": "Heavy, Lethal Hits",
-                            "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ],
-                        "name": "Deathwatch marksman bolt carbine",
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "hidden": false,
-                        "id": "64ad-a661-43fb-f2de"
-                      }
-                    ],
-                    "infoLinks": [
-                      {
-                        "name": "Heavy",
-                        "id": "e54e-e74b-1e9b-101f",
-                        "hidden": false,
-                        "type": "rule",
-                        "targetId": "1202-10a8-78e9-4c67"
-                      },
-                      {
-                        "name": "Lethal Hits",
-                        "id": "26c1-a4b0-4fb7-b3c5",
-                        "hidden": false,
-                        "type": "rule",
-                        "targetId": "d1d1-611e-5191-1095"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "cb2e-9b71-b658-efa3",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "type": "upgrade",
-                    "import": true,
-                    "name": "Deathwatch marksman bolt carbine",
-                    "hidden": false,
-                    "id": "eaaa-a55e-ee06-4295"
-                  }
-                ],
+                "selectionEntries": [],
                 "entryLinks": [
                   {
                     "constraints": [
@@ -15379,7 +15074,7 @@
                         "type": "upgrade",
                         "import": true,
                         "name": "Infiltrator Comms Array",
-                        "hidden": false,
+                        "hidden": true,
                         "id": "4589-e1cb-7627-dd9c"
                       }
                     ],
@@ -15406,12 +15101,12 @@
                     "name": "Equipment",
                     "id": "1c50-f140-3d0b-11c4",
                     "hidden": false,
-                    "defaultSelectionEntryId": "none"
+                    "defaultSelectionEntryId": "acae-14c5-a58d-51d2"
                   }
                 ],
                 "type": "model",
                 "import": true,
-                "name": "Kill Team Infiltrator w/ wargear",
+                "name": "Kill Team Infiltrator w/ Helix Gauntlet",
                 "hidden": false,
                 "id": "f1f0-4d9d-cb87-72cc",
                 "publicationId": "4115-3627-e608-39f6",
@@ -15423,12 +15118,20 @@
                 "constraints": [
                   {
                     "type": "max",
-                    "value": 4,
+                    "value": 2,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
                     "id": "0f82-03d1-290b-9cc5",
                     "includeChildSelections": false
+                  },
+                  {
+                    "type": "min",
+                    "value": 2,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "5972-3dc0-dbbf-9051"
                   }
                 ],
                 "selectionEntries": [
@@ -16078,7 +15781,7 @@
                     "constraints": [
                       {
                         "type": "max",
-                        "value": 1,
+                        "value": 2,
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -16351,7 +16054,7 @@
                     "constraints": [
                       {
                         "type": "max",
-                        "value": 3,
+                        "value": 2,
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -16538,7 +16241,7 @@
                     "constraints": [
                       {
                         "type": "max",
-                        "value": 3,
+                        "value": 2,
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -16743,12 +16446,20 @@
                 "constraints": [
                   {
                     "type": "max",
-                    "value": 3,
+                    "value": 2,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
                     "id": "b20f-0553-6e98-f278",
                     "includeChildSelections": false
+                  },
+                  {
+                    "type": "min",
+                    "value": 2,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "20cf-c1af-5db3-12c2"
                   }
                 ],
                 "name": "Kill Team Infiltrators w/ bolt sniper rifles",
@@ -17404,27 +17115,6 @@
             "primary": false
           },
           {
-            "name": "Ordo Xenos",
-            "hidden": false,
-            "id": "ed52-91af-f4e8-4329",
-            "targetId": "df23-f48a-60b1-480d",
-            "primary": false
-          },
-          {
-            "name": "Retinue",
-            "hidden": false,
-            "id": "eac4-377e-b280-6a37",
-            "targetId": "cc77-a53-fca8-f48e",
-            "primary": false
-          },
-          {
-            "name": "Deathwatch Kill Team",
-            "hidden": false,
-            "id": "ad2a-8494-9c57-4d6a",
-            "targetId": "b917-6755-58fc-bba0",
-            "primary": false
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "hidden": false,
             "id": "cd75-c4e2-3ae7-c683",
@@ -17467,20 +17157,6 @@
             "id": "079c-c14f-83f1-25a6",
             "publicationId": "4115-3627-e608-39f6",
             "page": 13
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "If a CHARACTER unit from your army with the Leader ability can be attached to a STERNGUARD VETERAN SQUAD, it can be attached to this unit instead.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Attached Unit",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "e7f7-7d78-25b1-f510"
           }
         ],
         "selectionEntryGroups": [
@@ -17530,7 +17206,7 @@
                 "constraints": [
                   {
                     "type": "max",
-                    "value": 10,
+                    "value": 9,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -17759,7 +17435,7 @@
                       }
                     ],
                     "import": true,
-                    "name": "Close combat weapon",
+                    "name": "Knives and Fists",
                     "hidden": false,
                     "id": "9f02-44c3-6b0e-b1f1",
                     "type": "selectionEntry",
@@ -17876,7 +17552,7 @@
                 ],
                 "type": "model",
                 "import": true,
-                "name": "Veteran w/ frag cannon and CCW",
+                "name": "Veteran w/ frag cannon and Knives and Fists",
                 "hidden": false,
                 "id": "4b26-70ff-0fc2-e6f0",
                 "publicationId": "4115-3627-e608-39f6",
@@ -17944,7 +17620,7 @@
                       }
                     ],
                     "import": true,
-                    "name": "Close combat weapon",
+                    "name": "Knives and Fists",
                     "hidden": false,
                     "id": "bcfe-6b4b-41d1-4062",
                     "type": "selectionEntry",
@@ -17989,7 +17665,7 @@
                 ],
                 "type": "model",
                 "import": true,
-                "name": "Veteran w/ infernus heavy bolter and CCW",
+                "name": "Veteran w/ infernus heavy bolter and Knives and Fists",
                 "hidden": false,
                 "id": "7581-22bb-9ade-6b0c",
                 "publicationId": "4115-3627-e608-39f6",
@@ -18018,37 +17694,11 @@
                   },
                   {
                     "import": true,
-                    "name": "Astartes shield",
+                    "name": "Storm Shield",
                     "hidden": false,
                     "id": "7eed-c1c2-aa6b-97f4",
                     "type": "selectionEntry",
                     "targetId": "b547-440b-71ea-f424"
-                  },
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "c517-d0ef-2e2a-3bcf"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "bf55-15f4-30e2-3990"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Close combat weapon",
-                    "hidden": false,
-                    "id": "959d-04f1-d12d-3479",
-                    "type": "selectionEntry",
-                    "targetId": "2078-20a8-181f-a708"
                   }
                 ],
                 "constraints": [
@@ -18102,7 +17752,7 @@
                 ],
                 "type": "model",
                 "import": true,
-                "name": "Veteran w/ Astartes shield and boltgun",
+                "name": "Veteran w/ Storm Shield and boltgun",
                 "hidden": false,
                 "id": "3ec4-62ab-71f2-9cf3",
                 "publicationId": "4115-3627-e608-39f6",
@@ -18131,7 +17781,7 @@
                   },
                   {
                     "import": true,
-                    "name": "Astartes shield",
+                    "name": "Storm Shield",
                     "hidden": false,
                     "id": "7805-96fb-00c1-f2e5",
                     "type": "selectionEntry",
@@ -18189,7 +17839,7 @@
                 ],
                 "type": "model",
                 "import": true,
-                "name": "Veteran w/ Astartes shield and power weapon",
+                "name": "Veteran w/ Storm Shield and power weapon",
                 "hidden": false,
                 "id": "1327-d6d3-7532-4d83",
                 "publicationId": "4115-3627-e608-39f6",
@@ -18257,7 +17907,7 @@
                       }
                     ],
                     "import": true,
-                    "name": "Close combat weapon",
+                    "name": "Knives and Fists",
                     "hidden": false,
                     "id": "c9e6-14b8-c76b-eb4c",
                     "type": "selectionEntry",
@@ -18367,7 +18017,7 @@
                 ],
                 "type": "model",
                 "import": true,
-                "name": "Veteran w/ stalker-pattern boltgun and CCW",
+                "name": "Veteran w/ stalker-pattern boltgun and Knives and Fists",
                 "hidden": false,
                 "id": "f026-8957-5e60-f8e5",
                 "publicationId": "4115-3627-e608-39f6",
@@ -18435,7 +18085,7 @@
                       }
                     ],
                     "import": true,
-                    "name": "Close combat weapon",
+                    "name": "Knives and Fists",
                     "hidden": false,
                     "id": "a9f0-fd66-d308-0b7a",
                     "type": "selectionEntry",
@@ -18538,7 +18188,7 @@
                 ],
                 "type": "model",
                 "import": true,
-                "name": "Veteran w/ Deathwatch shotgun and CCW",
+                "name": "Veteran w/ Deathwatch shotgun and Knives and Fists",
                 "hidden": false,
                 "id": "de39-4ccb-2c26-a77c",
                 "publicationId": "4115-3627-e608-39f6",
@@ -18616,7 +18266,7 @@
                             "typeId": "893f-9000-ccf7-648e"
                           }
                         ],
-                        "name": "Blackshield blades",
+                        "name": "Black Shield Blades",
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
                         "hidden": false,
@@ -18634,7 +18284,7 @@
                     ],
                     "type": "upgrade",
                     "import": true,
-                    "name": "Black Shield blades",
+                    "name": "Black Shield Blades",
                     "hidden": false,
                     "id": "791f-6fb7-1f06-730c"
                   }
@@ -18660,7 +18310,7 @@
             "constraints": [
               {
                 "type": "min",
-                "value": 5,
+                "value": 4,
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -18668,7 +18318,7 @@
               },
               {
                 "type": "max",
-                "value": 10,
+                "value": 9,
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -18711,7 +18361,7 @@
                       },
                       {
                         "import": true,
-                        "name": "Astartes shield",
+                        "name": "Storm Shield",
                         "hidden": false,
                         "id": "87e3-dc53-bb1a-07c0",
                         "type": "selectionEntry",
@@ -19138,7 +18788,7 @@
                       },
                       {
                         "import": true,
-                        "name": "Astartes shield",
+                        "name": "Storm Shield",
                         "hidden": false,
                         "id": "63b5-dee7-6265-32e3",
                         "type": "selectionEntry",
@@ -19199,7 +18849,7 @@
                 ],
                 "name": "Sergeant-specific loadouts (for others, use the above)",
                 "id": "544d-f8d0-c66e-c1ea",
-                "hidden": false
+                "hidden": true
               }
             ],
             "name": "Squad Loadout",
@@ -19500,7 +19150,136 @@
         "import": false,
         "name": "Deathwatch Veterans",
         "hidden": false,
-        "id": "66ab-476a-134e-ec7b"
+        "id": "66ab-476a-134e-ec7b",
+        "selectionEntries": [
+          {
+            "type": "model",
+            "import": true,
+            "name": "Watch Sergeant",
+            "hidden": false,
+            "id": "6b5e-4aec-a536-55fc",
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "6af4-de62-e700-df2f"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "0c20-1a62-80f9-7ecf"
+              }
+            ],
+            "infoLinks": [
+              {
+                "name": "Watch Sergeant",
+                "id": "936e-15a5-0c89-d265",
+                "hidden": false,
+                "type": "profile",
+                "targetId": "8cfe-ed9f-bf3e-4335",
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": "Watch Sergeant",
+                    "field": "name"
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Ranged weapon",
+                "id": "d53c-2f0c-9b00-9474",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "0bb4-0a96-d6d5-b933"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "9fc1-4ff5-ce78-fcde"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Boltgun",
+                    "hidden": false,
+                    "id": "1672-ac77-dd48-6d7b",
+                    "type": "selectionEntry",
+                    "targetId": "4d-5d79-b348-19ee"
+                  },
+                  {
+                    "import": true,
+                    "name": "Combi-weapon",
+                    "hidden": false,
+                    "id": "f08b-2446-7eaa-aedf",
+                    "type": "selectionEntry",
+                    "targetId": "716b-e411-72e7-1eb7"
+                  }
+                ],
+                "defaultSelectionEntryId": "1672-ac77-dd48-6d7b"
+              },
+              {
+                "name": "Melee weapon",
+                "id": "b19d-a241-af13-f696",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "c5c2-6bcb-fc40-2f54"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "33a2-7f44-87d3-5a94"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Power weapon",
+                    "hidden": false,
+                    "id": "b0bb-d373-de58-b9f9",
+                    "type": "selectionEntry",
+                    "targetId": "eca6-624b-8c87-5d69"
+                  },
+                  {
+                    "import": true,
+                    "name": "Xenophase blade",
+                    "hidden": false,
+                    "id": "eab7-13ad-1f13-d640",
+                    "type": "selectionEntry",
+                    "targetId": "98a3-2db5-6cb1-40a1"
+                  }
+                ],
+                "defaultSelectionEntryId": "b0bb-d373-de58-b9f9"
+              }
+            ]
+          }
+        ]
       },
       {
         "comment": "Deathwatch",
@@ -19573,12 +19352,12 @@
           {
             "characteristics": [
               {
-                "$text": "The bearer has a 4+ invulnerable save.",
+                "$text": "This model has a 4+ InSv.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Astartes shield",
+            "name": "Storm Shield",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -19634,7 +19413,7 @@
         ],
         "type": "upgrade",
         "import": true,
-        "name": "Astartes shield",
+        "name": "Storm Shield",
         "hidden": false,
         "id": "b547-440b-71ea-f424",
         "collective": true
@@ -19687,14 +19466,6 @@
           }
         ],
         "constraints": [
-          {
-            "type": "min",
-            "value": 1,
-            "field": "selections",
-            "scope": "parent",
-            "shared": true,
-            "id": "7c87-e135-d46d-3f4e"
-          },
           {
             "type": "max",
             "value": 1,
@@ -19761,41 +19532,13 @@
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ],
-            "modifiers": [
-              {
-                "conditionGroups": [
-                  {
-                    "conditions": [
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "ancestor",
-                        "childId": "2d7f-1892-2fd0-e29c",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "ancestor",
-                        "childId": "8aae-3dc4-861e-47ab",
-                        "shared": true
-                      }
-                    ],
-                    "type": "or"
-                  }
-                ],
-                "type": "set",
-                "value": "3+",
-                "field": "94d-8a98-cf90-183e"
-              }
-            ],
             "name": "➤ Combi-weapon - Damnatus",
-            "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
-            "id": "d13c-b3d4-4a81-1461"
+            "hidden": false,
+            "id": "a17c-0446-7d75-9746",
+            "publicationId": "4115-3627-e608-39f6",
+            "page": 29
           },
           {
             "characteristics": [
@@ -19835,38 +19578,53 @@
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ],
-            "modifiers": [
+            "name": "➤ Combi-weapon - Infernus",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "8d31-cecb-1c04-f47a",
+            "publicationId": "4115-3627-e608-39f6",
+            "page": 29
+          },
+          {
+            "characteristics": [
               {
-                "conditionGroups": [
-                  {
-                    "conditions": [
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "ancestor",
-                        "childId": "2d7f-1892-2fd0-e29c",
-                        "shared": true
-                      },
-                      {
-                        "type": "instanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "ancestor",
-                        "childId": "8aae-3dc4-861e-47ab",
-                        "shared": true
-                      }
-                    ],
-                    "type": "or"
-                  }
-                ],
-                "type": "set",
-                "value": "3+",
-                "field": "94d-8a98-cf90-183e"
+                "$text": "24\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "2",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "7",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-2",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "2",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "-",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
               }
             ],
-            "name": "➤ Combi-weapon - Infernus",
-            "hidden": false,
+            "name": "➤ Combi-weapon - Purgatus",
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "id": "c196-f44a-ba14-19b1"
@@ -19941,32 +19699,32 @@
             ],
             "name": "➤ Combi-weapon - Purgatus",
             "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "id": "d81b-07f9-54de-dde6"
+            "id": "076b-4675-9080-563d",
+            "publicationId": "4115-3627-e608-39f6",
+            "page": 29
           }
         ],
         "infoLinks": [
           {
-            "name": "Devastating Wounds",
-            "id": "807f-4b02-059e-ae91",
+            "name": "Melta",
             "hidden": false,
             "type": "rule",
-            "targetId": "be1e-ac8e-1e2c-3528"
+            "id": "e46f-79d3-b2c1-f657",
+            "targetId": "7cdb-fb99-44a9-8849"
           },
           {
-            "name": "Anti-",
-            "id": "79c3-a86e-40c8-c752",
+            "name": "Blast",
             "hidden": false,
             "type": "rule",
-            "targetId": "4111-82e3-9444-e942"
+            "id": "6065-089d-db64-3cb5",
+            "targetId": "6c1f-1cf7-ff25-c99e"
           },
           {
-            "name": "Rapid Fire",
-            "id": "cae0-29f5-07b7-84a0",
+            "name": "Torrent",
             "hidden": false,
             "type": "rule",
-            "targetId": "c5c8-8b58-b8b6-7786"
+            "id": "2033-54c3-3c79-ce57",
+            "targetId": "5edf-d619-23e0-9b56"
           }
         ],
         "constraints": [
@@ -20024,13 +19782,6 @@
             "primary": false
           },
           {
-            "name": "Grenades",
-            "hidden": false,
-            "id": "1b20-cf56-32e2-859a",
-            "targetId": "5a61-81ac-eb7c-a87e",
-            "primary": false
-          },
-          {
             "name": "Imperium",
             "hidden": false,
             "id": "2efe-03f0-ebb9-4046",
@@ -20049,6 +19800,13 @@
             "hidden": false,
             "id": "480a-4e71-6e90-d954",
             "targetId": "4082-03bb-1ab3-a93b",
+            "primary": false
+          },
+          {
+            "id": "80a8-6595-0977-0a7a",
+            "name": "Explosives",
+            "hidden": false,
+            "targetId": "e33d-891d-33aa-e9bf",
             "primary": false
           }
         ],
@@ -21050,20 +20808,6 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "088e-3c36-f4e3-6140"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "If a CHARACTER unit from your army with the Leader ability can be attached to an ASSAULT INTERCESSORS WITH JUMP PACKS unit, it can be attached to this unit instead.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Attached Unit",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "de67-fb7c-d2b3-c29d"
           }
         ],
         "infoLinks": [
@@ -21508,13 +21252,6 @@
             "primary": true
           },
           {
-            "name": "Grenades",
-            "hidden": false,
-            "id": "4840-b1f7-9838-9daf",
-            "targetId": "5a61-81ac-eb7c-a87e",
-            "primary": false
-          },
-          {
             "name": "Imperium",
             "hidden": false,
             "id": "cadb-8e53-8f5f-87ab",
@@ -21540,6 +21277,13 @@
             "hidden": false,
             "id": "bf6a-9ed2-6fdb-612d",
             "targetId": "3448-bcbe-089a-0373",
+            "primary": false
+          },
+          {
+            "id": "a17d-fe5b-73a4-2e4b",
+            "name": "Explosives",
+            "hidden": false,
+            "targetId": "e33d-891d-33aa-e9bf",
             "primary": false
           }
         ],
@@ -21573,20 +21317,6 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "978a-4e34-0590-c7f8"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "If a ^^**Character^^** unit from your army can be attached to a ^^**Fortis Kill Team^^** unit, it can be attached to this unit instead.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Attached Unit",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "012d-8fb3-77cd-d660"
           }
         ],
         "selectionEntryGroups": [
@@ -22634,7 +22364,7 @@
               }
             ],
             "import": true,
-            "name": "Close combat weapon",
+            "name": "Knives and Fists",
             "hidden": false,
             "id": "1db9-23dc-3f81-9059",
             "type": "selectionEntry",
@@ -22907,12 +22637,12 @@
                       {
                         "characteristics": [
                           {
-                            "$text": "The bearer has a 4+ invulnerable save.",
+                            "$text": "This model has a 4+ InSv.",
                             "name": "Description",
                             "typeId": "9b8f-694b-e5e-b573"
                           }
                         ],
-                        "name": "Astartes shield",
+                        "name": "Storm Shield",
                         "typeId": "9cc3-6d83-4dd3-9b64",
                         "typeName": "Abilities",
                         "hidden": false,
@@ -22941,14 +22671,14 @@
                     ],
                     "type": "upgrade",
                     "import": true,
-                    "name": "Astartes shield",
+                    "name": "Storm Shield",
                     "hidden": false,
                     "id": "bd9d-77fe-bb7a-5432"
                   }
                 ],
                 "type": "upgrade",
                 "import": true,
-                "name": "Power weapon and Astartes shield",
+                "name": "Power weapon and Storm Shield",
                 "hidden": false,
                 "id": "d289-4aa1-775c-f349"
               },
@@ -23208,7 +22938,7 @@
               }
             ],
             "import": true,
-            "name": "Close combat weapon",
+            "name": "Knives and Fists",
             "hidden": false,
             "id": "48a9-a3aa-45bf-b454",
             "type": "selectionEntry",
@@ -23374,7 +23104,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Combat knife",
-                "hidden": false,
+                "hidden": true,
                 "id": "812d-8e13-8148-1db6"
               }
             ],
@@ -23612,7 +23342,7 @@
               }
             ],
             "import": true,
-            "name": "Close combat weapon",
+            "name": "Knives and Fists",
             "hidden": false,
             "id": "428f-db58-3ed8-693a",
             "type": "selectionEntry",
