@@ -232,6 +232,21 @@
         "name": "Sororitas Character",
         "id": "06f3-c7f0-3763-211c",
         "hidden": true
+      },
+      {
+        "id": "9a25-69d7-3721-d0f1",
+        "name": "Aestred Thurga",
+        "hidden": false
+      },
+      {
+        "id": "7f2f-3f75-a9ff-cf22",
+        "name": "Agathae Dolan",
+        "hidden": false
+      },
+      {
+        "id": "f2f9-d387-af19-6518",
+        "name": "Celestian",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
@@ -694,6 +709,20 @@
             "hidden": false,
             "id": "1597-b60f-ff10-5301",
             "targetId": "06f3-c7f0-3763-211c",
+            "primary": false
+          },
+          {
+            "id": "9c17-f45d-7554-d03d",
+            "name": "Aestred Thurga",
+            "hidden": false,
+            "targetId": "9a25-69d7-3721-d0f1",
+            "primary": false
+          },
+          {
+            "id": "3ef9-840d-172e-119a",
+            "name": "Agathae Dolan",
+            "hidden": false,
+            "targetId": "7f2f-3f75-a9ff-cf22",
             "primary": false
           }
         ],
@@ -7230,6 +7259,13 @@
             "id": "e3b1-ee8b-3f07-b146",
             "primary": false,
             "name": "Faction: Adepta Sororitas"
+          },
+          {
+            "id": "61dd-bcca-34e6-e88d",
+            "name": "Celestian",
+            "hidden": false,
+            "targetId": "f2f9-d387-af19-6518",
+            "primary": false
           }
         ],
         "selectionEntries": [
@@ -17407,22 +17443,7 @@
               {
                 "selectionEntries": [
                   {
-                    "infoLinks": [
-                      {
-                        "modifiers": [
-                          {
-                            "type": "set",
-                            "value": "2+",
-                            "field": "94d-8a98-cf90-183e"
-                          }
-                        ],
-                        "name": "Bolt pistol",
-                        "id": "a92b-e159-faff-1d8c",
-                        "hidden": false,
-                        "type": "profile",
-                        "targetId": "c934-fc40-d6a2-8919"
-                      }
-                    ],
+                    "infoLinks": [],
                     "constraints": [
                       {
                         "type": "max",
@@ -17473,7 +17494,53 @@
                     "name": "Bolt pistol",
                     "hidden": false,
                     "id": "b469-3642-608f-349d",
-                    "collective": false
+                    "collective": false,
+                    "profiles": [
+                      {
+                        "characteristics": [
+                          {
+                            "$text": "12\"",
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "$text": "1",
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "$text": "2+",
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "$text": "4",
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "$text": "0",
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "$text": "1",
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "$text": "Pistol",
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ],
+                        "name": "Bolt pistol",
+                        "hidden": false,
+                        "id": "f28c-4045-b9a2-fffd",
+                        "typeName": "Ranged Weapons",
+                        "typeId": "f77d-b953-8fa4-b762"
+                      }
+                    ]
                   },
                   {
                     "profiles": [
@@ -29363,6 +29430,13 @@
             "id": "fbcc-c49b-9384-d74",
             "primary": false,
             "name": "Repressor"
+          },
+          {
+            "id": "1cfc-fb35-952f-73a9",
+            "name": "Frame",
+            "hidden": false,
+            "targetId": "b927-8eeb-7cc3-8dec",
+            "primary": false
           }
         ],
         "infoLinks": [
@@ -31278,7 +31352,7 @@
           {
             "characteristics": [
               {
-                "$text": "Each time a model in this unit makes an attack that targets a CHARACTER unit, you can re-roll the Wound roll.",
+                "$text": "Each time a model in this unit makes an attack that targets a CHARACTER unit, re-roll a Wound roll.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -32403,6 +32477,13 @@
             "hidden": false,
             "id": "3a4f-1cf3-f7b1-14a6",
             "targetId": "4b49-98f3-035c-23b0",
+            "primary": false
+          },
+          {
+            "id": "b60c-ab46-7331-a022",
+            "name": "Frame",
+            "hidden": false,
+            "targetId": "b927-8eeb-7cc3-8dec",
             "primary": false
           }
         ],
@@ -34903,6 +34984,13 @@
             "hidden": false,
             "id": "63bc-f97f-ef04-31a4",
             "targetId": "9fe5-ee8a-b4c8-646a",
+            "primary": false
+          },
+          {
+            "id": "5f94-d988-8dcb-3d8d",
+            "name": "Celestian",
+            "hidden": false,
+            "targetId": "f2f9-d387-af19-6518",
             "primary": false
           }
         ],
@@ -39151,7 +39239,7 @@
           {
             "name": "Sv",
             "typeId": "450-a17e-9d5e-29da",
-            "$text": "3+"
+            "$text": "7+"
           },
           {
             "name": "W",
@@ -39161,7 +39249,7 @@
           {
             "name": "LD",
             "typeId": "58d2-b879-49c7-43bc",
-            "$text": "7+"
+            "$text": "8+"
           },
           {
             "name": "OC",
@@ -39511,7 +39599,7 @@
           {
             "name": "W",
             "typeId": "750a-a2ec-90d3-21fe",
-            "$text": "1"
+            "$text": "2"
           },
           {
             "name": "LD",
