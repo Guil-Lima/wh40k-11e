@@ -15725,133 +15725,7 @@
                         "id": "de91-9a9a-1138-c9a3"
                       }
                     ],
-                    "selectionEntries": [
-                      {
-                        "entryLinks": [
-                          {
-                            "constraints": [
-                              {
-                                "type": "min",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "parent",
-                                "shared": true,
-                                "id": "da5b-c9c8-fca4-a9f5-min",
-                                "includeChildSelections": false
-                              },
-                              {
-                                "type": "max",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "parent",
-                                "shared": true,
-                                "id": "da5b-c9c8-fca4-a9f5-max",
-                                "includeChildSelections": false
-                              }
-                            ],
-                            "entryLinks": [
-                              {
-                                "import": true,
-                                "name": "Weapon Modifications",
-                                "hidden": false,
-                                "id": "f4a1-6904-0653-2461",
-                                "type": "selectionEntryGroup",
-                                "targetId": "f9da-852a-d7f0-92e9"
-                              }
-                            ],
-                            "import": true,
-                            "name": "Bolt Rifle",
-                            "hidden": false,
-                            "id": "187d-8e1b-d802-6f54",
-                            "type": "selectionEntry",
-                            "targetId": "07c3-3a6d-6568-cf8a"
-                          },
-                          {
-                            "constraints": [
-                              {
-                                "type": "min",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "parent",
-                                "shared": true,
-                                "id": "a26d-4d36-397a-7a6a-min",
-                                "includeChildSelections": false
-                              },
-                              {
-                                "type": "max",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "parent",
-                                "shared": true,
-                                "id": "a26d-4d36-397a-7a6a-max",
-                                "includeChildSelections": false
-                              },
-                              {
-                                "type": "max",
-                                "value": 2,
-                                "field": "selections",
-                                "scope": "unit",
-                                "shared": true,
-                                "id": "e7af-b0db-dd92-21d9",
-                                "includeChildSelections": true
-                              }
-                            ],
-                            "entryLinks": [
-                              {
-                                "import": true,
-                                "name": "Weapon Modifications",
-                                "hidden": false,
-                                "id": "3908-411e-c529-e9ca",
-                                "type": "selectionEntryGroup",
-                                "targetId": "f9da-852a-d7f0-92e9"
-                              }
-                            ],
-                            "modifiers": [
-                              {
-                                "conditionGroups": [
-                                  {
-                                    "conditions": [
-                                      {
-                                        "type": "lessThan",
-                                        "value": 10,
-                                        "field": "selections",
-                                        "scope": "unit",
-                                        "childId": "e371-90b3-5640-949",
-                                        "shared": true
-                                      },
-                                      {
-                                        "type": "greaterThan",
-                                        "value": 1,
-                                        "field": "selections",
-                                        "scope": "8da0-4570-c3c-819f",
-                                        "childId": "ca2b-3d9a-e739-cb21",
-                                        "shared": true,
-                                        "includeChildSelections": true
-                                      }
-                                    ],
-                                    "type": "and"
-                                  }
-                                ],
-                                "type": "add",
-                                "value": "Max 1 {this} per 5 models",
-                                "field": "error"
-                              }
-                            ],
-                            "import": true,
-                            "name": "Astartes grenade launcher",
-                            "hidden": false,
-                            "id": "6e2c-375b-a6d4-fcc9",
-                            "type": "selectionEntry",
-                            "targetId": "ca2b-3d9a-e739-cb21"
-                          }
-                        ],
-                        "type": "upgrade",
-                        "import": true,
-                        "name": "Bolt Rifle w/ Grenade Launcher",
-                        "hidden": false,
-                        "id": "3e88-327f-be98-d923"
-                      }
-                    ],
+                    "selectionEntries": [],
                     "name": "Weapon 1",
                     "hidden": false,
                     "id": "bcb6-f6d1-cfc6-f4f3",
@@ -32136,212 +32010,61 @@
                     "hidden": false,
                     "id": "3f4f-efd-2d8f-e37d",
                     "collective": true
-                  }
-                ],
-                "selectionEntryGroups": [
+                  },
                   {
-                    "selectionEntries": [
+                    "profiles": [
                       {
-                        "constraints": [
+                        "characteristics": [
                           {
-                            "type": "max",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "id": "32e7-dbcb-b86-977c"
+                            "$text": "18\"",
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "$text": "3",
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "$text": "3+",
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "$text": "5",
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "$text": "-1",
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "$text": "1",
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "$text": "Assault, Precision",
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "profiles": [
-                          {
-                            "characteristics": [
-                              {
-                                "$text": "Melee",
-                                "name": "Range",
-                                "typeId": "914c-b413-91e3-a132"
-                              },
-                              {
-                                "$text": "4",
-                                "name": "A",
-                                "typeId": "2337-daa1-6682-b110"
-                              },
-                              {
-                                "$text": "3+",
-                                "name": "WS",
-                                "typeId": "95d1-95f-45b4-11d6"
-                              },
-                              {
-                                "$text": "5",
-                                "name": "S",
-                                "typeId": "ab33-d393-96ce-ccba"
-                              },
-                              {
-                                "$text": "-1",
-                                "name": "AP",
-                                "typeId": "41a0-1301-112a-e2f2"
-                              },
-                              {
-                                "$text": "1",
-                                "name": "D",
-                                "typeId": "3254-9fe6-d824-513e"
-                              },
-                              {
-                                "$text": "Precision",
-                                "name": "Keywords",
-                                "typeId": "893f-9000-ccf7-648e"
-                              }
-                            ],
-                            "name": "Monomolecular Combat Knife",
-                            "typeId": "8a40-4aaa-c780-9046",
-                            "typeName": "Melee Weapons",
-                            "hidden": false,
-                            "id": "23cb-a1c9-87be-722d"
-                          }
-                        ],
-                        "infoLinks": [
-                          {
-                            "name": "Precision",
-                            "hidden": false,
-                            "type": "rule",
-                            "id": "8259-9038-cc01-a3bf",
-                            "targetId": "9143-31ae-e0a6-6007"
-                          }
-                        ],
-                        "type": "upgrade",
-                        "import": true,
-                        "name": "Combat Knife",
+                        "name": "Bolt Carbine",
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
                         "hidden": false,
-                        "id": "118c-911c-2f73-6803",
-                        "collective": true
-                      },
+                        "id": "ba44-a36e-9207-a5e"
+                      }
+                    ],
+                    "infoLinks": [
                       {
-                        "constraints": [
-                          {
-                            "type": "max",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "id": "a240-5af2-8167-4e84"
-                          }
-                        ],
-                        "selectionEntries": [
-                          {
-                            "profiles": [
-                              {
-                                "characteristics": [
-                                  {
-                                    "$text": "18\"",
-                                    "name": "Range",
-                                    "typeId": "9896-9419-16a1-92fc"
-                                  },
-                                  {
-                                    "$text": "3",
-                                    "name": "A",
-                                    "typeId": "3bb-c35f-f54-fb08"
-                                  },
-                                  {
-                                    "$text": "3+",
-                                    "name": "BS",
-                                    "typeId": "94d-8a98-cf90-183e"
-                                  },
-                                  {
-                                    "$text": "5",
-                                    "name": "S",
-                                    "typeId": "2229-f494-25db-c5d3"
-                                  },
-                                  {
-                                    "$text": "-1",
-                                    "name": "AP",
-                                    "typeId": "9ead-8a10-520-de15"
-                                  },
-                                  {
-                                    "$text": "1",
-                                    "name": "D",
-                                    "typeId": "a354-c1c8-a745-f9e3"
-                                  },
-                                  {
-                                    "$text": "Assault, Precision",
-                                    "name": "Keywords",
-                                    "typeId": "7f1b-8591-2fcf-d01c"
-                                  }
-                                ],
-                                "name": "Bolt Carbine",
-                                "typeId": "f77d-b953-8fa4-b762",
-                                "typeName": "Ranged Weapons",
-                                "hidden": false,
-                                "id": "ba44-a36e-9207-a5e"
-                              }
-                            ],
-                            "infoLinks": [
-                              {
-                                "name": "Precision",
-                                "hidden": false,
-                                "type": "rule",
-                                "id": "73d3-6552-f63a-e564",
-                                "targetId": "9143-31ae-e0a6-6007"
-                              }
-                            ],
-                            "constraints": [
-                              {
-                                "type": "max",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "parent",
-                                "shared": true,
-                                "id": "5a53-af86-cf89-8597"
-                              },
-                              {
-                                "type": "min",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "parent",
-                                "shared": true,
-                                "id": "4b95-11cb-88e4-663f"
-                              }
-                            ],
-                            "type": "upgrade",
-                            "import": true,
-                            "name": "Bolt Carbine",
-                            "hidden": false,
-                            "id": "a5fb-aa4d-100f-e1bb",
-                            "collective": true
-                          }
-                        ],
-                        "entryLinks": [
-                          {
-                            "constraints": [
-                              {
-                                "type": "min",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "parent",
-                                "shared": true,
-                                "id": "e656-525d-70a0-5f55"
-                              },
-                              {
-                                "type": "max",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "parent",
-                                "shared": true,
-                                "id": "c8c3-4a75-d01b-84cb"
-                              }
-                            ],
-                            "import": true,
-                            "name": "Close combat weapon",
-                            "hidden": false,
-                            "type": "selectionEntry",
-                            "id": "7098-16ef-52a6-f17e",
-                            "targetId": "6c7d-af5b-482-6fbe"
-                          }
-                        ],
-                        "type": "upgrade",
-                        "import": true,
-                        "name": "Bolt Carbine and Close Combat Weapon",
+                        "name": "Precision",
                         "hidden": false,
-                        "id": "db7a-af1e-7c27-7673",
-                        "collective": true
+                        "type": "rule",
+                        "id": "73d3-6552-f63a-e564",
+                        "targetId": "9143-31ae-e0a6-6007"
                       }
                     ],
                     "constraints": [
@@ -32351,7 +32074,7 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "b057-e7cd-4763-426"
+                        "id": "60e4-3a28-1cad-339f"
                       },
                       {
                         "type": "max",
@@ -32359,16 +32082,99 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "4ca2-8868-4de0-713c"
+                        "id": "f1cc-d4c4-c1f4-f03b"
                       }
                     ],
-                    "name": "Weapon Option",
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Bolt Carbine",
                     "hidden": false,
-                    "id": "8e17-47eb-4468-a856",
-                    "collective": false,
-                    "defaultSelectionEntryId": "118c-911c-2f73-6803"
+                    "id": "a5fb-aa4d-100f-e1bb",
+                    "collective": true
+                  },
+                  {
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "ff33-03e1-57a8-bafb"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "3129-8eed-d1a5-de82"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "characteristics": [
+                          {
+                            "$text": "Melee",
+                            "name": "Range",
+                            "typeId": "914c-b413-91e3-a132"
+                          },
+                          {
+                            "$text": "4",
+                            "name": "A",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "$text": "3+",
+                            "name": "WS",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "$text": "5",
+                            "name": "S",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "$text": "-1",
+                            "name": "AP",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "$text": "1",
+                            "name": "D",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "$text": "Precision",
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e"
+                          }
+                        ],
+                        "name": "Monomolecular Combat Knife",
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "hidden": false,
+                        "id": "23cb-a1c9-87be-722d"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Precision",
+                        "hidden": false,
+                        "type": "rule",
+                        "id": "8259-9038-cc01-a3bf",
+                        "targetId": "9143-31ae-e0a6-6007"
+                      }
+                    ],
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Combat Knife",
+                    "hidden": false,
+                    "id": "118c-911c-2f73-6803",
+                    "collective": true
                   }
                 ],
+                "selectionEntryGroups": [],
                 "profiles": [
                   {
                     "characteristics": [
@@ -32453,56 +32259,20 @@
                     ],
                     "constraints": [
                       {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "a26b-1391-598a-563e"
+                      },
+                      {
                         "type": "max",
                         "value": 1,
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "420c-7790-5a54-a349"
-                      },
-                      {
-                        "type": "min",
-                        "value": 0,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "d51c-144a-a934-b641"
-                      }
-                    ],
-                    "modifiers": [
-                      {
-                        "conditions": [
-                          {
-                            "type": "lessThan",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "a7ae-e495-683b-7c90",
-                            "childId": "db7a-af1e-7c27-7673",
-                            "shared": true,
-                            "id": "148c-c1eb-358c-fcdd",
-                            "includeChildSelections": true
-                          }
-                        ],
-                        "type": "set",
-                        "value": true,
-                        "field": "hidden"
-                      },
-                      {
-                        "conditions": [
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "a7ae-e495-683b-7c90",
-                            "childId": "db7a-af1e-7c27-7673",
-                            "shared": true,
-                            "id": "b4da-9732-b8e1-ab51",
-                            "includeChildSelections": true
-                          }
-                        ],
-                        "type": "set",
-                        "value": 1,
-                        "field": "d51c-144a-a934-b641"
+                        "id": "84ef-3db2-832a-6b3f"
                       }
                     ],
                     "entryLinks": [
@@ -32531,14 +32301,15 @@
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "a759-a5d1-b2a5-2ae"
-                      }
-                    ],
-                    "modifiers": [
+                        "id": "f788-2c09-0210-ebbb"
+                      },
                       {
-                        "type": "set",
-                        "value": 0,
-                        "field": "a759-a5d1-b2a5-2ae"
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "78b0-21ff-1c78-34ad"
                       }
                     ],
                     "entryLinks": [
@@ -32574,7 +32345,25 @@
                     "hidden": false,
                     "type": "selectionEntry",
                     "id": "c1bb-f158-1d11-22c3",
-                    "targetId": "3f4f-efd-2d8f-e37d"
+                    "targetId": "3f4f-efd-2d8f-e37d",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "5c25-0781-fa28-e447"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "ad1a-5efa-4831-0c0b"
+                      }
+                    ]
                   },
                   {
                     "import": true,
@@ -32717,12 +32506,12 @@
               {
                 "characteristics": [
                   {
-                    "$text": "The bearer has the Deep Strike ability.",
+                    "$text": "This unit has Deep Strike.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ],
-                "name": "Reiver Grav-chute",
+                "name": "Grav-chutes",
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "hidden": false,
@@ -32740,7 +32529,7 @@
             ],
             "type": "upgrade",
             "import": true,
-            "name": "Reiver Grav-chute",
+            "name": "Grav-chutes",
             "hidden": false,
             "id": "f9d9-174e-accb-eef0",
             "sortIndex": 3
