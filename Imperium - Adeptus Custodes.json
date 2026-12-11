@@ -23337,7 +23337,7 @@
               {
                 "type": "upgrade",
                 "import": true,
-                "name": "Dual Caestus Fists and Twin Neutronium Cascade Projectors and Twin Neutronium Cascade Projectors",
+                "name": "Dual Caestus Fists and 2 Twin Neutronium Cascade Projectors",
                 "hidden": false,
                 "id": "d166-052f-d6c7-d8ec",
                 "entryLinks": [
@@ -23377,45 +23377,19 @@
                     "constraints": [
                       {
                         "type": "min",
-                        "value": 1,
+                        "value": 2,
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "d666-ca5e-b90c-7180"
+                        "id": "005c-82fa-70f0-be95"
                       },
                       {
                         "type": "max",
-                        "value": 1,
+                        "value": 2,
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
-                        "id": "bd04-facd-bf9e-a187"
-                      }
-                    ]
-                  },
-                  {
-                    "import": true,
-                    "name": "Twin Neutronium Cascade Projectors",
-                    "hidden": false,
-                    "type": "selectionEntry",
-                    "id": "9523-c4e0-ef1c-60e8",
-                    "targetId": "fbfb-edd1-45fa-d6b3",
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "abbd-280a-7921-999a"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "b74a-90f9-415d-03c5"
+                        "id": "dbd2-851c-c259-d0c6"
                       }
                     ]
                   }
@@ -26792,108 +26766,6 @@
               {
                 "type": "upgrade",
                 "import": true,
-                "name": "Shadowkeepers",
-                "hidden": false,
-                "id": "5fb8-9448-85cc-e8c9",
-                "rules": [
-                  {
-                    "name": "Wardens of the Dark Cells",
-                    "id": "e8ea-93de-2e58-1a1d",
-                    "hidden": false,
-                    "description": "While a friendly Adeptus Custodes unit (excluding Monster/Vehicle units) is within range of an objective, melee attacks that target that unit with a S greater than that unit’s **T** have -1 to wound rolls.\n\n**Favoured ka’tah:** Kaptaris\n**Additional Effect:** You can select one enemy unit engaged with your unit. That enemy unit must make a battle-shock roll, with -1 to that **battle-shock roll**. You cannot select the same enemy unit for this effect more than once per phase."
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "f880-e6c6-bdf7-d1d6",
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Detachment Points",
-                    "typeId": "82ae-1066-5107-6ae0",
-                    "value": 1
-                  }
-                ],
-                "categoryLinks": [
-                  {
-                    "name": "Purge the Foe",
-                    "hidden": false,
-                    "id": "e572-40c8-adfe-84e2",
-                    "targetId": "6fe0-3dbe-f7e0-10bb",
-                    "primary": false
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "value": true,
-                    "field": "hidden",
-                    "comment": "unique-detachment",
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "323f-2112-8681-b8ad",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "8600-d46b-8a78-f84a",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "22ae-2ad0-50a0-db62",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "865d-1b09-0c9e-6306",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "5930-599f-2226-d208",
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "type": "upgrade",
-                "import": true,
                 "name": "Guardians of the Throne",
                 "hidden": false,
                 "id": "7821-565a-8316-c714",
@@ -26985,414 +26857,6 @@
               {
                 "type": "upgrade",
                 "import": true,
-                "name": "Solar Watch",
-                "hidden": false,
-                "id": "5930-599f-2226-d208",
-                "rules": [
-                  {
-                    "name": "Talon Sortie",
-                    "id": "dff3-8a69-99cb-c328",
-                    "hidden": false,
-                    "description": "When a friendly Adeptus Custodes unit makes a fall-back move, that **fall-back move** does not prevent that unit from being eligible to charge.\n\n**Favoured ka’tah:** Calistus\n**Additional Effect:** Your unit has +2\" **M**."
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "352f-6cd6-a879-5254",
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Detachment Points",
-                    "typeId": "82ae-1066-5107-6ae0",
-                    "value": 1
-                  }
-                ],
-                "categoryLinks": [
-                  {
-                    "name": "Reconnaissance",
-                    "hidden": false,
-                    "id": "e217-0d39-7dab-5d11",
-                    "targetId": "b4a7-5083-fe94-4d24",
-                    "primary": false
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "value": true,
-                    "field": "hidden",
-                    "comment": "unique-detachment",
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "323f-2112-8681-b8ad",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "8600-d46b-8a78-f84a",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "22ae-2ad0-50a0-db62",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "865d-1b09-0c9e-6306",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "5fb8-9448-85cc-e8c9",
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Emperor's Chosen",
-                "hidden": false,
-                "id": "865d-1b09-0c9e-6306",
-                "rules": [
-                  {
-                    "name": "Magna Imperator",
-                    "id": "e752-f941-8031-b0aa",
-                    "hidden": false,
-                    "description": "When a friendly Adeptus Custodes unit is selected to attack, that unit’s attacks can:\n- Re-roll one hit roll.\n- Re-roll one wound roll.\n**Favoured ka’tah:** Rendax\n**Additional Effect:** You can select one enemy MONSTER/VEHICLE unit engaged with your unit and roll one D6:\n- On a 1-2, that enemy unit suffers 1 mortal wound.\n- On a 3-5, that enemy unit suffers D3 **mortal wounds**.\n- On a 6, that enemy unit suffers 3 **mortal wounds**."
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "4d02-cd7f-72e9-9dbb",
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Detachment Points",
-                    "typeId": "82ae-1066-5107-6ae0",
-                    "value": 1
-                  }
-                ],
-                "categoryLinks": [
-                  {
-                    "name": "Priority Assets",
-                    "hidden": false,
-                    "id": "ef96-b0d0-0757-ecbe",
-                    "targetId": "0936-9767-1cc7-52ae",
-                    "primary": false
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "value": true,
-                    "field": "hidden",
-                    "comment": "unique-detachment",
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "323f-2112-8681-b8ad",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "8600-d46b-8a78-f84a",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "22ae-2ad0-50a0-db62",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "5fb8-9448-85cc-e8c9",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "5930-599f-2226-d208",
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Emissaries Imperatus",
-                "hidden": false,
-                "id": "22ae-2ad0-50a0-db62",
-                "rules": [
-                  {
-                    "name": "Heralds of the Throne",
-                    "id": "a1f5-0194-1e3b-f4cc",
-                    "hidden": false,
-                    "description": "Friendly Adeptus Custodes units have Fights First.\n\n**Favoured Ka’tah:** Conservai\n**Additional Effect:** Until the end of the turn, being selected to make an advance/fall-back move does not prevent your unit from being eligible to start an action."
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "6703-b1d6-1170-2142",
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Detachment Points",
-                    "typeId": "82ae-1066-5107-6ae0",
-                    "value": 1
-                  }
-                ],
-                "categoryLinks": [
-                  {
-                    "name": "Priority Assets",
-                    "hidden": false,
-                    "id": "4e0d-5bd5-b2b5-43de",
-                    "targetId": "0936-9767-1cc7-52ae",
-                    "primary": false
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "value": true,
-                    "field": "hidden",
-                    "comment": "unique-detachment",
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "323f-2112-8681-b8ad",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "8600-d46b-8a78-f84a",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "865d-1b09-0c9e-6306",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "5fb8-9448-85cc-e8c9",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "5930-599f-2226-d208",
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Aquilan Shield",
-                "hidden": false,
-                "id": "323f-2112-8681-b8ad",
-                "rules": [
-                  {
-                    "name": "Gilded Guardians",
-                    "id": "1d3b-8fda-f888-9b54",
-                    "hidden": false,
-                    "description": "While a friendly Adeptus Custodes unit (excluding Monster/Vehicle units) is within range of an objective, ranged attacks that target that unit with a **S** greater than that unit’s **T** have -1 to wound rolls.\n\n**Favoured ka’tah:** Salvus\n**Additional Effect:** Your unit’s ranged attacks have +6\" **R**."
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "e3ee-685b-f27c-2a4e",
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Detachment Points",
-                    "typeId": "82ae-1066-5107-6ae0",
-                    "value": 1
-                  }
-                ],
-                "categoryLinks": [
-                  {
-                    "name": "Take and Hold",
-                    "hidden": false,
-                    "id": "8e2d-cc69-9ba5-ae87",
-                    "targetId": "1cc1-f11a-4e8f-1bcc",
-                    "primary": false
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "value": true,
-                    "field": "hidden",
-                    "comment": "unique-detachment",
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "8600-d46b-8a78-f84a",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "22ae-2ad0-50a0-db62",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "865d-1b09-0c9e-6306",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "5fb8-9448-85cc-e8c9",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "5930-599f-2226-d208",
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "type": "upgrade",
-                "import": true,
                 "name": "Grav-Assault Force",
                 "hidden": false,
                 "id": "5715-84bd-1d36-bfd2",
@@ -27431,19 +26895,631 @@
                     "primary": false
                   }
                 ]
-              },
+              }
+            ],
+            "name": "Detachment",
+            "hidden": false,
+            "id": "3fba-26f0-8c24-6ab4",
+            "defaultSelectionEntryId": "none",
+            "selectionEntryGroups": [
               {
-                "type": "upgrade",
-                "import": true,
-                "name": "Dread Host",
+                "name": "Shield Host Detachments",
                 "hidden": false,
-                "id": "8600-d46b-8a78-f84a",
-                "rules": [
+                "collective": false,
+                "import": true,
+                "id": "4a13-d20f-5eb4-b979",
+                "selectionEntries": [
                   {
-                    "name": "Instruments of the Emperor’s Wrath",
-                    "id": "8c27-aa90-a795-02f7",
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Shadowkeepers",
                     "hidden": false,
-                    "description": "Friendly Adeptus Custodes units can re-roll charge rolls.\n\n**Favoured ka’tah:** Dacatarai\n**Additional Effect:** When an enemy unit engaged with your unit makes a pile-in/consolidation move, -2\" from that **pile-in**/**consolidation move**."
+                    "id": "5fb8-9448-85cc-e8c9",
+                    "rules": [
+                      {
+                        "name": "Wardens of the Dark Cells",
+                        "id": "e8ea-93de-2e58-1a1d",
+                        "hidden": false,
+                        "description": "While a friendly Adeptus Custodes unit (excluding Monster/Vehicle units) is within range of an objective, melee attacks that target that unit with a S greater than that unit’s **T** have -1 to wound rolls.\n\n**Favoured ka’tah:** Kaptaris\n**Additional Effect:** You can select one enemy unit engaged with your unit. That enemy unit must make a battle-shock roll, with -1 to that **battle-shock roll**. You cannot select the same enemy unit for this effect more than once per phase."
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "f880-e6c6-bdf7-d1d6",
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "Detachment Points",
+                        "typeId": "82ae-1066-5107-6ae0",
+                        "value": 1
+                      }
+                    ],
+                    "categoryLinks": [
+                      {
+                        "name": "Purge the Foe",
+                        "hidden": false,
+                        "id": "e572-40c8-adfe-84e2",
+                        "targetId": "6fe0-3dbe-f7e0-10bb",
+                        "primary": false
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden",
+                        "comment": "unique-detachment",
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "323f-2112-8681-b8ad",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "8600-d46b-8a78-f84a",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "22ae-2ad0-50a0-db62",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "865d-1b09-0c9e-6306",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "5930-599f-2226-d208",
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Solar Watch",
+                    "hidden": false,
+                    "id": "5930-599f-2226-d208",
+                    "rules": [
+                      {
+                        "name": "Talon Sortie",
+                        "id": "dff3-8a69-99cb-c328",
+                        "hidden": false,
+                        "description": "When a friendly Adeptus Custodes unit makes a fall-back move, that **fall-back move** does not prevent that unit from being eligible to charge.\n\n**Favoured ka’tah:** Calistus\n**Additional Effect:** Your unit has +2\" **M**."
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "352f-6cd6-a879-5254",
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "Detachment Points",
+                        "typeId": "82ae-1066-5107-6ae0",
+                        "value": 1
+                      }
+                    ],
+                    "categoryLinks": [
+                      {
+                        "name": "Reconnaissance",
+                        "hidden": false,
+                        "id": "e217-0d39-7dab-5d11",
+                        "targetId": "b4a7-5083-fe94-4d24",
+                        "primary": false
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden",
+                        "comment": "unique-detachment",
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "323f-2112-8681-b8ad",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "8600-d46b-8a78-f84a",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "22ae-2ad0-50a0-db62",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "865d-1b09-0c9e-6306",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "5fb8-9448-85cc-e8c9",
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Emperor's Chosen",
+                    "hidden": false,
+                    "id": "865d-1b09-0c9e-6306",
+                    "rules": [
+                      {
+                        "name": "Magna Imperator",
+                        "id": "e752-f941-8031-b0aa",
+                        "hidden": false,
+                        "description": "When a friendly Adeptus Custodes unit is selected to attack, that unit’s attacks can:\n- Re-roll one hit roll.\n- Re-roll one wound roll.\n**Favoured ka’tah:** Rendax\n**Additional Effect:** You can select one enemy MONSTER/VEHICLE unit engaged with your unit and roll one D6:\n- On a 1-2, that enemy unit suffers 1 mortal wound.\n- On a 3-5, that enemy unit suffers D3 **mortal wounds**.\n- On a 6, that enemy unit suffers 3 **mortal wounds**."
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "4d02-cd7f-72e9-9dbb",
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "Detachment Points",
+                        "typeId": "82ae-1066-5107-6ae0",
+                        "value": 1
+                      }
+                    ],
+                    "categoryLinks": [
+                      {
+                        "name": "Priority Assets",
+                        "hidden": false,
+                        "id": "ef96-b0d0-0757-ecbe",
+                        "targetId": "0936-9767-1cc7-52ae",
+                        "primary": false
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden",
+                        "comment": "unique-detachment",
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "323f-2112-8681-b8ad",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "8600-d46b-8a78-f84a",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "22ae-2ad0-50a0-db62",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "5fb8-9448-85cc-e8c9",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "5930-599f-2226-d208",
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Emissaries Imperatus",
+                    "hidden": false,
+                    "id": "22ae-2ad0-50a0-db62",
+                    "rules": [
+                      {
+                        "name": "Heralds of the Throne",
+                        "id": "a1f5-0194-1e3b-f4cc",
+                        "hidden": false,
+                        "description": "Friendly Adeptus Custodes units have Fights First.\n\n**Favoured Ka’tah:** Conservai\n**Additional Effect:** Until the end of the turn, being selected to make an advance/fall-back move does not prevent your unit from being eligible to start an action."
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "6703-b1d6-1170-2142",
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "Detachment Points",
+                        "typeId": "82ae-1066-5107-6ae0",
+                        "value": 1
+                      }
+                    ],
+                    "categoryLinks": [
+                      {
+                        "name": "Priority Assets",
+                        "hidden": false,
+                        "id": "4e0d-5bd5-b2b5-43de",
+                        "targetId": "0936-9767-1cc7-52ae",
+                        "primary": false
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden",
+                        "comment": "unique-detachment",
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "323f-2112-8681-b8ad",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "8600-d46b-8a78-f84a",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "865d-1b09-0c9e-6306",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "5fb8-9448-85cc-e8c9",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "5930-599f-2226-d208",
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Aquilan Shield",
+                    "hidden": false,
+                    "id": "323f-2112-8681-b8ad",
+                    "rules": [
+                      {
+                        "name": "Gilded Guardians",
+                        "id": "1d3b-8fda-f888-9b54",
+                        "hidden": false,
+                        "description": "While a friendly Adeptus Custodes unit (excluding Monster/Vehicle units) is within range of an objective, ranged attacks that target that unit with a **S** greater than that unit’s **T** have -1 to wound rolls.\n\n**Favoured ka’tah:** Salvus\n**Additional Effect:** Your unit’s ranged attacks have +6\" **R**."
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "e3ee-685b-f27c-2a4e",
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "Detachment Points",
+                        "typeId": "82ae-1066-5107-6ae0",
+                        "value": 1
+                      }
+                    ],
+                    "categoryLinks": [
+                      {
+                        "name": "Take and Hold",
+                        "hidden": false,
+                        "id": "8e2d-cc69-9ba5-ae87",
+                        "targetId": "1cc1-f11a-4e8f-1bcc",
+                        "primary": false
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden",
+                        "comment": "unique-detachment",
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "8600-d46b-8a78-f84a",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "22ae-2ad0-50a0-db62",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "865d-1b09-0c9e-6306",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "5fb8-9448-85cc-e8c9",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "5930-599f-2226-d208",
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Dread Host",
+                    "hidden": false,
+                    "id": "8600-d46b-8a78-f84a",
+                    "rules": [
+                      {
+                        "name": "Instruments of the Emperor’s Wrath",
+                        "id": "8c27-aa90-a795-02f7",
+                        "hidden": false,
+                        "description": "Friendly Adeptus Custodes units can re-roll charge rolls.\n\n**Favoured ka’tah:** Dacatarai\n**Additional Effect:** When an enemy unit engaged with your unit makes a pile-in/consolidation move, -2\" from that **pile-in**/**consolidation move**."
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "a87e-a7f2-7fb2-7826",
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "Detachment Points",
+                        "typeId": "82ae-1066-5107-6ae0",
+                        "value": 1
+                      }
+                    ],
+                    "categoryLinks": [
+                      {
+                        "name": "Purge the Foe",
+                        "hidden": false,
+                        "id": "66ed-d64f-56f9-75d4",
+                        "targetId": "6fe0-3dbe-f7e0-10bb",
+                        "primary": false
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden",
+                        "comment": "unique-detachment",
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "323f-2112-8681-b8ad",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "22ae-2ad0-50a0-db62",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "865d-1b09-0c9e-6306",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "5fb8-9448-85cc-e8c9",
+                                "shared": true,
+                                "includeChildSelections": true
+                              },
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "5930-599f-2226-d208",
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ],
                 "constraints": [
@@ -27453,92 +27529,11 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "a87e-a7f2-7fb2-7826",
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Detachment Points",
-                    "typeId": "82ae-1066-5107-6ae0",
-                    "value": 1
-                  }
-                ],
-                "categoryLinks": [
-                  {
-                    "name": "Purge the Foe",
-                    "hidden": false,
-                    "id": "66ed-d64f-56f9-75d4",
-                    "targetId": "6fe0-3dbe-f7e0-10bb",
-                    "primary": false
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "value": true,
-                    "field": "hidden",
-                    "comment": "unique-detachment",
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "323f-2112-8681-b8ad",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "22ae-2ad0-50a0-db62",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "865d-1b09-0c9e-6306",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "5fb8-9448-85cc-e8c9",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "5930-599f-2226-d208",
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      }
-                    ]
+                    "id": "2e1a-fba5-070f-f22c"
                   }
                 ]
               }
-            ],
-            "name": "Detachment",
-            "hidden": false,
-            "id": "3fba-26f0-8c24-6ab4",
-            "defaultSelectionEntryId": "none"
+            ]
           }
         ],
         "modifiers": [
