@@ -2076,7 +2076,26 @@
             "name": "Crusade",
             "id": "bec7-de19-e17c-d077",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -3193,7 +3212,26 @@
             "name": "Crusade",
             "id": "cfe6-3d3f-729d-9645",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "modifierGroups": [
