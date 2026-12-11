@@ -1907,20 +1907,6 @@
           {
             "characteristics": [
               {
-                "$text": "At the start of your Command phase, this model regains 1 lost wound.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "id": "0ad3-82b1-9962-2f29",
-            "name": "Self Repair",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities"
-          },
-          {
-            "characteristics": [
-              {
                 "$text": "This model has a transport capacity of 12 ANATHEMA PSYKANA INFANTRY models.",
                 "name": "Capacity",
                 "typeId": "30f2-be70-861d-1b84"
@@ -6397,13 +6383,6 @@
           }
         ],
         "infoLinks": [
-          {
-            "id": "7e39-1630-6b58-14de",
-            "name": "Daughter of the Abyss",
-            "hidden": false,
-            "targetId": "b95d-04e9-97fd-4125",
-            "type": "profile"
-          },
           {
             "name": "Talons",
             "id": "5409-b176-a320-4fa9",
@@ -13908,13 +13887,6 @@
         ],
         "infoLinks": [
           {
-            "id": "afff-35e7-f063-e392",
-            "name": "Daughter of the Abyss",
-            "hidden": false,
-            "targetId": "b95d-04e9-97fd-4125",
-            "type": "profile"
-          },
-          {
             "name": "Talons",
             "id": "441e-ab4-8b8f-4323",
             "hidden": false,
@@ -14762,13 +14734,6 @@
           }
         ],
         "infoLinks": [
-          {
-            "id": "c895-250c-6f93-f67e",
-            "name": "Daughter of the Abyss",
-            "hidden": false,
-            "targetId": "b95d-04e9-97fd-4125",
-            "type": "profile"
-          },
           {
             "modifiers": [
               {
@@ -20536,20 +20501,6 @@
           {
             "characteristics": [
               {
-                "$text": "Each time this model is selected to fight, you can select one enemy unit within Engagement Range of it and roll one D6, adding 2 to the result if this model made a Charge move this turn: on 4-5, that enemy unit suffers D3 mortal wounds; on a 6+, that enemy unit suffers 3 mortal wounds.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "id": "b63c-74b0-7099-b509",
-            "name": "Dread Foe",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities"
-          },
-          {
-            "characteristics": [
-              {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
                 "$text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls."
@@ -20597,6 +20548,13 @@
             "type": "rule",
             "id": "6186-e7b4-fc21-2e6a",
             "targetId": "66bc-a5d0-8364-e313"
+          },
+          {
+            "name": "Damaged: 1-4 Wounds Remaining",
+            "hidden": false,
+            "type": "profile",
+            "id": "45c8-46ae-d108-34c6",
+            "targetId": "4111-46b9-e41b-ef7e"
           }
         ],
         "categoryLinks": [
@@ -23692,20 +23650,6 @@
             "hidden": false,
             "typeId": "c547-1836-d8a-ff4f",
             "typeName": "Unit"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly model that disembarked from this ^^Transport^^ this turn makes an attack that targets that enemy unit, you can re-roll the Wound roll.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "id": "a331-3792-d689-fd1b",
-            "name": "Fire Support",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities"
           },
           {
             "characteristics": [
@@ -52503,6 +52447,20 @@
             ]
           }
         ]
+      },
+      {
+        "characteristics": [
+          {
+            "$text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
+            "name": "Description",
+            "typeId": "9b8f-694b-e5e-b573"
+          }
+        ],
+        "id": "4111-46b9-e41b-ef7e",
+        "name": "Damaged: 1-4 Wounds Remaining",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities"
       }
     ],
     "catalogueLinks": [
