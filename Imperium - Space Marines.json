@@ -10608,13 +10608,6 @@
         ],
         "infoLinks": [
           {
-            "id": "45a1-2057-438c-ad00",
-            "name": "Rites of Battle",
-            "hidden": false,
-            "targetId": "90c7-c55c-21e2-2232",
-            "type": "profile"
-          },
-          {
             "id": "7634-f82d-e64a-cf28",
             "name": "Leader",
             "hidden": false,
@@ -12205,6 +12198,27 @@
             "type": "rule",
             "id": "f32f-4050-a074-34cd",
             "targetId": "c05d-f4c3-f091-4938"
+          },
+          {
+            "name": "Deep Strike",
+            "hidden": false,
+            "type": "rule",
+            "id": "d98e-c327-4508-81e2",
+            "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "6\"",
+                "field": "name"
+              }
+            ],
+            "name": "Scouts",
+            "hidden": false,
+            "type": "rule",
+            "id": "b290-cb13-1a62-1256",
+            "targetId": "ada6-bac1-ffe0-d6f7"
           },
           {
             "name": "Stealth",
@@ -14624,44 +14638,6 @@
                     "id": "0d7d-e42c-39f9-572a",
                     "type": "selectionEntry",
                     "targetId": "ad25-473b-bb10-6863"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Upgrades",
-                        "hidden": false,
-                        "id": "64f5-5dee-4a78-573e",
-                        "type": "selectionEntryGroup",
-                        "targetId": "8cf2-a48c-58d2-cb4e"
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "6773-4067-e142-5cb2-min",
-                        "includeChildSelections": false
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "6773-4067-e142-5cb2-max",
-                        "includeChildSelections": false
-                      }
-                    ],
-                    "import": true,
-                    "name": "Heavy Bolt Pistol",
-                    "hidden": false,
-                    "id": "c9df-1a22-9fec-7150",
-                    "type": "selectionEntry",
-                    "targetId": "ed13-fce3-7498-fb94"
                   }
                 ],
                 "type": "upgrade",
@@ -15723,7 +15699,7 @@
                         "hidden": false,
                         "type": "selectionEntry",
                         "id": "fd17-cf82-6413-f1d7",
-                        "targetId": "6155-c404-a228-cb72"
+                        "targetId": "07c3-3a6d-6568-cf8a"
                       }
                     ],
                     "constraints": [
@@ -15783,7 +15759,7 @@
                             "hidden": false,
                             "id": "187d-8e1b-d802-6f54",
                             "type": "selectionEntry",
-                            "targetId": "6155-c404-a228-cb72"
+                            "targetId": "07c3-3a6d-6568-cf8a"
                           },
                           {
                             "constraints": [
@@ -16192,7 +16168,7 @@
                     "hidden": false,
                     "type": "selectionEntry",
                     "id": "a00f-2db9-d388-baf4",
-                    "targetId": "6155-c404-a228-cb72"
+                    "targetId": "07c3-3a6d-6568-cf8a"
                   }
                 ],
                 "modifiers": [
@@ -16372,7 +16348,7 @@
                     "hidden": false,
                     "id": "1c89-bd18-6ad4-32a5",
                     "type": "selectionEntry",
-                    "targetId": "6155-c404-a228-cb72"
+                    "targetId": "07c3-3a6d-6568-cf8a"
                   },
                   {
                     "constraints": [
@@ -33288,7 +33264,7 @@
                                 "typeId": "9896-9419-16a1-92fc"
                               },
                               {
-                                "$text": "D6+1",
+                                "$text": "3",
                                 "name": "A",
                                 "typeId": "3bb-c35f-f54-fb08"
                               },
@@ -33303,7 +33279,7 @@
                                 "typeId": "2229-f494-25db-c5d3"
                               },
                               {
-                                "$text": "0",
+                                "$text": "-1",
                                 "name": "AP",
                                 "typeId": "9ead-8a10-520-de15"
                               },
@@ -33313,16 +33289,60 @@
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
-                                "$text": "Ignores Cover, Torrent, Twin-linked",
+                                "$text": "Close-quarters, Torrent, Twin-linked",
                                 "name": "Keywords",
                                 "typeId": "7f1b-8591-2fcf-d01c"
                               }
                             ],
-                            "name": "Flamestorm Gauntlets",
+                            "name": "➤ Flamestorm Gauntlets - Close Quarters",
                             "typeId": "f77d-b953-8fa4-b762",
                             "typeName": "Ranged Weapons",
                             "hidden": false,
                             "id": "dcee-66cc-b8c2-b464"
+                          },
+                          {
+                            "characteristics": [
+                              {
+                                "$text": "12\"",
+                                "name": "Range",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "$text": "3",
+                                "name": "A",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "$text": "N/A",
+                                "name": "BS",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "$text": "4",
+                                "name": "S",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "$text": "-1",
+                                "name": "AP",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "$text": "1",
+                                "name": "D",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "$text": "Blast 2, Torrent, Twin-linked",
+                                "name": "Keywords",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ],
+                            "name": "➤ Flamestorm Gauntlets - Ranged",
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "hidden": false,
+                            "id": "eeac-3de5-91de-f568"
                           }
                         ],
                         "infoLinks": [
@@ -33334,18 +33354,25 @@
                             "targetId": "5edf-d619-23e0-9b56"
                           },
                           {
-                            "name": "Ignores Cover",
-                            "id": "f868-39db-8d99-db8f",
-                            "hidden": false,
-                            "type": "rule",
-                            "targetId": "4640-43e7-30b-215a"
-                          },
-                          {
                             "name": "Twin-linked",
                             "id": "b82d-9f04-4d56-b933",
                             "hidden": false,
                             "type": "rule",
                             "targetId": "cf93-ad4d-2f08-a79d"
+                          },
+                          {
+                            "name": "Close-quarters",
+                            "hidden": false,
+                            "type": "rule",
+                            "id": "818a-3b74-d280-bf94",
+                            "targetId": "5238-5ad4-52f7-6eb4"
+                          },
+                          {
+                            "name": "Blast",
+                            "hidden": false,
+                            "type": "rule",
+                            "id": "958e-0787-9f87-9db2",
+                            "targetId": "6c1f-1cf7-ff25-c99e"
                           }
                         ],
                         "constraints": [
@@ -33718,7 +33745,7 @@
                                 "typeId": "9896-9419-16a1-92fc"
                               },
                               {
-                                "$text": "D6+1",
+                                "$text": "3",
                                 "name": "A",
                                 "typeId": "3bb-c35f-f54-fb08"
                               },
@@ -33733,7 +33760,7 @@
                                 "typeId": "2229-f494-25db-c5d3"
                               },
                               {
-                                "$text": "0",
+                                "$text": "-1",
                                 "name": "AP",
                                 "typeId": "9ead-8a10-520-de15"
                               },
@@ -33743,16 +33770,60 @@
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
-                                "$text": "Ignores Cover, Torrent, Twin-linked",
+                                "$text": "Close-quarters, Torrent, Twin-linked",
                                 "name": "Keywords",
                                 "typeId": "7f1b-8591-2fcf-d01c"
                               }
                             ],
-                            "name": "Flamestorm Gauntlets",
+                            "name": "➤ Flamestorm Gauntlets - Close Quarters",
                             "typeId": "f77d-b953-8fa4-b762",
                             "typeName": "Ranged Weapons",
                             "hidden": false,
                             "id": "f233-020f-86bd-8522"
+                          },
+                          {
+                            "characteristics": [
+                              {
+                                "$text": "12\"",
+                                "name": "Range",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "$text": "3",
+                                "name": "A",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "$text": "N/A",
+                                "name": "BS",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "$text": "4",
+                                "name": "S",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "$text": "-1",
+                                "name": "AP",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "$text": "1",
+                                "name": "D",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "$text": "Blast 2, Torrent, Twin-linked",
+                                "name": "Keywords",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ],
+                            "name": "➤ Flamestorm Gauntlets - Ranged",
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "hidden": false,
+                            "id": "a981-c59c-4324-f966"
                           }
                         ],
                         "infoLinks": [
@@ -33764,18 +33835,25 @@
                             "targetId": "5edf-d619-23e0-9b56"
                           },
                           {
-                            "name": "Ignores Cover",
-                            "id": "dc39-3e8b-d357-eb9b",
-                            "hidden": false,
-                            "type": "rule",
-                            "targetId": "4640-43e7-30b-215a"
-                          },
-                          {
                             "name": "Twin-linked",
                             "id": "a547-69aa-103b-bccc",
                             "hidden": false,
                             "type": "rule",
                             "targetId": "cf93-ad4d-2f08-a79d"
+                          },
+                          {
+                            "name": "Close-quarters",
+                            "hidden": false,
+                            "type": "rule",
+                            "id": "da55-b0c7-9ac9-187e",
+                            "targetId": "5238-5ad4-52f7-6eb4"
+                          },
+                          {
+                            "name": "Blast",
+                            "hidden": false,
+                            "type": "rule",
+                            "id": "f8a1-480e-6a8c-621b",
+                            "targetId": "6c1f-1cf7-ff25-c99e"
                           }
                         ],
                         "constraints": [
@@ -46267,7 +46345,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "6",
+                            "$text": "8",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
@@ -46277,7 +46355,7 @@
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "12",
+                            "$text": "10",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
@@ -46287,65 +46365,21 @@
                             "typeId": "41a0-1301-112a-e2f2"
                           },
                           {
-                            "$text": "3",
+                            "$text": "2",
                             "name": "D",
                             "typeId": "3254-9fe6-d824-513e"
                           },
                           {
-                            "$text": "Twin-linked",
+                            "$text": "Cleave 2, Twin-linked, Sustained Hits 1: non-MONSTER/VEHICLE",
                             "name": "Keywords",
                             "typeId": "893f-9000-ccf7-648e"
                           }
                         ],
-                        "name": "➤ Brutalis Talons - Strike",
+                        "name": "Brutalis Talons",
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
                         "hidden": false,
                         "id": "a042-66db-3ce0-a3ab"
-                      },
-                      {
-                        "characteristics": [
-                          {
-                            "$text": "Melee",
-                            "name": "Range",
-                            "typeId": "914c-b413-91e3-a132"
-                          },
-                          {
-                            "$text": "10",
-                            "name": "A",
-                            "typeId": "2337-daa1-6682-b110"
-                          },
-                          {
-                            "$text": "3+",
-                            "name": "WS",
-                            "typeId": "95d1-95f-45b4-11d6"
-                          },
-                          {
-                            "$text": "7",
-                            "name": "S",
-                            "typeId": "ab33-d393-96ce-ccba"
-                          },
-                          {
-                            "$text": "-2",
-                            "name": "AP",
-                            "typeId": "41a0-1301-112a-e2f2"
-                          },
-                          {
-                            "$text": "1",
-                            "name": "D",
-                            "typeId": "3254-9fe6-d824-513e"
-                          },
-                          {
-                            "$text": "Twin-linked",
-                            "name": "Keywords",
-                            "typeId": "893f-9000-ccf7-648e"
-                          }
-                        ],
-                        "name": "➤ Brutalis Talons - Sweep",
-                        "typeId": "8a40-4aaa-c780-9046",
-                        "typeName": "Melee Weapons",
-                        "hidden": false,
-                        "id": "7048-2ef3-7430-e152"
                       }
                     ],
                     "infoLinks": [
@@ -46355,6 +46389,34 @@
                         "hidden": false,
                         "type": "rule",
                         "targetId": "cf93-ad4d-2f08-a79d"
+                      },
+                      {
+                        "name": "Cleave",
+                        "hidden": false,
+                        "type": "rule",
+                        "id": "9e72-290f-8739-1435",
+                        "targetId": "bf16-5d16-4725-f912",
+                        "modifiers": [
+                          {
+                            "type": "append",
+                            "value": "2",
+                            "field": "name"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Sustained Hits",
+                        "hidden": false,
+                        "type": "rule",
+                        "id": "1e42-2df7-d891-d3cf",
+                        "targetId": "1897-c22c-9597-12b1",
+                        "modifiers": [
+                          {
+                            "type": "append",
+                            "value": "1: non-MONSTER/VEHICLE",
+                            "field": "name"
+                          }
+                        ]
                       }
                     ],
                     "entryLinks": [
@@ -50151,6 +50213,147 @@
         "hidden": false,
         "id": "3451-a59-ad9d-cc65",
         "collective": true
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "24\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "2",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "2+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "5",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Assault, Rapid Fire 2, Twin-linked",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "Twin bolt rifle",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "f090-df89-a731-70b1"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Twin-linked",
+            "hidden": false,
+            "type": "rule",
+            "id": "ec13-768b-44c9-22fa",
+            "targetId": "cf93-ad4d-2f08-a79d"
+          },
+          {
+            "name": "Assault",
+            "hidden": false,
+            "type": "rule",
+            "id": "e4b7-dd55-79f5-2351",
+            "targetId": "fc8a-8c24-bae9-cc1c"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Ranged Weapon",
+            "hidden": false,
+            "id": "937f-6dac-c894-cfb6",
+            "targetId": "eeda-8544-a2f3-3fab",
+            "primary": false
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Twin bolt rifle",
+        "hidden": false,
+        "id": "590f-1bcc-3bc1-ae8f",
+        "collective": true
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "Melee",
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "$text": "4",
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "$text": "3+",
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "$text": "5",
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "$text": "0",
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "$text": "-",
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ],
+            "name": "Armoured Impact",
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "hidden": false,
+            "id": "37cd-417d-a903-e07f"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Melee Weapon",
+            "hidden": false,
+            "id": "7b0b-f883-541b-6739",
+            "targetId": "ccdd-3987-11ed-90cd",
+            "primary": false
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Armoured Impact",
+        "hidden": false,
+        "id": "760a-80f3-6eb1-aa24"
       },
       {
         "costs": [
@@ -71418,58 +71621,38 @@
               {
                 "constraints": [
                   {
-                    "type": "max",
+                    "type": "min",
                     "value": 1,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "e065-04c3-1c3c-6cf3"
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "634f-51b3-06bd-efbb",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "import": true,
-                "name": "Icarus Rocket Pod",
-                "hidden": false,
-                "id": "7bb5-1bc4-78e9-e398",
-                "type": "selectionEntry",
-                "targetId": "5afc-2af9-3bb7-d28f"
-              },
-              {
-                "constraints": [
+                    "id": "77fb-1b6f-67b5-3ee0"
+                  },
                   {
                     "type": "max",
                     "value": 1,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "8a12-7603-9dcc-c5a8"
+                    "id": "20ac-5581-1330-0156"
                   }
                 ],
+                "import": true,
+                "name": "Defensive Array",
+                "hidden": false,
+                "id": "bbd8-bb88-0a7e-e0c0",
+                "type": "selectionEntry",
+                "targetId": "aa95-f4df-0c3b-d44a",
                 "entryLinks": [
                   {
                     "import": true,
                     "name": "Weapon Modifications",
                     "hidden": false,
-                    "id": "6340-3584-6c89-e443",
+                    "id": "3413-0ac2-85d4-8d55",
                     "type": "selectionEntryGroup",
                     "targetId": "f9da-852a-d7f0-92e9"
                   }
-                ],
-                "import": true,
-                "name": "Ironhail Heavy Stubber",
-                "hidden": false,
-                "id": "d8d0-9ed4-c772-8c58",
-                "type": "selectionEntry",
-                "targetId": "1c66-4903-10ca-2a27"
+                ]
               }
             ],
             "selectionEntries": [
@@ -71562,128 +71745,6 @@
                 "name": "Lancer Laser Destroyer",
                 "hidden": false,
                 "id": "2561-1f4b-4a08-3529"
-              }
-            ],
-            "selectionEntryGroups": [
-              {
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "961f-e113-b493-4f7d"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "b3cc-bef7-e23d-d71c"
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "entryLinks": [
-                      {
-                        "constraints": [
-                          {
-                            "type": "min",
-                            "value": 2,
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "id": "926d-1828-1290-2e82-min",
-                            "includeChildSelections": false
-                          },
-                          {
-                            "type": "max",
-                            "value": 2,
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "id": "926d-1828-1290-2e82-max",
-                            "includeChildSelections": false
-                          }
-                        ],
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "dc2e-1411-46ea-47df",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          }
-                        ],
-                        "import": true,
-                        "name": "Fragstorm grenade launcher",
-                        "hidden": false,
-                        "id": "edd9-d36e-cddc-bc8a",
-                        "type": "selectionEntry",
-                        "targetId": "2557-ebbd-6ea5-3785"
-                      }
-                    ],
-                    "type": "upgrade",
-                    "import": true,
-                    "name": "Two fragstorm grenade launchers",
-                    "hidden": false,
-                    "id": "32dd-9b22-13aa-56c1"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "constraints": [
-                          {
-                            "type": "min",
-                            "value": 2,
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "id": "cf4d-6795-afac-9110-min",
-                            "includeChildSelections": false
-                          },
-                          {
-                            "type": "max",
-                            "value": 2,
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "id": "cf4d-6795-afac-9110-max",
-                            "includeChildSelections": false
-                          }
-                        ],
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "a8fb-59a3-4e1c-b52f",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          }
-                        ],
-                        "import": true,
-                        "name": "Storm bolter",
-                        "hidden": false,
-                        "id": "524-4773-a3de-75c9",
-                        "type": "selectionEntry",
-                        "targetId": "eb61-5cd0-5242-74cc"
-                      }
-                    ],
-                    "type": "upgrade",
-                    "import": true,
-                    "name": "Two storm bolters",
-                    "hidden": false,
-                    "id": "4675-c17f-6516-e5b3"
-                  }
-                ],
-                "name": "Sponson Weapons",
-                "id": "87a0-936a-57d3-5408",
-                "hidden": false,
-                "defaultSelectionEntryId": "524-4773-a3de-75c9"
               }
             ],
             "name": "Wargear",
@@ -72612,151 +72673,41 @@
               {
                 "constraints": [
                   {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "3906-fff2-bb83-47c7"
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "cf90-fc5a-60ff-5f7d",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "import": true,
-                "name": "Icarus Rocket Pod",
-                "hidden": false,
-                "id": "5cf8-db7d-80db-fa2e",
-                "type": "selectionEntry",
-                "targetId": "5afc-2af9-3bb7-d28f"
-              },
-              {
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "7cc3-9930-7db6-7247"
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "41fc-5991-979e-bb8f",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "import": true,
-                "name": "Ironhail Heavy Stubber",
-                "hidden": false,
-                "id": "8d28-8317-5424-715b",
-                "type": "selectionEntry",
-                "targetId": "1c66-4903-10ca-2a27"
-              }
-            ],
-            "selectionEntries": [
-              {
-                "constraints": [
-                  {
                     "type": "min",
-                    "value": 2,
+                    "value": 1,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "e3b3-b099-4b13-4db3"
+                    "id": "8cef-0f93-0f19-1abf"
                   },
                   {
                     "type": "max",
-                    "value": 2,
+                    "value": 1,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "30d1-33a8-4240-6d95"
+                    "id": "51e6-7243-547a-8ea0"
                   }
                 ],
-                "profiles": [
-                  {
-                    "characteristics": [
-                      {
-                        "$text": "24\"",
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc"
-                      },
-                      {
-                        "$text": "4",
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08"
-                      },
-                      {
-                        "$text": "3+",
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e"
-                      },
-                      {
-                        "$text": "4",
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3"
-                      },
-                      {
-                        "$text": "-1",
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15"
-                      },
-                      {
-                        "$text": "1",
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3"
-                      },
-                      {
-                        "$text": "Rapid Fire 4",
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c"
-                      }
-                    ],
-                    "name": "Tempest Bolter",
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "hidden": false,
-                    "id": "741c-5553-af97-f635"
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "name": "Rapid Fire",
-                    "id": "a4f3-60fd-1655-81a2",
-                    "hidden": false,
-                    "type": "rule",
-                    "targetId": "c5c8-8b58-b8b6-7786"
-                  }
-                ],
+                "import": true,
+                "name": "Defensive Array",
+                "hidden": false,
+                "id": "cbcb-42c3-cae1-15a4",
+                "type": "selectionEntry",
+                "targetId": "7b04-6425-a2ef-3e30",
                 "entryLinks": [
                   {
                     "import": true,
                     "name": "Weapon Modifications",
                     "hidden": false,
-                    "id": "6f2e-36a6-e7cd-9d90",
+                    "id": "40ca-0e79-41ca-177c",
                     "type": "selectionEntryGroup",
                     "targetId": "f9da-852a-d7f0-92e9"
                   }
-                ],
-                "type": "upgrade",
-                "import": true,
-                "name": "Tempest Bolter",
-                "hidden": false,
-                "id": "970f-e631-b5f-10ec"
-              },
+                ]
+              }
+            ],
+            "selectionEntries": [
               {
                 "profiles": [
                   {
@@ -73459,62 +73410,6 @@
                 "targetId": "a879-624d-42ab-2b43"
               },
               {
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "2edc-f82f-3e7d-35e7"
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "1d89-12da-ece7-85b4",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "import": true,
-                "name": "Icarus Rocket Pod",
-                "hidden": false,
-                "id": "a246-eb7f-877a-ed20",
-                "type": "selectionEntry",
-                "targetId": "5afc-2af9-3bb7-d28f"
-              },
-              {
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "3080-a000-f986-5467"
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "45a6-5c88-5dc9-b82c",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "import": true,
-                "name": "Ironhail Heavy Stubber",
-                "hidden": false,
-                "id": "76bb-1841-45a1-aa5",
-                "type": "selectionEntry",
-                "targetId": "1c66-4903-10ca-2a27"
-              },
-              {
                 "entryLinks": [
                   {
                     "import": true,
@@ -73554,6 +73449,42 @@
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
                     "value": 10
+                  }
+                ]
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "3862-727b-c3ed-ab9c"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "5458-c1fb-74d9-a0f2"
+                  }
+                ],
+                "import": true,
+                "name": "Defensive Array",
+                "hidden": false,
+                "id": "0c58-e423-0a3b-9308",
+                "type": "selectionEntry",
+                "targetId": "aa95-f4df-0c3b-d44a",
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Modifications",
+                    "hidden": false,
+                    "id": "bb6e-dfbe-b950-cecf",
+                    "type": "selectionEntryGroup",
+                    "targetId": "f9da-852a-d7f0-92e9"
                   }
                 ]
               }
@@ -74530,7 +74461,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model has a transport capacity of 12 Adeptus Astartes Infantry models. Each Jump Pack, Wulfen, Gravis or Terminator model takes up the space of 2 models and each Centurion model takes up the space of 3 models.",
+                "$text": "Capacity: 14 ADEPTUS ASTARTES INFANTRY models. JUMP PACK models cannot embark; each GRAVIS or TERMINATOR model occupies 2 spaces.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -74607,11 +74538,11 @@
             "targetId": "b68a-5ded-65ac-98c"
           },
           {
-            "name": "Damaged: 1-5 Wounds Remaining",
+            "name": "Damaged: 1-6 Wounds Remaining",
             "hidden": false,
             "type": "profile",
             "id": "92e4-6764-7832-c85a",
-            "targetId": "1aac-b083-4318-f750"
+            "targetId": "9b86-25e5-bc99-0c44"
           },
           {
             "name": "Combat Doctrines",
@@ -75286,11 +75217,11 @@
             "targetId": "b68a-5ded-65ac-98c"
           },
           {
-            "name": "Damaged: 1-5 Wounds Remaining",
+            "name": "Damaged: 1-6 Wounds Remaining",
             "hidden": false,
             "type": "profile",
             "id": "492a-2eca-630-24ac",
-            "targetId": "1aac-b083-4318-f750"
+            "targetId": "9b86-25e5-bc99-0c44"
           },
           {
             "name": "Combat Doctrines",
@@ -75304,7 +75235,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model has a transport capacity of 16 Adeptus Astartes Infantry models. Each Jump Pack, Wulfen, Gravis or Terminator model takes up the space of 2 models and each Centurion model takes up the space of 3 models.",
+                "$text": "Capacity: 16 ADEPTUS ASTARTES INFANTRY models. JUMP PACK models cannot embark; each GRAVIS or TERMINATOR model occupies 2 spaces.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -76149,7 +76080,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model has a transport capacity of 14 Adeptus Astartes Infantry models. Each Jump Pack, Wulfen, Gravis or Terminator model takes up the space of 2 models and each Centurion model takes up the space of 3 models.",
+                "$text": "Capacity: 14 ADEPTUS ASTARTES INFANTRY models. JUMP PACK models cannot embark; each GRAVIS or TERMINATOR model occupies 2 spaces.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -76284,11 +76215,11 @@
             "targetId": "b68a-5ded-65ac-98c"
           },
           {
-            "name": "Damaged: 1-5 Wounds Remaining",
+            "name": "Damaged: 1-6 Wounds Remaining",
             "hidden": false,
             "type": "profile",
             "id": "4d73-3226-746e-a1aa",
-            "targetId": "1aac-b083-4318-f750"
+            "targetId": "9b86-25e5-bc99-0c44"
           },
           {
             "name": "Combat Doctrines",
@@ -77045,7 +76976,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model has a transport capacity of 14 ADEPTUS ASTARTES INFANTRY models. Each JUMP PACK, WULFEN, GRAVIS or TERMINATOR model takes up the space of 2 models and each CENTURION model takes up the space of 3 models.",
+                "$text": "Capacity: 14 ADEPTUS ASTARTES INFANTRY models. JUMP PACK models cannot embark; each GRAVIS or TERMINATOR model occupies 2 spaces.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -77124,11 +77055,11 @@
         ],
         "infoLinks": [
           {
-            "name": "Damaged: 1-5 Wounds Remaining",
+            "name": "Damaged: 1-6 Wounds Remaining",
             "hidden": false,
             "type": "profile",
             "id": "1520-1dda-2abe-87e6",
-            "targetId": "1aac-b083-4318-f750"
+            "targetId": "9b86-25e5-bc99-0c44"
           },
           {
             "modifiers": [
@@ -77936,11 +77867,11 @@
         ],
         "infoLinks": [
           {
-            "name": "Damaged: 1-5 Wounds Remaining",
+            "name": "Damaged: 1-6 Wounds Remaining",
             "hidden": false,
             "type": "profile",
             "id": "cf74-f3ce-e18c-b83d",
-            "targetId": "1aac-b083-4318-f750"
+            "targetId": "9b86-25e5-bc99-0c44"
           },
           {
             "modifiers": [
@@ -77968,7 +77899,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model has a transport capacity of 7 Adeptus Astartes Infantry models. Each Jump Pack, Wulfen, Gravis or Terminator model takes up the space of 2 models and each Centurion model takes up the space of 3 models.",
+                "$text": "Capacity: 7 ADEPTUS ASTARTES INFANTRY models. JUMP PACK models cannot embark; each GRAVIS or TERMINATOR model occupies 2 spaces.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -78960,7 +78891,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model has a transport capacity of 12 ADEPTUS ASTARTES INFANTRY models. It cannot transport JUMP PACK, WULFEN, PHOBOS, GRAVIS, CENTURION, TERMINATOR or TACTICUS models (excluding TACTICUS CHARACTER models that began the battle attached to a non-TACTICUS unit)",
+                "$text": "Capacity: 12 ADEPTUS ASTARTES INFANTRY models. GRAVIS, JUMP PACK and TERMINATOR models cannot embark.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -80202,7 +80133,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model has a transport capacity of 7 TACTICUS or PHOBOS INFANTRY models. It cannot transport JUMP PACK models.",
+                "$text": "Capacity: 7 ADEPTUS ASTARTES INFANTRY models. TERMINATOR and JUMP PACK models cannot embark; each GRAVIS model occupies 2 spaces.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -80212,20 +80143,6 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "51b9-1985-e818-cc43"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "Units can disembark from this Transport after it has Advanced. Units that do so count as having made a Normal move, and cannot declare a charge that turn.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Assault Vehicle",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "aa73-4cca-5285-aa"
           },
           {
             "characteristics": [
@@ -80261,7 +80178,7 @@
             "modifiers": [
               {
                 "type": "append",
-                "value": 6,
+                "value": 7,
                 "field": "name"
               }
             ],
@@ -80389,20 +80306,6 @@
                       {
                         "characteristics": [
                           {
-                            "$text": "While a friendly Adeptus Astartes unit is within 6\" of the bearer, each time you target that unit with a Stratagem, roll one D6: on a 5+, you gain 1CP",
-                            "name": "Description",
-                            "typeId": "9b8f-694b-e5e-b573"
-                          }
-                        ],
-                        "name": "Orbital Comms Array [Aura]",
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "hidden": false,
-                        "id": "47e6-e0ee-5ed3-2b93"
-                      },
-                      {
-                        "characteristics": [
-                          {
                             "name": "Description",
                             "typeId": "9b8f-694b-e5e-b573",
                             "$text": "This unit has Scouts 6\"."
@@ -80425,6 +80328,22 @@
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
                         "value": 10
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Scouts",
+                        "hidden": false,
+                        "type": "rule",
+                        "id": "b897-434b-4647-4a1b",
+                        "targetId": "ada6-bac1-ffe0-d6f7",
+                        "modifiers": [
+                          {
+                            "type": "append",
+                            "value": "6\"",
+                            "field": "name"
+                          }
+                        ]
                       }
                     ]
                   },
@@ -80605,7 +80524,7 @@
                         "constraints": [
                           {
                             "type": "min",
-                            "value": 2,
+                            "value": 1,
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -80614,7 +80533,7 @@
                           },
                           {
                             "type": "max",
-                            "value": 2,
+                            "value": 1,
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -80633,16 +80552,16 @@
                           }
                         ],
                         "import": true,
-                        "name": "Storm bolter",
+                        "name": "Storm Bolters",
                         "hidden": false,
                         "id": "69fa-8e3f-a78a-b95f",
                         "type": "selectionEntry",
-                        "targetId": "eb61-5cd0-5242-74cc"
+                        "targetId": "0414-1a6b-8b5c-1544"
                       }
                     ],
                     "type": "upgrade",
                     "import": true,
-                    "name": "2 Storm Bolters",
+                    "name": "Storm Bolters",
                     "hidden": false,
                     "id": "52d7-5eff-50c4-6803"
                   },
@@ -80652,7 +80571,7 @@
                         "constraints": [
                           {
                             "type": "min",
-                            "value": 2,
+                            "value": 1,
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -80661,7 +80580,7 @@
                           },
                           {
                             "type": "max",
-                            "value": 2,
+                            "value": 1,
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -80680,16 +80599,16 @@
                           }
                         ],
                         "import": true,
-                        "name": "Fragstorm grenade launcher",
+                        "name": "Fragstorm Grenade Launchers",
                         "hidden": false,
                         "id": "821f-5459-6d29-eafd",
                         "type": "selectionEntry",
-                        "targetId": "2557-ebbd-6ea5-3785"
+                        "targetId": "15ae-8329-d655-e70d"
                       }
                     ],
                     "type": "upgrade",
                     "import": true,
-                    "name": "2 Fragstorm Grenade Launchers",
+                    "name": "Fragstorm Grenade Launchers",
                     "hidden": false,
                     "id": "350f-6499-fe30-0e98"
                   }
@@ -80697,7 +80616,7 @@
                 "name": "Sponsons",
                 "id": "edd-ef25-4c7f-69d8",
                 "hidden": false,
-                "defaultSelectionEntryId": "6716-dd41-6f4c-ef3c"
+                "defaultSelectionEntryId": "52d7-5eff-50c4-6803"
               }
             ],
             "name": "Wargear",
@@ -81159,7 +81078,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model has a transport capacity of 12 Adeptus Astartes Infantry models. It cannot transport Jump Pack, Wulfen, Gravis, Centurion or Terminator models.",
+                "$text": "Capacity: 12 ADEPTUS ASTARTES INFANTRY models. GRAVIS, JUMP PACK and TERMINATOR models cannot embark.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -89872,6 +89791,34 @@
             "targetId": "c05d-f4c3-f091-4938"
           },
           {
+            "name": "Deep Strike",
+            "hidden": false,
+            "type": "rule",
+            "id": "d450-391c-aa87-81a2",
+            "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "6\"",
+                "field": "name"
+              }
+            ],
+            "name": "Scouts",
+            "hidden": false,
+            "type": "rule",
+            "id": "2475-556d-cb37-455e",
+            "targetId": "ada6-bac1-ffe0-d6f7"
+          },
+          {
+            "name": "Stealth",
+            "hidden": false,
+            "type": "rule",
+            "id": "f1c0-863c-0c1d-7886",
+            "targetId": "bec5-4288-34a6-ccfa"
+          },
+          {
             "name": "Combat Doctrines",
             "hidden": false,
             "type": "rule",
@@ -94536,10 +94483,24 @@
                 "id": "5b50-c9b9-3b12-d80e",
                 "type": "selectionEntry",
                 "targetId": "871-d25c-e7b3-5dfc"
-              }
-            ],
-            "selectionEntryGroups": [
+              },
               {
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Upgrades",
+                    "hidden": false,
+                    "id": "b76f-6ae7-9f81-36f9",
+                    "type": "selectionEntryGroup",
+                    "targetId": "8cf2-a48c-58d2-cb4e"
+                  }
+                ],
+                "import": true,
+                "name": "Absolvor bolt pistol",
+                "hidden": false,
+                "id": "0224-bfd2-568d-0f47",
+                "type": "selectionEntry",
+                "targetId": "a490-361-c9c4-afeb",
                 "constraints": [
                   {
                     "type": "min",
@@ -94557,175 +94518,7 @@
                     "shared": true,
                     "id": "a485-d936-6a89-235e"
                   }
-                ],
-                "entryLinks": [
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Upgrades",
-                        "hidden": false,
-                        "id": "91bc-e9fe-f0d6-25b3",
-                        "type": "selectionEntryGroup",
-                        "targetId": "8cf2-a48c-58d2-cb4e"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Inferno Pistol",
-                    "hidden": false,
-                    "id": "229d-a34a-6a4b-578f",
-                    "type": "selectionEntry",
-                    "targetId": "d8bf-e17f-d6fa-b7e8"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Upgrades",
-                        "hidden": false,
-                        "id": "9cf8-a257-dfd7-5209",
-                        "type": "selectionEntryGroup",
-                        "targetId": "8cf2-a48c-58d2-cb4e"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Combi-weapon",
-                    "hidden": false,
-                    "id": "2fd2-76f6-7c0-e3f0",
-                    "type": "selectionEntry",
-                    "targetId": "2c13-8cdd-f66b-bcae"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Upgrades",
-                        "hidden": false,
-                        "id": "e4a1-48fa-0e8e-3f60",
-                        "type": "selectionEntryGroup",
-                        "targetId": "8cf2-a48c-58d2-cb4e"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Hand flamer",
-                    "hidden": false,
-                    "id": "bd29-18f8-afcf-9008",
-                    "type": "selectionEntry",
-                    "targetId": "9dc6-6ad8-818e-db2e"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Upgrades",
-                        "hidden": false,
-                        "id": "c8e4-e934-63ac-e1e4",
-                        "type": "selectionEntryGroup",
-                        "targetId": "8cf2-a48c-58d2-cb4e"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Grav-pistol",
-                    "hidden": false,
-                    "id": "445b-229f-4f15-8850",
-                    "type": "selectionEntry",
-                    "targetId": "1f74-a1b-2835-ccdd"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Upgrades",
-                        "hidden": false,
-                        "id": "5257-19b1-91b8-f39b",
-                        "type": "selectionEntryGroup",
-                        "targetId": "8cf2-a48c-58d2-cb4e"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Storm bolter",
-                    "hidden": false,
-                    "id": "c51b-bf95-1b2e-a569",
-                    "type": "selectionEntry",
-                    "targetId": "eb61-5cd0-5242-74cc"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Upgrades",
-                        "hidden": false,
-                        "id": "27a8-fe77-6939-d5f7",
-                        "type": "selectionEntryGroup",
-                        "targetId": "8cf2-a48c-58d2-cb4e"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Plasma pistol",
-                    "hidden": false,
-                    "id": "94d4-d67-9ff-998",
-                    "type": "selectionEntry",
-                    "targetId": "25c2-104f-fa0c-809e"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Upgrades",
-                        "hidden": false,
-                        "id": "2af3-c742-2e38-03c1",
-                        "type": "selectionEntryGroup",
-                        "targetId": "8cf2-a48c-58d2-cb4e"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Boltgun",
-                    "hidden": false,
-                    "id": "2aca-8383-b637-52f5",
-                    "type": "selectionEntry",
-                    "targetId": "beac-9df8-7247-c8ab"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Upgrades",
-                        "hidden": false,
-                        "id": "bc3e-4837-c7c0-9528",
-                        "type": "selectionEntryGroup",
-                        "targetId": "8cf2-a48c-58d2-cb4e"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Power fist",
-                    "hidden": false,
-                    "id": "c578-d68c-4b4d-f9de",
-                    "type": "selectionEntry",
-                    "targetId": "ae9d-92b6-ba7b-3f52"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Upgrades",
-                        "hidden": false,
-                        "id": "b76f-6ae7-9f81-36f9",
-                        "type": "selectionEntryGroup",
-                        "targetId": "8cf2-a48c-58d2-cb4e"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Bolt pistol",
-                    "hidden": false,
-                    "id": "0224-bfd2-568d-0f47",
-                    "type": "selectionEntry",
-                    "targetId": "18b0-8c2-173f-5"
-                  }
-                ],
-                "name": "Weapon",
-                "id": "68df-cc7a-f4ab-4114",
-                "hidden": false,
-                "defaultSelectionEntryId": "222f-54b5-a147-a547"
+                ]
               }
             ],
             "name": "Wargear",
@@ -95601,47 +95394,11 @@
                   }
                 ],
                 "import": true,
-                "name": "Omnissian power axe",
+                "name": "Omnissian Power Axe and Servo-arm",
                 "hidden": false,
                 "id": "3f87-f63b-963f-6ece",
                 "type": "selectionEntry",
                 "targetId": "23ac-b0be-8e28-be7f"
-              },
-              {
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "39dd-84e3-cf88-977c"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "a2f4-5fbf-e224-5f0b"
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Upgrades",
-                    "hidden": false,
-                    "id": "52dd-faa6-fb5d-9281",
-                    "type": "selectionEntryGroup",
-                    "targetId": "8cf2-a48c-58d2-cb4e"
-                  }
-                ],
-                "import": true,
-                "name": "Servo-arm",
-                "hidden": false,
-                "id": "e1df-a44f-4c1e-338b",
-                "type": "selectionEntry",
-                "targetId": "cd5a-f09d-fd9a-e7f6"
               }
             ],
             "name": "Wargear",
@@ -98526,11 +98283,11 @@
                   }
                 ],
                 "import": true,
-                "name": "Close combat weapon",
+                "name": "Servo-armature",
                 "hidden": false,
                 "id": "3ec2-e772-f282-f257",
                 "type": "selectionEntry",
-                "targetId": "db5b-fe94-e50c-4f4b"
+                "targetId": "ba53-bac9-0582-965a"
               }
             ],
             "selectionEntries": [
@@ -98559,53 +98316,53 @@
                       {
                         "$text": "Melee",
                         "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc"
+                        "typeId": "914c-b413-91e3-a132"
                       },
                       {
                         "$text": "1",
                         "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08"
+                        "typeId": "2337-daa1-6682-b110"
                       },
                       {
                         "$text": "3+",
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e"
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
                         "$text": "5",
                         "name": "S",
-                        "typeId": "2229-f494-25db-c5d3"
+                        "typeId": "ab33-d393-96ce-ccba"
                       },
                       {
                         "$text": "-4",
                         "name": "AP",
-                        "typeId": "9ead-8a10-520-de15"
+                        "typeId": "41a0-1301-112a-e2f2"
                       },
                       {
                         "$text": "2",
                         "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3"
+                        "typeId": "3254-9fe6-d824-513e"
                       },
                       {
                         "$text": "Extra Attacks",
                         "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c"
+                        "typeId": "893f-9000-ccf7-648e"
                       }
                     ],
                     "name": "Reductor Pistol",
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
                     "hidden": false,
                     "id": "46d1-c07b-d1bb-4778"
                   }
                 ],
                 "infoLinks": [
                   {
-                    "name": "Pistol",
-                    "id": "533e-be79-421-3c38",
+                    "name": "Extra Attacks",
                     "hidden": false,
                     "type": "rule",
-                    "targetId": "8bf7-8812-923d-29e4"
+                    "id": "1b5f-c203-27db-7a2a",
+                    "targetId": "115b-79dc-f723-d761"
                   }
                 ],
                 "entryLinks": [
@@ -98620,10 +98377,10 @@
                 ],
                 "categoryLinks": [
                   {
-                    "name": "Ranged Weapon",
+                    "name": "Melee Weapon",
                     "hidden": false,
                     "id": "9989-3823-c8c7-9b82",
-                    "targetId": "eeda-8544-a2f3-3fab",
+                    "targetId": "ccdd-3987-11ed-90cd",
                     "primary": false
                   }
                 ],
@@ -99870,7 +99627,7 @@
                         "hidden": false,
                         "id": "71c8-881d-6940-748b",
                         "type": "selectionEntry",
-                        "targetId": "6155-c404-a228-cb72"
+                        "targetId": "07c3-3a6d-6568-cf8a"
                       },
                       {
                         "entryLinks": [
@@ -101193,309 +100950,139 @@
         ],
         "selectionEntryGroups": [
           {
-            "constraints": [
-              {
-                "type": "min",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "4501-56b6-9cd5-6c91"
-              },
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "8f8f-2025-8fb0-4c79"
-              }
-            ],
             "selectionEntries": [
               {
-                "entryLinks": [
+                "constraints": [
                   {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "2b61-518d-81a6-36f9"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "21f5-53b8-35eb-dcf5"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Upgrades",
-                        "hidden": false,
-                        "id": "a5cb-b1f7-16fc-f2dc",
-                        "type": "selectionEntryGroup",
-                        "targetId": "8cf2-a48c-58d2-cb4e"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Storm bolter",
-                    "hidden": false,
-                    "type": "selectionEntry",
-                    "id": "8c33-cb7-3d9b-b4a3",
-                    "targetId": "eb61-5cd0-5242-74cc"
-                  }
-                ],
-                "selectionEntryGroups": [
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "f68e-963c-2cc1-2eb2"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "6293-ca9d-1c50-44ed"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Upgrades",
-                            "hidden": false,
-                            "id": "e60f-f3ad-e20c-6ca1",
-                            "type": "selectionEntryGroup",
-                            "targetId": "8cf2-a48c-58d2-cb4e"
-                          }
-                        ],
-                        "import": true,
-                        "name": "Power weapon",
-                        "hidden": false,
-                        "id": "c4dd-c7ca-afaf-d9e0",
-                        "type": "selectionEntry",
-                        "targetId": "de20-8042-7b1f-dff7"
-                      },
-                      {
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Upgrades",
-                            "hidden": false,
-                            "id": "5f5b-d0c0-0678-4e20",
-                            "type": "selectionEntryGroup",
-                            "targetId": "8cf2-a48c-58d2-cb4e"
-                          }
-                        ],
-                        "import": true,
-                        "name": "Power fist",
-                        "hidden": false,
-                        "id": "3512-1f5a-010d-a51f",
-                        "type": "selectionEntry",
-                        "targetId": "ae9d-92b6-ba7b-3f52"
-                      },
-                      {
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Upgrades",
-                            "hidden": false,
-                            "id": "91c2-ef88-6a6e-0055",
-                            "type": "selectionEntryGroup",
-                            "targetId": "8cf2-a48c-58d2-cb4e"
-                          }
-                        ],
-                        "import": true,
-                        "name": "Thunder Hammer",
-                        "hidden": false,
-                        "id": "cbdb-fe52-e93e-2edd",
-                        "type": "selectionEntry",
-                        "targetId": "b637-5b1c-59f5-d463"
-                      },
-                      {
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Upgrades",
-                            "hidden": false,
-                            "id": "a005-02a1-acde-958f",
-                            "type": "selectionEntryGroup",
-                            "targetId": "8cf2-a48c-58d2-cb4e"
-                          }
-                        ],
-                        "import": true,
-                        "name": "Chainfist",
-                        "hidden": false,
-                        "id": "919c-6da0-85ec-2b01",
-                        "type": "selectionEntry",
-                        "targetId": "0e44-bfc8-cd51-8ad0"
-                      },
-                      {
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Upgrades",
-                            "hidden": false,
-                            "id": "4b0b-78c7-3149-cced",
-                            "type": "selectionEntryGroup",
-                            "targetId": "8cf2-a48c-58d2-cb4e"
-                          }
-                        ],
-                        "import": true,
-                        "name": "Close combat weapon",
-                        "hidden": false,
-                        "id": "afc0-8f90-90fc-6a24",
-                        "type": "selectionEntry",
-                        "targetId": "f3c7-067a-894a-cc3a"
-                      }
-                    ],
-                    "name": "Melee Weapon",
-                    "hidden": false,
-                    "id": "e265-27f8-eedb-1e6",
-                    "defaultSelectionEntryId": "163d-15d6-ba3b-30c5"
-                  }
-                ],
-                "type": "upgrade",
-                "import": true,
-                "name": "Storm Bolter and Melee Weapon",
-                "hidden": false,
-                "id": "c352-4bc4-16a-ee96"
-              },
-              {
-                "selectionEntries": [
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "1e43-2f1d-d16f-c27d"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "6f8e-b14c-a817-6607"
-                      }
-                    ],
-                    "profiles": [
-                      {
-                        "characteristics": [
-                          {
-                            "$text": "The bearer has a Wounds characteristic of 6.",
-                            "name": "Description",
-                            "typeId": "9b8f-694b-e5e-b573"
-                          }
-                        ],
-                        "name": "Terminator Storm Shield",
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "hidden": false,
-                        "id": "ff00-af01-4169-de2a"
-                      }
-                    ],
-                    "type": "upgrade",
-                    "import": true,
-                    "name": "Terminator Storm Shield",
-                    "hidden": false,
-                    "id": "5ad9-2fe2-f5ad-3bcf"
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "68aa-5b6e-e0f6-d81f"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "9ee6-4678-c084-c85e"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Upgrades",
-                        "hidden": false,
-                        "id": "2609-b36c-0b14-b204",
-                        "type": "selectionEntryGroup",
-                        "targetId": "8cf2-a48c-58d2-cb4e"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Thunder Hammer",
-                    "hidden": false,
-                    "type": "selectionEntry",
-                    "id": "b2c5-475-63d4-41c3",
-                    "targetId": "b637-5b1c-59f5-d463"
-                  }
-                ],
-                "type": "upgrade",
-                "import": true,
-                "name": "Thunder Hammer & Terminator Storm Shield",
-                "hidden": true,
-                "id": "6415-dac1-21f9-7ecb"
-              }
-            ],
-            "entryLinks": [
-              {
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Archeotech Armament upgrade",
-                    "hidden": false,
-                    "id": "d4a2-fbce-6751-2e11",
-                    "type": "selectionEntry",
-                    "targetId": "4485-e8e3-43a0-6c02"
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "2451-e12d-36e7-d64d"
                   },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "f992-eacf-d1c4-61d8"
+                  }
+                ],
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "Melee",
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132"
+                      },
+                      {
+                        "$text": "5",
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110"
+                      },
+                      {
+                        "$text": "3+",
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6"
+                      },
+                      {
+                        "$text": "5",
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba"
+                      },
+                      {
+                        "$text": "-2",
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2"
+                      },
+                      {
+                        "$text": "2",
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e"
+                      },
+                      {
+                        "$text": "-",
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e"
+                      }
+                    ],
+                    "name": "Master-crafted Power Weapon",
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "hidden": false,
+                    "id": "ecc4-ea78-01b1-20e8"
+                  }
+                ],
+                "entryLinks": [
                   {
                     "import": true,
                     "name": "Weapon Upgrades",
                     "hidden": false,
-                    "id": "670d-3a68-eb3b-7fe4",
+                    "id": "0088-728e-f699-7c86",
+                    "type": "selectionEntryGroup",
+                    "targetId": "8cf2-a48c-58d2-cb4e"
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Melee Weapon",
+                    "hidden": false,
+                    "id": "46b5-1b2b-3471-1c5c",
+                    "targetId": "ccdd-3987-11ed-90cd",
+                    "primary": false
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Master-crafted Power Weapon",
+                "hidden": false,
+                "id": "30ab-6980-de66-fc1f"
+              }
+            ],
+            "entryLinks": [
+              {
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "2b61-518d-81a6-36f9"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "21f5-53b8-35eb-dcf5"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Upgrades",
+                    "hidden": false,
+                    "id": "a5cb-b1f7-16fc-f2dc",
                     "type": "selectionEntryGroup",
                     "targetId": "8cf2-a48c-58d2-cb4e"
                   }
                 ],
                 "import": true,
-                "name": "Twin lightning claws",
+                "name": "Storm bolter",
                 "hidden": false,
                 "type": "selectionEntry",
-                "id": "d999-560b-3c1d-f99d",
-                "targetId": "fd43-829-68bc-b28f"
+                "id": "8c33-cb7-3d9b-b4a3",
+                "targetId": "eb61-5cd0-5242-74cc"
               }
             ],
             "name": "Wargear",
             "hidden": false,
             "id": "6c-6431-c036-ca20",
-            "defaultSelectionEntryId": "c352-4bc4-16a-ee96",
             "sortIndex": 4
           }
         ],
@@ -103822,6 +103409,13 @@
             "type": "rule",
             "id": "ce13-3e00-844b-87b8",
             "targetId": "3342-2180-9c5d-925f"
+          },
+          {
+            "name": "Fights First",
+            "hidden": false,
+            "type": "rule",
+            "id": "c368-e52a-4a01-9910",
+            "targetId": "24-c886-e8ba-5a89"
           },
           {
             "name": "Combat Doctrines",
@@ -107065,7 +106659,7 @@
           {
             "characteristics": [
               {
-                "$text": "This model has a transport capacity of 30 ADEPTUS ASTARTES INFANTRY or ADEPTUS ASTARTES MOUNTED models. Each JUMP PACK, WULFEN, GRAVIS or TERMINATOR model takes up the space of 2 models. Each CENTURION model takes up the space of 3 models. Each MOUNTED model takes up the space of 4 models.",
+                "$text": "Capacity: 30 ADEPTUS ASTARTES INFANTRY or MOUNTED models. Each JUMP PACK, GRAVIS or TERMINATOR model occupies 2 spaces; each MOUNTED model occupies 4 spaces.",
                 "name": "Capacity",
                 "typeId": "30f2-be70-861d-1b84"
               }
@@ -138790,6 +138384,15 @@
             "type": "selectionEntryGroup",
             "targetId": "14e6-c641-201b-6355"
           }
+        ],
+        "infoLinks": [
+          {
+            "name": "Combat Doctrines",
+            "hidden": false,
+            "type": "rule",
+            "id": "de9d-00cb-4d29-ed8a",
+            "targetId": "3b76-4053-ece9-6e7d"
+          }
         ]
       },
       {
@@ -139232,7 +138835,7 @@
                 "hidden": false,
                 "id": "d207-ffe7-b4a1-a222",
                 "type": "selectionEntry",
-                "targetId": "3451-a59-ad9d-cc65"
+                "targetId": "590f-1bcc-3bc1-ae8f"
               },
               {
                 "entryLinks": [
@@ -139264,11 +138867,11 @@
                   }
                 ],
                 "import": true,
-                "name": "Close combat weapon",
+                "name": "Armoured Impact",
                 "hidden": false,
                 "id": "c101-bec7-83f1-def7",
                 "type": "selectionEntry",
-                "targetId": "3f91-0cab-f770-21d9"
+                "targetId": "760a-80f3-6eb1-aa24"
               }
             ],
             "selectionEntryGroups": [
@@ -139290,7 +138893,7 @@
                     "hidden": false,
                     "id": "4eea-127b-7896-5141",
                     "type": "selectionEntry",
-                    "targetId": "fd4b-f2e0-dee3-ba0c"
+                    "targetId": "e179-6771-2e66-b057"
                   },
                   {
                     "entryLinks": [
@@ -144696,6 +144299,483 @@
             "targetId": "14e6-c641-201b-6355"
           }
         ]
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "24\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "6",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "5",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Rapid Fire 6",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "Defensive Array",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "273b-9999-7ac8-e6d4"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Rapid Fire",
+            "hidden": false,
+            "type": "rule",
+            "id": "0bf7-da75-14cf-37b6",
+            "targetId": "c5c8-8b58-b8b6-7786"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Ranged Weapon",
+            "hidden": false,
+            "id": "a1f1-661e-4c56-77d1",
+            "targetId": "eeda-8544-a2f3-3fab",
+            "primary": false
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Defensive Array",
+        "hidden": false,
+        "id": "aa95-f4df-0c3b-d44a"
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "24\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "12",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "5",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Rapid Fire 12",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "Defensive Array",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "31f4-148d-e00e-c071"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Rapid Fire",
+            "hidden": false,
+            "type": "rule",
+            "id": "8ea3-1422-0d9d-c999",
+            "targetId": "c5c8-8b58-b8b6-7786"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Ranged Weapon",
+            "hidden": false,
+            "id": "b412-8275-44d6-19dc",
+            "targetId": "eeda-8544-a2f3-3fab",
+            "primary": false
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Defensive Array",
+        "hidden": false,
+        "id": "7b04-6425-a2ef-3e30"
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "24\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "4",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "5",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Rapid Fire 4",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "Storm Bolters",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "5614-0502-79ec-f2b4"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Rapid Fire",
+            "hidden": false,
+            "type": "rule",
+            "id": "a4fb-7bdc-c53c-e15b",
+            "targetId": "c5c8-8b58-b8b6-7786"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Ranged Weapon",
+            "hidden": false,
+            "id": "a6da-eea0-c94d-07cf",
+            "targetId": "eeda-8544-a2f3-3fab",
+            "primary": false
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Storm Bolters",
+        "hidden": false,
+        "id": "0414-1a6b-8b5c-1544"
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "18\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "6",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "4",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Blast 2",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "Fragstorm Grenade Launchers",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "efbc-2131-1475-19a8"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Blast",
+            "hidden": false,
+            "type": "rule",
+            "id": "0b50-a89b-9e46-7c46",
+            "targetId": "6c1f-1cf7-ff25-c99e"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Ranged Weapon",
+            "hidden": false,
+            "id": "c8ec-2a2f-82e9-7160",
+            "targetId": "eeda-8544-a2f3-3fab",
+            "primary": false
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Fragstorm Grenade Launchers",
+        "hidden": false,
+        "id": "15ae-8329-d655-e70d"
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "24\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "1",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "6",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "2",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Heavy, Rapid Fire 1",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "➤ Bolt Rifle - Focused Fire",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "affe-8df5-eef2-de13"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "24\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "2",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "5",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Assault, Rapid Fire 1",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "➤ Bolt Rifle - Saturation",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "0e9e-a42a-bb29-4298"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Assault",
+            "hidden": false,
+            "type": "rule",
+            "id": "4309-373d-59cd-b717",
+            "targetId": "fc8a-8c24-bae9-cc1c"
+          },
+          {
+            "name": "Heavy",
+            "hidden": false,
+            "type": "rule",
+            "id": "6413-2c8b-ef7f-ae93",
+            "targetId": "1202-10a8-78e9-4c67"
+          },
+          {
+            "name": "Rapid Fire",
+            "hidden": false,
+            "type": "rule",
+            "id": "4761-aba1-0c1e-78ef",
+            "targetId": "c5c8-8b58-b8b6-7786"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Ranged Weapon",
+            "hidden": false,
+            "id": "3cad-8fd4-a5ee-d4a2",
+            "targetId": "eeda-8544-a2f3-3fab",
+            "primary": false
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Bolt Rifle",
+        "hidden": false,
+        "id": "07c3-3a6d-6568-cf8a",
+        "collective": true,
+        "comment": "11e Bolt Rifle"
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "24\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "8",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "5",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Devastating Wounds: non-MONSTER/VEHICLE",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "Onslaught gatling cannon",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "e972-518e-03e7-18ce"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Devastating Wounds",
+            "hidden": false,
+            "type": "rule",
+            "id": "3576-4a99-d9ef-0357",
+            "targetId": "be1e-ac8e-1e2c-3528"
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Onslaught gatling cannon",
+        "hidden": false,
+        "id": "e179-6771-2e66-b057"
       }
     ],
     "sharedProfiles": [
@@ -144809,6 +144889,20 @@
         "name": "Damaged: 1-5 Wounds Remaining",
         "hidden": false,
         "id": "1aac-b083-4318-f750",
+        "typeName": "Abilities",
+        "typeId": "9cc3-6d83-4dd3-9b64"
+      },
+      {
+        "characteristics": [
+          {
+            "$text": "While this model has 1-6 wounds remaining, its attacks have -1 to hit rolls.",
+            "name": "Description",
+            "typeId": "9b8f-694b-e5e-b573"
+          }
+        ],
+        "name": "Damaged: 1-6 Wounds Remaining",
+        "hidden": false,
+        "id": "9b86-25e5-bc99-0c44",
         "typeName": "Abilities",
         "typeId": "9cc3-6d83-4dd3-9b64"
       },
