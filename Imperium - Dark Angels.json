@@ -2280,6 +2280,13 @@
             "id": "101f-4115-8b28-6fb7",
             "primary": false,
             "name": "Explosives"
+          },
+          {
+            "id": "ce3d-65e2-b5bf-9521",
+            "name": "Tacticus",
+            "hidden": false,
+            "targetId": "6c22-f7e3-6731-b974",
+            "primary": false
           }
         ],
         "constraints": [
@@ -3324,7 +3331,7 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": "3+"
+                "$text": "4+"
               }
             ],
             "name": "Lion El'Jonson",
@@ -3337,7 +3344,7 @@
           {
             "characteristics": [
               {
-                "$text": "At the start of your Command phase, you can select up to two of the abilities in the Primarch of the First Legion section. Until the start of your next Command phase, this model has those abilities.\nMist-wreathed Shadow Realms: In your Command phase, if this unit is unengaged, you can use this ability. If you do:\n■ Place this unit in strategic reserves.\n■ This unit can make an ingress move in your next Movement phase (including in your first turn).\nMartial Exemplar: While a friendly DARK ANGELS unit is within 6\" of this unit, that unit's melee attacks can:\n■ Re-roll hit rolls of 1.\n■ Re-roll wound rolls of 1.\nNo Hiding from the Watchers: While a friendly DARK ANGELS unit is within 6\" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds.",
+                "$text": "At the start of your Command phase, you can select up to two of the abilities in the Primarch of the First Legion section. Until the start of your next Command phase, this model has those abilities.\nMist-wreathed Shadow Realms: In your Command phase, if this unit is unengaged, you can use this ability. If you do:\n■ Place this unit in strategic reserves.\n■ This unit can make an ingress move in your next Movement phase (including in your first turn).\nMartial Exemplar: While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit's melee attacks can:\n■ Re-roll hit rolls of 1.\n■ Re-roll wound rolls of 1.\nNo Hiding from the Watchers: While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -3352,7 +3359,7 @@
           {
             "characteristics": [
               {
-                "$text": "In your Command phase, if this unit is not within Engagement Range of one or more enemy units, you can remove it from the battlefield and place it into Strategic Reserves.",
+                "$text": "In your Command phase, if this unit is unengaged, you can place it in Strategic Reserves. If you do, it can make an ingress move in your next Movement phase, including in your first turn.",
                 "name": "Effect",
                 "typeId": "d9a-5fdb-d4de-51a8"
               }
@@ -3382,7 +3389,7 @@
           {
             "characteristics": [
               {
-                "$text": "While a friendly ^^**Adeptus Astartes^^** unit is within 6\" of this model, models in that unit have the Feel No Pain 4+ ability against mortal wounds.",
+                "$text": "Friendly ADEPTUS ASTARTES units within 6\" of this unit have Feel No Pain 5+ against psychic attacks and mortal wounds.",
                 "name": "Effect",
                 "typeId": "d9a-5fdb-d4de-51a8"
               }
@@ -3412,7 +3419,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this unit is within 3\" of a friendly DARK ANGELS INFANTRY unit, this unit has Lone Operative.",
+                "$text": "While this unit is within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit, this unit has Lone Operative.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -6159,6 +6166,13 @@
             "id": "cd77-0e12-a1ca-a672",
             "primary": false,
             "name": "Frame"
+          },
+          {
+            "id": "474a-f6b4-efaf-0afe",
+            "name": "Speeder",
+            "hidden": false,
+            "targetId": "efd5-3b0b-b88a-1963",
+            "primary": false
           }
         ],
         "infoLinks": [
@@ -6175,6 +6189,13 @@
             "type": "rule",
             "id": "5450-deb5-f3ee-7c73",
             "targetId": "b68a-5ded-65ac-98c"
+          },
+          {
+            "name": "Deep Strike",
+            "hidden": false,
+            "type": "rule",
+            "id": "fbd8-0853-7d17-8910",
+            "targetId": "7cb5-dd6b-dd87-ad3b"
           },
           {
             "name": "Combat Doctrines",
@@ -6253,7 +6274,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Storm of Vengeance",
+            "name": "Storm of Vengeance (Once per turn, per unit)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -7095,6 +7116,13 @@
             "id": "bd66-2d6e-bdf4-aefe",
             "primary": false,
             "name": "Frame"
+          },
+          {
+            "id": "2319-e9e9-9b6a-6c8a",
+            "name": "Speeder",
+            "hidden": false,
+            "targetId": "efd5-3b0b-b88a-1963",
+            "primary": false
           }
         ],
         "infoLinks": [
@@ -7111,6 +7139,27 @@
             "type": "rule",
             "id": "6d2d-cc8a-43e5-f515",
             "targetId": "b68a-5ded-65ac-98c"
+          },
+          {
+            "name": "Deep Strike",
+            "hidden": false,
+            "type": "rule",
+            "id": "4918-7dce-7586-ab9e",
+            "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "15\"",
+                "field": "name"
+              }
+            ],
+            "name": "Lone Operative",
+            "hidden": false,
+            "type": "rule",
+            "id": "8364-3c7c-736d-7649",
+            "targetId": "a8a0-8fe7-898-e0f3"
           },
           {
             "name": "Combat Doctrines",
@@ -7139,7 +7188,7 @@
           {
             "characteristics": [
               {
-                "$text": "While a friendly DARK ANGELS unit is within 6\" of this unit, that unit has Stealth.",
+                "$text": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit has Stealth.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -11608,7 +11657,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Teleport Homer",
+            "name": "Teleport Homer (Once per battle, per unit)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,

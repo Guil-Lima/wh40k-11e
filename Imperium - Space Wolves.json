@@ -234,12 +234,12 @@
           {
             "characteristics": [
               {
-                "$text": "Once per battle round, in your Movement phase, you can select one friendly Adeptus Astartes unit that is in Reserves. If you do, until the end of the phase, for the purposes of setting up that unit on the battlefield, treat the current battle round number as being one higher than it actually is.",
+                "$text": "In your Movement phase, select up to one friendly Space Wolves unit in strategic reserves. If you do, when that unit makes an ingress move, treat the current battle round number as being one higher than it actually is.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "High King of Fenris",
+            "name": "High King of Fenris (Once per battle round, per unit)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -253,7 +253,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Guile of the Wolf (Aura)",
+            "name": "Guile of the Wolf",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -1115,7 +1115,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Wind Walker (Psychic)",
+            "name": "Wind Walker",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -1789,7 +1789,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Ancient Tactician",
+            "name": "Ancient Tactician (Once per turn, per army)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -2758,7 +2758,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Slayer’s Oath",
+            "name": "Slayer's Oath",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -16741,14 +16741,6 @@
                     "id": "dd0-71a8-f2eb-adb8"
                   }
                 ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "value": 0,
-                    "field": "36a4-3e0a-1291-701d",
-                    "id": "a72d-5382-6d03-817d"
-                  }
-                ],
                 "profiles": [
                   {
                     "characteristics": [
@@ -16803,44 +16795,6 @@
                     "id": "0e2e-2835-bd33-e81f",
                     "type": "selectionEntryGroup",
                     "targetId": "f9da-852a-d7f0-92e9"
-                  },
-                  {
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "c315-51c3-f8cc-b398",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "6eb8-e64a-2c15-b569-min",
-                        "includeChildSelections": false
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "6eb8-e64a-2c15-b569-max",
-                        "includeChildSelections": false
-                      }
-                    ],
-                    "import": true,
-                    "name": "Storm bolter",
-                    "hidden": false,
-                    "id": "c1e4-de34-1a69-bb60",
-                    "type": "selectionEntry",
-                    "targetId": "2fb0-97d5-262d-b992"
                   }
                 ],
                 "type": "upgrade",
@@ -16853,88 +16807,6 @@
             ],
             "entryLinks": [
               {
-                "selectionEntryGroups": [
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "7683-1dac-0ba0-49b1"
-                      },
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "0bc6-6f6f-f647-f289"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "58ef-9c95-bd90-9128",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          }
-                        ],
-                        "modifiers": [
-                          {
-                            "conditions": [
-                              {
-                                "type": "atLeast",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "model-or-unit",
-                                "childId": "a2da-8ec0-3f71-a5e3",
-                                "shared": true,
-                                "includeChildSelections": true
-                              }
-                            ],
-                            "type": "set",
-                            "value": true,
-                            "field": "hidden"
-                          }
-                        ],
-                        "import": true,
-                        "name": "Storm bolter",
-                        "hidden": false,
-                        "id": "02c1-381f-1695-a20c",
-                        "type": "selectionEntry",
-                        "targetId": "2fb0-97d5-262d-b992"
-                      },
-                      {
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "764e-e47f-b12e-94bf",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          }
-                        ],
-                        "import": true,
-                        "name": "Heavy Flamer",
-                        "hidden": false,
-                        "id": "09e6-4c0d-b345-51a7",
-                        "type": "selectionEntry",
-                        "targetId": "b3e6-f7a7-8357-2055"
-                      }
-                    ],
-                    "name": "Ranged weapon",
-                    "id": "3a8f-0ef8-3fc9-a7bc",
-                    "hidden": false,
-                    "defaultSelectionEntryId": "a538-2b9e-731a-e45f"
-                  }
-                ],
                 "import": true,
                 "name": "Blizzard shield",
                 "hidden": false,
@@ -16984,6 +16856,68 @@
             "hidden": false,
             "id": "6e78-4eb2-345c-12da",
             "sortIndex": 2
+          },
+          {
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "7683-1dac-0ba0-49b1"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "0bc6-6f6f-f647-f289"
+              }
+            ],
+            "entryLinks": [
+              {
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Modifications",
+                    "hidden": false,
+                    "id": "58ef-9c95-bd90-9128",
+                    "type": "selectionEntryGroup",
+                    "targetId": "f9da-852a-d7f0-92e9"
+                  }
+                ],
+                "import": true,
+                "name": "Storm bolter",
+                "hidden": false,
+                "id": "02c1-381f-1695-a20c",
+                "type": "selectionEntry",
+                "targetId": "2fb0-97d5-262d-b992"
+              },
+              {
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Modifications",
+                    "hidden": false,
+                    "id": "764e-e47f-b12e-94bf",
+                    "type": "selectionEntryGroup",
+                    "targetId": "f9da-852a-d7f0-92e9"
+                  }
+                ],
+                "import": true,
+                "name": "Heavy Flamer",
+                "hidden": false,
+                "id": "09e6-4c0d-b345-51a7",
+                "type": "selectionEntry",
+                "targetId": "b3e6-f7a7-8357-2055"
+              }
+            ],
+            "name": "Ranged weapon",
+            "id": "3a8f-0ef8-3fc9-a7bc",
+            "hidden": false,
+            "defaultSelectionEntryId": "02c1-381f-1695-a20c"
           }
         ],
         "entryLinks": [
@@ -18909,6 +18843,13 @@
             "id": "e4bf-6ea0-26a5-24bb",
             "primary": false,
             "name": "Fenrisian Wolves"
+          },
+          {
+            "id": "aca1-026f-45f3-5df8",
+            "name": "Beasts",
+            "hidden": false,
+            "targetId": "0d26-2310-a256-ad5a",
+            "primary": false
           }
         ],
         "selectionEntryGroups": [
@@ -19083,7 +19024,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Predatory Instinct",
+            "name": "Predatory Instinct (Once per battle round, per unit)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -19092,7 +19033,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this unit is within 6\" of one or more ADEPTUS ASTARTES CHARACTER models (excluding WULFEN models), if this unit is not Battle-shocked, models in it have an Objective Control characteristic of 1",
+                "$text": "While this unit is within 6\" of a friendly Space Wolves Character model (excluding Wulfen), if this unit is not battle-shocked, this unit has +1 OC.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -32746,7 +32687,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Blizzard shield",
+            "name": "Blizzard Shield",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -35756,7 +35697,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this unit is within 6\" of one or more friendly ADEPTUS ASTARTES CHARACTER models (excluding WULFEN models), if this unit is not Battle-shocked, HUNTING WOLVES models in it have an Objective Control characteristic of 1",
+                "$text": "While this unit is within 6\" of a friendly Space Wolves Character model (excluding Wulfen), if this unit is not battle-shocked, Hunting Wolf models have +1 OC.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -37080,7 +37021,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this unit is within 6\" of one or more friendly ADEPTUS ASTARTES CHARACTER models (excluding WULFEN models), if this unit is not Battle-shocked, HUNTING WOLVES models in it have an Objective Control characteristic of 1",
+                "$text": "While this unit is within 6\" of a friendly Space Wolves Character model (excluding Wulfen), if this unit is not battle-shocked, Hunting Wolf models have +1 OC.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -38395,7 +38336,7 @@
             "modifiers": [
               {
                 "type": "append",
-                "value": "7\"",
+                "value": "8\"",
                 "field": "name"
               }
             ],
@@ -40828,6 +40769,11 @@
       {
         "name": "Wulfen with Storm Shields",
         "id": "5e41-161b-7d74-8c8e",
+        "hidden": false
+      },
+      {
+        "id": "0d26-2310-a256-ad5a",
+        "name": "Beasts",
         "hidden": false
       }
     ],

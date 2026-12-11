@@ -993,6 +993,16 @@
         "name": "Non-Monster Character",
         "id": "3ae2-9c47-224b-8dd0",
         "hidden": true
+      },
+      {
+        "id": "2131-7ce0-20d7-0259",
+        "name": "Hellflayers",
+        "hidden": false
+      },
+      {
+        "id": "79db-dd9b-8c8f-20c4",
+        "name": "Tormentbringer on Exalted Seeker Chariot",
+        "hidden": false
       }
     ],
     "entryLinks": [
@@ -5589,7 +5599,7 @@
               }
             ],
             "id": "81cc-8656-276a-d140",
-            "name": "Skullmaster’s Fury",
+            "name": "Skullmaster's Fury",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -11342,6 +11352,13 @@
             "hidden": false,
             "targetId": "fa4e-5ac8-11a6-78d2",
             "type": "profile"
+          },
+          {
+            "name": "Infiltrators",
+            "hidden": false,
+            "type": "rule",
+            "id": "ffd9-60e1-4051-452b",
+            "targetId": "c05d-f4c3-f091-4938"
           }
         ],
         "categoryLinks": [
@@ -21603,7 +21620,7 @@
               }
             ],
             "id": "b2a9-fcc3-5662-e61d",
-            "name": "P’tarix’s Sorcerous Syphon (Aura)",
+            "name": "P'tarix's Sorcerous Syphon (Aura)",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -21617,7 +21634,7 @@
               }
             ],
             "id": "ea5-d6eb-c1-840e",
-            "name": "Xirat’p’s Sorcerous Barrages (Psychic)",
+            "name": "Xirat'p's Sorcerous Barrages (Psychic)",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -34300,7 +34317,7 @@
               }
             ],
             "id": "fa42-e5a5-ca1-b7ea",
-            "name": "Mischief Makers (Aura)",
+            "name": "Mischief Makers",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -35715,7 +35732,7 @@
               }
             ],
             "id": "da5a-dc69-cf73-3b7",
-            "name": "Death’s Heads",
+            "name": "Death's Heads",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -41401,7 +41418,7 @@
               }
             ],
             "id": "3a31-f7fd-c92-34f7",
-            "name": "Horrible Fascination (Psychic)",
+            "name": "Horrible Fascination(Psychic)",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -42298,7 +42315,7 @@
               }
             ],
             "id": "a132-d15f-e3fb-346c",
-            "name": "Hysterical Frenzy",
+            "name": "Hysterical Frenzy (Psychic)",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -42423,6 +42440,13 @@
             "hidden": false,
             "id": "f794-1aac-3da7-486c",
             "targetId": "3ae2-9c47-224b-8dd0",
+            "primary": false
+          },
+          {
+            "id": "d1ae-f937-8e81-944f",
+            "name": "Tormentbringer on Exalted Seeker Chariot",
+            "hidden": false,
+            "targetId": "79db-dd9b-8c8f-20c4",
             "primary": false
           }
         ],
@@ -44041,7 +44065,7 @@
               }
             ],
             "id": "fdb2-c864-accd-13af",
-            "name": "Horrifying Beauty ",
+            "name": "Horrifying Beauty",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
@@ -46859,6 +46883,13 @@
             "hidden": false,
             "id": "e734-c8cb-46c4-8a73",
             "targetId": "4df3-beae-010c-9087",
+            "primary": false
+          },
+          {
+            "id": "54e2-eef7-962e-78e6",
+            "name": "Hellflayers",
+            "hidden": false,
+            "targetId": "2131-7ce0-20d7-0259",
             "primary": false
           }
         ],
@@ -52267,7 +52298,7 @@
           {
             "characteristics": [
               {
-                "$text": "You can target this unit with the Heroic Intervention Stratagem for 0CP, and can do so even if you have already used that Stratagem on a different unit this phase.",
+                "$text": "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do:\n■ That use is -1 CP.\n■ That use does not prevent any uses of that stratagem on other units this phase.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -53491,8 +53522,8 @@
             "modifiers": [
               {
                 "type": "append",
-                "field": "name",
-                "value": "D6+2"
+                "value": "D6",
+                "field": "name"
               }
             ],
             "id": "d988-97be-26cf-a0a3",
@@ -53604,7 +53635,7 @@
           {
             "characteristics": [
               {
-                "$text": "In your Shooting phase, select one of the following abilities: [IGNORES COVER]; [LETHAL HITS]; [SUSTAINED HITS D3]. Until the end of the phase, this model’s ranged weapon has that ability.",
+                "$text": "In your Shooting phase, select one of the following abilities: [IGNORES COVER]; [LETHAL HITS]; [sustainded hits D3]. Until the end of the phase, this model’s ranged weapon has that ability.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -54458,7 +54489,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Nurgle’s Rot (Psychic)",
+            "name": "Nurgle's Rot (Psychic)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,

@@ -1937,13 +1937,6 @@
             "hidden": false,
             "type": "profile",
             "targetId": "3882-3521-d644-a482"
-          },
-          {
-            "name": "Lord of Deceit (Aura)",
-            "id": "5ca4-eb7d-5d5e-cf2b",
-            "hidden": false,
-            "type": "profile",
-            "targetId": "8332-466b-a51f-63ab"
           }
         ],
         "profiles": [
@@ -1996,13 +1989,13 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Once per turn, when your opponent targets a unit from their army within 12” of this model with a **stratagem**, this model can use this ability. If you do increase the CP cost of that use of that **stratagem** by 1CP"
+                "$text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a Stratagem, this model can use this ability. If it does, increase the CP cost of that use of that Stratagem by 1CP."
               }
             ],
             "name": "Reign of Confusion",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
-            "hidden": true,
+            "hidden": false,
             "id": "d262-7a63-4838-828a"
           },
           {
@@ -3531,6 +3524,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Assigned Agents",
+            "hidden": false,
+            "type": "rule",
+            "id": "c3bd-1e4a-3715-cb37",
+            "targetId": "58c1-ec7a-74f5-26b9"
           }
         ],
         "constraints": [
@@ -5982,7 +5982,7 @@
                             "typeId": "9b8f-694b-e5e-b573"
                           }
                         ],
-                        "name": "Endurant shield",
+                        "name": "Endurant Shield",
                         "typeId": "9cc3-6d83-4dd3-9b64",
                         "typeName": "Abilities",
                         "hidden": false,
@@ -7143,7 +7143,16 @@
         "import": true,
         "name": "Imperial Navy Breachers",
         "hidden": false,
-        "id": "24d5-9987-4d2-b42b"
+        "id": "24d5-9987-4d2-b42b",
+        "infoLinks": [
+          {
+            "name": "Assigned Agents",
+            "hidden": false,
+            "type": "rule",
+            "id": "3b3d-7268-3b18-ccac",
+            "targetId": "58c1-ec7a-74f5-26b9"
+          }
+        ]
       },
       {
         "costs": [
@@ -7928,7 +7937,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Nuncio-aquila",
+            "name": "Nuncio Aquila (Aura)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -8268,7 +8277,7 @@
                             "typeId": "9b8f-694b-e5e-b573"
                           }
                         ],
-                        "name": "Arbites medi-kit",
+                        "name": "Arbites Medi-kit",
                         "typeId": "9cc3-6d83-4dd3-9b64",
                         "typeName": "Abilities",
                         "hidden": false,
@@ -8479,7 +8488,7 @@
                             "typeId": "9b8f-694b-e5e-b573"
                           }
                         ],
-                        "name": "Soulguilt scanner",
+                        "name": "Soulguilt Scanner",
                         "typeId": "9cc3-6d83-4dd3-9b64",
                         "typeName": "Abilities",
                         "hidden": false,
@@ -12989,7 +12998,7 @@
           {
             "characteristics": [
               {
-                "$text": "At the start of the Declare Battle Formations step, you can select up to 3 ^^**Agents of the Imperium Infantry^^** units from your army, or one ^^**Imperium Battleline^^** unit from your army - those units gain the Scouts 6\" ability.",
+                "$text": "At the start of the Declare Battle Formations step, you can select up to three Agents of the Imperium Infantry units from your army, or one Imperium Battleline unit from your army – those units gain the Scouts 6\" ability.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -14757,7 +14766,7 @@
           {
             "characteristics": [
               {
-                "$text": "While this model is leading a unit, double the Attacks characteristic of weapons equipped by Daemonhost models in that unit.",
+                "$text": "While this model is leading a unit, double the Attacks characteristic of melee weapons equipped by Daemonhost models in that unit.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -15590,7 +15599,7 @@
           {
             "characteristics": [
               {
-                "$text": "Once per turn, when an enemy unit ends a Normal, Advance or Fall Back move within 9\" of this model, if this model is not within Engagement Range of one or more enemy units, it can make a Normal move.",
+                "$text": "In your opponent's Movement phase, when an enemy unit ends a Normal, Advance or Fall Back move within 8\" of this model, if this model is not within Engagement Range of one or more enemy units, it can make a Normal move.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -16808,6 +16817,13 @@
             "id": "a3d2-1479-7a26-7dad",
             "primary": false,
             "name": "Retinue"
+          },
+          {
+            "id": "ba69-9bfd-652b-494e",
+            "name": "Damned Legionnaires",
+            "hidden": false,
+            "targetId": "e90c-fd0a-0b29-2f87",
+            "primary": false
           }
         ],
         "infoLinks": [
@@ -19400,7 +19416,7 @@
                       {
                         "characteristics": [
                           {
-                            "$text": "While this model is leading a unit, models in that unit have a 6+ invulnerable save.",
+                            "$text": "While the bearer is leading a unit, models in that unit have a 6+ invulnerable save.",
                             "name": "Description",
                             "typeId": "9b8f-694b-e5e-b573"
                           }
@@ -21320,6 +21336,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "3342-2180-9c5d-925f"
+          },
+          {
+            "name": "Assigned Agents",
+            "hidden": false,
+            "type": "rule",
+            "id": "b369-d750-e265-6646",
+            "targetId": "58c1-ec7a-74f5-26b9"
           }
         ],
         "selectionEntryGroups": [
@@ -24011,7 +24034,16 @@
         "import": true,
         "name": "Inquisitorial Agents",
         "hidden": false,
-        "id": "4469-7239-717e-9abd"
+        "id": "4469-7239-717e-9abd",
+        "infoLinks": [
+          {
+            "name": "Assigned Agents",
+            "hidden": false,
+            "type": "rule",
+            "id": "498d-7e83-bd50-2452",
+            "targetId": "58c1-ec7a-74f5-26b9"
+          }
+        ]
       },
       {
         "profiles": [
@@ -26874,7 +26906,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Self-repair",
+            "name": "Self Repair",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -29420,7 +29452,16 @@
         "name": "Sisters of Battle Squad",
         "hidden": false,
         "id": "73fc-a193-7da1-d9c4",
-        "publicationId": "7d85-6d0f-57e0-5dea"
+        "publicationId": "7d85-6d0f-57e0-5dea",
+        "infoLinks": [
+          {
+            "name": "Assigned Agents",
+            "hidden": false,
+            "type": "rule",
+            "id": "1d52-929a-8151-39ce",
+            "targetId": "58c1-ec7a-74f5-26b9"
+          }
+        ]
       },
       {
         "constraints": [
@@ -29796,6 +29837,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b68a-5ded-65ac-98c"
+          },
+          {
+            "name": "Assigned Agents",
+            "hidden": false,
+            "type": "rule",
+            "id": "4ecd-aa4d-3851-e81c",
+            "targetId": "58c1-ec7a-74f5-26b9"
           }
         ],
         "entryLinks": [
@@ -31122,7 +31170,7 @@
           {
             "characteristics": [
               {
-                "$text": "While an INQUISITOR model is leading a unit that contains one or more DAEMONHOST models, models in this unit have a 5+ invulnerable save.",
+                "$text": "While an Inquisitor model is leading a unit that includes one or more DAEMONHOST models, models in that unit have a 5+ invulnerable save.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -31479,7 +31527,30 @@
         "import": true,
         "name": "Daemonhost [Legends]",
         "hidden": false,
-        "id": "fac5-a242-951a-e1b2"
+        "id": "fac5-a242-951a-e1b2",
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "hidden": false,
+            "type": "rule",
+            "id": "d5db-0af1-331e-9af8",
+            "targetId": "b68a-5ded-65ac-98c",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "1",
+                "field": "name"
+              }
+            ]
+          },
+          {
+            "name": "Assigned Agents",
+            "hidden": false,
+            "type": "rule",
+            "id": "d33f-252a-f1c0-8c9d",
+            "targetId": "58c1-ec7a-74f5-26b9"
+          }
+        ]
       },
       {
         "costs": [
@@ -31673,6 +31744,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "b4dd-3e1f-41cb-218f"
+          },
+          {
+            "name": "Assigned Agents",
+            "hidden": false,
+            "type": "rule",
+            "id": "8b4e-8304-ea40-beb2",
+            "targetId": "58c1-ec7a-74f5-26b9"
           }
         ],
         "modifiers": [
@@ -35774,7 +35852,7 @@
           {
             "characteristics": [
               {
-                "$text": "At the start of the battle, you can set up one Teleport Homer token for this unit anywhere on the battlefield that is not in your opponent’s deployment zone. If you do, once per battle, you can target this unit with the Rapid Ingress Stratagem for 0CP, but when resolving that Stratagem, you must set this unit up within 3\" of that token and not within 9\" of any enemy models. That token is then removed.",
+                "$text": "At the start of the battle, you can set up one Teleport Homer token for this unit anywhere on the battlefield that is not in your opponent’s deployment zone. If you do, once per battle, you can target this unit with the Rapid Ingress Stratagem for 0CP, but when resolving that Stratagem, you must set this unit up within 3\" of that token and not within 8\" of any enemy models. That token is then removed.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
               }
@@ -35811,6 +35889,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Assigned Agents",
+            "hidden": false,
+            "type": "rule",
+            "id": "e281-b972-0656-ce9e",
+            "targetId": "58c1-ec7a-74f5-26b9"
           }
         ],
         "categoryLinks": [
@@ -35847,6 +35932,27 @@
             "hidden": false,
             "id": "dfcd-a63e-47d8-1999",
             "targetId": "357e-615e-5313-2ac2",
+            "primary": false
+          },
+          {
+            "id": "ba31-4431-eb2b-db1f",
+            "name": "Retinue",
+            "hidden": false,
+            "targetId": "cc77-a53-fca8-f48e",
+            "primary": false
+          },
+          {
+            "id": "afd8-c878-7c44-c000",
+            "name": "Terminator Squad",
+            "hidden": false,
+            "targetId": "bca0-5ff4-61e3-e53b",
+            "primary": false
+          },
+          {
+            "id": "87cf-8a27-821b-7aad",
+            "name": "Ordo Xenos",
+            "hidden": false,
+            "targetId": "ab1c-1334-d1cc-08df",
             "primary": false
           }
         ],
@@ -36859,6 +36965,27 @@
             "hidden": false,
             "id": "c08a-80ee-cf2e-e28e",
             "targetId": "94a4-4c41-84a4-d038",
+            "primary": false
+          },
+          {
+            "id": "6c84-ca8e-4cde-b02d",
+            "name": "Kill Team",
+            "hidden": false,
+            "targetId": "a523-2f75-c927-f911",
+            "primary": false
+          },
+          {
+            "id": "f55d-d9b9-b8f9-3974",
+            "name": "Ordo Xenos",
+            "hidden": false,
+            "targetId": "ab1c-1334-d1cc-08df",
+            "primary": false
+          },
+          {
+            "id": "a9f4-1adb-7932-5c9a",
+            "name": "Retinue",
+            "hidden": false,
+            "targetId": "cc77-a53-fca8-f48e",
             "primary": false
           }
         ],
@@ -38315,7 +38442,7 @@
                           {
                             "characteristics": [
                               {
-                                "$text": "12\"",
+                                "$text": "18\"",
                                 "name": "Range",
                                 "typeId": "9896-9419-16a1-92fc"
                               },
@@ -39200,6 +39327,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "adc1-e09a-fcd4-8d77"
+          },
+          {
+            "name": "Assigned Agents",
+            "hidden": false,
+            "type": "rule",
+            "id": "7ded-8616-f6e3-5052",
+            "targetId": "58c1-ec7a-74f5-26b9"
           }
         ],
         "entryLinks": [
@@ -41223,7 +41357,7 @@
                       {
                         "characteristics": [
                           {
-                            "$text": "10\"",
+                            "$text": "5\"",
                             "name": "M",
                             "typeId": "e703-ecb6-5ce7-aec1"
                           },
@@ -41483,7 +41617,7 @@
                       {
                         "characteristics": [
                           {
-                            "$text": "10\"",
+                            "$text": "5\"",
                             "name": "M",
                             "typeId": "e703-ecb6-5ce7-aec1"
                           },
@@ -41534,7 +41668,7 @@
                             "typeId": "9b8f-694b-e5e-b573"
                           }
                         ],
-                        "name": "Jump pack",
+                        "name": "Jump Pack",
                         "typeId": "9cc3-6d83-4dd3-9b64",
                         "typeName": "Abilities",
                         "hidden": false,
@@ -41866,6 +42000,27 @@
             "id": "c8e5-33dc-9ade-aa55",
             "targetId": "357e-615e-5313-2ac2",
             "primary": false
+          },
+          {
+            "id": "b029-17df-6708-0b98",
+            "name": "Kill Team",
+            "hidden": false,
+            "targetId": "a523-2f75-c927-f911",
+            "primary": false
+          },
+          {
+            "id": "93ae-f37b-fa15-ac40",
+            "name": "Ordo Xenos",
+            "hidden": false,
+            "targetId": "ab1c-1334-d1cc-08df",
+            "primary": false
+          },
+          {
+            "id": "ee88-b00c-73dc-5672",
+            "name": "Retinue",
+            "hidden": false,
+            "targetId": "cc77-a53-fca8-f48e",
+            "primary": false
           }
         ],
         "constraints": [
@@ -42116,7 +42271,23 @@
         "import": true,
         "name": "Indomitor Kill Team [Legends]",
         "hidden": false,
-        "id": "c538-aaf0-5788-5c07"
+        "id": "c538-aaf0-5788-5c07",
+        "infoLinks": [
+          {
+            "name": "Kill Team",
+            "hidden": false,
+            "type": "rule",
+            "id": "9ab1-0b39-2578-2974",
+            "targetId": "adc1-e09a-fcd4-8d77"
+          },
+          {
+            "name": "Assigned Agents",
+            "hidden": false,
+            "type": "rule",
+            "id": "6b76-1a72-1a70-188e",
+            "targetId": "58c1-ec7a-74f5-26b9"
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -44183,7 +44354,7 @@
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
-                        "$text": "4",
+                        "$text": "2",
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
@@ -44319,6 +44490,20 @@
             "hidden": false,
             "type": "rule",
             "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Assigned Agents",
+            "hidden": false,
+            "type": "rule",
+            "id": "1e27-3708-21f4-9def",
+            "targetId": "58c1-ec7a-74f5-26b9"
+          },
+          {
+            "name": "Kill Team",
+            "hidden": false,
+            "type": "rule",
+            "id": "a6ca-aa00-027d-5861",
+            "targetId": "adc1-e09a-fcd4-8d77"
           }
         ],
         "profiles": [
@@ -44492,6 +44677,20 @@
             "hidden": false,
             "id": "cfdc-790f-6248-14ff",
             "targetId": "a523-2f75-c927-f911",
+            "primary": false
+          },
+          {
+            "id": "b50c-c165-45f7-7ac5",
+            "name": "Ordo Xenos",
+            "hidden": false,
+            "targetId": "ab1c-1334-d1cc-08df",
+            "primary": false
+          },
+          {
+            "id": "7cfa-5721-0751-e447",
+            "name": "Retinue",
+            "hidden": false,
+            "targetId": "cc77-a53-fca8-f48e",
             "primary": false
           }
         ],
@@ -44745,7 +44944,7 @@
                           {
                             "name": "InSv",
                             "typeId": "55a7-5b54-c60d-11dc",
-                            "$text": ""
+                            "$text": "4+"
                           }
                         ],
                         "name": "Kill Team Terminator",
@@ -45154,7 +45353,7 @@
                                         "typeId": "9b8f-694b-e5e-b573"
                                       }
                                     ],
-                                    "name": "Storm shield",
+                                    "name": "Storm Shield",
                                     "typeId": "9cc3-6d83-4dd3-9b64",
                                     "typeName": "Abilities",
                                     "hidden": false,
@@ -45346,7 +45545,7 @@
                           {
                             "name": "InSv",
                             "typeId": "55a7-5b54-c60d-11dc",
-                            "$text": ""
+                            "$text": "4+"
                           }
                         ],
                         "name": "Kill Team Terminator",
@@ -46677,7 +46876,7 @@
                             "typeId": "58d2-b879-49c7-43bc"
                           },
                           {
-                            "$text": "2",
+                            "$text": "1",
                             "name": "OC",
                             "typeId": "bef7-942a-1a23-59f8"
                           },
@@ -47008,7 +47207,7 @@
                                     "typeId": "9b8f-694b-e5e-b573"
                                   }
                                 ],
-                                "name": "Astartes shield",
+                                "name": "Astartes Shield",
                                 "typeId": "9cc3-6d83-4dd3-9b64",
                                 "typeName": "Abilities",
                                 "hidden": false,
@@ -47132,7 +47331,7 @@
                             "typeId": "58d2-b879-49c7-43bc"
                           },
                           {
-                            "$text": "2",
+                            "$text": "1",
                             "name": "OC",
                             "typeId": "bef7-942a-1a23-59f8"
                           },
@@ -47324,7 +47523,7 @@
                             "typeId": "58d2-b879-49c7-43bc"
                           },
                           {
-                            "$text": "2",
+                            "$text": "1",
                             "name": "OC",
                             "typeId": "bef7-942a-1a23-59f8"
                           },
@@ -47844,6 +48043,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "adc1-e09a-fcd4-8d77"
+          },
+          {
+            "name": "Assigned Agents",
+            "hidden": false,
+            "type": "rule",
+            "id": "5f9b-b1c2-2961-8a82",
+            "targetId": "58c1-ec7a-74f5-26b9"
           }
         ],
         "entryLinks": [
@@ -48184,6 +48390,20 @@
             "hidden": false,
             "id": "9f59-d4b0-3989-59d2",
             "targetId": "a523-2f75-c927-f911",
+            "primary": false
+          },
+          {
+            "id": "dae3-7016-b539-3cee",
+            "name": "Ordo Xenos",
+            "hidden": false,
+            "targetId": "ab1c-1334-d1cc-08df",
+            "primary": false
+          },
+          {
+            "id": "0c1a-ef72-ca74-9f7e",
+            "name": "Retinue",
+            "hidden": false,
+            "targetId": "cc77-a53-fca8-f48e",
             "primary": false
           }
         ],
@@ -48601,7 +48821,7 @@
                   {
                     "characteristics": [
                       {
-                        "$text": "12\"",
+                        "$text": "6\"",
                         "name": "M",
                         "typeId": "e703-ecb6-5ce7-aec1"
                       },
@@ -48652,7 +48872,7 @@
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ],
-                    "name": "Jump pack",
+                    "name": "Jump Pack",
                     "typeId": "9cc3-6d83-4dd3-9b64",
                     "typeName": "Abilities",
                     "hidden": false,
@@ -50099,6 +50319,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "adc1-e09a-fcd4-8d77"
+          },
+          {
+            "name": "Assigned Agents",
+            "hidden": false,
+            "type": "rule",
+            "id": "94e7-11e2-a3e2-3c3e",
+            "targetId": "58c1-ec7a-74f5-26b9"
           }
         ],
         "constraints": [
@@ -50914,6 +51141,20 @@
             "id": "b1f7-f0a1-c92e-a1cb",
             "targetId": "357e-615e-5313-2ac2",
             "primary": false
+          },
+          {
+            "id": "d726-3633-c913-f38f",
+            "name": "Ordo Xenos",
+            "hidden": false,
+            "targetId": "ab1c-1334-d1cc-08df",
+            "primary": false
+          },
+          {
+            "id": "4d85-9be8-d399-beb8",
+            "name": "Retinue",
+            "hidden": false,
+            "targetId": "cc77-a53-fca8-f48e",
+            "primary": false
           }
         ],
         "modifiers": [
@@ -51236,7 +51477,16 @@
         "hidden": false,
         "id": "50a9-30aa-e03a-847d",
         "publicationId": "4115-3627-e608-39f6",
-        "page": 17
+        "page": 17,
+        "infoLinks": [
+          {
+            "name": "Assigned Agents",
+            "hidden": false,
+            "type": "rule",
+            "id": "7b4c-05da-edf0-2ad2",
+            "targetId": "58c1-ec7a-74f5-26b9"
+          }
+        ]
       },
       {
         "costs": [
@@ -52713,7 +52963,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Astartes shield",
+            "name": "Astartes Shield",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -53350,7 +53600,7 @@
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
-                "$text": "-",
+                "$text": "N/A",
                 "name": "BS",
                 "typeId": "94d-8a98-cf90-183e"
               },
@@ -57321,6 +57571,13 @@
             "id": "9ea7-1644-06c8-968d",
             "targetId": "5128-90b-e4a5-dcbd",
             "primary": false
+          },
+          {
+            "id": "5086-f7be-2659-4aa6",
+            "name": "Inquisitor Ostromandeus",
+            "hidden": false,
+            "targetId": "668b-963f-c5d8-2dcc",
+            "primary": false
           }
         ],
         "selectionEntries": [
@@ -57715,7 +57972,7 @@
                     "typeId": "d29d-cf75-fc2d-34a4"
                   },
                   {
-                    "$text": "3+",
+                    "$text": "4+",
                     "name": "Sv",
                     "typeId": "450-a17e-9d5e-29da"
                   },
@@ -57833,7 +58090,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Vox‑cast Proclamations (Aura)",
+            "name": "Vox-cast Proclamations (Aura)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -58476,7 +58733,7 @@
                             "typeId": "9b8f-694b-e5e-b573"
                           }
                         ],
-                        "name": "Astartes shield",
+                        "name": "Astartes Shield",
                         "typeId": "9cc3-6d83-4dd3-9b64",
                         "typeName": "Abilities",
                         "hidden": false,
@@ -59451,7 +59708,7 @@
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
-                        "$text": "-",
+                        "$text": "N/A",
                         "name": "BS",
                         "typeId": "94d-8a98-cf90-183e"
                       },
@@ -64882,6 +65139,11 @@
         "name": "Kroyle",
         "id": "270f-d684-8c46-00d2",
         "hidden": false
+      },
+      {
+        "id": "668b-963f-c5d8-2dcc",
+        "name": "Inquisitor Ostromandeus",
+        "hidden": false
       }
     ],
     "sharedRules": [
@@ -67402,7 +67664,7 @@
       {
         "characteristics": [
           {
-            "$text": "While this model is leading a unit, it can embark within any ^^**Transport^^** that its Bodyguard unit can embark within.",
+            "$text": "While this unit is leading a unit, it can embark within any Transport that its Bodyguard unit can embark within.",
             "name": "Description",
             "typeId": "9b8f-694b-e5e-b573"
           }
@@ -72056,7 +72318,7 @@
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ],
-                    "name": "Storm shield",
+                    "name": "Storm Shield",
                     "typeId": "9cc3-6d83-4dd3-9b64",
                     "typeName": "Abilities",
                     "hidden": false,

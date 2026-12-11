@@ -108,6 +108,13 @@
             "id": "5e2c-d136-51e8-cf0c",
             "primary": false,
             "name": "Astorath"
+          },
+          {
+            "id": "a295-4781-e793-e29e",
+            "name": "Tacticus",
+            "hidden": false,
+            "targetId": "6c22-f7e3-6731-b974",
+            "primary": false
           }
         ],
         "profiles": [
@@ -3036,7 +3043,7 @@
             "modifiers": [
               {
                 "type": "append",
-                "value": "4+",
+                "value": "5+",
                 "field": "name"
               }
             ],
@@ -9602,6 +9609,20 @@
             "id": "ecc8-04d6-eb01-c29e",
             "primary": false,
             "name": "Explosives"
+          },
+          {
+            "id": "8be8-ada4-7034-4960",
+            "name": "Death Company",
+            "hidden": false,
+            "targetId": "7278-781b-ce6c-d23c",
+            "primary": false
+          },
+          {
+            "id": "cee2-e136-0d5f-2c81",
+            "name": "Tacticus",
+            "hidden": false,
+            "targetId": "6c22-f7e3-6731-b974",
+            "primary": false
           }
         ],
         "entryLinks": [
@@ -9654,17 +9675,6 @@
           {
             "modifiers": [
               {
-                "conditions": [
-                  {
-                    "type": "atLeast",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "roster",
-                    "childId": "any",
-                    "shared": true,
-                    "includeChildSelections": true
-                  }
-                ],
                 "type": "append",
                 "value": "6+",
                 "field": "name"
@@ -11006,6 +11016,13 @@
             "id": "7903-1344-649c-a2e9",
             "primary": false,
             "name": "Explosives"
+          },
+          {
+            "id": "ee27-d8cd-df48-0d6b",
+            "name": "Tacticus",
+            "hidden": false,
+            "targetId": "6c22-f7e3-6731-b974",
+            "primary": false
           }
         ],
         "constraints": [
@@ -12624,7 +12641,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Aura of Fervour (Aura)",
+            "name": "Aura of Fervour",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -12741,6 +12758,13 @@
             "id": "e25b-8fb1-48d9-8415",
             "primary": false,
             "name": "Faction: Blood Angels"
+          },
+          {
+            "id": "6ac1-42f3-94f6-27ab",
+            "name": "Tacticus",
+            "hidden": false,
+            "targetId": "6c22-f7e3-6731-b974",
+            "primary": false
           }
         ],
         "selectionEntries": [
@@ -15562,6 +15586,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "9bf4-280f-bbe2-6fbb"
+          },
+          {
+            "name": "Combat Doctrines",
+            "hidden": false,
+            "type": "rule",
+            "id": "97c4-3432-da33-cc7e",
+            "targetId": "3b76-4053-ece9-6e7d"
           }
         ],
         "profiles": [
@@ -16266,6 +16297,13 @@
             "hidden": false,
             "type": "rule",
             "targetId": "7cb5-dd6b-dd87-ad3b"
+          },
+          {
+            "name": "Combat Doctrines",
+            "hidden": false,
+            "type": "rule",
+            "id": "60ed-b48d-9b3d-ebea",
+            "targetId": "3b76-4053-ece9-6e7d"
           }
         ],
         "profiles": [
@@ -16427,163 +16465,369 @@
         ],
         "selectionEntryGroups": [
           {
-            "selectionEntryGroups": [
+            "name": "Wargear",
+            "id": "89cc-2a7b-d938-ecf1",
+            "hidden": false,
+            "sortIndex": 4,
+            "selectionEntries": [
               {
-                "entryLinks": [
+                "selectionEntryGroups": [
                   {
-                    "import": true,
-                    "name": "Power fist",
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Power fist",
+                        "hidden": false,
+                        "id": "5fe7-0510-42bd-50d1",
+                        "type": "selectionEntry",
+                        "targetId": "99de-5985-8cb8-f571"
+                      },
+                      {
+                        "import": true,
+                        "name": "Relic Weapon",
+                        "hidden": false,
+                        "id": "2748-096a-c30a-638b",
+                        "type": "selectionEntry",
+                        "targetId": "5baf-8a8a-b5ba-1223"
+                      },
+                      {
+                        "import": true,
+                        "name": "Astartes Chainsword",
+                        "hidden": false,
+                        "id": "5609-e509-a00f-2daf",
+                        "type": "selectionEntry",
+                        "targetId": "ad25-473b-bb10-6863"
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "5171-b9b0-da21-5f1b",
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "f1ee-fde6-2044-2147",
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "name": "Melee",
+                    "id": "e456-2590-25bb-6dc2",
                     "hidden": false,
-                    "id": "5fe7-0510-42bd-50d1",
-                    "type": "selectionEntry",
-                    "targetId": "99de-5985-8cb8-f571"
+                    "defaultSelectionEntryId": "5609-e509-a00f-2daf"
                   },
                   {
-                    "import": true,
-                    "name": "Relic Weapon",
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "cbe2-6f4a-0613-df25",
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "e858-677a-f0e0-007d",
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "import": true,
+                        "name": "Hand flamer",
+                        "hidden": false,
+                        "id": "b9d1-111a-c8fa-00a9",
+                        "type": "selectionEntry",
+                        "targetId": "9dc6-6ad8-818e-db2e"
+                      },
+                      {
+                        "import": true,
+                        "name": "Plasma pistol",
+                        "hidden": false,
+                        "id": "90e0-ddc7-d99a-dc9c",
+                        "type": "selectionEntry",
+                        "targetId": "29db-5161-39b6-ffef"
+                      }
+                    ],
+                    "selectionEntries": [
+                      {
+                        "profiles": [
+                          {
+                            "characteristics": [
+                              {
+                                "$text": "18\"",
+                                "name": "Range",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "$text": "1",
+                                "name": "A",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "$text": "2+",
+                                "name": "BS",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "$text": "5",
+                                "name": "S",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "$text": "-1",
+                                "name": "AP",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "$text": "1",
+                                "name": "D",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "$text": "Close-quarters",
+                                "name": "Keywords",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ],
+                            "name": "Heavy Bolt Pistol",
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "hidden": false,
+                            "id": "960d-da5a-6963-cf83"
+                          }
+                        ],
+                        "type": "upgrade",
+                        "import": true,
+                        "name": "Heavy Bolt Pistol",
+                        "hidden": false,
+                        "id": "7f25-57df-7ed0-df5c"
+                      }
+                    ],
+                    "name": "Pistol",
+                    "id": "ba8a-8301-0e1c-8ab7",
                     "hidden": false,
-                    "id": "2748-096a-c30a-638b",
-                    "type": "selectionEntry",
-                    "targetId": "5baf-8a8a-b5ba-1223"
-                  },
-                  {
-                    "import": true,
-                    "name": "Astartes Chainsword",
-                    "hidden": false,
-                    "id": "5609-e509-a00f-2daf",
-                    "type": "selectionEntry",
-                    "targetId": "ad25-473b-bb10-6863"
+                    "defaultSelectionEntryId": "7f25-57df-7ed0-df5c"
                   }
                 ],
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "5171-b9b0-da21-5f1b",
-                    "includeChildSelections": false
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "f1ee-fde6-2044-2147",
-                    "includeChildSelections": false
-                  }
-                ],
-                "name": "Melee",
-                "id": "e456-2590-25bb-6dc2",
+                "type": "upgrade",
+                "import": true,
+                "name": "Melee and Pistol",
                 "hidden": false,
-                "defaultSelectionEntryId": "5609-e509-a00f-2daf"
+                "id": "93ca-6098-603e-8d3a"
               },
               {
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "cbe2-6f4a-0613-df25",
-                    "includeChildSelections": false
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "e858-677a-f0e0-007d",
-                    "includeChildSelections": false
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Hand flamer",
-                    "hidden": false,
-                    "id": "b9d1-111a-c8fa-00a9",
-                    "type": "selectionEntry",
-                    "targetId": "9dc6-6ad8-818e-db2e"
-                  },
-                  {
-                    "import": true,
-                    "name": "Plasma pistol",
-                    "hidden": false,
-                    "id": "90e0-ddc7-d99a-dc9c",
-                    "type": "selectionEntry",
-                    "targetId": "29db-5161-39b6-ffef"
-                  }
-                ],
                 "selectionEntries": [
                   {
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "3b97-3a07-14c9-eea1"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "c531-6625-b0cd-f0b8"
+                      }
+                    ],
                     "profiles": [
                       {
                         "characteristics": [
                           {
-                            "$text": "18\"",
+                            "$text": "Melee",
                             "name": "Range",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "$text": "1",
-                            "name": "A",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "$text": "2+",
-                            "name": "BS",
-                            "typeId": "94d-8a98-cf90-183e"
+                            "typeId": "914c-b413-91e3-a132"
                           },
                           {
                             "$text": "5",
+                            "name": "A",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "$text": "3+",
+                            "name": "WS",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "$text": "8",
                             "name": "S",
-                            "typeId": "2229-f494-25db-c5d3"
+                            "typeId": "ab33-d393-96ce-ccba"
                           },
                           {
-                            "$text": "-1",
+                            "$text": "-2",
                             "name": "AP",
-                            "typeId": "9ead-8a10-520-de15"
+                            "typeId": "41a0-1301-112a-e2f2"
                           },
                           {
-                            "$text": "1",
+                            "$text": "3",
                             "name": "D",
-                            "typeId": "a354-c1c8-a745-f9e3"
+                            "typeId": "3254-9fe6-d824-513e"
                           },
                           {
-                            "$text": "Close-quarters",
+                            "$text": "-",
                             "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c"
+                            "typeId": "893f-9000-ccf7-648e"
                           }
                         ],
-                        "name": "Heavy Bolt Pistol",
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
+                        "name": "Thunder Hammer",
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
                         "hidden": false,
-                        "id": "960d-da5a-6963-cf83"
+                        "id": "614e-ba16-bad0-f79b"
+                      }
+                    ],
+                    "categoryLinks": [
+                      {
+                        "name": "Melee Weapon",
+                        "hidden": false,
+                        "id": "588f-4be0-b8ce-9e1b",
+                        "targetId": "ccdd-3987-11ed-90cd",
+                        "primary": false
                       }
                     ],
                     "type": "upgrade",
                     "import": true,
-                    "name": "Heavy Bolt Pistol",
+                    "name": "Thunder Hammer",
                     "hidden": false,
-                    "id": "7f25-57df-7ed0-df5c"
+                    "id": "91a0-1957-8034-12b7"
                   }
                 ],
-                "name": "Pistol",
-                "id": "ba8a-8301-0e1c-8ab7",
+                "entryLinks": [
+                  {
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "6512-dcfd-118a-d4f7"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "ad83-d726-d8fa-43e0"
+                      }
+                    ],
+                    "import": true,
+                    "name": "Relic Shield",
+                    "hidden": false,
+                    "id": "ae7c-32c3-22fc-27b5",
+                    "type": "selectionEntry",
+                    "targetId": "6198-7228-4a39-7926"
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Thunder Hammer and Relic Shield",
                 "hidden": false,
-                "defaultSelectionEntryId": "7f25-57df-7ed0-df5c"
+                "id": "e1cb-d380-db00-db91"
+              },
+              {
+                "entryLinks": [
+                  {
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "e978-9787-7853-9071"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "baad-a622-d0b6-d17b"
+                      }
+                    ],
+                    "import": true,
+                    "name": "Astartes Chainsword",
+                    "hidden": false,
+                    "id": "c63b-4f86-fad1-4719",
+                    "type": "selectionEntry",
+                    "targetId": "ad25-473b-bb10-6863"
+                  },
+                  {
+                    "constraints": [
+                      {
+                        "type": "min",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "8815-3f05-afb6-6afa"
+                      },
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "432b-7c47-fb0c-1914"
+                      }
+                    ],
+                    "import": true,
+                    "name": "Relic Shield",
+                    "hidden": false,
+                    "id": "9d78-955e-de66-e042",
+                    "type": "selectionEntry",
+                    "targetId": "6198-7228-4a39-7926"
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Chainsword and Relic Shield",
+                "hidden": false,
+                "id": "bda3-c5c8-c87f-581d"
               }
             ],
-            "name": "Wargear",
-            "id": "89cc-2a7b-d938-ecf1",
-            "hidden": false,
-            "sortIndex": 4
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "865b-2b63-b608-ad12"
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "4759-0570-1e4d-3dbc"
+              }
+            ],
+            "defaultSelectionEntryId": "93ca-6098-603e-8d3a"
           }
         ],
         "categoryLinks": [
@@ -19868,6 +20112,13 @@
             "hidden": false,
             "type": "profile",
             "targetId": "3e0a-31f-8be-e293"
+          },
+          {
+            "name": "Combat Doctrines",
+            "hidden": false,
+            "type": "rule",
+            "id": "e62d-61a1-df83-fec7",
+            "targetId": "3b76-4053-ece9-6e7d"
           }
         ],
         "entryLinks": [
@@ -20093,7 +20344,7 @@
                             "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "$text": "6",
+                            "$text": "8",
                             "name": "A",
                             "typeId": "2337-daa1-6682-b110"
                           },
@@ -20103,7 +20354,7 @@
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
-                            "$text": "12",
+                            "$text": "10",
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
@@ -20113,65 +20364,21 @@
                             "typeId": "41a0-1301-112a-e2f2"
                           },
                           {
-                            "$text": "3",
+                            "$text": "2",
                             "name": "D",
                             "typeId": "3254-9fe6-d824-513e"
                           },
                           {
-                            "$text": "Twin-linked",
+                            "$text": "Cleave 2, Twin-linked, Sustained Hits 1: non-MONSTER/VEHICLE",
                             "name": "Keywords",
                             "typeId": "893f-9000-ccf7-648e"
                           }
                         ],
-                        "name": "➤ Blood Talons - Strike",
+                        "name": "Blood Talons",
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
                         "hidden": false,
                         "id": "ac10-edc3-c1d6-c2a0"
-                      },
-                      {
-                        "characteristics": [
-                          {
-                            "$text": "Melee",
-                            "name": "Range",
-                            "typeId": "914c-b413-91e3-a132"
-                          },
-                          {
-                            "$text": "10",
-                            "name": "A",
-                            "typeId": "2337-daa1-6682-b110"
-                          },
-                          {
-                            "$text": "3+",
-                            "name": "WS",
-                            "typeId": "95d1-95f-45b4-11d6"
-                          },
-                          {
-                            "$text": "7",
-                            "name": "S",
-                            "typeId": "ab33-d393-96ce-ccba"
-                          },
-                          {
-                            "$text": "-2",
-                            "name": "AP",
-                            "typeId": "41a0-1301-112a-e2f2"
-                          },
-                          {
-                            "$text": "1",
-                            "name": "D",
-                            "typeId": "3254-9fe6-d824-513e"
-                          },
-                          {
-                            "$text": "Twin-linked",
-                            "name": "Keywords",
-                            "typeId": "893f-9000-ccf7-648e"
-                          }
-                        ],
-                        "name": "➤ Blood Talons - Sweep",
-                        "typeId": "8a40-4aaa-c780-9046",
-                        "typeName": "Melee Weapons",
-                        "hidden": false,
-                        "id": "f95f-a0d9-3a35-5af0"
                       }
                     ],
                     "infoLinks": [
@@ -20181,6 +20388,34 @@
                         "hidden": false,
                         "type": "rule",
                         "targetId": "cf93-ad4d-2f08-a79d"
+                      },
+                      {
+                        "name": "Cleave",
+                        "hidden": false,
+                        "type": "rule",
+                        "id": "0178-46b6-d7ec-3d58",
+                        "targetId": "bf16-5d16-4725-f912",
+                        "modifiers": [
+                          {
+                            "type": "append",
+                            "value": "2",
+                            "field": "name"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Sustained Hits",
+                        "hidden": false,
+                        "type": "rule",
+                        "id": "99ac-b368-097b-1f64",
+                        "targetId": "1897-c22c-9597-12b1",
+                        "modifiers": [
+                          {
+                            "type": "append",
+                            "value": "1: non-MONSTER/VEHICLE",
+                            "field": "name"
+                          }
+                        ]
                       }
                     ],
                     "type": "upgrade",
