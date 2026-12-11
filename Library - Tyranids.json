@@ -3284,12 +3284,12 @@
                         "typeId": "450-a17e-9d5e-29da"
                       },
                       {
-                        "$text": "6",
+                        "$text": "3",
                         "name": "W",
                         "typeId": "750a-a2ec-90d3-21fe"
                       },
                       {
-                        "$text": "7+",
+                        "$text": "8+",
                         "name": "LD",
                         "typeId": "58d2-b879-49c7-43bc"
                       },
@@ -3387,12 +3387,12 @@
                         "typeId": "450-a17e-9d5e-29da"
                       },
                       {
-                        "$text": "6",
+                        "$text": "3",
                         "name": "W",
                         "typeId": "750a-a2ec-90d3-21fe"
                       },
                       {
-                        "$text": "7+",
+                        "$text": "8+",
                         "name": "LD",
                         "typeId": "58d2-b879-49c7-43bc"
                       },
@@ -4471,7 +4471,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Terror from the Deep",
+            "name": "Terror From The Deep",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -9814,6 +9814,13 @@
             "id": "3f3b-faea-6e8e-c9fa",
             "primary": false,
             "name": "Harvester"
+          },
+          {
+            "id": "19ab-1f57-3cc5-cb7e",
+            "name": "Ripper Swarms",
+            "hidden": false,
+            "targetId": "610e-3b7f-9a9e-5e94",
+            "primary": false
           }
         ],
         "selectionEntries": [
@@ -9838,45 +9845,7 @@
                 "includeChildSelections": true
               }
             ],
-            "selectionEntryGroups": [
-              {
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "3812-b2f6-9721-53ca",
-                    "includeChildSelections": true
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "constraints": [
-                      {
-                        "type": "max",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "1ea7-867d-7380-af4f",
-                        "includeChildSelections": true
-                      }
-                    ],
-                    "targetId": "3849-e3e0-4d2d-a259",
-                    "id": "cf82-1352-6bba-70cf",
-                    "type": "selectionEntry",
-                    "name": "Spinemaw",
-                    "hidden": false,
-                    "collective": true
-                  }
-                ],
-                "name": "Spinemaw",
-                "hidden": false,
-                "id": "cb7d-94a7-d02c-7aae"
-              }
-            ],
+            "selectionEntryGroups": [],
             "modifierGroups": [
               {
                 "comment": "Boarding Actions modifiers",
@@ -10226,7 +10195,46 @@
         "import": true,
         "name": "Ripper Swarms",
         "hidden": false,
-        "id": "1de2-b57b-aa0a-1f0d"
+        "id": "1de2-b57b-aa0a-1f0d",
+        "selectionEntryGroups": [
+          {
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "3812-b2f6-9721-53ca",
+                "includeChildSelections": true
+              }
+            ],
+            "entryLinks": [
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "1ea7-867d-7380-af4f",
+                    "includeChildSelections": true
+                  }
+                ],
+                "targetId": "3849-e3e0-4d2d-a259",
+                "id": "cf82-1352-6bba-70cf",
+                "type": "selectionEntry",
+                "name": "Spinemaw",
+                "hidden": false,
+                "collective": true
+              }
+            ],
+            "name": "Spinemaw",
+            "hidden": false,
+            "id": "cb7d-94a7-d02c-7aae"
+          }
+        ]
       },
       {
         "profiles": [
@@ -13926,6 +13934,13 @@
             "id": "6fc5-fd0f-7186-f687",
             "primary": false,
             "name": "Mobile"
+          },
+          {
+            "id": "d96f-e94a-bcba-dd72",
+            "name": "Burrower",
+            "hidden": false,
+            "targetId": "7dcd-38cd-5892-32b5",
+            "primary": false
           }
         ],
         "profiles": [
@@ -35496,6 +35511,11 @@
         "name": "Norn Emissary",
         "hidden": false,
         "id": "50ee-d05c-da9c-eda2"
+      },
+      {
+        "id": "610e-3b7f-9a9e-5e94",
+        "name": "Ripper Swarms",
+        "hidden": false
       }
     ],
     "library": true,
