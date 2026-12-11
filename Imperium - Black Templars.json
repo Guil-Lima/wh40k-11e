@@ -2974,12 +2974,12 @@
                             "typeId": "e703-ecb6-5ce7-aec1"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "T",
                             "typeId": "d29d-cf75-fc2d-34a4"
                           },
                           {
-                            "$text": "4+",
+                            "$text": "3+",
                             "name": "Sv",
                             "typeId": "450-a17e-9d5e-29da"
                           },
@@ -3155,12 +3155,12 @@
                             "typeId": "e703-ecb6-5ce7-aec1"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "T",
                             "typeId": "d29d-cf75-fc2d-34a4"
                           },
                           {
-                            "$text": "4+",
+                            "$text": "3+",
                             "name": "Sv",
                             "typeId": "450-a17e-9d5e-29da"
                           },
@@ -3336,12 +3336,12 @@
                             "typeId": "e703-ecb6-5ce7-aec1"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "T",
                             "typeId": "d29d-cf75-fc2d-34a4"
                           },
                           {
-                            "$text": "4+",
+                            "$text": "3+",
                             "name": "Sv",
                             "typeId": "450-a17e-9d5e-29da"
                           },
@@ -4296,7 +4296,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Exploit Their Cowardice",
+            "name": "Exploit their Cowardice",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -8488,6 +8488,13 @@
             "id": "f2bb-a2aa-a236-a1f6",
             "primary": false,
             "name": "Faction: Black Templars"
+          },
+          {
+            "id": "0c71-12b4-155c-40e1",
+            "name": "Frame",
+            "hidden": false,
+            "targetId": "b927-8eeb-7cc3-8dec",
+            "primary": false
           }
         ],
         "profiles": [
@@ -9328,6 +9335,13 @@
             "id": "144a-99b5-5fb-ebc2",
             "primary": false,
             "name": "Faction: Black Templars"
+          },
+          {
+            "id": "d55c-8853-0937-591a",
+            "name": "Frame",
+            "hidden": false,
+            "targetId": "b927-8eeb-7cc3-8dec",
+            "primary": false
           }
         ],
         "costs": [
@@ -10013,6 +10027,13 @@
             "id": "ffc-88c6-ef9b-cf20",
             "primary": false,
             "name": "Faction: Black Templars"
+          },
+          {
+            "id": "367c-e7a1-104b-e71d",
+            "name": "Frame",
+            "hidden": false,
+            "targetId": "b927-8eeb-7cc3-8dec",
+            "primary": false
           }
         ],
         "profiles": [
@@ -10776,6 +10797,13 @@
             "id": "72ca-fb7e-dc86-2371",
             "primary": false,
             "name": "Faction: Black Templars"
+          },
+          {
+            "id": "e9c3-8d0b-4d4c-17b8",
+            "name": "Frame",
+            "hidden": false,
+            "targetId": "b927-8eeb-7cc3-8dec",
+            "primary": false
           }
         ],
         "profiles": [
@@ -11638,6 +11666,13 @@
             "id": "36cd-f51c-bdac-a2d7",
             "primary": false,
             "name": "Faction: Black Templars"
+          },
+          {
+            "id": "1dbb-5913-ab8d-42d6",
+            "name": "Frame",
+            "hidden": false,
+            "targetId": "b927-8eeb-7cc3-8dec",
+            "primary": false
           }
         ],
         "profiles": [
@@ -13152,6 +13187,13 @@
             "id": "7c1-ee-7f0c-addd",
             "primary": false,
             "name": "Faction: Black Templars"
+          },
+          {
+            "id": "5b7f-db41-ccfa-0d6b",
+            "name": "Frame",
+            "hidden": false,
+            "targetId": "b927-8eeb-7cc3-8dec",
+            "primary": false
           }
         ],
         "modifierGroups": [
@@ -15209,7 +15251,7 @@
           {
             "characteristics": [
               {
-                "$text": "24\"",
+                "$text": "12\"",
                 "name": "Range",
                 "typeId": "9896-9419-16a1-92fc"
               },
@@ -15219,7 +15261,81 @@
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
-                "$text": "3+",
+                "$text": "2+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "9",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-3",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "D3+2",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Melta 2",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "modifiers": [
+              {
+                "conditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "2d7f-1892-2fd0-e29c",
+                        "shared": true
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "8aae-3dc4-861e-47ab",
+                        "shared": true
+                      }
+                    ],
+                    "type": "or"
+                  }
+                ],
+                "type": "set",
+                "value": "3+",
+                "field": "94d-8a98-cf90-183e"
+              }
+            ],
+            "name": "➤ Combi-weapon - Damnatus",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "id": "7eca-f266-0219-cd6e"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "12\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "3",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "N/A",
                 "name": "BS",
                 "typeId": "94d-8a98-cf90-183e"
               },
@@ -15239,16 +15355,120 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Anti-Infantry 4+, Devastating Wounds, Rapid Fire 1",
+                "$text": "Blast 1, Torrent",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ],
-            "name": "Combi-weapon",
+            "modifiers": [
+              {
+                "conditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "2d7f-1892-2fd0-e29c",
+                        "shared": true
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "8aae-3dc4-861e-47ab",
+                        "shared": true
+                      }
+                    ],
+                    "type": "or"
+                  }
+                ],
+                "type": "set",
+                "value": "3+",
+                "field": "94d-8a98-cf90-183e"
+              }
+            ],
+            "name": "➤ Combi-weapon - Infernus",
+            "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
+            "id": "d8b6-ecd9-ebd3-4a4f"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "24\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "2",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "2+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "7",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-2",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "2",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "-",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "modifiers": [
+              {
+                "conditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "2d7f-1892-2fd0-e29c",
+                        "shared": true
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "8aae-3dc4-861e-47ab",
+                        "shared": true
+                      }
+                    ],
+                    "type": "or"
+                  }
+                ],
+                "type": "set",
+                "value": "3+",
+                "field": "94d-8a98-cf90-183e"
+              }
+            ],
+            "name": "➤ Combi-weapon - Purgatus",
             "hidden": false,
-            "id": "a668-202f-eb7b-4a41"
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "id": "39e1-2f09-a893-bc18"
           }
         ],
         "categoryLinks": [
@@ -16399,7 +16619,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Martial Honour",
+            "name": "Martial Honour (Once per battle, per unit)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -17075,6 +17295,20 @@
             "id": "ad9c-0eb0-5b6b-4639",
             "primary": false,
             "name": "Land Raider"
+          },
+          {
+            "id": "7624-c4c2-9ba4-de63",
+            "name": "Explosives",
+            "hidden": false,
+            "targetId": "e33d-891d-33aa-e9bf",
+            "primary": false
+          },
+          {
+            "id": "dd00-af0b-c986-c661",
+            "name": "Frame",
+            "hidden": false,
+            "targetId": "b927-8eeb-7cc3-8dec",
+            "primary": false
           }
         ],
         "modifierGroups": [
@@ -18612,6 +18846,13 @@
             "id": "e53d-0926-8082-6756",
             "primary": false,
             "name": "Faction: Black Templars"
+          },
+          {
+            "id": "c975-ea91-b8c6-2aa5",
+            "name": "Explosives",
+            "hidden": false,
+            "targetId": "e33d-891d-33aa-e9bf",
+            "primary": false
           }
         ],
         "profiles": [
@@ -18964,7 +19205,7 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
-            "name": "Teleport Homer",
+            "name": "Teleport Homer (Once per battle, per unit)",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
