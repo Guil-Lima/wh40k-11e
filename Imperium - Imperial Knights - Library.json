@@ -3465,6 +3465,23 @@
                             "value": "Ignores Cover, Precision",
                             "field": "7f1b-8591-2fcf-d01c",
                             "join": ", "
+                          },
+                          {
+                            "type": "replace",
+                            "arg": "-, ",
+                            "value": "",
+                            "field": "7f1b-8591-2fcf-d01c",
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "root-entry",
+                                "childId": "6447-29d0-93c6-c80d",
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
                           }
                         ],
                         "comment": "Oathbreaker Guidance System",
@@ -7403,6 +7420,23 @@
                                 "value": "Ignores Cover, Precision",
                                 "field": "7f1b-8591-2fcf-d01c",
                                 "join": ", "
+                              },
+                              {
+                                "type": "replace",
+                                "arg": "-, ",
+                                "value": "",
+                                "field": "7f1b-8591-2fcf-d01c",
+                                "conditions": [
+                                  {
+                                    "type": "atLeast",
+                                    "value": 1,
+                                    "field": "selections",
+                                    "scope": "root-entry",
+                                    "childId": "6447-29d0-93c6-c80d",
+                                    "shared": true,
+                                    "includeChildSelections": true
+                                  }
+                                ]
                               }
                             ],
                             "comment": "Oathbreaker Guidance System",
@@ -9980,6 +10014,23 @@
                     "value": "Ignores Cover, Precision",
                     "field": "7f1b-8591-2fcf-d01c",
                     "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "root-entry",
+                        "childId": "6447-29d0-93c6-c80d",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ],
                 "comment": "Oathbreaker Guidance System",
@@ -26525,6 +26576,14 @@
                         "scope": "model",
                         "affects": "self.entries.recursive.profiles.Ranged Weapons",
                         "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons"
                       }
                     ],
                     "type": "and"
@@ -31759,6 +31818,14 @@
                         "scope": "root-entry",
                         "affects": "self.entries.recursive.profiles.Melee Weapons",
                         "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "root-entry",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons"
                       }
                     ],
                     "type": "and"
