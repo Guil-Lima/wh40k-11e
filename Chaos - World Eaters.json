@@ -46945,6 +46945,25 @@
                     "scope": "model-or-unit",
                     "affects": "self.entries.recursive.profiles.Melee Weapons",
                     "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model-or-unit",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "model-or-unit",
+                        "childId": "cf3a-d10a-bd05-bbad",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ],
                 "type": "and"
@@ -48348,6 +48367,14 @@
                         "scope": "model-or-unit",
                         "affects": "self.entries.recursive.profiles.Melee Weapons",
                         "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model-or-unit",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons"
                       }
                     ],
                     "type": "and"
@@ -49380,6 +49407,25 @@
                     "scope": "model-or-unit",
                     "affects": "self.entries.recursive.profiles.Melee Weapons",
                     "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model-or-unit",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "model-or-unit",
+                        "childId": "39a3-7478-eb38-451e",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ],
                 "type": "and"

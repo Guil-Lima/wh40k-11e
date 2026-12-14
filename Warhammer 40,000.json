@@ -7449,6 +7449,14 @@
                     "join": ", "
                   },
                   {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "upgrade",
+                    "affects": "profiles.Ranged Weapons"
+                  },
+                  {
                     "type": "append",
                     "value": "Seeping Poisons",
                     "field": "annotation",
@@ -7464,6 +7472,14 @@
                     "affects": "profiles.Melee Weapons",
                     "position": -1,
                     "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "upgrade",
+                    "affects": "profiles.Melee Weapons"
                   }
                 ],
                 "type": "and"
@@ -8179,6 +8195,14 @@
                         "scope": "model",
                         "affects": "self.entries.recursive.profiles.Melee Weapons",
                         "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons"
                       }
                     ],
                     "type": "and"
@@ -23095,6 +23119,14 @@
                             "join": ", "
                           },
                           {
+                            "type": "replace",
+                            "arg": "-, ",
+                            "value": "",
+                            "field": "7f1b-8591-2fcf-d01c",
+                            "scope": "root-entry",
+                            "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Ranged Weapons"
+                          },
+                          {
                             "type": "append",
                             "value": "Empyromancer's Focus",
                             "field": "annotation",
@@ -23109,6 +23141,14 @@
                             "scope": "root-entry",
                             "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Melee Weapons",
                             "join": ", "
+                          },
+                          {
+                            "type": "replace",
+                            "arg": "-, ",
+                            "value": "",
+                            "field": "7f1b-8591-2fcf-d01c",
+                            "scope": "root-entry",
+                            "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Melee Weapons"
                           }
                         ],
                         "type": "and"
@@ -24440,6 +24480,14 @@
                         "join": ", "
                       },
                       {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model-or-unit",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons"
+                      },
+                      {
                         "type": "append",
                         "value": "Titan's Bane",
                         "field": "annotation",
@@ -24454,6 +24502,14 @@
                         "scope": "model-or-unit",
                         "affects": "self.entries.recursive.profiles.Ranged Weapons",
                         "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model-or-unit",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons"
                       }
                     ],
                     "type": "and"
@@ -25351,6 +25407,14 @@
                         "scope": "model-or-unit",
                         "affects": "self.entries.recursive.profiles.Melee Weapons",
                         "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model-or-unit",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons"
                       }
                     ],
                     "type": "and"
@@ -27762,6 +27826,25 @@
                     "affects": "profiles.Melee Weapons"
                   },
                   {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "upgrade",
+                    "affects": "profiles.Melee Weapons",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "childId": "dad3-c44d-6954-0a02",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
                     "conditions": [
                       {
                         "type": "atLeast",
@@ -27781,6 +27864,25 @@
                     "affects": "profiles.Ranged Weapons"
                   },
                   {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "upgrade",
+                    "affects": "profiles.Ranged Weapons",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "childId": "dad3-c44d-6954-0a02",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
                     "conditions": [
                       {
                         "type": "atLeast",
@@ -27798,6 +27900,25 @@
                     "join": ", ",
                     "scope": "upgrade",
                     "affects": "profiles.Melee Weapons"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "upgrade",
+                    "affects": "profiles.Melee Weapons",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "childId": "e61a-5d5d-9393-e0c3",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   },
                   {
                     "conditions": [
@@ -27819,6 +27940,25 @@
                     "affects": "profiles.Ranged Weapons"
                   },
                   {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "upgrade",
+                    "affects": "profiles.Ranged Weapons",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "childId": "e61a-5d5d-9393-e0c3",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
                     "conditions": [
                       {
                         "type": "atLeast",
@@ -27838,6 +27978,25 @@
                     "affects": "profiles.Melee Weapons"
                   },
                   {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "upgrade",
+                    "affects": "profiles.Melee Weapons",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "childId": "aa7e-1d9b-be7d-3ed7",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
                     "conditions": [
                       {
                         "type": "atLeast",
@@ -27855,6 +28014,25 @@
                     "join": ", ",
                     "scope": "upgrade",
                     "affects": "profiles.Ranged Weapons"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "upgrade",
+                    "affects": "profiles.Ranged Weapons",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "childId": "aa7e-1d9b-be7d-3ed7",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ],
                 "type": "and"
@@ -28295,6 +28473,14 @@
                     "value": "Anti-Unbound Adversaries 4+, Devastating Wounds",
                     "field": "893f-9000-ccf7-648e",
                     "join": ", ",
+                    "scope": "upgrade",
+                    "affects": "profiles.Melee Weapons"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
                     "scope": "upgrade",
                     "affects": "profiles.Melee Weapons"
                   }
@@ -30661,6 +30847,14 @@
                     "scope": "model-or-unit",
                     "affects": "self.entries.recursive.profiles.Ranged Weapons",
                     "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model-or-unit",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons"
                   }
                 ],
                 "type": "and"

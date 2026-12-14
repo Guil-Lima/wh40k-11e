@@ -13671,6 +13671,15 @@
           },
           {
             "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
             "arg": "^-$",
             "position": 1,
             "value": "",
@@ -13687,6 +13696,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Lance",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
           }
         ],
@@ -22473,6 +22491,15 @@
           },
           {
             "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
             "arg": "^-$",
             "position": 1,
             "value": "",
@@ -22489,6 +22516,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Lethal Hits",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
           }
         ],
@@ -26545,6 +26581,13 @@
                 "join": ", "
               },
               {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
                 "type": "add",
                 "value": "90e5-df16-1a50-2974",
                 "field": "category"
@@ -30142,6 +30185,13 @@
                 "join": ", "
               },
               {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
                 "type": "add",
                 "value": "90e5-df16-1a50-2974",
                 "field": "category"
@@ -30993,6 +31043,13 @@
                 "field": "7f1b-8591-2fcf-d01c",
                 "affects": "self.entries.recursive.profiles.Ranged Weapons",
                 "join": ", "
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
               },
               {
                 "type": "add",
@@ -42115,6 +42172,15 @@
           },
           {
             "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
             "arg": "^-$",
             "position": 1,
             "value": "",
@@ -42131,6 +42197,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Sustained Hits",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
           }
         ],
@@ -50299,6 +50374,13 @@
                 "join": ", "
               },
               {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
                 "type": "add",
                 "value": "90e5-df16-1a50-2974",
                 "field": "category"
@@ -54363,6 +54445,14 @@
                     "join": ", "
                   },
                   {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons"
+                  },
+                  {
                     "type": "append",
                     "value": "+0",
                     "field": "2337-daa1-6682-b110",
@@ -58118,6 +58208,25 @@
                     "scope": "model-or-unit",
                     "affects": "self.entries.recursive.profiles.Ranged Weapons",
                     "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model-or-unit",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "model-or-unit",
+                        "childId": "8b26-e49f-8a24-5662",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ],
                 "type": "and"

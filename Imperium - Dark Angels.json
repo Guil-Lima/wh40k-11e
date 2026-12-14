@@ -790,6 +790,15 @@
           },
           {
             "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
             "arg": "^-$",
             "position": 1,
             "value": "",
@@ -806,6 +815,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Sustained Hits",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
           }
         ]
@@ -2196,6 +2214,13 @@
                 "field": "7f1b-8591-2fcf-d01c",
                 "join": ", ",
                 "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
                 "affects": "self.entries.recursive.profiles.Ranged Weapons"
               }
             ],
@@ -5672,6 +5697,13 @@
                 "join": ", ",
                 "skipIfPresent": "Ignores Cover",
                 "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
               }
             ],
             "conditionGroups": [
@@ -6141,6 +6173,13 @@
                 "field": "7f1b-8591-2fcf-d01c",
                 "join": ", ",
                 "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
                 "affects": "self.entries.recursive.profiles.Ranged Weapons"
               }
             ],
@@ -7393,6 +7432,13 @@
                 "join": ", ",
                 "skipIfPresent": "Ignores Cover",
                 "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
               }
             ],
             "conditionGroups": [
@@ -8265,6 +8311,13 @@
                 "field": "7f1b-8591-2fcf-d01c",
                 "join": ", ",
                 "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
                 "affects": "self.entries.recursive.profiles.Ranged Weapons"
               }
             ],
@@ -11276,6 +11329,25 @@
                             "scope": "model",
                             "affects": "self.entries.recursive.profiles.Melee Weapons",
                             "join": ", "
+                          },
+                          {
+                            "type": "replace",
+                            "arg": "-, ",
+                            "value": "",
+                            "field": "893f-9000-ccf7-648e",
+                            "scope": "model",
+                            "affects": "self.entries.recursive.profiles.Melee Weapons",
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "unit",
+                                "childId": "26be-2062-a96a-32fa",
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
                           },
                           {
                             "conditions": [
@@ -15903,6 +15975,13 @@
                 "join": ", ",
                 "skipIfPresent": "Ignores Cover",
                 "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
               }
             ],
             "conditionGroups": [
@@ -16562,6 +16641,15 @@
           },
           {
             "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
             "arg": "^-$",
             "position": 1,
             "value": "",
@@ -16578,6 +16666,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Lethal Hits",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
           }
         ],
