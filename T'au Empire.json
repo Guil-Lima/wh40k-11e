@@ -68072,380 +68072,6 @@
             ]
           },
           {
-            "rules": [
-              {
-                "description": "Each time a T'AU EMPIRE BATTLESUIT model from your army makes a ranged attack that targets a unit within 12\", improve the Strength characteristic of that attack by 1. If that attack targets a unit within 8\", improve the Armour Penetration characteristic of that attack by 1 as well.",
-                "name": "Bonded Heroes",
-                "id": "400b-c724-6710-76b1",
-                "hidden": false
-              }
-            ],
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "instanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "1d6e-2579-8e7f-1ed4",
-                    "shared": true,
-                    "includeChildSelections": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              },
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "1520-c344-f4fe-b414",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "type": "upgrade",
-            "import": true,
-            "name": "Retaliation Cadre",
-            "id": "3bae-cf7-b9e3-4f00",
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "b8bf-d897-d4b7-c06c",
-                "includeChildSelections": false
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 3
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Purge the Foe",
-                "hidden": false,
-                "id": "738d-6a4a-4776-d87e",
-                "targetId": "6fe0-3dbe-f7e0-10bb",
-                "primary": false
-              },
-              {
-                "name": "Reconnaissance",
-                "hidden": false,
-                "id": "4d2a-062d-c0c1-2ba2",
-                "targetId": "b4a7-5083-fe94-4d24",
-                "primary": false
-              }
-            ]
-          },
-          {
-            "rules": [
-              {
-                "description": "Each time a **^^Kroot^^** model from your army makes an attack, add 1 to the Hit roll if the target of that attack is below its Starting Strength, and add 1 to the Wound roll as well if the target of that attack is Below Half-strength.",
-                "name": "Hunter's Instincts",
-                "id": "4129-703-44-c6c",
-                "hidden": false
-              },
-              {
-                "description": "**^^Kroot^^** models from your army have a 6+ invulnerable save against melee attacks and a 5+ invulnerable save against ranged attacks.",
-                "name": "Skirmish Fighters",
-                "id": "67b0-9549-34a5-63e5",
-                "hidden": false
-              },
-              {
-                "name": "Keywords",
-                "id": "9c7b-71c3-919e-b56f",
-                "hidden": false,
-                "description": "If you select this Detachment, Kroot Carnivore units from your army have the Battleline keyword."
-              }
-            ],
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "instanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "1d6e-2579-8e7f-1ed4",
-                    "shared": true,
-                    "includeChildSelections": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              },
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "97bc-1349-fb9d-c04f",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "type": "upgrade",
-            "import": true,
-            "name": "Kroot Hunting Pack",
-            "id": "452e-5b5b-cdbc-c94a",
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "7e02-8352-88fe-d2df",
-                "includeChildSelections": false
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 2
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Take and Hold",
-                "hidden": false,
-                "id": "2fc0-8890-676e-24c2",
-                "targetId": "1cc1-f11a-4e8f-1bcc",
-                "primary": false
-              }
-            ]
-          },
-          {
-            "rules": [
-              {
-                "description": "Friendly ^^**KROOT/VESPID STINGWINGS**^^ units have the following ability:\n\n**Harnessed Alien Instincts:** In your Shooting phase, this unit can select one visible enemy unit within 24\". That enemy unit is **prey-marked**:\n\n- While a unit is **prey-marked**, that unit has +3\" detection range.\n\nFriendly ^^**GHOSTKEEL BATTLESUIT/PATHFINDER TEAM/STEALTH BATTLESUITS**^^ units have the following ability:\n\n**Localised Stealth Projectors (Aura):** When a friendly ^^**KROOT/VESPID STINGWINGS**^^ unit within 9\" of this unit has shot, those attacks do not prevent that unit from being hidden.\n\nThis detachment has the AUXILIARIES tag and cannot be taken with another ^^**AUXILIARIES**^^ **detachment**.",
-                "name": "Integrated Command Structure",
-                "id": "eb32-1926-a607-c01c",
-                "hidden": false
-              }
-            ],
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "instanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "1d6e-2579-8e7f-1ed4",
-                    "shared": true,
-                    "includeChildSelections": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              },
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "452e-5b5b-cdbc-c94a",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "type": "upgrade",
-            "import": true,
-            "name": "Auxiliary Cadre",
-            "hidden": false,
-            "id": "97bc-1349-fb9d-c04f",
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "c640-fa29-8dfc-3bb8",
-                "includeChildSelections": false
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Auxiliaries",
-                "hidden": false,
-                "id": "fee9-a0d6-7c7c-7a3f",
-                "targetId": "50fd-f8bc-902c-55d8",
-                "primary": false
-              },
-              {
-                "name": "Disruption",
-                "hidden": false,
-                "id": "d539-27b3-ba9e-4a49",
-                "targetId": "ecf8-cf72-7d5b-1b5b",
-                "primary": false
-              }
-            ],
-            "infoLinks": [
-              {
-                "targetId": "b2d8-1aa1-f125-d1ff",
-                "id": "9f35-807a-b15f-2512",
-                "type": "profile",
-                "name": "Localised Stealth Projectors (Aura)",
-                "hidden": false
-              },
-              {
-                "targetId": "88ee-544b-f15d-7570",
-                "id": "c75d-a3fe-4094-75da",
-                "type": "profile",
-                "name": "Harnessed Alien Instincts",
-                "hidden": false
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "rules": [
-              {
-                "description": "Friendly BATTLESUIT CHARACTER units’ ranged attacks have +6\" **R**.\n\nThis detachment has the BATTLESUIT tag and cannot be taken with another ^^**BATTLESUIT**^^ **detachment**.",
-                "name": "Superior Craftsmanship",
-                "id": "492b-52cc-f6f2-0d20",
-                "hidden": false
-              }
-            ],
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "instanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "1d6e-2579-8e7f-1ed4",
-                    "shared": true,
-                    "includeChildSelections": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              },
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "3bae-cf7-b9e3-4f00",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "type": "upgrade",
-            "import": true,
-            "name": "Experimental Prototype Cadre",
-            "id": "1520-c344-f4fe-b414",
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "9b82-b133-42c4-2fb5",
-                "includeChildSelections": false
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Retaliation",
-                "hidden": false,
-                "id": "379f-64d0-ae55-d336",
-                "targetId": "2928-f185-2336-c3ae",
-                "primary": false
-              },
-              {
-                "name": "Priority Assets",
-                "hidden": false,
-                "id": "a3ab-1b0a-9593-0a1f",
-                "targetId": "0936-9767-1cc7-52ae",
-                "primary": false
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ]
-          },
-          {
             "comment": "Not an 11th edition detachment (MFM v1.7 / Wahapedia 11e)",
             "modifiers": [
               {
@@ -68662,7 +68288,421 @@
         ],
         "name": "Detachment",
         "id": "635f-4f21-95c7-35e7",
-        "defaultSelectionEntryId": "none"
+        "defaultSelectionEntryId": "none",
+        "selectionEntryGroups": [
+          {
+            "name": "Battlesuit Detachments",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "id": "e32b-2227-1e5b-7aff",
+            "selectionEntries": [
+              {
+                "rules": [
+                  {
+                    "description": "Each time a T'AU EMPIRE BATTLESUIT model from your army makes a ranged attack that targets a unit within 12\", improve the Strength characteristic of that attack by 1. If that attack targets a unit within 8\", improve the Armour Penetration characteristic of that attack by 1 as well.",
+                    "name": "Bonded Heroes",
+                    "id": "400b-c724-6710-76b1",
+                    "hidden": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "1d6e-2579-8e7f-1ed4",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "1520-c344-f4fe-b414",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Retaliation Cadre",
+                "id": "3bae-cf7-b9e3-4f00",
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "b8bf-d897-d4b7-c06c",
+                    "includeChildSelections": false
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 3
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Purge the Foe",
+                    "hidden": false,
+                    "id": "738d-6a4a-4776-d87e",
+                    "targetId": "6fe0-3dbe-f7e0-10bb",
+                    "primary": false
+                  },
+                  {
+                    "name": "Reconnaissance",
+                    "hidden": false,
+                    "id": "4d2a-062d-c0c1-2ba2",
+                    "targetId": "b4a7-5083-fe94-4d24",
+                    "primary": false
+                  }
+                ]
+              },
+              {
+                "rules": [
+                  {
+                    "description": "Friendly BATTLESUIT CHARACTER units’ ranged attacks have +6\" **R**.\n\nThis detachment has the BATTLESUIT tag and cannot be taken with another ^^**BATTLESUIT**^^ **detachment**.",
+                    "name": "Superior Craftsmanship",
+                    "id": "492b-52cc-f6f2-0d20",
+                    "hidden": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "1d6e-2579-8e7f-1ed4",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "3bae-cf7-b9e3-4f00",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Experimental Prototype Cadre",
+                "id": "1520-c344-f4fe-b414",
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "9b82-b133-42c4-2fb5",
+                    "includeChildSelections": false
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Retaliation",
+                    "hidden": false,
+                    "id": "379f-64d0-ae55-d336",
+                    "targetId": "2928-f185-2336-c3ae",
+                    "primary": false
+                  },
+                  {
+                    "name": "Priority Assets",
+                    "hidden": false,
+                    "id": "a3ab-1b0a-9593-0a1f",
+                    "targetId": "0936-9767-1cc7-52ae",
+                    "primary": false
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "8c83-5ff1-13d8-48c3"
+              }
+            ]
+          },
+          {
+            "name": "Auxiliary Detachments",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "id": "3fcd-0acd-61d6-40f9",
+            "selectionEntries": [
+              {
+                "rules": [
+                  {
+                    "description": "Each time a **^^Kroot^^** model from your army makes an attack, add 1 to the Hit roll if the target of that attack is below its Starting Strength, and add 1 to the Wound roll as well if the target of that attack is Below Half-strength.",
+                    "name": "Hunter's Instincts",
+                    "id": "4129-703-44-c6c",
+                    "hidden": false
+                  },
+                  {
+                    "description": "**^^Kroot^^** models from your army have a 6+ invulnerable save against melee attacks and a 5+ invulnerable save against ranged attacks.",
+                    "name": "Skirmish Fighters",
+                    "id": "67b0-9549-34a5-63e5",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Keywords",
+                    "id": "9c7b-71c3-919e-b56f",
+                    "hidden": false,
+                    "description": "If you select this Detachment, Kroot Carnivore units from your army have the Battleline keyword."
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "1d6e-2579-8e7f-1ed4",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "97bc-1349-fb9d-c04f",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Kroot Hunting Pack",
+                "id": "452e-5b5b-cdbc-c94a",
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "7e02-8352-88fe-d2df",
+                    "includeChildSelections": false
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 2
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Take and Hold",
+                    "hidden": false,
+                    "id": "2fc0-8890-676e-24c2",
+                    "targetId": "1cc1-f11a-4e8f-1bcc",
+                    "primary": false
+                  }
+                ]
+              },
+              {
+                "rules": [
+                  {
+                    "description": "Friendly ^^**KROOT/VESPID STINGWINGS**^^ units have the following ability:\n\n**Harnessed Alien Instincts:** In your Shooting phase, this unit can select one visible enemy unit within 24\". That enemy unit is **prey-marked**:\n\n- While a unit is **prey-marked**, that unit has +3\" detection range.\n\nFriendly ^^**GHOSTKEEL BATTLESUIT/PATHFINDER TEAM/STEALTH BATTLESUITS**^^ units have the following ability:\n\n**Localised Stealth Projectors (Aura):** When a friendly ^^**KROOT/VESPID STINGWINGS**^^ unit within 9\" of this unit has shot, those attacks do not prevent that unit from being hidden.\n\nThis detachment has the AUXILIARIES tag and cannot be taken with another ^^**AUXILIARIES**^^ **detachment**.",
+                    "name": "Integrated Command Structure",
+                    "id": "eb32-1926-a607-c01c",
+                    "hidden": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "1d6e-2579-8e7f-1ed4",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "452e-5b5b-cdbc-c94a",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Auxiliary Cadre",
+                "hidden": false,
+                "id": "97bc-1349-fb9d-c04f",
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "c640-fa29-8dfc-3bb8",
+                    "includeChildSelections": false
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Auxiliaries",
+                    "hidden": false,
+                    "id": "fee9-a0d6-7c7c-7a3f",
+                    "targetId": "50fd-f8bc-902c-55d8",
+                    "primary": false
+                  },
+                  {
+                    "name": "Disruption",
+                    "hidden": false,
+                    "id": "d539-27b3-ba9e-4a49",
+                    "targetId": "ecf8-cf72-7d5b-1b5b",
+                    "primary": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "targetId": "b2d8-1aa1-f125-d1ff",
+                    "id": "9f35-807a-b15f-2512",
+                    "type": "profile",
+                    "name": "Localised Stealth Projectors (Aura)",
+                    "hidden": false
+                  },
+                  {
+                    "targetId": "88ee-544b-f15d-7570",
+                    "id": "c75d-a3fe-4094-75da",
+                    "type": "profile",
+                    "name": "Harnessed Alien Instincts",
+                    "hidden": false
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "6cb2-8acd-cdb5-d6b0"
+              }
+            ]
+          }
+        ]
       },
       {
         "comment": "Crusade content",
