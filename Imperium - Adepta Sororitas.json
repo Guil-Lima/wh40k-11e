@@ -35466,6 +35466,41 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Sacred Champions detachment rule",
+            "modifiers": [
+              {
+                "type": "decrement",
+                "value": 1,
+                "field": "94d-8a98-cf90-183e",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "decrement",
+                "value": 1,
+                "field": "95d1-95f-45b4-11d6",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "0017-3a94-11f8-7fca",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Sacred Champions"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "selectionEntries": [

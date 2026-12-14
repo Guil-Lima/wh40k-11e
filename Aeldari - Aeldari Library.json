@@ -60066,6 +60066,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "c649-7147-7e69-5db6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Kabalite Agonysts"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "id": "5c1c-fa4a-3234-c711",
@@ -62596,6 +62635,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "c649-7147-7e69-5db6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Kabalite Agonysts"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -63464,6 +63542,35 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Tools of Torment detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "d29d-cf75-fc2d-34a4",
+                "affects": "self.entries.recursive.profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "1653-ad59-40e0-a08f",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Tools of Torment"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "id": "a5d3-e21b-bf13-a952",
@@ -67097,6 +67204,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Exhibition of Slaughter detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: non-Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "7d47-b713-955c-1bf0",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Exhibition of Slaughter"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "id": "2311-9feb-9d0a-8154",
@@ -67966,6 +68112,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "c649-7147-7e69-5db6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Kabalite Agonysts"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -70026,6 +70211,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "c649-7147-7e69-5db6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Kabalite Agonysts"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "id": "d20b-783-ccf6-b29d",
@@ -70455,6 +70679,47 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Exhibition of Slaughter detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: non-Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "7d47-b713-955c-1bf0",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Exhibition of Slaughter"
                   }
                 ]
               }
@@ -71391,6 +71656,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "c649-7147-7e69-5db6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Kabalite Agonysts"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "id": "6a3a-7973-b509-532e",
@@ -72991,6 +73295,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "c649-7147-7e69-5db6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Kabalite Agonysts"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "id": "3376-d337-6a33-4bca",
@@ -76418,6 +76761,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Exhibition of Slaughter detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: non-Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "7d47-b713-955c-1bf0",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Exhibition of Slaughter"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "id": "2c3a-9752-2516-69ab",
@@ -78204,6 +78586,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "c649-7147-7e69-5db6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Kabalite Agonysts"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "id": "7c93-baac-e65f-58bd",
@@ -78669,6 +79090,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Exhibition of Slaughter detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: non-Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "7d47-b713-955c-1bf0",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Exhibition of Slaughter"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -80344,6 +80804,35 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Tools of Torment detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "d29d-cf75-fc2d-34a4",
+                "affects": "self.entries.recursive.profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "1653-ad59-40e0-a08f",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Tools of Torment"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "id": "5c5f-b70b-f6ee-a81e",
@@ -85230,6 +85719,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Exhibition of Slaughter detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: non-Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "7d47-b713-955c-1bf0",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Exhibition of Slaughter"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "id": "edca-1a1b-902d-421a",
@@ -108493,6 +109021,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "c649-7147-7e69-5db6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Kabalite Agonysts"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -128117,7 +128684,48 @@
         "import": true,
         "name": "Hand of the Archon",
         "hidden": false,
-        "id": "76ab-197c-bd41-181b"
+        "id": "76ab-197c-bd41-181b",
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "c649-7147-7e69-5db6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Kabalite Agonysts"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "profiles": [
@@ -129875,6 +130483,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Kabalite Agonysts detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1: non-Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "c649-7147-7e69-5db6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Kabalite Agonysts"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -135253,6 +135900,45 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Exhibition of Slaughter detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: non-Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "7d47-b713-955c-1bf0",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Exhibition of Slaughter"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "constraints": [
