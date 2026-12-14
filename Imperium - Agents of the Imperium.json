@@ -7832,6 +7832,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "181a-1dcb-82d2-b8d4",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Ordo Hereticus Purgation Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -9544,6 +9583,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "181a-1dcb-82d2-b8d4",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Ordo Hereticus Purgation Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -11021,6 +11099,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "181a-1dcb-82d2-b8d4",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Ordo Hereticus Purgation Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -11641,6 +11758,47 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "181a-1dcb-82d2-b8d4",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Ordo Hereticus Purgation Force"
                   }
                 ]
               }
@@ -12299,6 +12457,47 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "181a-1dcb-82d2-b8d4",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Ordo Hereticus Purgation Force"
                   }
                 ]
               }
@@ -12973,6 +13172,47 @@
               }
             ]
           }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "181a-1dcb-82d2-b8d4",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Ordo Hereticus Purgation Force"
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -13412,7 +13652,48 @@
         "import": true,
         "name": "Inquisitor Karamazov [Legends]",
         "hidden": false,
-        "id": "4349-390e-e183-f0b"
+        "id": "4349-390e-e183-f0b",
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "181a-1dcb-82d2-b8d4",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Ordo Hereticus Purgation Force"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -14628,6 +14909,45 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "181a-1dcb-82d2-b8d4",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Ordo Hereticus Purgation Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -15414,6 +15734,47 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "181a-1dcb-82d2-b8d4",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Ordo Hereticus Purgation Force"
                   }
                 ]
               }
@@ -20047,6 +20408,45 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "181a-1dcb-82d2-b8d4",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Ordo Hereticus Purgation Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -22353,6 +22753,45 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "181a-1dcb-82d2-b8d4",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Ordo Hereticus Purgation Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -24256,6 +24695,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "181a-1dcb-82d2-b8d4",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Ordo Hereticus Purgation Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -29673,6 +30151,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "181a-1dcb-82d2-b8d4",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Ordo Hereticus Purgation Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -30937,6 +31454,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "181a-1dcb-82d2-b8d4",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Ordo Hereticus Purgation Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -58531,6 +59087,47 @@
               }
             ]
           }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "181a-1dcb-82d2-b8d4",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Ordo Hereticus Purgation Force"
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -63828,7 +64425,48 @@
         "import": true,
         "name": "Inquisitor Kroyle",
         "hidden": false,
-        "id": "2a3f-b53b-6ea4-6da9"
+        "id": "2a3f-b53b-6ea4-6da9",
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Ordo Hereticus Purgation Force detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "181a-1dcb-82d2-b8d4",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Ordo Hereticus Purgation Force"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "profiles": [

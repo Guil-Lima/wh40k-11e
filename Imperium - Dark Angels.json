@@ -2147,6 +2147,76 @@
               }
             ]
           }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Darkflight Pursuit detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "f762-182a-4a1a-5a47",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Darkflight Pursuit"
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -5572,6 +5642,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Darkflight Pursuit detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "f762-182a-4a1a-5a47",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Darkflight Pursuit"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -6003,6 +6112,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Darkflight Pursuit detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "f762-182a-4a1a-5a47",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Darkflight Pursuit"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -7186,6 +7334,74 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Darkflight Pursuit detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "f762-182a-4a1a-5a47",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Darkflight Pursuit"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -7991,6 +8207,74 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Darkflight Pursuit detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "f762-182a-4a1a-5a47",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Darkflight Pursuit"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -9553,6 +9837,35 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "self.entries.recursive.profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -11584,6 +11897,35 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "self.entries.recursive.profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -15531,6 +15873,45 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Darkflight Pursuit detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "f762-182a-4a1a-5a47",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Darkflight Pursuit"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
