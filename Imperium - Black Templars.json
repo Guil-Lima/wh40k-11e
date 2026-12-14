@@ -2472,6 +2472,24 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "increment",
+            "value": 1,
+            "field": "2337-daa1-6682-b110",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "increment",
+            "value": 1,
+            "field": "ab33-d393-96ce-ccba",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect"
+          }
         ]
       },
       {
@@ -4355,7 +4373,7 @@
                 "constraints": [
                   {
                     "type": "min",
-                    "value": 4,
+                    "value": 2,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -4423,36 +4441,20 @@
                         ],
                         "modifiers": [
                           {
+                            "type": "set",
+                            "value": 2,
+                            "field": "823b-c755-a52d-86bd",
                             "conditions": [
                               {
                                 "type": "atLeast",
-                                "value": 10,
+                                "value": 8,
                                 "field": "selections",
                                 "scope": "206c-6b4d-4aaa-7e79",
-                                "childId": "93d5-a2f6-533-694f",
+                                "childId": "model",
                                 "shared": true,
-                                "id": "232f-fa4a-56db-d00e"
+                                "includeChildSelections": true
                               }
-                            ],
-                            "type": "set",
-                            "value": 2,
-                            "field": "823b-c755-a52d-86bd"
-                          },
-                          {
-                            "conditions": [
-                              {
-                                "type": "lessThan",
-                                "value": 5,
-                                "field": "selections",
-                                "scope": "206c-6b4d-4aaa-7e79",
-                                "childId": "93d5-a2f6-533-694f",
-                                "shared": true,
-                                "id": "cd92-d2b2-ba7a-1e6c"
-                              }
-                            ],
-                            "type": "set",
-                            "value": 0,
-                            "field": "823b-c755-a52d-86bd"
+                            ]
                           }
                         ],
                         "entryLinks": [
@@ -4486,36 +4488,20 @@
                         ],
                         "modifiers": [
                           {
+                            "type": "set",
+                            "value": 4,
+                            "field": "5377-c73c-cf9-8f5d",
                             "conditions": [
                               {
                                 "type": "atLeast",
-                                "value": 10,
+                                "value": 8,
                                 "field": "selections",
                                 "scope": "206c-6b4d-4aaa-7e79",
-                                "childId": "93d5-a2f6-533-694f",
+                                "childId": "model",
                                 "shared": true,
-                                "id": "613e-3107-de5-e07d"
+                                "includeChildSelections": true
                               }
-                            ],
-                            "type": "set",
-                            "value": 4,
-                            "field": "5377-c73c-cf9-8f5d"
-                          },
-                          {
-                            "conditions": [
-                              {
-                                "type": "lessThan",
-                                "value": 5,
-                                "field": "selections",
-                                "scope": "206c-6b4d-4aaa-7e79",
-                                "childId": "93d5-a2f6-533-694f",
-                                "shared": true,
-                                "id": "be0e-05e1-2471-1726"
-                              }
-                            ],
-                            "type": "set",
-                            "value": 0,
-                            "field": "5377-c73c-cf9-8f5d"
+                            ]
                           }
                         ],
                         "entryLinks": [
@@ -4611,7 +4597,7 @@
                         "constraints": [
                           {
                             "type": "max",
-                            "value": 0,
+                            "value": 1,
                             "field": "selections",
                             "scope": "206c-6b4d-4aaa-7e79",
                             "shared": true,
@@ -4621,38 +4607,20 @@
                         ],
                         "modifiers": [
                           {
+                            "type": "set",
+                            "value": 2,
+                            "field": "5a0e-cc48-dcf2-596e",
                             "conditions": [
                               {
                                 "type": "atLeast",
-                                "value": 10,
+                                "value": 8,
                                 "field": "selections",
                                 "scope": "206c-6b4d-4aaa-7e79",
-                                "childId": "93d5-a2f6-533-694f",
+                                "childId": "model",
                                 "shared": true,
-                                "id": "da62-2a62-7b9-86a9",
                                 "includeChildSelections": true
                               }
-                            ],
-                            "type": "increment",
-                            "value": 1,
-                            "field": "5a0e-cc48-dcf2-596e"
-                          },
-                          {
-                            "conditions": [
-                              {
-                                "type": "atLeast",
-                                "value": 5,
-                                "field": "selections",
-                                "scope": "206c-6b4d-4aaa-7e79",
-                                "childId": "93d5-a2f6-533-694f",
-                                "shared": true,
-                                "id": "2504-4842-8136-1944",
-                                "includeChildSelections": true
-                              }
-                            ],
-                            "type": "increment",
-                            "value": 1,
-                            "field": "5a0e-cc48-dcf2-596e"
+                            ]
                           }
                         ],
                         "entryLinks": [
@@ -4831,25 +4799,6 @@
                     "defaultSelectionEntryId": "de7a-3acb-5169-0755"
                   }
                 ],
-                "modifiers": [
-                  {
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "206c-6b4d-4aaa-7e79",
-                        "childId": "3378-f713-ff02-3d7c",
-                        "shared": true,
-                        "id": "9321-cb30-c04-17c4",
-                        "includeChildSelections": true
-                      }
-                    ],
-                    "type": "set",
-                    "value": 3,
-                    "field": "c707-6035-e75a-14b8"
-                  }
-                ],
                 "profiles": [
                   {
                     "characteristics": [
@@ -4889,7 +4838,7 @@
                         "$text": ""
                       }
                     ],
-                    "name": "Primaris Sword Brethren",
+                    "name": "Sword Brother",
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
@@ -4906,7 +4855,7 @@
                 "constraints": [
                   {
                     "type": "max",
-                    "value": 0,
+                    "value": 1,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -4915,38 +4864,20 @@
                 ],
                 "modifiers": [
                   {
+                    "type": "set",
+                    "value": 2,
+                    "field": "c21-80f5-4fe2-dba6",
                     "conditions": [
                       {
                         "type": "atLeast",
-                        "value": 5,
+                        "value": 8,
                         "field": "selections",
                         "scope": "206c-6b4d-4aaa-7e79",
-                        "childId": "93d5-a2f6-533-694f",
+                        "childId": "model",
                         "shared": true,
-                        "id": "1f02-cec7-a671-f844",
                         "includeChildSelections": true
                       }
-                    ],
-                    "type": "increment",
-                    "value": 1,
-                    "field": "c21-80f5-4fe2-dba6"
-                  },
-                  {
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 10,
-                        "field": "selections",
-                        "scope": "206c-6b4d-4aaa-7e79",
-                        "childId": "93d5-a2f6-533-694f",
-                        "shared": true,
-                        "id": "a725-5379-0eda-7276",
-                        "includeChildSelections": true
-                      }
-                    ],
-                    "type": "increment",
-                    "value": 1,
-                    "field": "c21-80f5-4fe2-dba6"
+                    ]
                   }
                 ],
                 "profiles": [
@@ -4988,7 +4919,7 @@
                         "$text": ""
                       }
                     ],
-                    "name": "Primaris Sword Brethren",
+                    "name": "Sword Brother",
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
                     "hidden": false,
@@ -5145,7 +5076,7 @@
             "conditions": [
               {
                 "type": "atLeast",
-                "value": 6,
+                "value": 9,
                 "field": "selections",
                 "scope": "206c-6b4d-4aaa-7e79",
                 "childId": "model",
