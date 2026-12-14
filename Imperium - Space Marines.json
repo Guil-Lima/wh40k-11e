@@ -145025,81 +145025,6 @@
           {
             "rules": [
               {
-                "description": "Friendly Adeptus Astartes Vehicle units’ (excluding walker units) ranged attacks can:\n\n- Re-roll one hit roll.\n\n- Re-roll one wound roll.",
-                "name": "Ironstorm Auto-targeters",
-                "id": "feb7-0eb3-c8b1-d047",
-                "hidden": false
-              }
-            ],
-            "type": "upgrade",
-            "import": true,
-            "name": "Ironstorm Spearhead",
-            "hidden": false,
-            "id": "aa86-1617-4029-fcd7",
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildSelections": true,
-                "id": "bb6f-80a0-a0f3-a068"
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Purge the Foe",
-                "hidden": false,
-                "id": "0a13-0330-feff-f85d",
-                "targetId": "6fe0-3dbe-f7e0-10bb",
-                "primary": false
-              }
-            ],
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "f762-182a-4a1a-5a47",
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "252b-bcfa-6605-5849",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "rules": [
-              {
                 "description": "Ranged weapons equipped by Adeptus Astartes models from your army have the [ASSAULT] ability, and each time an attack made such a weapon targets a unit within 12\", add 1 to the Strength characteristic of that attack.",
                 "name": "Close-Range Eradication",
                 "id": "e672-dc17-371d-4537",
@@ -145677,96 +145602,6 @@
                     "value": 1,
                     "field": "selections",
                     "scope": "primary-catalogue",
-                    "childId": "94bb-3284-ee14-57a1",
-                    "shared": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              },
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "df12-1b68-54dd-426d",
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "9d23-833a-17cb-2d7d",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "rules": [
-              {
-                "description": "Friendly Adeptus Astartes Character units have the following ability:\n**Countercharge:** (Once per battle round, per unit) When you target this unit with the Heroic Intervention **stratagem**, that use is -1CP.",
-                "name": "The Great Wolf Watches",
-                "id": "011b-34dd-92e7-a4db",
-                "hidden": false
-              }
-            ],
-            "type": "upgrade",
-            "import": true,
-            "name": "Champions of Fenris",
-            "hidden": false,
-            "id": "afb4-59c7-fa93-55f6",
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildSelections": true,
-                "id": "d6d7-c21d-d989-e420"
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Priority Assets",
-                "hidden": false,
-                "id": "f6b3-dea4-9f29-b428",
-                "targetId": "0936-9767-1cc7-52ae",
-                "primary": false
-              }
-            ]
-          },
-          {
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "notInstanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "primary-catalogue",
                     "childId": "4ef9-15ce-e3e6-36de",
                     "shared": true
                   }
@@ -145821,96 +145656,6 @@
                 "hidden": false,
                 "id": "0114-7306-01cf-c856",
                 "targetId": "6fe0-3dbe-f7e0-10bb",
-                "primary": false
-              }
-            ]
-          },
-          {
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "notInstanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "primary-catalogue",
-                    "childId": "470a-6daa-9014-12df",
-                    "shared": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              },
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "df12-1b68-54dd-426d",
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "afb4-59c7-fa93-55f6",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "rules": [
-              {
-                "description": "Attacks that target friendly Adeptus Astartes Infantry/Mounted units with a **S** greater than that unit’s **T** have -1 to wound rolls.\n\n**Restrictions:** Your army can include Dark Angels units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
-                "name": "Dutiful Tenacity",
-                "id": "8c2e-cb8c-57b1-729f",
-                "hidden": false
-              }
-            ],
-            "type": "upgrade",
-            "import": true,
-            "name": "Wrath of the Rock",
-            "hidden": false,
-            "id": "9d23-833a-17cb-2d7d",
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildSelections": true,
-                "id": "1974-f8d2-3293-2915"
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 2
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Take and Hold",
-                "hidden": false,
-                "id": "2a11-e742-c913-47a6",
-                "targetId": "1cc1-f11a-4e8f-1bcc",
                 "primary": false
               }
             ]
@@ -146383,96 +146128,6 @@
               }
             ],
             "comment": "Not an 11th edition detachment (MFM v1.7 / Wahapedia 11e)"
-          },
-          {
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "notInstanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "primary-catalogue",
-                    "childId": "6e59-e1ee-47ad-6ce5",
-                    "shared": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              },
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "fc68-9630-95d7-6043",
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "27ee-40d9-8414-000c",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "rules": [
-              {
-                "description": "In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly ^^**ADEPTUS ASTARTES**^^ units more than 12\" from that enemy unit have Stealth until that unit has shot.\n\nFriendly Phobos/Scout Squad units have -3\" detection range.\n\nFriendly Aethon Shaan units have the following ability:\n\n**Unparalleled Tactician:** (Once per battle round, per army) When you use the Into Darkness **stratagem**, that use is -1CP.\n\n**Restrictions:** Your army can include Raven Guard units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
-                "name": "Shadow Tactics",
-                "id": "1869-3566-2284-e685",
-                "hidden": false
-              }
-            ],
-            "type": "upgrade",
-            "import": true,
-            "name": "Shadowmark Talon",
-            "hidden": false,
-            "id": "dd81-2af4-e7d9-bd07",
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 2
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildSelections": true,
-                "id": "bbe7-6e2f-78e6-5bec"
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Disruption",
-                "hidden": false,
-                "id": "c2d0-62f3-28d3-7704",
-                "targetId": "ecf8-cf72-7d5b-1b5b",
-                "primary": false
-              }
-            ]
           },
           {
             "modifiers": [
@@ -147162,96 +146817,6 @@
           {
             "type": "upgrade",
             "import": true,
-            "name": "Darkflight Pursuit",
-            "hidden": false,
-            "id": "f762-182a-4a1a-5a47",
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "notInstanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "primary-catalogue",
-                    "childId": "470a-6daa-9014-12df",
-                    "shared": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              },
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "aa86-1617-4029-fcd7",
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "252b-bcfa-6605-5849",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "rules": [
-              {
-                "name": "Black-winged Vigilance",
-                "id": "6de0-f094-ae04-7e07",
-                "hidden": false,
-                "description": "Friendly Ravenwing Fly units’ ranged attacks have [IGNORES COVER].\n\nFriendly Outrider squad units have ^^**BATTLELINE**^^.\n\n**Restrictions:** Your army can include Dark Angels units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter."
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildSelections": true,
-                "id": "bfd5-8f75-94e0-9b95"
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Reconnaissance",
-                "hidden": false,
-                "id": "8009-49cc-4195-28bf",
-                "targetId": "b4a7-5083-fe94-4d24",
-                "primary": false
-              }
-            ]
-          },
-          {
-            "type": "upgrade",
-            "import": true,
             "name": "Deathwatch Support",
             "hidden": false,
             "id": "802f-57f2-1cd8-d09e",
@@ -147507,97 +147072,6 @@
           {
             "type": "upgrade",
             "import": true,
-            "name": "Medusa's Wrath",
-            "hidden": false,
-            "id": "252b-bcfa-6605-5849",
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "notInstanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "primary-catalogue",
-                    "childId": "f27e-18c0-b73e-748e",
-                    "shared": true,
-                    "id": "49cd-4139-7cf3-c869"
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              },
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "aa86-1617-4029-fcd7",
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "f762-182a-4a1a-5a47",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "rules": [
-              {
-                "name": "Armoured Wrath",
-                "id": "5a4c-da7d-07fa-ba53",
-                "hidden": false,
-                "description": "Each time a friendly ^^**ADEPTUS ASTARTES**^^ unit is selected to shoot or selected to fight apply one of the following when resolving those attacks:\n\n- If that unit is within 6\" of a friendly Cannok Var/Iron Father Feirros unit you can:\n\n- Re-roll one hit roll.\n\n- Re-roll one wound roll.\n\n- Re-roll one damage roll.\n\n- Otherwise you can:\n\n- Re-roll one **hit roll**.\n\n- Or: Re-roll one **wound roll**.\n\n- Or: Re-roll one **damage roll**.\n\n**Restrictions:** Your army can include Iron Hands units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter."
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildSelections": true,
-                "id": "a64a-3bac-a517-264e"
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 2
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Purge the Foe",
-                "hidden": false,
-                "id": "1377-6fcd-e5f0-b1f6",
-                "targetId": "6fe0-3dbe-f7e0-10bb",
-                "primary": false
-              }
-            ]
-          },
-          {
-            "type": "upgrade",
-            "import": true,
             "name": "Gauntlet Task Force",
             "hidden": false,
             "id": "9efd-4352-64b1-f71a",
@@ -147634,654 +147108,6 @@
                 "id": "f6f7-bf05-5f59-33c3",
                 "targetId": "b4a7-5083-fe94-4d24",
                 "primary": false
-              }
-            ]
-          },
-          {
-            "type": "upgrade",
-            "import": true,
-            "name": "Phobos Shadow Force",
-            "hidden": false,
-            "id": "fc68-9630-95d7-6043",
-            "rules": [
-              {
-                "name": "Shadow Masters",
-                "id": "c2ee-4ea5-aa80-8c75",
-                "hidden": false,
-                "description": "When a friendly Phobos or Scout SQUAD unit has shot:\n\n- Those attacks do not prevent that unit from being hidden.\n\n- Or: That unit can make a normal move of up to D6\". That unit is not eligible to declare a charge until the end of the turn."
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildSelections": true,
-                "id": "44a7-cba0-3e39-cd46"
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Disruption",
-                "hidden": false,
-                "id": "d5d5-495c-ade6-56f6",
-                "targetId": "ecf8-cf72-7d5b-1b5b",
-                "primary": false
-              }
-            ],
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "27ee-40d9-8414-000c",
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "dd81-2af4-e7d9-bd07",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "upgrade",
-            "import": true,
-            "name": "Tacticus Attack Force",
-            "hidden": false,
-            "id": "d3e7-2f06-bbdb-dc34",
-            "rules": [
-              {
-                "name": "Wrath of the Chapter",
-                "id": "0bec-d42d-e92e-9153",
-                "hidden": false,
-                "description": "Friendly Tacticus units can re-roll advance rolls."
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildSelections": true,
-                "id": "d5f1-4ca4-1e2b-fec2"
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Take and Hold",
-                "hidden": false,
-                "id": "3bbd-f8e2-0014-7e0f",
-                "targetId": "1cc1-f11a-4e8f-1bcc",
-                "primary": false
-              }
-            ],
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "ad4b-e1d6-15b6-7028",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "upgrade",
-            "import": true,
-            "name": "Phobos Shock Force",
-            "hidden": false,
-            "id": "27ee-40d9-8414-000c",
-            "rules": [
-              {
-                "name": "Vanguard Ambushers",
-                "id": "c69b-a040-c7d7-8683",
-                "hidden": false,
-                "description": "At the end of your Movement phase, if a friendly Phobos unit is hidden, that unit’s attacks can re-roll wound rolls of 1 until the end of the turn."
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildSelections": true,
-                "id": "51c1-1ab3-efa4-4b02"
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Disruption",
-                "hidden": false,
-                "id": "4291-3971-7277-0573",
-                "targetId": "ecf8-cf72-7d5b-1b5b",
-                "primary": false
-              }
-            ],
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "fc68-9630-95d7-6043",
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "dd81-2af4-e7d9-bd07",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "upgrade",
-            "import": true,
-            "name": "Terminator Storm Force",
-            "hidden": false,
-            "id": "df12-1b68-54dd-426d",
-            "rules": [
-              {
-                "name": "Death Blow",
-                "id": "4322-dd19-708e-39d8",
-                "hidden": false,
-                "description": "Friendly Adeptus Astartes Terminator units have +1 to charge rolls."
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildSelections": true,
-                "id": "1310-24a9-7a35-8996"
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Priority Assets",
-                "hidden": false,
-                "id": "3909-cf3c-92f0-7a5c",
-                "targetId": "0936-9767-1cc7-52ae",
-                "primary": false
-              }
-            ],
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "9d23-833a-17cb-2d7d",
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "afb4-59c7-fa93-55f6",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "upgrade",
-            "import": true,
-            "name": "Assault Brethren",
-            "hidden": false,
-            "id": "1208-1607-4c0f-1bd7",
-            "rules": [
-              {
-                "name": "Assault Mastery",
-                "id": "e98d-3cba-0a3f-6970",
-                "hidden": false,
-                "description": "You can select the assault doctrine one additional time per battle."
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildSelections": true,
-                "id": "931b-5c41-0f43-462d"
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Take and Hold",
-                "hidden": false,
-                "id": "fc81-3892-d647-099e",
-                "targetId": "1cc1-f11a-4e8f-1bcc",
-                "primary": false
-              }
-            ],
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "36dd-780a-3572-244e",
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "c993-296b-0ea9-d609",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "upgrade",
-            "import": true,
-            "name": "Gravis Linebreaker Force",
-            "hidden": false,
-            "id": "b66d-31b8-367c-c1e8",
-            "rules": [
-              {
-                "name": "Walking Fortress",
-                "id": "850a-02a4-d4a4-5d4e",
-                "hidden": false,
-                "description": "In a turn a friendly Gravis unit made a normal move, that unit’s ranged attacks:\n\n- Do not have [Heavy].\n\n- Have +1 to hit rolls."
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildSelections": true,
-                "id": "4b87-a0b6-8c1a-1454"
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Take and Hold",
-                "hidden": false,
-                "id": "00cc-5561-50f4-981d",
-                "targetId": "1cc1-f11a-4e8f-1bcc",
-                "primary": false
-              }
-            ],
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "6a4c-3232-9638-a76f",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "upgrade",
-            "import": true,
-            "name": "Devastator Brethren",
-            "hidden": false,
-            "id": "36dd-780a-3572-244e",
-            "rules": [
-              {
-                "name": "Devastator Mastery",
-                "id": "d476-fb02-10a7-81e8",
-                "hidden": false,
-                "description": "You can select the devastator doctrine one additional time per battle."
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildSelections": true,
-                "id": "1f1f-40ad-3da8-b4c6"
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Purge the Foe",
-                "hidden": false,
-                "id": "b7c5-12b5-5faf-c588",
-                "targetId": "6fe0-3dbe-f7e0-10bb",
-                "primary": false
-              }
-            ],
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "1208-1607-4c0f-1bd7",
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "c993-296b-0ea9-d609",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "upgrade",
-            "import": true,
-            "name": "Gravis Siege Force",
-            "hidden": false,
-            "id": "6a4c-3232-9638-a76f",
-            "rules": [
-              {
-                "name": "Indomitable Defence",
-                "id": "2ea5-aba9-2d5c-6f10",
-                "hidden": false,
-                "description": "While a friendly Gravis unit is within range of an objective, attacks that target that unit with a **S** greater than that unit’s **T** have -1 to wound rolls."
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildSelections": true,
-                "id": "448a-e75c-0e37-2947"
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Take and Hold",
-                "hidden": false,
-                "id": "51fb-13b7-df74-5a2f",
-                "targetId": "1cc1-f11a-4e8f-1bcc",
-                "primary": false
-              }
-            ],
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "b66d-31b8-367c-c1e8",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "upgrade",
-            "import": true,
-            "name": "Tactical Brethren",
-            "hidden": false,
-            "id": "c993-296b-0ea9-d609",
-            "rules": [
-              {
-                "name": "Tactical Mastery",
-                "id": "3b98-4efc-2529-e8b2",
-                "hidden": false,
-                "description": "You can select the tactical doctrine one additional time per battle."
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildSelections": true,
-                "id": "1cbb-9766-c0b2-8dd4"
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Priority Assets",
-                "hidden": false,
-                "id": "e045-0211-deba-82aa",
-                "targetId": "0936-9767-1cc7-52ae",
-                "primary": false
-              }
-            ],
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "1208-1607-4c0f-1bd7",
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "36dd-780a-3572-244e",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           },
@@ -148326,72 +147152,6 @@
                 "primary": false
               }
             ]
-          },
-          {
-            "type": "upgrade",
-            "import": true,
-            "name": "Tacticus Firestorm Force",
-            "hidden": false,
-            "id": "ad4b-e1d6-15b6-7028",
-            "rules": [
-              {
-                "name": "Codex Fire-patterns",
-                "id": "2fb8-39c3-3812-3df1",
-                "hidden": false,
-                "description": "Friendly Tacticus units’ [Rapid Fire] attacks benefit from [Rapid Fire] when targeting units up to that attack’s maximum range."
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildSelections": true,
-                "id": "4375-718d-b9e0-a186"
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Priority Assets",
-                "hidden": false,
-                "id": "7c2a-497c-3213-3a2f",
-                "targetId": "0936-9767-1cc7-52ae",
-                "primary": false
-              }
-            ],
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "d3e7-2f06-bbdb-dc34",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
           }
         ],
         "name": "Detachment",
@@ -148415,6 +147175,1362 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "id": "f6b3-3a1e-1431-44d2"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Doctrines Detachments",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "id": "84d4-be3d-0f99-158a",
+            "selectionEntries": [
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Assault Brethren",
+                "hidden": false,
+                "id": "1208-1607-4c0f-1bd7",
+                "rules": [
+                  {
+                    "name": "Assault Mastery",
+                    "id": "e98d-3cba-0a3f-6970",
+                    "hidden": false,
+                    "description": "You can select the assault doctrine one additional time per battle."
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "id": "931b-5c41-0f43-462d"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Take and Hold",
+                    "hidden": false,
+                    "id": "fc81-3892-d647-099e",
+                    "targetId": "1cc1-f11a-4e8f-1bcc",
+                    "primary": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "36dd-780a-3572-244e",
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "c993-296b-0ea9-d609",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Devastator Brethren",
+                "hidden": false,
+                "id": "36dd-780a-3572-244e",
+                "rules": [
+                  {
+                    "name": "Devastator Mastery",
+                    "id": "d476-fb02-10a7-81e8",
+                    "hidden": false,
+                    "description": "You can select the devastator doctrine one additional time per battle."
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "id": "1f1f-40ad-3da8-b4c6"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Purge the Foe",
+                    "hidden": false,
+                    "id": "b7c5-12b5-5faf-c588",
+                    "targetId": "6fe0-3dbe-f7e0-10bb",
+                    "primary": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "1208-1607-4c0f-1bd7",
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "c993-296b-0ea9-d609",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Tactical Brethren",
+                "hidden": false,
+                "id": "c993-296b-0ea9-d609",
+                "rules": [
+                  {
+                    "name": "Tactical Mastery",
+                    "id": "3b98-4efc-2529-e8b2",
+                    "hidden": false,
+                    "description": "You can select the tactical doctrine one additional time per battle."
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "id": "1cbb-9766-c0b2-8dd4"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Priority Assets",
+                    "hidden": false,
+                    "id": "e045-0211-deba-82aa",
+                    "targetId": "0936-9767-1cc7-52ae",
+                    "primary": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "1208-1607-4c0f-1bd7",
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "36dd-780a-3572-244e",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "6b3e-0248-a0c9-9ee6"
+              }
+            ]
+          },
+          {
+            "name": "Gravis Detachments",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "id": "6413-a1d2-b83b-31e3",
+            "selectionEntries": [
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Gravis Linebreaker Force",
+                "hidden": false,
+                "id": "b66d-31b8-367c-c1e8",
+                "rules": [
+                  {
+                    "name": "Walking Fortress",
+                    "id": "850a-02a4-d4a4-5d4e",
+                    "hidden": false,
+                    "description": "In a turn a friendly Gravis unit made a normal move, that unit’s ranged attacks:\n\n- Do not have [Heavy].\n\n- Have +1 to hit rolls."
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "id": "4b87-a0b6-8c1a-1454"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Take and Hold",
+                    "hidden": false,
+                    "id": "00cc-5561-50f4-981d",
+                    "targetId": "1cc1-f11a-4e8f-1bcc",
+                    "primary": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "6a4c-3232-9638-a76f",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Gravis Siege Force",
+                "hidden": false,
+                "id": "6a4c-3232-9638-a76f",
+                "rules": [
+                  {
+                    "name": "Indomitable Defence",
+                    "id": "2ea5-aba9-2d5c-6f10",
+                    "hidden": false,
+                    "description": "While a friendly Gravis unit is within range of an objective, attacks that target that unit with a **S** greater than that unit’s **T** have -1 to wound rolls."
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "id": "448a-e75c-0e37-2947"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Take and Hold",
+                    "hidden": false,
+                    "id": "51fb-13b7-df74-5a2f",
+                    "targetId": "1cc1-f11a-4e8f-1bcc",
+                    "primary": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "b66d-31b8-367c-c1e8",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "ef50-5de6-ce0a-5b32"
+              }
+            ]
+          },
+          {
+            "name": "Ironstorm Detachments",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "id": "5bb0-bfc6-4b14-413d",
+            "selectionEntries": [
+              {
+                "rules": [
+                  {
+                    "description": "Friendly Adeptus Astartes Vehicle units’ (excluding walker units) ranged attacks can:\n\n- Re-roll one hit roll.\n\n- Re-roll one wound roll.",
+                    "name": "Ironstorm Auto-targeters",
+                    "id": "feb7-0eb3-c8b1-d047",
+                    "hidden": false
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Ironstorm Spearhead",
+                "hidden": false,
+                "id": "aa86-1617-4029-fcd7",
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "id": "bb6f-80a0-a0f3-a068"
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Purge the Foe",
+                    "hidden": false,
+                    "id": "0a13-0330-feff-f85d",
+                    "targetId": "6fe0-3dbe-f7e0-10bb",
+                    "primary": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "f762-182a-4a1a-5a47",
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "252b-bcfa-6605-5849",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Darkflight Pursuit",
+                "hidden": false,
+                "id": "f762-182a-4a1a-5a47",
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "primary-catalogue",
+                        "childId": "470a-6daa-9014-12df",
+                        "shared": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "aa86-1617-4029-fcd7",
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "252b-bcfa-6605-5849",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Black-winged Vigilance",
+                    "id": "6de0-f094-ae04-7e07",
+                    "hidden": false,
+                    "description": "Friendly Ravenwing Fly units’ ranged attacks have [IGNORES COVER].\n\nFriendly Outrider squad units have ^^**BATTLELINE**^^.\n\n**Restrictions:** Your army can include Dark Angels units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter."
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "id": "bfd5-8f75-94e0-9b95"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Reconnaissance",
+                    "hidden": false,
+                    "id": "8009-49cc-4195-28bf",
+                    "targetId": "b4a7-5083-fe94-4d24",
+                    "primary": false
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Medusa's Wrath",
+                "hidden": false,
+                "id": "252b-bcfa-6605-5849",
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "primary-catalogue",
+                        "childId": "f27e-18c0-b73e-748e",
+                        "shared": true,
+                        "id": "49cd-4139-7cf3-c869"
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "aa86-1617-4029-fcd7",
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "f762-182a-4a1a-5a47",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Armoured Wrath",
+                    "id": "5a4c-da7d-07fa-ba53",
+                    "hidden": false,
+                    "description": "Each time a friendly ^^**ADEPTUS ASTARTES**^^ unit is selected to shoot or selected to fight apply one of the following when resolving those attacks:\n\n- If that unit is within 6\" of a friendly Cannok Var/Iron Father Feirros unit you can:\n\n- Re-roll one hit roll.\n\n- Re-roll one wound roll.\n\n- Re-roll one damage roll.\n\n- Otherwise you can:\n\n- Re-roll one **hit roll**.\n\n- Or: Re-roll one **wound roll**.\n\n- Or: Re-roll one **damage roll**.\n\n**Restrictions:** Your army can include Iron Hands units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter."
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "id": "a64a-3bac-a517-264e"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 2
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Purge the Foe",
+                    "hidden": false,
+                    "id": "1377-6fcd-e5f0-b1f6",
+                    "targetId": "6fe0-3dbe-f7e0-10bb",
+                    "primary": false
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "31d3-a143-02dd-44e9"
+              }
+            ]
+          },
+          {
+            "name": "Phobos Detachments",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "id": "18b2-1892-5182-a1b8",
+            "selectionEntries": [
+              {
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "primary-catalogue",
+                        "childId": "6e59-e1ee-47ad-6ce5",
+                        "shared": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "fc68-9630-95d7-6043",
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "27ee-40d9-8414-000c",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "rules": [
+                  {
+                    "description": "In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly ^^**ADEPTUS ASTARTES**^^ units more than 12\" from that enemy unit have Stealth until that unit has shot.\n\nFriendly Phobos/Scout Squad units have -3\" detection range.\n\nFriendly Aethon Shaan units have the following ability:\n\n**Unparalleled Tactician:** (Once per battle round, per army) When you use the Into Darkness **stratagem**, that use is -1CP.\n\n**Restrictions:** Your army can include Raven Guard units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
+                    "name": "Shadow Tactics",
+                    "id": "1869-3566-2284-e685",
+                    "hidden": false
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Shadowmark Talon",
+                "hidden": false,
+                "id": "dd81-2af4-e7d9-bd07",
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 2
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "id": "bbe7-6e2f-78e6-5bec"
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Disruption",
+                    "hidden": false,
+                    "id": "c2d0-62f3-28d3-7704",
+                    "targetId": "ecf8-cf72-7d5b-1b5b",
+                    "primary": false
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Phobos Shadow Force",
+                "hidden": false,
+                "id": "fc68-9630-95d7-6043",
+                "rules": [
+                  {
+                    "name": "Shadow Masters",
+                    "id": "c2ee-4ea5-aa80-8c75",
+                    "hidden": false,
+                    "description": "When a friendly Phobos or Scout SQUAD unit has shot:\n\n- Those attacks do not prevent that unit from being hidden.\n\n- Or: That unit can make a normal move of up to D6\". That unit is not eligible to declare a charge until the end of the turn."
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "id": "44a7-cba0-3e39-cd46"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Disruption",
+                    "hidden": false,
+                    "id": "d5d5-495c-ade6-56f6",
+                    "targetId": "ecf8-cf72-7d5b-1b5b",
+                    "primary": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "27ee-40d9-8414-000c",
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "dd81-2af4-e7d9-bd07",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Phobos Shock Force",
+                "hidden": false,
+                "id": "27ee-40d9-8414-000c",
+                "rules": [
+                  {
+                    "name": "Vanguard Ambushers",
+                    "id": "c69b-a040-c7d7-8683",
+                    "hidden": false,
+                    "description": "At the end of your Movement phase, if a friendly Phobos unit is hidden, that unit’s attacks can re-roll wound rolls of 1 until the end of the turn."
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "id": "51c1-1ab3-efa4-4b02"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Disruption",
+                    "hidden": false,
+                    "id": "4291-3971-7277-0573",
+                    "targetId": "ecf8-cf72-7d5b-1b5b",
+                    "primary": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "fc68-9630-95d7-6043",
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "dd81-2af4-e7d9-bd07",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "8e9d-224e-1452-d0df"
+              }
+            ]
+          },
+          {
+            "name": "Tacticus Detachments",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "id": "dd33-9e52-452b-40a0",
+            "selectionEntries": [
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Tacticus Attack Force",
+                "hidden": false,
+                "id": "d3e7-2f06-bbdb-dc34",
+                "rules": [
+                  {
+                    "name": "Wrath of the Chapter",
+                    "id": "0bec-d42d-e92e-9153",
+                    "hidden": false,
+                    "description": "Friendly Tacticus units can re-roll advance rolls."
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "id": "d5f1-4ca4-1e2b-fec2"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Take and Hold",
+                    "hidden": false,
+                    "id": "3bbd-f8e2-0014-7e0f",
+                    "targetId": "1cc1-f11a-4e8f-1bcc",
+                    "primary": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "ad4b-e1d6-15b6-7028",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Tacticus Firestorm Force",
+                "hidden": false,
+                "id": "ad4b-e1d6-15b6-7028",
+                "rules": [
+                  {
+                    "name": "Codex Fire-patterns",
+                    "id": "2fb8-39c3-3812-3df1",
+                    "hidden": false,
+                    "description": "Friendly Tacticus units’ [Rapid Fire] attacks benefit from [Rapid Fire] when targeting units up to that attack’s maximum range."
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "id": "4375-718d-b9e0-a186"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Priority Assets",
+                    "hidden": false,
+                    "id": "7c2a-497c-3213-3a2f",
+                    "targetId": "0936-9767-1cc7-52ae",
+                    "primary": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "d3e7-2f06-bbdb-dc34",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "916f-f26a-1a51-c1c8"
+              }
+            ]
+          },
+          {
+            "name": "Terminator Detachments",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "id": "a4a9-3823-974d-8491",
+            "selectionEntries": [
+              {
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "primary-catalogue",
+                        "childId": "94bb-3284-ee14-57a1",
+                        "shared": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "df12-1b68-54dd-426d",
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "9d23-833a-17cb-2d7d",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "rules": [
+                  {
+                    "description": "Friendly Adeptus Astartes Character units have the following ability:\n**Countercharge:** (Once per battle round, per unit) When you target this unit with the Heroic Intervention **stratagem**, that use is -1CP.",
+                    "name": "The Great Wolf Watches",
+                    "id": "011b-34dd-92e7-a4db",
+                    "hidden": false
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Champions of Fenris",
+                "hidden": false,
+                "id": "afb4-59c7-fa93-55f6",
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "id": "d6d7-c21d-d989-e420"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Priority Assets",
+                    "hidden": false,
+                    "id": "f6b3-dea4-9f29-b428",
+                    "targetId": "0936-9767-1cc7-52ae",
+                    "primary": false
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Terminator Storm Force",
+                "hidden": false,
+                "id": "df12-1b68-54dd-426d",
+                "rules": [
+                  {
+                    "name": "Death Blow",
+                    "id": "4322-dd19-708e-39d8",
+                    "hidden": false,
+                    "description": "Friendly Adeptus Astartes Terminator units have +1 to charge rolls."
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "id": "1310-24a9-7a35-8996"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Priority Assets",
+                    "hidden": false,
+                    "id": "3909-cf3c-92f0-7a5c",
+                    "targetId": "0936-9767-1cc7-52ae",
+                    "primary": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "9d23-833a-17cb-2d7d",
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "afb4-59c7-fa93-55f6",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "primary-catalogue",
+                        "childId": "470a-6daa-9014-12df",
+                        "shared": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "df12-1b68-54dd-426d",
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "afb4-59c7-fa93-55f6",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "rules": [
+                  {
+                    "description": "Attacks that target friendly Adeptus Astartes Infantry/Mounted units with a **S** greater than that unit’s **T** have -1 to wound rolls.\n\n**Restrictions:** Your army can include Dark Angels units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
+                    "name": "Dutiful Tenacity",
+                    "id": "8c2e-cb8c-57b1-729f",
+                    "hidden": false
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Wrath of the Rock",
+                "hidden": false,
+                "id": "9d23-833a-17cb-2d7d",
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "id": "1974-f8d2-3293-2915"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 2
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Take and Hold",
+                    "hidden": false,
+                    "id": "2a11-e742-c913-47a6",
+                    "targetId": "1cc1-f11a-4e8f-1bcc",
+                    "primary": false
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "51a0-e940-1819-c275"
               }
             ]
           }

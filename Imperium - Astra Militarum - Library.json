@@ -131031,184 +131031,6 @@
             ]
           },
           {
-            "rules": [
-              {
-                "description": "In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly ^^**ASTRA MILITARUM**^^ units (excluding TITANIC units) more than 12\" from that enemy unit have Stealth until that unit has shot.",
-                "name": "Masters of Camouflage",
-                "id": "9878-8c91-dee3-c0a1",
-                "hidden": false
-              }
-            ],
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "instanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "1d6e-2579-8e7f-1ed4",
-                    "shared": true,
-                    "includeChildSelections": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              },
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "1aca-af79-006f-bf56",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "type": "upgrade",
-            "import": true,
-            "name": "Recon Element",
-            "hidden": false,
-            "id": "3d9f-5d9a-4a18-21aa",
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "8236-90d7-1b9a-afef",
-                "includeChildSelections": false
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 2
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Reconnaissance",
-                "hidden": false,
-                "id": "767d-ed6b-c9fb-bf9c",
-                "targetId": "b4a7-5083-fe94-4d24",
-                "primary": false
-              }
-            ]
-          },
-          {
-            "rules": [
-              {
-                "description": "Add 1 to the number of Orders each **^^Astra Militarum Officer^^** model from your army can issue, as stated on their datasheet.\n\nWhile an **^^Astra Militarum^^** unit from your army is affected by an Order, each time a model in that unit makes an attack, re‑roll a Hit roll of 1.",
-                "name": "Ruthless Discipline",
-                "id": "875a-bbfc-8184-0f73",
-                "hidden": false
-              }
-            ],
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "instanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "1d6e-2579-8e7f-1ed4",
-                    "shared": true,
-                    "includeChildSelections": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              },
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "57a9-88a1-84c1-e421",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "type": "upgrade",
-            "import": true,
-            "name": "Grizzled Company",
-            "hidden": false,
-            "id": "cc4e-a30b-f987-c984",
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "2a32-32ab-6104-6d56",
-                "includeChildSelections": false
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 3
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Abhuman",
-                "hidden": false,
-                "id": "7a57-3bf3-6d7c-7f44",
-                "targetId": "7873-27c9-fb42-f020",
-                "primary": false
-              },
-              {
-                "name": "Take and Hold",
-                "hidden": false,
-                "id": "1f4e-a1ed-2824-890a",
-                "targetId": "1cc1-f11a-4e8f-1bcc",
-                "primary": false
-              },
-              {
-                "name": "Purge the Foe",
-                "hidden": false,
-                "id": "18e9-91a1-8019-19d4",
-                "targetId": "6fe0-3dbe-f7e0-10bb",
-                "primary": false
-              }
-            ]
-          },
-          {
             "comment": "Not an 11th edition detachment (MFM v1.7 / Wahapedia 11e)",
             "modifiers": [
               {
@@ -131493,193 +131315,6 @@
                 "primary": false
               }
             ]
-          },
-          {
-            "rules": [
-              {
-                "description": "Friendly **BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS** units have **ABHUMAN**.\n- Friendly **COMMISSAR** models can:\n-- Issue the Take Aim! Order.\n-- Issue 1 Order to a friendly **ABHUMAN** unit.\n\nFriendly **COMMISSAR/RATLINGS** units have the following ability:\n\n**Enemy Position Identified (Once per phase, per army):** In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly **ASTRA MILITARUM** units’ ranged attacks that target that enemy unit have [IGNORES COVER].\n\nThis **detachment** has the **ABHUMAN** tag and cannot be taken with another **ABHUMAN detachment**.",
-                "name": "Absolutist Principles",
-                "id": "6abe-1ad7-db07-37df",
-                "hidden": false
-              }
-            ],
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "instanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "1d6e-2579-8e7f-1ed4",
-                    "shared": true,
-                    "includeChildSelections": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              },
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "cc4e-a30b-f987-c984",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "type": "upgrade",
-            "import": true,
-            "name": "Abhuman Auxiliaries",
-            "hidden": false,
-            "id": "57a9-88a1-84c1-e421",
-            "categoryLinks": [
-              {
-                "name": "Abhuman",
-                "hidden": false,
-                "id": "86f0-e0c7-7313-3f63",
-                "targetId": "7873-27c9-fb42-f020",
-                "primary": false
-              },
-              {
-                "name": "Take and Hold",
-                "hidden": false,
-                "id": "d085-2d32-c2c7-3f2e",
-                "targetId": "1cc1-f11a-4e8f-1bcc",
-                "primary": false
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "7836-921a-34c7-6c57",
-                "includeChildSelections": false
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "rules": [
-              {
-                "description": "Friendly SCOUT SENTINEL/ASTRA MILITARUM INFANTRY SMOKE units have the following abilities:\n\n**Signal Flares:** In your Shooting phase, this unit can select one visible enemy unit within 24\". That enemy unit is **designated**:\n\n- While a unit is **designated**, that unit has +3\" detection range.\n\n**Enemy Position Identified (Once per phase, per army):** In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly ASTRA MILITARUM units’ ranged attacks that target that enemy unit have [IGNORES COVER].\n\nThis detachment has the RECON tag and cannot be taken with another ^^**RECON**^^ **detachment**.",
-                "name": "Designated Targets",
-                "id": "0887-d27e-6238-e2b7",
-                "hidden": false
-              }
-            ],
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "instanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "force",
-                    "childId": "1d6e-2579-8e7f-1ed4",
-                    "shared": true,
-                    "includeChildSelections": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
-              },
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "3d9f-5d9a-4a18-21aa",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "type": "upgrade",
-            "import": true,
-            "name": "Designation Force",
-            "hidden": false,
-            "id": "1aca-af79-006f-bf56",
-            "categoryLinks": [
-              {
-                "name": "Recon",
-                "hidden": false,
-                "id": "3cb7-3def-fc70-b812",
-                "targetId": "b948-759c-4e35-071e",
-                "primary": false
-              },
-              {
-                "name": "Reconnaissance",
-                "hidden": false,
-                "id": "f53b-4266-01b1-fdc4",
-                "targetId": "b4a7-5083-fe94-4d24",
-                "primary": false
-              }
-            ],
-            "infoLinks": [
-              {
-                "targetId": "d4d2-6559-8f66-f975",
-                "id": "8ee0-0382-7faf-040f",
-                "type": "profile",
-                "name": "Signal Flares",
-                "hidden": false
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "b1f4-3d97-2e5e-c60b",
-                "includeChildSelections": false
-              }
-            ],
-            "costs": [
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              }
-            ]
           }
         ],
         "name": "Detachment",
@@ -131695,6 +131330,411 @@
             "shared": true,
             "id": "ec95-d2b6-cee9-b571",
             "includeChildSelections": false
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Recon Detachments",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "id": "7612-d35e-e4f5-5d44",
+            "selectionEntries": [
+              {
+                "rules": [
+                  {
+                    "description": "In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly ^^**ASTRA MILITARUM**^^ units (excluding TITANIC units) more than 12\" from that enemy unit have Stealth until that unit has shot.",
+                    "name": "Masters of Camouflage",
+                    "id": "9878-8c91-dee3-c0a1",
+                    "hidden": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "1d6e-2579-8e7f-1ed4",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "1aca-af79-006f-bf56",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Recon Element",
+                "hidden": false,
+                "id": "3d9f-5d9a-4a18-21aa",
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "8236-90d7-1b9a-afef",
+                    "includeChildSelections": false
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 2
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Reconnaissance",
+                    "hidden": false,
+                    "id": "767d-ed6b-c9fb-bf9c",
+                    "targetId": "b4a7-5083-fe94-4d24",
+                    "primary": false
+                  }
+                ]
+              },
+              {
+                "rules": [
+                  {
+                    "description": "Friendly SCOUT SENTINEL/ASTRA MILITARUM INFANTRY SMOKE units have the following abilities:\n\n**Signal Flares:** In your Shooting phase, this unit can select one visible enemy unit within 24\". That enemy unit is **designated**:\n\n- While a unit is **designated**, that unit has +3\" detection range.\n\n**Enemy Position Identified (Once per phase, per army):** In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly ASTRA MILITARUM units’ ranged attacks that target that enemy unit have [IGNORES COVER].\n\nThis detachment has the RECON tag and cannot be taken with another ^^**RECON**^^ **detachment**.",
+                    "name": "Designated Targets",
+                    "id": "0887-d27e-6238-e2b7",
+                    "hidden": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "1d6e-2579-8e7f-1ed4",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "3d9f-5d9a-4a18-21aa",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Designation Force",
+                "hidden": false,
+                "id": "1aca-af79-006f-bf56",
+                "categoryLinks": [
+                  {
+                    "name": "Recon",
+                    "hidden": false,
+                    "id": "3cb7-3def-fc70-b812",
+                    "targetId": "b948-759c-4e35-071e",
+                    "primary": false
+                  },
+                  {
+                    "name": "Reconnaissance",
+                    "hidden": false,
+                    "id": "f53b-4266-01b1-fdc4",
+                    "targetId": "b4a7-5083-fe94-4d24",
+                    "primary": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "targetId": "d4d2-6559-8f66-f975",
+                    "id": "8ee0-0382-7faf-040f",
+                    "type": "profile",
+                    "name": "Signal Flares",
+                    "hidden": false
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "b1f4-3d97-2e5e-c60b",
+                    "includeChildSelections": false
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "d03e-f4c4-c6f4-cc68"
+              }
+            ]
+          },
+          {
+            "name": "Abhuman Detachments",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "id": "7683-34b5-17b1-b00f",
+            "selectionEntries": [
+              {
+                "rules": [
+                  {
+                    "description": "Add 1 to the number of Orders each **^^Astra Militarum Officer^^** model from your army can issue, as stated on their datasheet.\n\nWhile an **^^Astra Militarum^^** unit from your army is affected by an Order, each time a model in that unit makes an attack, re‑roll a Hit roll of 1.",
+                    "name": "Ruthless Discipline",
+                    "id": "875a-bbfc-8184-0f73",
+                    "hidden": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "1d6e-2579-8e7f-1ed4",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "57a9-88a1-84c1-e421",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Grizzled Company",
+                "hidden": false,
+                "id": "cc4e-a30b-f987-c984",
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "2a32-32ab-6104-6d56",
+                    "includeChildSelections": false
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 3
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Abhuman",
+                    "hidden": false,
+                    "id": "7a57-3bf3-6d7c-7f44",
+                    "targetId": "7873-27c9-fb42-f020",
+                    "primary": false
+                  },
+                  {
+                    "name": "Take and Hold",
+                    "hidden": false,
+                    "id": "1f4e-a1ed-2824-890a",
+                    "targetId": "1cc1-f11a-4e8f-1bcc",
+                    "primary": false
+                  },
+                  {
+                    "name": "Purge the Foe",
+                    "hidden": false,
+                    "id": "18e9-91a1-8019-19d4",
+                    "targetId": "6fe0-3dbe-f7e0-10bb",
+                    "primary": false
+                  }
+                ]
+              },
+              {
+                "rules": [
+                  {
+                    "description": "Friendly **BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS** units have **ABHUMAN**.\n- Friendly **COMMISSAR** models can:\n-- Issue the Take Aim! Order.\n-- Issue 1 Order to a friendly **ABHUMAN** unit.\n\nFriendly **COMMISSAR/RATLINGS** units have the following ability:\n\n**Enemy Position Identified (Once per phase, per army):** In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly **ASTRA MILITARUM** units’ ranged attacks that target that enemy unit have [IGNORES COVER].\n\nThis **detachment** has the **ABHUMAN** tag and cannot be taken with another **ABHUMAN detachment**.",
+                    "name": "Absolutist Principles",
+                    "id": "6abe-1ad7-db07-37df",
+                    "hidden": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "1d6e-2579-8e7f-1ed4",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "cc4e-a30b-f987-c984",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Abhuman Auxiliaries",
+                "hidden": false,
+                "id": "57a9-88a1-84c1-e421",
+                "categoryLinks": [
+                  {
+                    "name": "Abhuman",
+                    "hidden": false,
+                    "id": "86f0-e0c7-7313-3f63",
+                    "targetId": "7873-27c9-fb42-f020",
+                    "primary": false
+                  },
+                  {
+                    "name": "Take and Hold",
+                    "hidden": false,
+                    "id": "d085-2d32-c2c7-3f2e",
+                    "targetId": "1cc1-f11a-4e8f-1bcc",
+                    "primary": false
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "7836-921a-34c7-6c57",
+                    "includeChildSelections": false
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "3d10-6ee8-3e2d-f428"
+              }
+            ]
           }
         ]
       },
