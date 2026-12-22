@@ -1341,7 +1341,7 @@
       },
       {
         "import": true,
-        "name": "Lieutenant in Reiver Armour",
+        "name": "Lieutenant in Reiver Armour [Legends]",
         "hidden": false,
         "type": "selectionEntry",
         "id": "537f-5a96-5985-700b",
@@ -1612,7 +1612,7 @@
           }
         ],
         "import": true,
-        "name": "Tactical Squad",
+        "name": "Tactical Squad [Legends]",
         "hidden": false,
         "type": "selectionEntry",
         "id": "453-8d3-1fbd-293e",
@@ -1620,7 +1620,7 @@
       },
       {
         "import": true,
-        "name": "Suppressor Squad",
+        "name": "Suppressor Squad [Legends]",
         "hidden": false,
         "type": "selectionEntry",
         "id": "dd1b-428a-9463-f1ee",
@@ -10116,7 +10116,7 @@
           }
         ],
         "import": true,
-        "name": "Devastator Squad",
+        "name": "Devastator Squad [Legends]",
         "hidden": false,
         "type": "selectionEntry",
         "id": "35c-409a-cf8e-870a",
@@ -23153,6 +23153,23 @@
           {
             "conditions": [
               {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          },
+          {
+            "conditions": [
+              {
                 "type": "instanceOf",
                 "value": 1,
                 "field": "selections",
@@ -23382,7 +23399,7 @@
         ],
         "type": "unit",
         "import": true,
-        "name": "Tactical Squad",
+        "name": "Tactical Squad [Legends]",
         "hidden": false,
         "id": "c09a-6504-d25f-477"
       },
@@ -54605,9 +54622,28 @@
         ],
         "type": "unit",
         "import": true,
-        "name": "Suppressor Squad",
+        "name": "Suppressor Squad [Legends]",
         "hidden": false,
-        "id": "97f6-b1f8-c72d-e826"
+        "id": "97f6-b1f8-c72d-e826",
+        "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          }
+        ]
       },
       {
         "costs": [
@@ -63391,6 +63427,23 @@
           {
             "conditions": [
               {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          },
+          {
+            "conditions": [
+              {
                 "type": "atLeast",
                 "value": 6,
                 "field": "selections",
@@ -63713,7 +63766,7 @@
         ],
         "type": "unit",
         "import": true,
-        "name": "Devastator Squad",
+        "name": "Devastator Squad [Legends]",
         "hidden": false,
         "id": "3f4c-1e67-66dc-ffa5"
       },
@@ -87044,7 +87097,7 @@
         ],
         "type": "model",
         "import": true,
-        "name": "Lieutenant in Reiver Armour",
+        "name": "Lieutenant in Reiver Armour [Legends]",
         "hidden": false,
         "id": "6dfd-beb0-5b01-b21e",
         "associations": [
@@ -87078,6 +87131,23 @@
           }
         ],
         "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          },
           {
             "type": "replace",
             "arg": "^-$",
