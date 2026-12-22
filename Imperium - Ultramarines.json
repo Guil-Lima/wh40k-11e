@@ -75,7 +75,7 @@
       },
       {
         "import": true,
-        "name": "Uriel Ventris",
+        "name": "Uriel Ventris [Legends]",
         "hidden": false,
         "type": "selectionEntry",
         "id": "22c4-3e9d-987f-d338",
@@ -99,7 +99,7 @@
       },
       {
         "import": true,
-        "name": "Marneus Calgar in Armour of Antilochus",
+        "name": "Marneus Calgar in Armour of Antilochus [Legends]",
         "hidden": false,
         "id": "984d-c25b-86dd-9970",
         "type": "selectionEntry",
@@ -6487,7 +6487,7 @@
         ],
         "type": "model",
         "import": true,
-        "name": "Uriel Ventris",
+        "name": "Uriel Ventris [Legends]",
         "hidden": false,
         "id": "169a-7229-ea50-1c4f",
         "associations": [
@@ -6563,6 +6563,25 @@
                 ]
               }
             ]
+          }
+        ],
+        "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ]
       },
@@ -8547,7 +8566,7 @@
         ],
         "type": "model",
         "import": true,
-        "name": "Marneus Calgar in Armour of Antilochus",
+        "name": "Marneus Calgar in Armour of Antilochus [Legends]",
         "hidden": false,
         "id": "a136-76f7-34d1-8035",
         "associations": [
@@ -8695,6 +8714,25 @@
                 ]
               }
             ]
+          }
+        ],
+        "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ]
       },

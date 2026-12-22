@@ -1300,6 +1300,23 @@
         ],
         "modifiers": [
           {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          },
+          {
             "conditionGroups": [
               {
                 "conditions": [
@@ -1389,7 +1406,7 @@
         ],
         "type": "model",
         "import": true,
-        "name": "Pedro Kantor",
+        "name": "Pedro Kantor [Legends]",
         "hidden": false,
         "id": "59e3-5a97-f36d-5b94",
         "associations": [
@@ -1487,7 +1504,7 @@
       },
       {
         "import": true,
-        "name": "Pedro Kantor",
+        "name": "Pedro Kantor [Legends]",
         "hidden": false,
         "type": "selectionEntry",
         "id": "776a-7bf7-2b4c-3211",
