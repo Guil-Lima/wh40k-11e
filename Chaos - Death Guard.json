@@ -7775,7 +7775,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 185
+            "value": 170
           },
           {
             "name": "Crusade Points",
@@ -8976,7 +8976,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -14833,7 +14833,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 60
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -15456,6 +15456,46 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "any",
+                        "shared": true
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "9900-77d7-10e3-5c91",
+                        "shared": true,
+                        "childName": "Malignant Plaguecaster"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -15583,7 +15623,7 @@
             ],
             "type": "set",
             "field": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 190
           },
           {
             "type": "set",
@@ -17024,7 +17064,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -19506,7 +19546,7 @@
           },
           {
             "type": "set",
-            "value": 130,
+            "value": 140,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -26253,7 +26293,7 @@
               }
             ],
             "type": "set",
-            "value": 370,
+            "value": 390,
             "field": "51b2-306e-1021-d207"
           },
           {
@@ -28491,7 +28531,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 95
+                "value": 0
               },
               {
                 "name": "Crusade Points",
@@ -29523,6 +29563,13 @@
         "hidden": false,
         "id": "35b2-7490-1a7b-cd99",
         "publicationId": "6bb4-8611-986f-58fa",
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 105
+          }
+        ],
         "modifiers": [
           {
             "type": "set",
@@ -29538,6 +29585,64 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "childName": "1. Incursion (1000 Point limit)"
+              }
+            ]
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 2,
+                "field": "selections",
+                "scope": "35b2-7490-1a7b-cd99",
+                "childId": "model",
+                "shared": true,
+                "percentValue": false,
+                "includeChildSelections": true,
+                "includeChildForces": false
+              }
+            ],
+            "type": "set",
+            "value": 190,
+            "field": "51b2-306e-1021-d207"
+          },
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "any",
+                        "shared": true
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "35b2-7490-1a7b-cd99",
+                        "shared": true,
+                        "childName": "Myphitic Blight-hauler"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -34762,7 +34867,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -35052,7 +35157,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 375
+            "value": 390
           },
           {
             "name": "Crusade Points",
@@ -45453,7 +45558,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 265
+            "value": 255
           },
           {
             "name": "Crusade Points",
@@ -46057,7 +46162,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 280
+            "value": 270
           },
           {
             "name": "Crusade Points",
@@ -46607,7 +46712,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -46815,7 +46920,7 @@
               }
             ],
             "type": "set",
-            "value": 220,
+            "value": 200,
             "field": "51b2-306e-1021-d207"
           },
           {
@@ -47764,7 +47869,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -48555,7 +48660,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 45
+            "value": 40
           },
           {
             "name": "Crusade Points",
@@ -51629,7 +51734,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -52005,7 +52110,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -52914,7 +53019,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 15
+            "value": 10
           },
           {
             "name": "Crusade Points",
@@ -55609,7 +55714,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 35
+                "value": 20
               },
               {
                 "name": "Crusade Points",
@@ -65140,7 +65245,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 30
                   },
                   {
                     "name": "Crusade Points",
@@ -65279,7 +65384,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 40
+                    "value": 25
                   },
                   {
                     "name": "Crusade Points",
