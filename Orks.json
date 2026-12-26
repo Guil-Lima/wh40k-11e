@@ -20367,32 +20367,6 @@
                     "id": "942f-fc88-a82-386a",
                     "type": "selectionEntry",
                     "targetId": "f019-5df1-88d5-ddc7"
-                  },
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 0,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "2342-7a44-dfab-546f"
-                      },
-                      {
-                        "type": "max",
-                        "value": 0,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "164a-7099-8b9a-bf20"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Runtherd",
-                    "hidden": false,
-                    "id": "afc3-494a-6ef9-edb5",
-                    "type": "selectionEntry",
-                    "targetId": "552d-6c0d-80e8-ac32"
                   }
                 ],
                 "type": "upgrade",
@@ -20428,32 +20402,6 @@
                     "id": "a69e-ae24-5cb2-b66d",
                     "type": "selectionEntry",
                     "targetId": "f019-5df1-88d5-ddc7"
-                  },
-                  {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 0,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "fe08-7290-2294-6acb"
-                      },
-                      {
-                        "type": "max",
-                        "value": 0,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "5887-8c9d-31cb-d58b"
-                      }
-                    ],
-                    "import": true,
-                    "name": "Runtherd",
-                    "hidden": false,
-                    "id": "2b4e-7b5a-9196-abd9",
-                    "type": "selectionEntry",
-                    "targetId": "552d-6c0d-80e8-ac32"
                   }
                 ],
                 "modifierGroups": [
@@ -34131,6 +34079,737 @@
                   {
                     "childId": "b16a-7132-3f8a-abe5",
                     "childName": "Nobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "constraints": [
+          {
+            "type": "max",
+            "value": 3,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "id": "pa9b-02c2-df33-4b05"
+          },
+          {
+            "type": "max",
+            "value": 0,
+            "field": "716d-91b7-d55a-1022",
+            "scope": "self",
+            "shared": true,
+            "id": "pa34-b9ae-8717-61d2",
+            "includeChildSelections": true
+          },
+          {
+            "type": "min",
+            "value": 0,
+            "field": "716d-91b7-d55a-1022",
+            "scope": "self",
+            "shared": true,
+            "id": "paa5-2e70-1818-f90f",
+            "includeChildSelections": true
+          },
+          {
+            "type": "max",
+            "value": 3,
+            "field": "75bb-ded1-c86d-bdf0",
+            "scope": "self",
+            "shared": true,
+            "id": "pa62-e5f5-6776-57e8",
+            "includeChildSelections": false
+          },
+          {
+            "type": "max",
+            "value": 1,
+            "field": "f759-1bc4-cb3a-f0d2",
+            "scope": "self",
+            "shared": true,
+            "id": "pa2a-76c8-bf36-3ca5",
+            "includeChildSelections": true
+          }
+        ],
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "name": "M",
+                "typeId": "e703-ecb6-5ce7-aec1",
+                "$text": "6\""
+              },
+              {
+                "name": "T",
+                "typeId": "d29d-cf75-fc2d-34a4",
+                "$text": "5"
+              },
+              {
+                "name": "Sv",
+                "typeId": "450-a17e-9d5e-29da",
+                "$text": "5+"
+              },
+              {
+                "name": "W",
+                "typeId": "750a-a2ec-90d3-21fe",
+                "$text": "3"
+              },
+              {
+                "name": "LD",
+                "typeId": "58d2-b879-49c7-43bc",
+                "$text": "7+"
+              },
+              {
+                "name": "OC",
+                "typeId": "bef7-942a-1a23-59f8",
+                "$text": "1"
+              },
+              {
+                "name": "InSv",
+                "typeId": "55a7-5b54-c60d-11dc",
+                "$text": ""
+              }
+            ],
+            "name": "Runtherd",
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "hidden": false,
+            "id": "paca-2039-795c-779a"
+          },
+          {
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "When this unit becomes battle-shocked, if this unit contains 4+ Gretchin models, you can roll one D3:\n■ That number of Gretchin models in this unit are destroyed.\n■ This unit is no longer battle-shocked."
+              }
+            ],
+            "name": "That’ll Learn Ya (Once per battle round, per unit)",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "pa59-59fe-a9f7-e30d"
+          },
+          {
+            "name": "Support",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "id": "pa7e-b679-f83c-b845",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model can be attached to the following unit:\n■ Gretchin"
+              }
+            ]
+          }
+        ],
+        "categoryLinks": [
+          {
+            "targetId": "9cfd-1c32-585f-7d5c",
+            "id": "pa94-3eb3-48ee-894d",
+            "primary": true,
+            "name": "Character"
+          },
+          {
+            "targetId": "cf47-a0d7-7207-29dc",
+            "id": "paa6-b693-20b6-d67f",
+            "primary": false,
+            "name": "Infantry"
+          },
+          {
+            "targetId": "9731-3ceb-3d98-cfec",
+            "id": "pa4c-9e05-1abb-2ceb",
+            "primary": false,
+            "name": "Runtherd"
+          },
+          {
+            "targetId": "56cc-5f43-2403-8da0",
+            "id": "pa25-f104-9a47-791f",
+            "primary": false,
+            "name": "Faction: Orks"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Waaagh!",
+            "hidden": false,
+            "type": "rule",
+            "id": "pa30-88ef-14a7-277d",
+            "targetId": "37c-6ef9-277-9091"
+          },
+          {
+            "name": "Support",
+            "id": "pab5-059f-3e16-51a9",
+            "hidden": false,
+            "type": "rule",
+            "targetId": "3342-2180-9c5d-925f"
+          }
+        ],
+        "entryLinks": [
+          {
+            "import": true,
+            "name": "Warlord",
+            "hidden": false,
+            "type": "selectionEntry",
+            "id": "pad7-8060-c88e-86d1",
+            "targetId": "8b5-898c-f79b-5a9c",
+            "sortIndex": 2
+          },
+          {
+            "import": true,
+            "name": "Enhancements",
+            "hidden": false,
+            "type": "selectionEntryGroup",
+            "id": "paa4-36d6-b115-440d",
+            "targetId": "1dd8-39ae-cbd8-a9fa",
+            "sortIndex": 3
+          },
+          {
+            "import": true,
+            "name": "Crusade",
+            "hidden": false,
+            "id": "paef-53c5-b6e9-69a7",
+            "type": "selectionEntryGroup",
+            "targetId": "87e9-baa9-52e2-5cce",
+            "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Enhancements - Upgrades",
+            "hidden": false,
+            "type": "selectionEntryGroup",
+            "id": "pa84-0060-22c9-7bd2",
+            "targetId": "ebea-74c4-f3db-183d",
+            "sortIndex": 4
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "pa7c-bdf7-8aee-4747",
+            "type": "selectionEntryGroup",
+            "targetId": "paaa-8856-a358-91fb",
+            "sortIndex": 4
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 10
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "entryLinks": [
+              {
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "pa32-765a-857c-3717"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "pa94-c4bb-f61d-ce73"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Upgrades",
+                    "hidden": false,
+                    "id": "pa69-4223-bfaf-fa02",
+                    "targetId": "0197-b272-85e4-92bc",
+                    "type": "selectionEntryGroup"
+                  }
+                ],
+                "import": true,
+                "name": "Slugga",
+                "hidden": false,
+                "id": "pa1d-7346-7fc9-566d",
+                "type": "selectionEntry",
+                "targetId": "752e-cd9b-4721-f0b0"
+              }
+            ],
+            "selectionEntries": [
+              {
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "Melee",
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132"
+                      },
+                      {
+                        "$text": "3",
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110"
+                      },
+                      {
+                        "$text": "3+",
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6"
+                      },
+                      {
+                        "$text": "5",
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba"
+                      },
+                      {
+                        "$text": "0",
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2"
+                      },
+                      {
+                        "$text": "1",
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e"
+                      },
+                      {
+                        "$text": "-",
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e"
+                      }
+                    ],
+                    "name": "Runtherd’s Toolz",
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "hidden": false,
+                    "id": "pa3e-71c2-9d48-a0b5"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "paf7-aa98-a9fe-cf88"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "pade-6480-e457-b32c"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Weapon Upgrades",
+                    "hidden": false,
+                    "id": "pa56-7573-27e4-36ab",
+                    "targetId": "0197-b272-85e4-92bc",
+                    "type": "selectionEntryGroup"
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Runtherd’s Toolz",
+                "hidden": false,
+                "id": "pa24-b5e9-8f4b-9bdb",
+                "collective": true
+              }
+            ],
+            "name": "Wargear",
+            "id": "pa1f-97e8-4d01-5d96",
+            "hidden": false,
+            "sortIndex": 5
+          }
+        ],
+        "modifierGroups": [
+          {
+            "comment": "Crusade modifiers",
+            "modifiers": [
+              {
+                "repeats": [
+                  {
+                    "value": 1,
+                    "repeats": 1,
+                    "field": "selections",
+                    "scope": "self",
+                    "childId": "d1a5-4297-168b-11cd",
+                    "shared": true,
+                    "roundUp": false,
+                    "includeChildSelections": true
+                  }
+                ],
+                "type": "increment",
+                "value": 2,
+                "field": "pa34-b9ae-8717-61d2"
+              },
+              {
+                "repeats": [
+                  {
+                    "value": 1,
+                    "repeats": 1,
+                    "field": "selections",
+                    "scope": "self",
+                    "childId": "d1a5-4297-168b-11cd",
+                    "shared": true,
+                    "roundUp": false,
+                    "includeChildSelections": true
+                  }
+                ],
+                "type": "increment",
+                "value": 2,
+                "field": "paa5-2e70-1818-f90f"
+              },
+              {
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "self",
+                    "childId": "1511-18fe-f51e-7b9d",
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ],
+                "type": "set",
+                "value": 6,
+                "field": "pa62-e5f5-6776-57e8"
+              },
+              {
+                "conditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "atMost",
+                        "value": 5,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "forces",
+                        "scope": "roster",
+                        "childId": "cac3-71d1-ea4b-795d",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      }
+                    ],
+                    "type": "and"
+                  }
+                ],
+                "type": "append",
+                "value": "(Battle-ready)",
+                "field": "name"
+              },
+              {
+                "conditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "greaterThan",
+                        "value": 5,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atMost",
+                        "value": 15,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "and"
+                  }
+                ],
+                "type": "append",
+                "value": "(Blooded)",
+                "field": "name"
+              },
+              {
+                "conditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "greaterThan",
+                        "value": 15,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atMost",
+                        "value": 30,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "and"
+                  }
+                ],
+                "type": "append",
+                "value": "(Battle-hardened)",
+                "field": "name"
+              },
+              {
+                "conditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "greaterThan",
+                        "value": 30,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "atMost",
+                        "value": 50,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "and"
+                  }
+                ],
+                "type": "append",
+                "value": "(Heroic)",
+                "field": "name"
+              },
+              {
+                "conditions": [
+                  {
+                    "type": "greaterThan",
+                    "value": 50,
+                    "field": "selections",
+                    "scope": "self",
+                    "childId": "2dbf-4d49-5d74-85c9",
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ],
+                "type": "append",
+                "value": "(Legendary)",
+                "field": "name"
+              }
+            ],
+            "type": "and"
+          },
+          {
+            "comment": "Boarding Actions modifiers",
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "1d6e-2579-8e7f-1ed4",
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ],
+            "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "More Dakka! detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Dakka! Dakka! Dakka!",
+                "field": "annotation",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", "
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "childId": "f607-6488-0765-b901",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "More Dakka!"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "War Horde detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1",
+                "field": "893f-9000-ccf7-648e",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "496c-ddb9-3e71-e0b3",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "War Horde"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Shoota Boyz detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Assault",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "7e8e-36b1-42ef-ca3e",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Shoota Boyz"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "type": "model",
+        "import": true,
+        "name": "Runtherd",
+        "hidden": false,
+        "id": "pacf-685c-5264-b952",
+        "associations": [
+          {
+            "name": "Supporting",
+            "id": "pa44-9cd0-4bd6-562c",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Supported by",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "de8f-24f9-c543-92b7",
+                    "childName": "Gretchin",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -99303,7 +99982,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Da Gobshot Thunderbuss",
-                "hidden": false,
+                "hidden": true,
                 "id": "d1a9-2ad1-40d0-656e",
                 "modifierGroups": [
                   {
@@ -111141,7 +111820,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Targetin' Gizmos",
-                "hidden": false,
+                "hidden": true,
                 "id": "ebec-1ef7-58cd-bc60",
                 "constraints": [
                   {
@@ -111858,7 +112537,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Targetin' Gizmos",
-                "hidden": false,
+                "hidden": true,
                 "id": "paa7-d336-4795-485a",
                 "profiles": [
                   {
@@ -114533,6 +115212,14 @@
         "type": "selectionEntry",
         "id": "29e4-80d1-2f8c-75db",
         "targetId": "a856-30b7-e56d-57db"
+      },
+      {
+        "import": true,
+        "name": "Runtherd",
+        "hidden": false,
+        "type": "selectionEntry",
+        "id": "pa6b-d402-17e9-c3f8",
+        "targetId": "pacf-685c-5264-b952"
       },
       {
         "import": true,
