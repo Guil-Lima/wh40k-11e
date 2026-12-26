@@ -2076,7 +2076,26 @@
             "name": "Crusade",
             "id": "bec7-de19-e17c-d077",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -2833,6 +2852,15 @@
           },
           {
             "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
             "arg": "^-$",
             "position": 1,
             "value": "",
@@ -2849,6 +2877,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Devastating Wounds",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
           }
         ]
@@ -3193,7 +3230,26 @@
             "name": "Crusade",
             "id": "cfe6-3d3f-729d-9645",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "modifierGroups": [
@@ -25621,10 +25677,11 @@
             "type": "max",
             "value": 3,
             "field": "selections",
-            "scope": "force",
+            "scope": "roster",
             "shared": true,
             "id": "a080-e499-e8d4-1b8",
-            "includeChildSelections": true
+            "includeChildSelections": true,
+            "includeChildForces": true
           },
           {
             "type": "max",
@@ -28654,12 +28711,12 @@
               {
                 "characteristics": [
                   {
-                    "$text": "This model has the Feel No Pain 4+ ability against Mortal Wounds.",
+                    "$text": "This model has the Feel No Pain 4+ ability against mortal wounds.",
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ],
-                "name": "Unnatural Resistance",
+                "name": "Unnatural Resilience",
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "hidden": false,
@@ -32095,6 +32152,15 @@
           },
           {
             "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
             "arg": "^-$",
             "position": 1,
             "value": "",
@@ -32111,6 +32177,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Sustained Hits",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
           }
         ]

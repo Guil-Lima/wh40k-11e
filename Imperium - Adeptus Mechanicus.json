@@ -3412,7 +3412,26 @@
             "name": "Crusade",
             "id": "00b2-1c17-6fc6-31c5",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "id": "1f1e-2989-4762-cf88",
@@ -3700,6 +3719,24 @@
                           }
                         ],
                         "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "65e6-9ab1-6a2c-5410",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Luminen Autochoir"
+                          }
+                        ]
                       }
                     ]
                   },
@@ -3764,6 +3801,24 @@
                           }
                         ],
                         "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "65e6-9ab1-6a2c-5410",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Luminen Autochoir"
+                          }
+                        ]
                       }
                     ]
                   }
@@ -16562,20 +16617,6 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities"
-          },
-          {
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model can be attached to the following units:\n■ Skitarii Rangers\n■ Skitarii Vanguard"
-              }
-            ],
-            "name": "Leader",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "7379-31d1-a694-aa04"
           }
         ],
         "infoLinks": [
@@ -17154,43 +17195,6 @@
                     "type": "instanceOf",
                     "value": 1
                   },
-                  {
-                    "childId": "de59-f65c-181a-8509",
-                    "childName": "Skitarii Rangers",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "ba33-c21-bddc-ab0",
-                    "childName": "Skitarii Vanguard",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Leading",
-            "id": "98b1-a84b-4691-9be5",
-            "action": "group",
-            "childId": "unit",
-            "childName": "unit",
-            "includeChildSelections": true,
-            "label": "Leader",
-            "max": 1,
-            "min": 0,
-            "scope": "force",
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
                   {
                     "childId": "de59-f65c-181a-8509",
                     "childName": "Skitarii Rangers",
@@ -25843,6 +25847,15 @@
           },
           {
             "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
             "arg": "^-$",
             "position": 1,
             "value": "",
@@ -25859,6 +25872,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Lethal Hits",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
           }
         ],
@@ -31954,7 +31976,26 @@
             "name": "Crusade",
             "id": "9f29-b770-5aa5-7375",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "upgrade",
@@ -36551,6 +36592,13 @@
                     "field": "893f-9000-ccf7-648e",
                     "affects": "self.entries.recursive.profiles.Melee Weapons",
                     "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons"
                   }
                 ],
                 "conditions": [
@@ -38940,6 +38988,13 @@
           },
           {
             "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "affects": "self.entries.profiles.Melee Weapons"
+          },
+          {
+            "type": "replace",
             "field": "893f-9000-ccf7-648e",
             "join": ", ",
             "affects": "self.entries.profiles.Melee Weapons",
@@ -39510,6 +39565,13 @@
             "value": "Ignores Cover",
             "field": "893f-9000-ccf7-648e",
             "join": ", ",
+            "affects": "self.entries.profiles.Ranged Weapons"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
             "affects": "self.entries.profiles.Ranged Weapons"
           },
           {
@@ -40178,7 +40240,26 @@
             "name": "Crusade",
             "id": "7485-e00d-b604-98e4",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "id": "7135-8430-eb02-ded4",
@@ -51034,6 +51115,14 @@
                         "scope": "root-entry",
                         "affects": "self.entries.recursive.profiles.Melee Weapons",
                         "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "root-entry",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons"
                       }
                     ],
                     "conditions": [
@@ -55210,114 +55299,6 @@
           {
             "rules": [
               {
-                "description": "At the start of the first battle round, select one of the following Benedictions of the Omnissiah to be active for **^^Cult Mechanicus^^** units from your army until the end of the battle:\n\nPanegyric Procession:\n\nEach time a **^^Cult Mechanicus^^** model from your army makes a ranged attack that targets a unit within half range, improve the Armour Penetration characteristic of that attack by 1.\n\nCitation in Savagery:\n\nEach time a **^^Cult Mechanicus^^** unit from your army is selected to fight, if that unit made a Charge move this turn, until the end of the phase, add 1 to the Strength and Attacks characteristics of melee weapons equipped by models in that unit.",
-                "name": "Benedictions Of The Omnissiah",
-                "hidden": false,
-                "id": "650a-c3b2-3606-f927"
-              }
-            ],
-            "type": "upgrade",
-            "import": true,
-            "name": "Data-psalm Conclave",
-            "hidden": false,
-            "id": "e282-2b49-bd6a-679c",
-            "costs": [
-              {
-                "name": "pts",
-                "typeId": "51b2-306e-1021-d207",
-                "value": 0
-              },
-              {
-                "name": "Crusade Points",
-                "typeId": "b03b-c239-15a5-da55",
-                "value": 0
-              },
-              {
-                "name": "Crusade: Battle Honours",
-                "typeId": "75bb-ded1-c86d-bdf0",
-                "value": 0
-              },
-              {
-                "name": "Crusade: Experience",
-                "typeId": "a623-fe74-1d33-cddf",
-                "value": 0
-              },
-              {
-                "name": "Crusade: Weapon Modifications",
-                "typeId": "716d-91b7-d55a-1022",
-                "value": 0
-              },
-              {
-                "name": "Blackstone Fragments",
-                "typeId": "ac6b-ced3-9b5e-9a6e",
-                "value": 0
-              },
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 2
-              },
-              {
-                "name": "Enhancements",
-                "typeId": "f759-1bc4-cb3a-f0d2",
-                "value": 0
-              }
-            ],
-            "constraints": [
-              {
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "id": "9abf-4d7e-afb7-70ef",
-                "includeChildSelections": false
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Data-psalm",
-                "hidden": false,
-                "id": "1945-0a39-40a1-e996",
-                "targetId": "c753-eb3a-0308-ef3e",
-                "primary": false
-              },
-              {
-                "name": "Disruption",
-                "hidden": false,
-                "id": "571c-77b8-b397-a7d9",
-                "targetId": "ecf8-cf72-7d5b-1b5b",
-                "primary": false
-              }
-            ],
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "65e6-9ab1-6a2c-5410",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "rules": [
-              {
                 "description": "Add 2\" to the Move characteristic of models in ^^**Legio Cybernetica**^^ units from your army. In addition, unless that unit is Battle‑shocked, add 1 to the Objective Control characteristic of models in that unit.",
                 "name": "Cyber Psalm-Programming",
                 "hidden": false,
@@ -55731,13 +55712,230 @@
                 "primary": false
               }
             ]
-          },
+          }
+        ],
+        "name": "Detachments",
+        "hidden": false,
+        "id": "6972-dcc-e567-d509",
+        "defaultSelectionEntryId": "none",
+        "selectionEntryGroups": [
           {
-            "type": "upgrade",
-            "import": true,
-            "name": "Luminen Auto-choir",
+            "name": "Data-psalm Detachments",
             "hidden": false,
-            "id": "65e6-9ab1-6a2c-5410",
+            "collective": false,
+            "import": true,
+            "id": "ff79-4136-86bf-0918",
+            "selectionEntries": [
+              {
+                "rules": [
+                  {
+                    "description": "At the start of the first battle round, select one of the following Benedictions of the Omnissiah to be active for **^^Cult Mechanicus^^** units from your army until the end of the battle:\n\nPanegyric Procession:\n\nEach time a **^^Cult Mechanicus^^** model from your army makes a ranged attack that targets a unit within half range, improve the Armour Penetration characteristic of that attack by 1.\n\nCitation in Savagery:\n\nEach time a **^^Cult Mechanicus^^** unit from your army is selected to fight, if that unit made a Charge move this turn, until the end of the phase, add 1 to the Strength and Attacks characteristics of melee weapons equipped by models in that unit.",
+                    "name": "Benedictions Of The Omnissiah",
+                    "hidden": false,
+                    "id": "650a-c3b2-3606-f927"
+                  }
+                ],
+                "type": "upgrade",
+                "import": true,
+                "name": "Data-psalm Conclave",
+                "hidden": false,
+                "id": "e282-2b49-bd6a-679c",
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade Points",
+                    "typeId": "b03b-c239-15a5-da55",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Battle Honours",
+                    "typeId": "75bb-ded1-c86d-bdf0",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Experience",
+                    "typeId": "a623-fe74-1d33-cddf",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Weapon Modifications",
+                    "typeId": "716d-91b7-d55a-1022",
+                    "value": 0
+                  },
+                  {
+                    "name": "Blackstone Fragments",
+                    "typeId": "ac6b-ced3-9b5e-9a6e",
+                    "value": 0
+                  },
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 2
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 0
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "9abf-4d7e-afb7-70ef",
+                    "includeChildSelections": false
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Data-psalm",
+                    "hidden": false,
+                    "id": "1945-0a39-40a1-e996",
+                    "targetId": "c753-eb3a-0308-ef3e",
+                    "primary": false
+                  },
+                  {
+                    "name": "Disruption",
+                    "hidden": false,
+                    "id": "571c-77b8-b397-a7d9",
+                    "targetId": "ecf8-cf72-7d5b-1b5b",
+                    "primary": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "65e6-9ab1-6a2c-5410",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Luminen Auto-choir",
+                "hidden": false,
+                "id": "65e6-9ab1-6a2c-5410",
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "55f8-4d4d-5a26-5a8d",
+                    "includeChildSelections": false
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Cyber-static Canticles",
+                    "id": "91a7-62dc-3c81-cebb",
+                    "hidden": false,
+                    "description": "- Friendly CORPUSCARII units’ ranged attacks have [LETHAL HITS]. \n- When a friendly FULGURITE unit has fought, that unit heals D3 wounds. \nThis detachment has the DATA-PSALM tag and cannot be taken with another DATA-PSALM detachment."
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade Points",
+                    "typeId": "b03b-c239-15a5-da55",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Battle Honours",
+                    "typeId": "75bb-ded1-c86d-bdf0",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Experience",
+                    "typeId": "a623-fe74-1d33-cddf",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Weapon Modifications",
+                    "typeId": "716d-91b7-d55a-1022",
+                    "value": 0
+                  },
+                  {
+                    "name": "Blackstone Fragments",
+                    "typeId": "ac6b-ced3-9b5e-9a6e",
+                    "value": 0
+                  },
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 1
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 0
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Disruption",
+                    "hidden": false,
+                    "id": "0dbe-0223-86a4-bd18",
+                    "targetId": "ecf8-cf72-7d5b-1b5b",
+                    "primary": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "unique-detachment",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "e282-2b49-bd6a-679c",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "constraints": [
               {
                 "type": "max",
@@ -55745,99 +55943,11 @@
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
-                "id": "55f8-4d4d-5a26-5a8d",
-                "includeChildSelections": false
-              }
-            ],
-            "rules": [
-              {
-                "name": "Cyber-static Canticles",
-                "id": "91a7-62dc-3c81-cebb",
-                "hidden": false,
-                "description": "- Friendly CORPUSCARII units’ ranged attacks have [LETHAL HITS]. \n- When a friendly FULGURITE unit has fought, that unit heals D3 wounds. \nThis detachment has the DATA-PSALM tag and cannot be taken with another DATA-PSALM detachment."
-              }
-            ],
-            "costs": [
-              {
-                "name": "pts",
-                "typeId": "51b2-306e-1021-d207",
-                "value": 0
-              },
-              {
-                "name": "Crusade Points",
-                "typeId": "b03b-c239-15a5-da55",
-                "value": 0
-              },
-              {
-                "name": "Crusade: Battle Honours",
-                "typeId": "75bb-ded1-c86d-bdf0",
-                "value": 0
-              },
-              {
-                "name": "Crusade: Experience",
-                "typeId": "a623-fe74-1d33-cddf",
-                "value": 0
-              },
-              {
-                "name": "Crusade: Weapon Modifications",
-                "typeId": "716d-91b7-d55a-1022",
-                "value": 0
-              },
-              {
-                "name": "Blackstone Fragments",
-                "typeId": "ac6b-ced3-9b5e-9a6e",
-                "value": 0
-              },
-              {
-                "name": "Detachment Points",
-                "typeId": "82ae-1066-5107-6ae0",
-                "value": 1
-              },
-              {
-                "name": "Enhancements",
-                "typeId": "f759-1bc4-cb3a-f0d2",
-                "value": 0
-              }
-            ],
-            "categoryLinks": [
-              {
-                "name": "Disruption",
-                "hidden": false,
-                "id": "0dbe-0223-86a4-bd18",
-                "targetId": "ecf8-cf72-7d5b-1b5b",
-                "primary": false
-              }
-            ],
-            "modifiers": [
-              {
-                "type": "set",
-                "value": true,
-                "field": "hidden",
-                "comment": "unique-detachment",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "e282-2b49-bd6a-679c",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
+                "id": "5096-ad9b-585e-f3ae"
               }
             ]
           }
-        ],
-        "name": "Detachments",
-        "hidden": false,
-        "id": "6972-dcc-e567-d509",
-        "defaultSelectionEntryId": "none"
+        ]
       },
       {
         "name": "Upgrades",

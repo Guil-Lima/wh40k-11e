@@ -5575,7 +5575,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 160,
+            "value": 150,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -8528,6 +8528,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Lethal Hits",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
           }
         ]
@@ -19975,6 +19984,15 @@
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Devastating Wounds",
             "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect"
           }
         ]
       },
@@ -25704,6 +25722,15 @@
             "affects": "group.entries.recursive.profiles.Ranged Weapons",
             "skipIfPresent": "Lethal Hits",
             "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
           }
         ]
       },
@@ -29092,6 +29119,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Ranged Weapons",
             "skipIfPresent": "Lethal Hits",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
             "comment": "leader-effect"
           }
         ],
@@ -40480,6 +40516,14 @@
                     "affects": "self.entries.recursive.profiles.Ranged Weapons",
                     "scope": "root-entry",
                     "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons"
                   }
                 ],
                 "type": "and"
@@ -41801,6 +41845,14 @@
                         "scope": "model",
                         "affects": "self.entries.4546-4a0c-b3be-e84c.profiles.Ranged Weapons",
                         "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model",
+                        "affects": "self.entries.4546-4a0c-b3be-e84c.profiles.Ranged Weapons"
                       }
                     ],
                     "type": "and"
@@ -42417,6 +42469,14 @@
                     "affects": "profiles.Ranged Weapons"
                   },
                   {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "upgrade",
+                    "affects": "profiles.Ranged Weapons"
+                  },
+                  {
                     "type": "append",
                     "value": "Sword of the Void's Eye",
                     "field": "annotation",
@@ -42429,6 +42489,14 @@
                     "value": "Lethal Hits",
                     "field": "893f-9000-ccf7-648e",
                     "join": ", ",
+                    "scope": "upgrade",
+                    "affects": "profiles.Melee Weapons"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
                     "scope": "upgrade",
                     "affects": "profiles.Melee Weapons"
                   }
@@ -42573,6 +42641,14 @@
                     "value": "Anti-Character 4+, Devastating Wounds",
                     "field": "7f1b-8591-2fcf-d01c",
                     "join": ", ",
+                    "scope": "upgrade",
+                    "affects": "profiles.Ranged Weapons"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
                     "scope": "upgrade",
                     "affects": "profiles.Ranged Weapons"
                   }

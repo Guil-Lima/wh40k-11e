@@ -1328,6 +1328,14 @@
                     "join": ", "
                   },
                   {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "parent",
+                    "affects": "self.entries.profiles.Ranged Weapons"
+                  },
+                  {
                     "type": "set",
                     "value": true,
                     "field": "hidden",
@@ -25950,6 +25958,14 @@
                 "join": ", "
               },
               {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "parent",
+                "affects": "self.entries.profiles.Ranged Weapons"
+              },
+              {
                 "conditions": [
                   {
                     "type": "instanceOf",
@@ -26656,6 +26672,14 @@
                 "scope": "parent",
                 "affects": "self.entries.profiles.Ranged Weapons",
                 "join": ", "
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "parent",
+                "affects": "self.entries.profiles.Ranged Weapons"
               }
             ],
             "profiles": [
@@ -27484,6 +27508,14 @@
                 "scope": "parent",
                 "affects": "self.entries.recursive.profiles.Ranged Weapons",
                 "join": ", "
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "parent",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
               },
               {
                 "conditions": [
@@ -30827,6 +30859,14 @@
                         "scope": "model-or-unit",
                         "affects": "self.entries.recursive.profiles.Ranged Weapons",
                         "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model-or-unit",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons"
                       }
                     ],
                     "type": "and"
@@ -31558,6 +31598,14 @@
                         "scope": "model-or-unit",
                         "affects": "self.entries.recursive.profiles.Ranged Weapons",
                         "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model-or-unit",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons"
                       }
                     ],
                     "type": "and"
@@ -33284,6 +33332,44 @@
                     "scope": "root-entry",
                     "affects": "self.entries.recursive.profiles.Ranged Weapons",
                     "skipIfPresent": "Ignores Cover",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "^-$",
+                    "position": 1,
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "append",
+                    "value": "Ignores Cover",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "join": ", ",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Ranged Weapons",
+                    "skipIfPresent": "Ignores Cover",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "group.entries.recursive.profiles.Ranged Weapons",
                     "comment": "upgrade-effect"
                   }
                 ]

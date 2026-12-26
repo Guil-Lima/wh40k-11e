@@ -258,20 +258,6 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "da55-1594-5d76-2ada"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "This model can embark within friendly Adeptus Astartes Transport models that can transport Terminator models. When doing, it takes up the space of 4 Infantry models",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Embarking within Transports",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "f707-93b3-60bb-5d7a"
           }
         ],
         "infoLinks": [
@@ -419,7 +405,26 @@
             "name": "Crusade",
             "id": "fac6-f986-fd28-0714",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -446,6 +451,15 @@
                   {
                     "childId": "ae9a-10e3-8091-20",
                     "childName": "Terminator Assault Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "80ad-6e62-65e3-e667",
+                    "childName": "Terminator Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -830,7 +844,26 @@
             "name": "Crusade",
             "id": "2426-ee6f-3f86-fc9f",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -862,6 +895,37 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
                   }
                 ]
               }
@@ -1473,7 +1537,26 @@
             "name": "Crusade",
             "id": "f0ec-2699-cbd1-45a5",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -1516,15 +1599,6 @@
                     "value": 1
                   },
                   {
-                    "childId": "8da0-4570-c3c-819f",
-                    "childName": "Intercessor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "fa8f-f5a2-993-bdbb",
                     "childName": "Blood Claws",
                     "field": "selections",
@@ -1543,7 +1617,25 @@
                     "value": 1
                   },
                   {
+                    "childId": "8da0-4570-c3c-819f",
+                    "childName": "Intercessor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "d4ef-1ddc-1ed5-5156",
+                    "childName": "Wolf Guard Headtakers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0f93-6850-8f14-a351",
                     "childName": "Wolf Guard Headtakers",
                     "field": "selections",
                     "scope": "self",
@@ -1575,6 +1667,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Ranged Weapons",
             "skipIfPresent": "Assault",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
             "comment": "leader-effect"
           }
         ]
@@ -2199,7 +2300,26 @@
             "name": "Crusade",
             "id": "3854-940a-d9fc-c65d",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -2592,7 +2712,26 @@
             "name": "Crusade",
             "id": "eb79-a95e-c907-c50a",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -2619,6 +2758,15 @@
                   {
                     "childId": "ae9a-10e3-8091-20",
                     "childName": "Terminator Assault Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "80ad-6e62-65e3-e667",
+                    "childName": "Terminator Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -3084,7 +3232,26 @@
             "name": "Crusade",
             "id": "3001-3dc0-afee-76b2",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -3127,15 +3294,6 @@
                     "value": 1
                   },
                   {
-                    "childId": "8da0-4570-c3c-819f",
-                    "childName": "Intercessor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "fa8f-f5a2-993-bdbb",
                     "childName": "Blood Claws",
                     "field": "selections",
@@ -3154,7 +3312,25 @@
                     "value": 1
                   },
                   {
+                    "childId": "8da0-4570-c3c-819f",
+                    "childName": "Intercessor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "d4ef-1ddc-1ed5-5156",
+                    "childName": "Wolf Guard Headtakers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0f93-6850-8f14-a351",
                     "childName": "Wolf Guard Headtakers",
                     "field": "selections",
                     "scope": "self",
@@ -3532,7 +3708,26 @@
             "name": "Crusade",
             "id": "c373-6e97-d5e5-c3a8",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -3567,6 +3762,15 @@
                   },
                   {
                     "childId": "d4ef-1ddc-1ed5-5156",
+                    "childName": "Wolf Guard Headtakers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0f93-6850-8f14-a351",
                     "childName": "Wolf Guard Headtakers",
                     "field": "selections",
                     "scope": "self",
@@ -3916,7 +4120,26 @@
             "name": "Crusade",
             "id": "118b-a7c3-26ba-86a4",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -4371,7 +4594,26 @@
             "name": "Crusade",
             "id": "a8e2-603c-536b-112f",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -4403,6 +4645,37 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
                   }
                 ]
               }
@@ -4889,6 +5162,15 @@
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Sustained Hits",
             "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect"
           }
         ],
         "selectionEntryGroups": [
@@ -4906,7 +5188,26 @@
             "name": "Crusade",
             "id": "0741-c96e-8993-f62e",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -4947,6 +5248,37 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
                   }
                 ]
               }
@@ -6146,6 +6478,64 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "replace",
+            "arg": "^-$",
+            "position": 1,
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "append",
+            "value": "Lethal Hits: non-Monster/Vehicle",
+            "field": "7f1b-8591-2fcf-d01c",
+            "join": ", ",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "skipIfPresent": "Lethal Hits: non-Monster/Vehicle",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "^-$",
+            "position": 1,
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "append",
+            "value": "Lethal Hits: non-Monster/Vehicle",
+            "field": "893f-9000-ccf7-648e",
+            "join": ", ",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "skipIfPresent": "Lethal Hits: non-Monster/Vehicle",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect"
           }
         ],
         "type": "model",
@@ -7495,6 +7885,35 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -8636,6 +9055,35 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -8656,6 +9104,64 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "replace",
+            "arg": "^-$",
+            "position": 1,
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "append",
+            "value": "Lethal Hits: non-Monster/Vehicle",
+            "field": "7f1b-8591-2fcf-d01c",
+            "join": ", ",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "skipIfPresent": "Lethal Hits: non-Monster/Vehicle",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "^-$",
+            "position": 1,
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "append",
+            "value": "Lethal Hits: non-Monster/Vehicle",
+            "field": "893f-9000-ccf7-648e",
+            "join": ", ",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "skipIfPresent": "Lethal Hits: non-Monster/Vehicle",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect"
           }
         ],
         "type": "model",
@@ -9366,7 +9872,7 @@
                   },
                   {
                     "type": "min",
-                    "value": 8,
+                    "value": 9,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -12907,7 +13413,26 @@
             "name": "Crusade",
             "id": "ed9b-c9bd-6e6d-3fe4",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -16929,6 +17454,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "f53e-bc00-503d-9c77",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "constraints": [
@@ -17624,7 +18157,26 @@
             "name": "Crusade",
             "id": "444c-fb2b-e395-5228",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -18585,6 +19137,35 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -19123,6 +19704,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "a526-389f-1936-c52e",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "constraints": [
@@ -23126,6 +23715,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "3bdf-3225-ee7c-1d8d",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "selectionEntryGroups": [
@@ -24407,6 +25004,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "0de9-6e92-6a01-e110",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "constraints": [
@@ -29079,15 +29684,6 @@
                     "value": 1
                   },
                   {
-                    "childId": "8da0-4570-c3c-819f",
-                    "childName": "Intercessor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "fa8f-f5a2-993-bdbb",
                     "childName": "Blood Claws",
                     "field": "selections",
@@ -29106,7 +29702,25 @@
                     "value": 1
                   },
                   {
+                    "childId": "8da0-4570-c3c-819f",
+                    "childName": "Intercessor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "d4ef-1ddc-1ed5-5156",
+                    "childName": "Wolf Guard Headtakers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0f93-6850-8f14-a351",
                     "childName": "Wolf Guard Headtakers",
                     "field": "selections",
                     "scope": "self",
@@ -29300,6 +29914,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "c157-0af6-a8bd-8b7e",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "constraints": [
@@ -32402,6 +33024,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "57c1-3556-a414-f7b6",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "constraints": [
@@ -33804,6 +34434,35 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -34451,15 +35110,6 @@
                     "value": 1
                   },
                   {
-                    "childId": "8da0-4570-c3c-819f",
-                    "childName": "Intercessor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "fa8f-f5a2-993-bdbb",
                     "childName": "Blood Claws",
                     "field": "selections",
@@ -34478,7 +35128,25 @@
                     "value": 1
                   },
                   {
+                    "childId": "8da0-4570-c3c-819f",
+                    "childName": "Intercessor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "d4ef-1ddc-1ed5-5156",
+                    "childName": "Wolf Guard Headtakers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0f93-6850-8f14-a351",
                     "childName": "Wolf Guard Headtakers",
                     "field": "selections",
                     "scope": "self",
@@ -34489,6 +35157,37 @@
                 ]
               }
             ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "replace",
+            "arg": "^-$",
+            "position": 1,
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "append",
+            "value": "Lance",
+            "field": "893f-9000-ccf7-648e",
+            "join": ", ",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "skipIfPresent": "Lance",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect"
           }
         ]
       },
@@ -34885,6 +35584,15 @@
                     "id": "5e9b-2699-d830-d333",
                     "type": "selectionEntry",
                     "targetId": "25c2-104f-fa0c-809e"
+                  },
+                  {
+                    "id": "833e-ba0f-ab35-8c46",
+                    "name": "Plasma pistol",
+                    "hidden": false,
+                    "collective": false,
+                    "import": true,
+                    "targetId": "25c2-104f-fa0c-809e",
+                    "type": "selectionEntry"
                   }
                 ],
                 "selectionEntries": [
@@ -34919,191 +35627,6 @@
                         "affects": "profiles.Unit"
                       }
                     ]
-                  },
-                  {
-                    "profiles": [
-                      {
-                        "characteristics": [
-                          {
-                            "$text": "24\"",
-                            "name": "Range",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "$text": "2",
-                            "name": "A",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "$text": "3+",
-                            "name": "BS",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "$text": "4",
-                            "name": "S",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "$text": "0",
-                            "name": "AP",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "$text": "2",
-                            "name": "D",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "$text": "-",
-                            "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ],
-                        "name": "Master-crafted Bolt Carbine",
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "hidden": false,
-                        "id": "0168-4aea-e80c-4cdb"
-                      }
-                    ],
-                    "selectionEntryGroups": [
-                      {
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "7e4d-f8d5-2197-15af",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          },
-                          {
-                            "import": true,
-                            "name": "Crusade Relic Upgrades",
-                            "hidden": false,
-                            "id": "6569-5a09-f99c-1c4a",
-                            "type": "selectionEntryGroup",
-                            "targetId": "b678-4a99-210e-931f"
-                          }
-                        ],
-                        "name": "Weapon Upgrades",
-                        "id": "b0e0-c42a-9d6b-f110",
-                        "hidden": false,
-                        "flatten": true
-                      }
-                    ],
-                    "categoryLinks": [
-                      {
-                        "name": "Ranged Weapon",
-                        "hidden": false,
-                        "id": "ced2-a1a9-68f2-ad6f",
-                        "targetId": "eeda-8544-a2f3-3fab",
-                        "primary": false
-                      }
-                    ],
-                    "type": "upgrade",
-                    "import": true,
-                    "name": "Master-crafted Bolt Carbine",
-                    "hidden": false,
-                    "id": "7a58-0188-2841-79c8"
-                  },
-                  {
-                    "profiles": [
-                      {
-                        "characteristics": [
-                          {
-                            "$text": "18\"",
-                            "name": "Range",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "$text": "1",
-                            "name": "A",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "$text": "3+",
-                            "name": "BS",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "$text": "4",
-                            "name": "S",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "$text": "-1",
-                            "name": "AP",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "$text": "2",
-                            "name": "D",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "$text": "Pistol",
-                            "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ],
-                        "name": "Master-crafted Heavy Bolt Pistol",
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "hidden": false,
-                        "id": "379b-c8ef-3fce-548c"
-                      }
-                    ],
-                    "infoLinks": [
-                      {
-                        "name": "Pistol",
-                        "id": "cad2-6cf7-4a16-79e6",
-                        "hidden": false,
-                        "type": "rule",
-                        "targetId": "8bf7-8812-923d-29e4"
-                      }
-                    ],
-                    "selectionEntryGroups": [
-                      {
-                        "entryLinks": [
-                          {
-                            "import": true,
-                            "name": "Weapon Modifications",
-                            "hidden": false,
-                            "id": "2564-f4d1-7193-cad2",
-                            "type": "selectionEntryGroup",
-                            "targetId": "f9da-852a-d7f0-92e9"
-                          },
-                          {
-                            "import": true,
-                            "name": "Crusade Relic Upgrades",
-                            "hidden": false,
-                            "id": "5384-bfa9-3038-068a",
-                            "type": "selectionEntryGroup",
-                            "targetId": "b678-4a99-210e-931f"
-                          }
-                        ],
-                        "name": "Weapon Upgrades",
-                        "id": "3cdf-640c-d278-1af4",
-                        "hidden": false,
-                        "flatten": true
-                      }
-                    ],
-                    "categoryLinks": [
-                      {
-                        "name": "Ranged Weapon",
-                        "hidden": false,
-                        "id": "904e-ea77-ef1e-0e21",
-                        "targetId": "eeda-8544-a2f3-3fab",
-                        "primary": false
-                      }
-                    ],
-                    "type": "upgrade",
-                    "import": true,
-                    "name": "Master-crafted Heavy Bolt Pistol",
-                    "hidden": false,
-                    "id": "2204-956f-ac70-ad68"
                   }
                 ],
                 "constraints": [
@@ -35126,10 +35649,10 @@
                     "includeChildSelections": false
                   }
                 ],
-                "name": "Replace Storm Shield",
+                "name": "Pistol or Storm Shield",
                 "id": "104d-380c-4727-d3be",
                 "hidden": false,
-                "defaultSelectionEntryId": "a2bb-d1e4-4d17-0955"
+                "defaultSelectionEntryId": "833e-ba0f-ab35-8c46"
               }
             ],
             "name": "Wargear",
@@ -35493,15 +36016,6 @@
                     "value": 1
                   },
                   {
-                    "childId": "8da0-4570-c3c-819f",
-                    "childName": "Intercessor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "fa8f-f5a2-993-bdbb",
                     "childName": "Blood Claws",
                     "field": "selections",
@@ -35520,7 +36034,25 @@
                     "value": 1
                   },
                   {
+                    "childId": "8da0-4570-c3c-819f",
+                    "childName": "Intercessor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "d4ef-1ddc-1ed5-5156",
+                    "childName": "Wolf Guard Headtakers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0f93-6850-8f14-a351",
                     "childName": "Wolf Guard Headtakers",
                     "field": "selections",
                     "scope": "self",
@@ -35556,6 +36088,15 @@
           },
           {
             "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
             "arg": "^-$",
             "position": 1,
             "value": "",
@@ -35572,6 +36113,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Sustained Hits",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
           }
         ]
@@ -35850,6 +36400,23 @@
         "modifiers": [
           {
             "type": "set",
+            "value": 115,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "d4ef-1ddc-1ed5-5156",
+                "childId": "2097-c650-2684-5972",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
             "value": 170,
             "field": "51b2-306e-1021-d207",
             "conditions": [
@@ -35858,7 +36425,7 @@
                 "value": 4,
                 "field": "selections",
                 "scope": "d4ef-1ddc-1ed5-5156",
-                "childId": "model",
+                "childId": "c135-aa4c-6d86-2e05",
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
@@ -37109,6 +37676,23 @@
         "modifiers": [
           {
             "type": "set",
+            "value": 115,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "0f93-6850-8f14-a351",
+                "childId": "2097-c650-2684-5972",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ]
+          },
+          {
+            "type": "set",
             "value": 170,
             "field": "51b2-306e-1021-d207",
             "conditions": [
@@ -37117,7 +37701,7 @@
                 "value": 4,
                 "field": "selections",
                 "scope": "0f93-6850-8f14-a351",
-                "childId": "model",
+                "childId": "c135-aa4c-6d86-2e05",
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true

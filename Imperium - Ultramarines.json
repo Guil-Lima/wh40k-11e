@@ -75,7 +75,7 @@
       },
       {
         "import": true,
-        "name": "Uriel Ventris",
+        "name": "Uriel Ventris [Legends]",
         "hidden": false,
         "type": "selectionEntry",
         "id": "22c4-3e9d-987f-d338",
@@ -99,7 +99,7 @@
       },
       {
         "import": true,
-        "name": "Marneus Calgar in Armour of Antilochus",
+        "name": "Marneus Calgar",
         "hidden": false,
         "id": "984d-c25b-86dd-9970",
         "type": "selectionEntry",
@@ -1514,7 +1514,26 @@
             "name": "Crusade",
             "id": "56f9-1638-97d0-2b1f",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "comment": "HIDDEN UNTIL LEGENDS",
@@ -1608,6 +1627,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Ranged Weapons",
             "skipIfPresent": "Assault",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
             "comment": "leader-effect"
           }
         ]
@@ -2016,6 +2044,15 @@
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Devastating Wounds",
             "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect"
           }
         ],
         "selectionEntryGroups": [
@@ -2033,7 +2070,26 @@
             "name": "Crusade",
             "id": "9b18-ba4d-f768-8975",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -2617,7 +2673,26 @@
             "name": "Crusade",
             "id": "0eda-748b-3605-2016",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -2680,6 +2755,15 @@
                   {
                     "childId": "8da0-4570-c3c-819f",
                     "childName": "Intercessor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a499-86fa-4d0c-b06d",
+                    "childName": "Sternguard Veteran Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -3345,7 +3429,26 @@
             "name": "Crusade",
             "id": "9289-467a-1003-4b1b",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "comment": "HIDDEN UNTIL LEGENDS",
@@ -3452,6 +3555,15 @@
                     "value": 1
                   },
                   {
+                    "childId": "a499-86fa-4d0c-b06d",
+                    "childName": "Sternguard Veteran Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "907f-11-c4d1-ec21",
                     "childName": "Sternguard Veteran Squad",
                     "field": "selections",
@@ -3463,6 +3575,15 @@
                   {
                     "childId": "ae9a-10e3-8091-20",
                     "childName": "Terminator Assault Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "80ad-6e62-65e3-e667",
+                    "childName": "Terminator Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -4013,7 +4134,26 @@
             "name": "Crusade",
             "id": "b210-5af3-95ef-485a",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -4320,7 +4460,26 @@
             "name": "Crusade",
             "id": "381d-7ca5-6271-a41f",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -4756,7 +4915,26 @@
             "name": "Crusade",
             "id": "8b5b-eff2-8924-3a7e",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -6285,12 +6463,31 @@
             "name": "Crusade",
             "id": "4638-4ebf-9668-96df",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
         "import": true,
-        "name": "Uriel Ventris",
+        "name": "Uriel Ventris [Legends]",
         "hidden": false,
         "id": "169a-7229-ea50-1c4f",
         "associations": [
@@ -6366,6 +6563,25 @@
                 ]
               }
             ]
+          }
+        ],
+        "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "lessThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
           }
         ]
       },
@@ -7704,7 +7920,26 @@
             "name": "Crusade",
             "id": "f87c-a34e-3d63-9e3e",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -7810,6 +8045,15 @@
           },
           {
             "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
             "arg": "^-$",
             "position": 1,
             "value": "",
@@ -7826,6 +8070,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Sustained Hits",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
           }
         ]
@@ -7870,7 +8123,7 @@
                 "$text": "4+"
               }
             ],
-            "name": "Marneus Calgar in Armour of Antilochus",
+            "name": "Marneus Calgar",
             "typeId": "c547-1836-d8a-ff4f",
             "typeName": "Unit",
             "hidden": false,
@@ -8289,12 +8542,31 @@
             "name": "Crusade",
             "id": "e867-5152-7bbe-2544",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
         "import": true,
-        "name": "Marneus Calgar in Armour of Antilochus",
+        "name": "Marneus Calgar",
         "hidden": false,
         "id": "a136-76f7-34d1-8035",
         "associations": [
@@ -8518,20 +8790,6 @@
           {
             "characteristics": [
               {
-                "$text": "This model can be attached to the following units:\n■ Victrix Honour Guard",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Support",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "fb0b-5ebf-5e2f-1a84"
-          },
-          {
-            "characteristics": [
-              {
                 "$text": "6\"",
                 "name": "M",
                 "typeId": "e703-ecb6-5ce7-aec1"
@@ -8653,13 +8911,6 @@
             "targetId": "3b76-4053-ece9-6e7d"
           },
           {
-            "name": "Support",
-            "hidden": false,
-            "type": "rule",
-            "id": "df07-be2c-a9e7-f610",
-            "targetId": "3342-2180-9c5d-925f"
-          },
-          {
             "name": "Transhuman Strategist",
             "hidden": false,
             "type": "rule",
@@ -8682,7 +8933,26 @@
             "name": "Crusade",
             "id": "b2d5-e2a2-1d9d-1158",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -9652,6 +9922,23 @@
                 "type": "set",
                 "value": true,
                 "field": "hidden"
+              },
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
               }
             ],
             "name": "Crusade",
@@ -10143,7 +10430,26 @@
             "name": "Crusade",
             "id": "fb76-3870-d79c-7792",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -10651,6 +10957,15 @@
                     "value": 1
                   },
                   {
+                    "childId": "a499-86fa-4d0c-b06d",
+                    "childName": "Sternguard Veteran Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "907f-11-c4d1-ec21",
                     "childName": "Sternguard Veteran Squad",
                     "field": "selections",
@@ -10692,6 +11007,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Sustained Hits",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
           }
         ]
@@ -11808,7 +12132,26 @@
             "name": "Crusade",
             "id": "2b9d-0ee0-0263-3ef0",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -11870,6 +12213,15 @@
                     "value": 1
                   },
                   {
+                    "childId": "a499-86fa-4d0c-b06d",
+                    "childName": "Sternguard Veteran Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "907f-11-c4d1-ec21",
                     "childName": "Sternguard Veteran Squad",
                     "field": "selections",
@@ -11899,6 +12251,13 @@
             "type": "rule",
             "id": "576d-6452-7b7e-505c",
             "targetId": "3b76-4053-ece9-6e7d"
+          },
+          {
+            "name": "Support",
+            "hidden": false,
+            "type": "rule",
+            "id": "7533-32c0-19f3-eeac",
+            "targetId": "3342-2180-9c5d-925f"
           }
         ]
       },
@@ -12476,7 +12835,26 @@
             "name": "Crusade",
             "id": "7ea9-d5eb-f011-6aa5",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -12519,6 +12897,15 @@
                     "value": 1
                   },
                   {
+                    "childId": "a499-86fa-4d0c-b06d",
+                    "childName": "Sternguard Veteran Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "907f-11-c4d1-ec21",
                     "childName": "Sternguard Veteran Squad",
                     "field": "selections",
@@ -12528,8 +12915,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "f1b9-b2e8-4ccf-d6cb",
-                    "childName": "Vanguard Veteran Squad [Legends]",
+                    "childId": "9b89-f132-4fef-8e51",
+                    "childName": "Victrix Honour Guard",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -12537,8 +12924,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "9b89-f132-4fef-8e51",
-                    "childName": "Victrix Honour Guard",
+                    "childId": "f1b9-b2e8-4ccf-d6cb",
+                    "childName": "Vanguard Veteran Squad [Legends]",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,

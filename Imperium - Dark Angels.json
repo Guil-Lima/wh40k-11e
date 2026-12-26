@@ -613,6 +613,13 @@
             "type": "rule",
             "id": "cba4-93d9-6b99-8f49",
             "targetId": "3aa3-2b6b-e541-ed1c"
+          },
+          {
+            "name": "Leader",
+            "hidden": false,
+            "type": "rule",
+            "id": "bac1-5c0b-b619-f1f3",
+            "targetId": "b4dd-3e1f-41cb-218f"
           }
         ],
         "selectionEntryGroups": [
@@ -630,7 +637,26 @@
             "name": "Crusade",
             "id": "648d-f337-cb0b-cba2",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -701,6 +727,15 @@
                     "value": 1
                   },
                   {
+                    "childId": "f34-e2f9-c98e-1916",
+                    "childName": "Inner Circle Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "8da0-4570-c3c-819f",
                     "childName": "Intercessor Squad",
                     "field": "selections",
@@ -710,7 +745,7 @@
                     "value": 1
                   },
                   {
-                    "childId": "907f-11-c4d1-ec21",
+                    "childId": "a499-86fa-4d0c-b06d",
                     "childName": "Sternguard Veteran Squad",
                     "field": "selections",
                     "scope": "self",
@@ -719,8 +754,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "f34-e2f9-c98e-1916",
-                    "childName": "Inner Circle Companions",
+                    "childId": "907f-11-c4d1-ec21",
+                    "childName": "Sternguard Veteran Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -755,6 +790,15 @@
           },
           {
             "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
             "arg": "^-$",
             "position": 1,
             "value": "",
@@ -771,6 +815,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Sustained Hits",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
           }
         ]
@@ -1266,7 +1319,26 @@
             "name": "Crusade",
             "id": "0ebd-0c41-a2d9-2f0a",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -1291,15 +1363,6 @@
               {
                 "type": "or",
                 "conditions": [
-                  {
-                    "childId": "48fb-ebd6-dd17-729b",
-                    "childName": "Deathwing Command Squad [Legends]",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
                   {
                     "childId": "a6cc-9a65-dbf1-71b0",
                     "childName": "Deathwing Knights",
@@ -1328,8 +1391,26 @@
                     "value": 1
                   },
                   {
+                    "childId": "80ad-6e62-65e3-e667",
+                    "childName": "Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "4808-a80b-309a-7933",
                     "childName": "Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "48fb-ebd6-dd17-729b",
+                    "childName": "Deathwing Command Squad [Legends]",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -1994,6 +2075,13 @@
             "type": "rule",
             "id": "93df-1ec3-5e71-ac71",
             "targetId": "3aa3-2b6b-e541-ed1c"
+          },
+          {
+            "name": "Leader",
+            "hidden": false,
+            "type": "rule",
+            "id": "9b17-08b3-97c4-2070",
+            "targetId": "b4dd-3e1f-41cb-218f"
           }
         ],
         "selectionEntryGroups": [
@@ -2011,7 +2099,26 @@
             "name": "Crusade",
             "id": "eca5-7d6d-5b7a-9a57",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -2053,6 +2160,83 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Darkflight Pursuit detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "f762-182a-4a1a-5a47",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Darkflight Pursuit"
                   }
                 ]
               }
@@ -2641,6 +2825,13 @@
             "type": "rule",
             "id": "b624-4c53-c98f-376d",
             "targetId": "3b76-4053-ece9-6e7d"
+          },
+          {
+            "name": "Leader",
+            "hidden": false,
+            "type": "rule",
+            "id": "15b1-525f-ad53-476d",
+            "targetId": "b4dd-3e1f-41cb-218f"
           }
         ],
         "costs": [
@@ -2665,7 +2856,26 @@
             "name": "Crusade",
             "id": "e402-802f-ce19-a017",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -2727,8 +2937,26 @@
                     "value": 1
                   },
                   {
+                    "childId": "f34-e2f9-c98e-1916",
+                    "childName": "Inner Circle Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "8da0-4570-c3c-819f",
                     "childName": "Intercessor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a499-86fa-4d0c-b06d",
+                    "childName": "Sternguard Veteran Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -2743,19 +2971,20 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
-                  },
-                  {
-                    "childId": "f34-e2f9-c98e-1916",
-                    "childName": "Inner Circle Companions",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
                   }
                 ]
               }
             ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "increment",
+            "value": 1,
+            "field": "2337-daa1-6682-b110",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect"
           }
         ]
       },
@@ -3184,6 +3413,13 @@
             "type": "rule",
             "id": "5ddd-571c-57eb-265d",
             "targetId": "3aa3-2b6b-e541-ed1c"
+          },
+          {
+            "name": "Leader",
+            "hidden": false,
+            "type": "rule",
+            "id": "9052-21f4-3c93-8f62",
+            "targetId": "b4dd-3e1f-41cb-218f"
           }
         ],
         "selectionEntryGroups": [
@@ -3201,7 +3437,26 @@
             "name": "Crusade",
             "id": "9d0a-4391-ea1d-e368",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -3262,6 +3517,15 @@
                     "value": 1
                   },
                   {
+                    "childId": "f34-e2f9-c98e-1916",
+                    "childName": "Inner Circle Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "8da0-4570-c3c-819f",
                     "childName": "Intercessor Squad",
                     "field": "selections",
@@ -3271,7 +3535,7 @@
                     "value": 1
                   },
                   {
-                    "childId": "907f-11-c4d1-ec21",
+                    "childId": "a499-86fa-4d0c-b06d",
                     "childName": "Sternguard Veteran Squad",
                     "field": "selections",
                     "scope": "self",
@@ -3280,8 +3544,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "f34-e2f9-c98e-1916",
-                    "childName": "Inner Circle Companions",
+                    "childId": "907f-11-c4d1-ec21",
+                    "childName": "Sternguard Veteran Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -3904,7 +4168,26 @@
             "name": "Crusade",
             "id": "2f2c-6349-222f-d1a5",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -4276,6 +4559,13 @@
             "type": "rule",
             "id": "8d2d-6a82-f119-59d7",
             "targetId": "3aa3-2b6b-e541-ed1c"
+          },
+          {
+            "name": "Leader",
+            "hidden": false,
+            "type": "rule",
+            "id": "f7ec-b631-5f5d-c892",
+            "targetId": "b4dd-3e1f-41cb-218f"
           }
         ],
         "constraints": [
@@ -4374,7 +4664,26 @@
             "name": "Crusade",
             "id": "59d1-0de2-0427-603b",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -4436,6 +4745,15 @@
                     "value": 1
                   },
                   {
+                    "childId": "f34-e2f9-c98e-1916",
+                    "childName": "Inner Circle Companions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "8da0-4570-c3c-819f",
                     "childName": "Intercessor Squad",
                     "field": "selections",
@@ -4445,7 +4763,7 @@
                     "value": 1
                   },
                   {
-                    "childId": "907f-11-c4d1-ec21",
+                    "childId": "a499-86fa-4d0c-b06d",
                     "childName": "Sternguard Veteran Squad",
                     "field": "selections",
                     "scope": "self",
@@ -4454,8 +4772,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "f34-e2f9-c98e-1916",
-                    "childName": "Inner Circle Companions",
+                    "childId": "907f-11-c4d1-ec21",
+                    "childName": "Sternguard Veteran Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -5164,6 +5482,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "3295-80e0-864f-5884",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [
@@ -5359,6 +5685,52 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Darkflight Pursuit detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "f762-182a-4a1a-5a47",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Darkflight Pursuit"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -5595,6 +5967,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "32be-00d5-84f5-2b3e",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [
@@ -5790,6 +6170,52 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Darkflight Pursuit detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "f762-182a-4a1a-5a47",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Darkflight Pursuit"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -6973,6 +7399,81 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Darkflight Pursuit detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "f762-182a-4a1a-5a47",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Darkflight Pursuit"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -7583,6 +8084,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "fea6-b936-38e6-253f",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [
@@ -7778,6 +8287,81 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Darkflight Pursuit detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "f762-182a-4a1a-5a47",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Darkflight Pursuit"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -7888,21 +8472,6 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "9aa9-7a1a-e930-a53b",
-            "page": 31
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "If a Character unit from your army with the Leader ability can be attached to an Outrider Squad, it can be attached to this unit instead.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Attached Unit",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "d659-103f-7990-1d94",
             "page": 31
           },
           {
@@ -9355,6 +9924,35 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "self.entries.recursive.profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -9446,21 +10044,6 @@
           {
             "characteristics": [
               {
-                "$text": "This unit can be attached to the following units:\n■ Outrider Squad\n■ Ravenwing Black Knights",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Leader",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "d06d-eddc-33f1-f9cc",
-            "page": 31
-          },
-          {
-            "characteristics": [
-              {
                 "$text": "5+",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
@@ -9544,6 +10127,13 @@
             "id": "c274-a7fa-6f3d-a4ec",
             "type": "rule",
             "targetId": "3b76-4053-ece9-6e7d"
+          },
+          {
+            "name": "Support",
+            "hidden": false,
+            "type": "rule",
+            "id": "99e9-fada-df70-00b3",
+            "targetId": "3342-2180-9c5d-925f"
           }
         ],
         "selectionEntries": [
@@ -9692,7 +10282,7 @@
                 ],
                 "type": "upgrade",
                 "import": true,
-                "name": "Black Knight combat weapon",
+                "name": "Corvus Hammers",
                 "hidden": false,
                 "id": "7883-4ff1-4189-8ec6",
                 "collective": true
@@ -10141,7 +10731,7 @@
                 ],
                 "type": "upgrade",
                 "import": true,
-                "name": "Black Knight combat weapon",
+                "name": "Corvus Hammers",
                 "hidden": false,
                 "id": "48b6-4280-25f4-a306",
                 "collective": true
@@ -10763,6 +11353,25 @@
                             "scope": "model",
                             "affects": "self.entries.recursive.profiles.Melee Weapons",
                             "join": ", "
+                          },
+                          {
+                            "type": "replace",
+                            "arg": "-, ",
+                            "value": "",
+                            "field": "893f-9000-ccf7-648e",
+                            "scope": "model",
+                            "affects": "self.entries.recursive.profiles.Melee Weapons",
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "unit",
+                                "childId": "26be-2062-a96a-32fa",
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
                           },
                           {
                             "conditions": [
@@ -11394,6 +12003,35 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Stormlance Task Force detachment rule",
+            "modifiers": [
+              {
+                "type": "increment",
+                "value": 2,
+                "field": "e703-ecb6-5ce7-aec1",
+                "affects": "self.entries.recursive.profiles.Unit"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "50ed-e07c-8f6b-b035",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Stormlance Task Force"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -11447,43 +12085,6 @@
           }
         ],
         "associations": [
-          {
-            "name": "Leading",
-            "id": "15c2-cd45-3003-27b8",
-            "action": "group",
-            "childId": "unit",
-            "childName": "unit",
-            "includeChildSelections": true,
-            "label": "Leader",
-            "max": 1,
-            "min": 0,
-            "scope": "force",
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "b5e8-c34b-566b-8bda",
-                    "childName": "Outrider Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "212d-f302-aaaf-5c12",
-                    "childName": "Ravenwing Black Knights",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
           {
             "name": "Supporting",
             "id": "650f-7935-db84-c681",
@@ -11632,20 +12233,6 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "d132-7f85-a199-1620"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "If a Character unit from your army with the Leader ability can be attached to a Terminator Squad, it can be attached to this unit instead.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Attached Unit",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "2227-baf0-132f-549f"
           },
           {
             "characteristics": [
@@ -12575,36 +13162,6 @@
             "typeName": "Abilities",
             "hidden": false,
             "id": "f2cb-8211-7899-158a"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "If a Character unit from your army with the Leader ability can be attached to a Terminator Squad, it can be attached to this unit instead.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Attached Unit",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "96ec-4242-df64-6aee"
-          },
-          {
-            "characteristics": [
-              {
-                "$text": "At the start of the battle, you can set up one Teleport Homer token for this unit anywhere on the battlefield that is not in your opponent’s deployment zone. If you do, once per battle, you can target this unit with the Rapid Ingress Stratagem for 0CP, but when resolving that Stratagem, you must set this unit up within 3\" horizontally of that token and not within 9\" horizontally of any enemy models. That token is then removed.",
-                "name": "Description",
-                "hidden": false,
-                "id": "3be5-bec1-f3b0-3ee7",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Teleport Homer",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "f474-41aa-a575-50e8"
           }
         ],
         "costs": [
@@ -14269,20 +14826,6 @@
           {
             "characteristics": [
               {
-                "$text": "If a Character unit from your army with the Leader ability can be attached to a Sternguard Veteran Squad, it can be attached to this unit instead.",
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "name": "Attached Unit",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
-            "id": "8d97-2572-c781-4135"
-          },
-          {
-            "characteristics": [
-              {
                 "$text": "■ This unit has Stealth.\n■ Melee attacks that target this unit have -1 to hit rolls.",
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573"
@@ -15126,6 +15669,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "c108-f12f-9d3b-db48",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "infoLinks": [
@@ -15436,6 +15987,52 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Darkflight Pursuit detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "f762-182a-4a1a-5a47",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Darkflight Pursuit"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -16076,6 +16673,15 @@
           },
           {
             "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
             "arg": "^-$",
             "position": 1,
             "value": "",
@@ -16092,6 +16698,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Lethal Hits",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
           }
         ],

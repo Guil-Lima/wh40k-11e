@@ -812,7 +812,26 @@
             "name": "Crusade",
             "id": "5157-b8e0-bc3f-6928",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -1270,115 +1289,6 @@
                 ]
               },
               {
-                "infoLinks": [
-                  {
-                    "name": "Righteous Purpose",
-                    "id": "cae6-40c2-6082-49ce",
-                    "hidden": false,
-                    "type": "rule",
-                    "targetId": "cb5e-57b9-c416-c2a5"
-                  },
-                  {
-                    "name": "Keywords",
-                    "id": "3cc8-eaa5-8cf5-cda4",
-                    "hidden": false,
-                    "type": "rule",
-                    "targetId": "f84c-5011-816f-3fb6"
-                  }
-                ],
-                "type": "upgrade",
-                "import": true,
-                "name": "Champions of Faith",
-                "hidden": false,
-                "id": "5c81-a47b-d3a0-31e8",
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade Points",
-                    "typeId": "b03b-c239-15a5-da55",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Battle Honours",
-                    "typeId": "75bb-ded1-c86d-bdf0",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Experience",
-                    "typeId": "a623-fe74-1d33-cddf",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Weapon Modifications",
-                    "typeId": "716d-91b7-d55a-1022",
-                    "value": 0
-                  },
-                  {
-                    "name": "Blackstone Fragments",
-                    "typeId": "ac6b-ced3-9b5e-9a6e",
-                    "value": 0
-                  },
-                  {
-                    "name": "Detachment Points",
-                    "typeId": "82ae-1066-5107-6ae0",
-                    "value": 2
-                  },
-                  {
-                    "name": "Enhancements",
-                    "typeId": "f759-1bc4-cb3a-f0d2",
-                    "value": 0
-                  }
-                ],
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "1db7-b410-f286-5b57",
-                    "includeChildSelections": false
-                  }
-                ],
-                "categoryLinks": [
-                  {
-                    "name": "Disruption",
-                    "hidden": false,
-                    "id": "d573-09d8-e322-a091",
-                    "targetId": "ecf8-cf72-7d5b-1b5b",
-                    "primary": false
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "value": true,
-                    "field": "hidden",
-                    "comment": "unique-detachment",
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "0017-3a94-11f8-7fca",
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
                 "type": "upgrade",
                 "import": true,
                 "name": "Chorus of Condemnation",
@@ -1452,114 +1362,6 @@
                     "id": "dd74-8d62-04cc-54ea",
                     "targetId": "b4a7-5083-fe94-4d24",
                     "primary": false
-                  }
-                ]
-              },
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Sacred Champions",
-                "hidden": false,
-                "id": "0017-3a94-11f8-7fca",
-                "constraints": [
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "1927-e4ee-4714-bff7",
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade Points",
-                    "typeId": "b03b-c239-15a5-da55",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Battle Honours",
-                    "typeId": "75bb-ded1-c86d-bdf0",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Experience",
-                    "typeId": "a623-fe74-1d33-cddf",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Weapon Modifications",
-                    "typeId": "716d-91b7-d55a-1022",
-                    "value": 0
-                  },
-                  {
-                    "name": "Blackstone Fragments",
-                    "typeId": "ac6b-ced3-9b5e-9a6e",
-                    "value": 0
-                  },
-                  {
-                    "name": "Detachment Points",
-                    "typeId": "82ae-1066-5107-6ae0",
-                    "value": 1
-                  },
-                  {
-                    "name": "Enhancements",
-                    "typeId": "f759-1bc4-cb3a-f0d2",
-                    "value": 0
-                  }
-                ],
-                "rules": [
-                  {
-                    "name": "Holy Quest",
-                    "id": "7b9a-baf9-9366-459c",
-                    "hidden": false,
-                    "description": "Friendly CELESTIAN units’ attacks have +1 **BS** and **WS**.\n\nThis detachment has the ^^**REVEREND**^^ tag and cannot be taken with another REVEREND **detachment**."
-                  }
-                ],
-                "categoryLinks": [
-                  {
-                    "name": "Reverend",
-                    "hidden": false,
-                    "id": "bfa9-fc4f-914d-3b48",
-                    "targetId": "110b-b37e-1f3b-304b",
-                    "primary": false
-                  },
-                  {
-                    "name": "Take and Hold",
-                    "hidden": false,
-                    "id": "74a0-ca84-ff00-9caa",
-                    "targetId": "1cc1-f11a-4e8f-1bcc",
-                    "primary": false
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "value": true,
-                    "field": "hidden",
-                    "comment": "unique-detachment",
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "force",
-                            "childId": "5c81-a47b-d3a0-31e8",
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      }
-                    ]
                   }
                 ]
               },
@@ -1653,7 +1455,245 @@
             "name": "Detachment",
             "hidden": false,
             "id": "ed1-baac-1f26-3ed7",
-            "defaultSelectionEntryId": "none"
+            "defaultSelectionEntryId": "none",
+            "selectionEntryGroups": [
+              {
+                "name": "Reverend Detachments",
+                "hidden": false,
+                "collective": false,
+                "import": true,
+                "id": "61d2-7ee6-008e-1e87",
+                "selectionEntries": [
+                  {
+                    "infoLinks": [
+                      {
+                        "name": "Righteous Purpose",
+                        "id": "cae6-40c2-6082-49ce",
+                        "hidden": false,
+                        "type": "rule",
+                        "targetId": "cb5e-57b9-c416-c2a5"
+                      },
+                      {
+                        "name": "Keywords",
+                        "id": "3cc8-eaa5-8cf5-cda4",
+                        "hidden": false,
+                        "type": "rule",
+                        "targetId": "f84c-5011-816f-3fb6"
+                      }
+                    ],
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Champions of Faith",
+                    "hidden": false,
+                    "id": "5c81-a47b-d3a0-31e8",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 0
+                      },
+                      {
+                        "name": "Crusade Points",
+                        "typeId": "b03b-c239-15a5-da55",
+                        "value": 0
+                      },
+                      {
+                        "name": "Crusade: Battle Honours",
+                        "typeId": "75bb-ded1-c86d-bdf0",
+                        "value": 0
+                      },
+                      {
+                        "name": "Crusade: Experience",
+                        "typeId": "a623-fe74-1d33-cddf",
+                        "value": 0
+                      },
+                      {
+                        "name": "Crusade: Weapon Modifications",
+                        "typeId": "716d-91b7-d55a-1022",
+                        "value": 0
+                      },
+                      {
+                        "name": "Blackstone Fragments",
+                        "typeId": "ac6b-ced3-9b5e-9a6e",
+                        "value": 0
+                      },
+                      {
+                        "name": "Detachment Points",
+                        "typeId": "82ae-1066-5107-6ae0",
+                        "value": 2
+                      },
+                      {
+                        "name": "Enhancements",
+                        "typeId": "f759-1bc4-cb3a-f0d2",
+                        "value": 0
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "1db7-b410-f286-5b57",
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "categoryLinks": [
+                      {
+                        "name": "Disruption",
+                        "hidden": false,
+                        "id": "d573-09d8-e322-a091",
+                        "targetId": "ecf8-cf72-7d5b-1b5b",
+                        "primary": false
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden",
+                        "comment": "unique-detachment",
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "0017-3a94-11f8-7fca",
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Sacred Champions",
+                    "hidden": false,
+                    "id": "0017-3a94-11f8-7fca",
+                    "constraints": [
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "1927-e4ee-4714-bff7",
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 0
+                      },
+                      {
+                        "name": "Crusade Points",
+                        "typeId": "b03b-c239-15a5-da55",
+                        "value": 0
+                      },
+                      {
+                        "name": "Crusade: Battle Honours",
+                        "typeId": "75bb-ded1-c86d-bdf0",
+                        "value": 0
+                      },
+                      {
+                        "name": "Crusade: Experience",
+                        "typeId": "a623-fe74-1d33-cddf",
+                        "value": 0
+                      },
+                      {
+                        "name": "Crusade: Weapon Modifications",
+                        "typeId": "716d-91b7-d55a-1022",
+                        "value": 0
+                      },
+                      {
+                        "name": "Blackstone Fragments",
+                        "typeId": "ac6b-ced3-9b5e-9a6e",
+                        "value": 0
+                      },
+                      {
+                        "name": "Detachment Points",
+                        "typeId": "82ae-1066-5107-6ae0",
+                        "value": 1
+                      },
+                      {
+                        "name": "Enhancements",
+                        "typeId": "f759-1bc4-cb3a-f0d2",
+                        "value": 0
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Holy Quest",
+                        "id": "7b9a-baf9-9366-459c",
+                        "hidden": false,
+                        "description": "Friendly CELESTIAN units’ attacks have +1 **BS** and **WS**.\n\nThis detachment has the ^^**REVEREND**^^ tag and cannot be taken with another REVEREND **detachment**."
+                      }
+                    ],
+                    "categoryLinks": [
+                      {
+                        "name": "Reverend",
+                        "hidden": false,
+                        "id": "bfa9-fc4f-914d-3b48",
+                        "targetId": "110b-b37e-1f3b-304b",
+                        "primary": false
+                      },
+                      {
+                        "name": "Take and Hold",
+                        "hidden": false,
+                        "id": "74a0-ca84-ff00-9caa",
+                        "targetId": "1cc1-f11a-4e8f-1bcc",
+                        "primary": false
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden",
+                        "comment": "unique-detachment",
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "5c81-a47b-d3a0-31e8",
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "c08e-8edc-db11-dbba"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -8497,7 +8537,26 @@
             "name": "Crusade",
             "id": "840d-f957-0bba-8ae4",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -12076,7 +12135,7 @@
                 "localConditionGroups": [
                   {
                     "type": "atLeast",
-                    "value": 1,
+                    "value": 2,
                     "scope": "parent",
                     "field": "selections",
                     "includeChildSelections": true,
@@ -15106,7 +15165,26 @@
             "name": "Crusade",
             "id": "6ddc-b0f7-025e-f1a2",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -17193,7 +17271,26 @@
             "name": "Crusade",
             "id": "262c-0d30-43c0-aeeb",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -18106,6 +18203,15 @@
           },
           {
             "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
             "arg": "^-$",
             "position": 1,
             "value": "",
@@ -18122,6 +18228,15 @@
             "scope": "root-entry",
             "affects": "group.entries.recursive.profiles.Melee Weapons",
             "skipIfPresent": "Lethal Hits",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "group.entries.recursive.profiles.Melee Weapons",
             "comment": "leader-effect"
           }
         ],
@@ -24190,7 +24305,26 @@
             "name": "Crusade",
             "id": "bf95-7caa-97e6-0542",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -27937,7 +28071,26 @@
             "name": "Crusade",
             "id": "c0c9-c827-6d8a-3d5e",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -32875,7 +33028,26 @@
             "name": "Crusade",
             "id": "7964-0cf0-1471-1f03",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           }
         ],
         "type": "model",
@@ -35333,6 +35505,41 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Sacred Champions detachment rule",
+            "modifiers": [
+              {
+                "type": "decrement",
+                "value": 1,
+                "field": "94d-8a98-cf90-183e",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "decrement",
+                "value": 1,
+                "field": "95d1-95f-45b4-11d6",
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "0017-3a94-11f8-7fca",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Sacred Champions"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -38324,7 +38531,26 @@
             "name": "Crusade",
             "id": "a381-6a8b-7763-dbda",
             "hidden": false,
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "roster",
+                    "childId": "cac3-71d1-ea4b-795d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              }
+            ]
           },
           {
             "selectionEntries": [
@@ -40773,6 +40999,14 @@
                     "scope": "parent",
                     "affects": "self.entries.recursive.profiles.Melee Weapons",
                     "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "parent",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons"
                   }
                 ]
               }
@@ -46059,6 +46293,14 @@
                         "scope": "model-or-unit",
                         "affects": "self.entries.recursive.profiles.Melee Weapons",
                         "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "893f-9000-ccf7-648e",
+                        "scope": "model-or-unit",
+                        "affects": "self.entries.recursive.profiles.Melee Weapons"
                       }
                     ],
                     "type": "and"
@@ -46224,6 +46466,14 @@
                         "scope": "model",
                         "affects": "self.entries.recursive.profiles.Ranged Weapons",
                         "join": ", "
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "model",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons"
                       },
                       {
                         "type": "append",
