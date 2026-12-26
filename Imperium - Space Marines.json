@@ -4454,6 +4454,12 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 180,
+            "field": "51b2-306e-1021-d207",
+            "comment": "MFM v1.7: single Sicaran datasheet at 180 pts"
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -4761,6 +4767,12 @@
           }
         ],
         "modifiers": [
+          {
+            "type": "set",
+            "value": 180,
+            "field": "51b2-306e-1021-d207",
+            "comment": "MFM v1.7: single Sicaran datasheet at 180 pts"
+          },
           {
             "conditions": [
               {
@@ -199737,54 +199749,27 @@
                     "field": "hidden",
                     "conditionGroups": [
                       {
-                        "type": "and",
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "e9c7-1590-1bda-bf7f",
+                            "shared": true
+                          }
+                        ],
                         "conditionGroups": [
                           {
-                            "type": "or",
+                            "type": "and",
                             "conditions": [
-                              {
-                                "type": "notInstanceOf",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "ancestor",
-                                "childId": "e9c7-1590-1bda-bf7f",
-                                "shared": true
-                              },
                               {
                                 "type": "notInstanceOf",
                                 "value": 1,
                                 "field": "selections",
                                 "scope": "ancestor",
                                 "childId": "c619-2086-bbcf-69c9",
-                                "shared": true
-                              },
-                              {
-                                "type": "notInstanceOf",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "ancestor",
-                                "childId": "14a0-40c9-2748-ae6e",
-                                "shared": true
-                              }
-                            ]
-                          },
-                          {
-                            "type": "or",
-                            "conditions": [
-                              {
-                                "type": "notInstanceOf",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "ancestor",
-                                "childId": "e9c7-1590-1bda-bf7f",
-                                "shared": true
-                              },
-                              {
-                                "type": "notInstanceOf",
-                                "value": 1,
-                                "field": "selections",
-                                "scope": "ancestor",
-                                "childId": "e9c7-1590-1bda-bf7f",
                                 "shared": true
                               },
                               {
