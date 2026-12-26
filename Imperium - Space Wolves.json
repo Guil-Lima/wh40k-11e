@@ -29,7 +29,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 170
           },
           {
             "name": "Crusade Points",
@@ -12246,7 +12246,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 365,
+            "value": 385,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -12973,7 +12973,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 5
+                        "value": 10
                       }
                     ]
                   }
@@ -13364,7 +13364,7 @@
                           {
                             "name": "pts",
                             "typeId": "51b2-306e-1021-d207",
-                            "value": 5
+                            "value": 10
                           }
                         ]
                       }
@@ -14135,7 +14135,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -14223,7 +14223,7 @@
               }
             ],
             "type": "set",
-            "value": 160,
+            "value": 190,
             "field": "51b2-306e-1021-d207"
           },
           {
@@ -17007,7 +17007,7 @@
         "modifiers": [
           {
             "type": "set",
-            "value": 230,
+            "value": 240,
             "field": "51b2-306e-1021-d207",
             "conditions": [
               {
@@ -17392,7 +17392,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 5
+                        "value": 10
                       }
                     ]
                   },
@@ -30733,7 +30733,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 140
           },
           {
             "name": "Crusade Points",
@@ -34839,7 +34839,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 130
           },
           {
             "name": "Crusade Points",
@@ -34925,7 +34925,7 @@
               }
             ],
             "type": "set",
-            "value": 250,
+            "value": 275,
             "field": "51b2-306e-1021-d207"
           },
           {
@@ -35881,7 +35881,7 @@
               }
             ],
             "type": "set",
-            "value": 220,
+            "value": 230,
             "field": "51b2-306e-1021-d207"
           },
           {
@@ -35911,7 +35911,7 @@
               }
             ],
             "type": "set",
-            "value": 110,
+            "value": 115,
             "field": "51b2-306e-1021-d207"
           },
           {
@@ -35927,7 +35927,7 @@
               }
             ],
             "type": "set",
-            "value": 220,
+            "value": 230,
             "field": "51b2-306e-1021-d207"
           },
           {
@@ -35944,6 +35944,47 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "increment",
+            "value": 10,
+            "field": "51b2-306e-1021-d207",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "type": "atLeast",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "includeChildForces": true,
+                    "repeats": 1,
+                    "conditions": [
+                      {
+                        "type": "before",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "self",
+                        "shared": true,
+                        "childName": "self"
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "self",
+                        "childId": "0f93-6850-8f14-a351",
+                        "shared": true,
+                        "childName": "Wolf Guard Headtakers"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "comment": "Crusade variant",
