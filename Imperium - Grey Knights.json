@@ -5211,11 +5211,21 @@
                     ],
                     "modifiers": [
                       {
+                        "type": "append",
+                        "value": "Ancient's Banner",
+                        "field": "annotation",
+                        "join": ", ",
+                        "scope": "root-entry",
+                        "affects": "self.group.entries.recursive.profiles.Unit",
+                        "comment": "upgrade-effect"
+                      },
+                      {
                         "type": "increment",
                         "value": 1,
                         "field": "bef7-942a-1a23-59f8",
-                        "affects": "self.entries.profiles.Unit",
-                        "scope": "parent"
+                        "scope": "root-entry",
+                        "affects": "self.group.entries.recursive.profiles.Unit",
+                        "comment": "upgrade-effect"
                       }
                     ],
                     "type": "upgrade",
@@ -6940,6 +6950,24 @@
                 ]
               }
             ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "increment",
+            "value": 1,
+            "field": "3bb-c35f-f54-fb08",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.ba75-d1eb-5347-28b3.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "increment",
+            "value": 1,
+            "field": "3bb-c35f-f54-fb08",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.5734-ebde-ab2c-8796.profiles.Ranged Weapons",
+            "comment": "leader-effect"
           }
         ]
       },
@@ -18626,7 +18654,26 @@
                     "name": "Ancient's Banner",
                     "hidden": false,
                     "id": "9812-9e40-480b-5b78",
-                    "collective": true
+                    "collective": true,
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Ancient's Banner",
+                        "field": "annotation",
+                        "join": ", ",
+                        "scope": "root-entry",
+                        "affects": "self.group.entries.recursive.profiles.Unit",
+                        "comment": "upgrade-effect"
+                      },
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "bef7-942a-1a23-59f8",
+                        "scope": "root-entry",
+                        "affects": "self.group.entries.recursive.profiles.Unit",
+                        "comment": "upgrade-effect"
+                      }
+                    ]
                   }
                 ],
                 "selectionEntryGroups": [
@@ -33590,7 +33637,26 @@
                 "import": true,
                 "name": "Mandulian Reliquary",
                 "hidden": false,
-                "id": "15d6-0fd2-69cf-6c36"
+                "id": "15d6-0fd2-69cf-6c36",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Mandulian Reliquary",
+                    "field": "annotation",
+                    "join": ", ",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "increment",
+                    "value": 3,
+                    "field": "bef7-942a-1a23-59f8",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
+                  }
+                ]
               },
               {
                 "profiles": [
@@ -33624,6 +33690,44 @@
                     "type": "set",
                     "value": true,
                     "field": "hidden"
+                  },
+                  {
+                    "type": "append",
+                    "value": "Radiant Champion",
+                    "field": "annotation",
+                    "join": ", ",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "^-$",
+                    "position": 1,
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "append",
+                    "value": "Precision",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Precision",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "costs": [
@@ -35119,24 +35223,6 @@
                     "typeName": "Abilities",
                     "hidden": false,
                     "id": "021b-f3c9-7fc9-9cbc"
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "conditions": [
-                      {
-                        "type": "notInstanceOf",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "ancestor",
-                        "childId": "cf47-a0d7-7207-29dc",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ],
-                    "type": "set",
-                    "value": true,
-                    "field": "hidden"
                   }
                 ],
                 "costs": [
@@ -45146,7 +45232,38 @@
             "import": true,
             "name": "Hammerhand (Psychic)",
             "hidden": false,
-            "id": "cb4d-81aa-04fe-cfe6"
+            "id": "cb4d-81aa-04fe-cfe6",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "comment": "leader-effect"
+              }
+            ]
           },
           {
             "infoLinks": [
@@ -45447,7 +45564,7 @@
                         "type": "append",
                         "value": "Boons of Deimos",
                         "field": "annotation",
-                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                        "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
                         "scope": "root-entry",
                         "join": ", "
                       },
@@ -45455,7 +45572,7 @@
                         "type": "increment",
                         "value": 2,
                         "field": "2229-f494-25db-c5d3",
-                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                        "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
                         "scope": "root-entry"
                       }
                     ]
@@ -45663,7 +45780,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Predestined Coordinates",
-                "hidden": true,
+                "hidden": false,
                 "id": "366a-95c0-f749-a3e4",
                 "constraints": [
                   {
@@ -45807,7 +45924,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Astral Overlap",
-                "hidden": true,
+                "hidden": false,
                 "id": "22d4-0106-051f-5208",
                 "constraints": [
                   {
@@ -45981,11 +46098,11 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "force",
-                        "childId": "cc43-5f22-04f2-5c31",
+                        "childId": "b96b-6cb7-211b-e744",
                         "shared": true,
                         "id": "62d5-da6e-05f8-e461",
                         "includeChildSelections": true,
-                        "childName": "Fires of Purgation"
+                        "childName": "Immaterial Interdiction"
                       }
                     ]
                   }

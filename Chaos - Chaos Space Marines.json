@@ -16585,6 +16585,40 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "increment",
+            "value": 1,
+            "field": "d29d-cf75-fc2d-34a4",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Unit",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "decrement",
+            "value": 1,
+            "field": "d29d-cf75-fc2d-34a4",
+            "scope": "root-entry",
+            "affects": "self.entries.recursive.profiles.Unit",
+            "comment": "leader-effect: Bodyguard models only, cancels the bonus on this unit"
+          },
+          {
+            "type": "increment",
+            "value": 1,
+            "field": "ab33-d393-96ce-ccba",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "decrement",
+            "value": 1,
+            "field": "ab33-d393-96ce-ccba",
+            "scope": "root-entry",
+            "affects": "self.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect: Bodyguard models only, cancels the bonus on this unit"
+          }
         ]
       },
       {
@@ -28912,6 +28946,14 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "replace",
+            "value": "5+",
+            "field": "55a7-5b54-c60d-11dc",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Unit",
+            "comment": "leader-effect"
           }
         ],
         "associations": [
@@ -39955,6 +39997,13 @@
             "name": "Venomcrawler",
             "hidden": false,
             "targetId": "e262-c2c5-e5ec-6542",
+            "primary": false
+          },
+          {
+            "name": "Heretic Astartes Vehicle",
+            "hidden": false,
+            "id": "5597-2c9a-8864-5456",
+            "targetId": "71d8-c345-059b-e793",
             "primary": false
           }
         ],
@@ -54523,6 +54572,98 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Renegade Raiders detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Assault",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "b906-aa42-9cd9-c6f2",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Renegade Raiders"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "comment": "Renegade Warband detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Assault",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "2cf4-ac9c-5417-10ac",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Renegade Warband"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "id": "f69d-2171-5f95-9c88",
@@ -58769,6 +58910,13 @@
             "name": "Forgefiend",
             "hidden": false,
             "targetId": "28b0-3e74-5c4f-1566",
+            "primary": false
+          },
+          {
+            "name": "Heretic Astartes Vehicle",
+            "hidden": false,
+            "id": "07a4-38cf-ec40-4605",
+            "targetId": "71d8-c345-059b-e793",
             "primary": false
           }
         ],
@@ -67155,6 +67303,52 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Renegade Raiders detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Assault",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "b906-aa42-9cd9-c6f2",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Renegade Raiders"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "id": "3832-4208-11e9-ca22",
@@ -69212,6 +69406,52 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Renegade Raiders detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Assault",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "b906-aa42-9cd9-c6f2",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Renegade Raiders"
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "and",
@@ -71345,6 +71585,52 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Renegade Raiders detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Assault",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "b906-aa42-9cd9-c6f2",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Renegade Raiders"
+                  }
+                ]
+              }
+            ]
           },
           {
             "type": "and",
@@ -103606,6 +103892,52 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Renegade Raiders detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "join": ", ",
+                "skipIfPresent": "Assault",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "b906-aa42-9cd9-c6f2",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Renegade Raiders"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -123027,6 +123359,71 @@
                         "includeChildForces": true
                       }
                     ]
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "^-$",
+                    "position": 1,
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "append",
+                    "value": "Psychic",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Psychic",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "^-$",
+                    "position": 1,
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "append",
+                    "value": "Psychic",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Psychic",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "add",
+                    "value": "13bf-2bee-3ae0-b414",
+                    "field": "category",
+                    "scope": "root-entry",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "profiles": [
@@ -123169,6 +123566,35 @@
                         "includeChildForces": true
                       }
                     ]
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "^-$",
+                    "position": 1,
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "append",
+                    "value": "Lance",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Lance",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "profiles": [
@@ -123612,6 +124038,14 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "replace",
+                    "value": "5+",
+                    "field": "55a7-5b54-c60d-11dc",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "profiles": [
@@ -123747,6 +124181,49 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "append",
+                    "value": "+0",
+                    "field": "2337-daa1-6682-b110",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.e993-e086-6de1-12af.profiles.Melee Weapons",
+                    "join": "",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "2337-daa1-6682-b110",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "position": -1,
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "decrement",
+                    "value": 1,
+                    "field": "2337-daa1-6682-b110",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
+                    "position": -1,
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "+0",
+                    "value": "",
+                    "field": "2337-daa1-6682-b110",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "add",
+                    "value": "9c0e-7e25-4580-e439",
+                    "field": "category",
+                    "scope": "root-entry",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "profiles": [
@@ -124021,6 +124498,59 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "Deep Strike models only",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "2a1d-2757-347c-58f2",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Heretic Astartes Daemon Prince with wings"
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "b206-250d-84aa-fc42",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Chaos Lord in Terminator Armour"
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "683f-bfb2-f8d0-c39e",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Sorcerer in Terminator Armour"
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "d880-9968-2ed9-5a21",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Chaos Lord with Jump Pack"
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ],
                 "profiles": [
@@ -124126,6 +124656,59 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "Deep Strike models only",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "2a1d-2757-347c-58f2",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Heretic Astartes Daemon Prince with wings"
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "b206-250d-84aa-fc42",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Chaos Lord in Terminator Armour"
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "683f-bfb2-f8d0-c39e",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Sorcerer in Terminator Armour"
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "d880-9968-2ed9-5a21",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Chaos Lord with Jump Pack"
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ],
                 "profiles": [
@@ -124227,6 +124810,59 @@
                             "shared": true,
                             "includeChildSelections": true,
                             "includeChildForces": true
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "comment": "Deep Strike models only",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "2a1d-2757-347c-58f2",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Heretic Astartes Daemon Prince with wings"
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "b206-250d-84aa-fc42",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Chaos Lord in Terminator Armour"
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "683f-bfb2-f8d0-c39e",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Sorcerer in Terminator Armour"
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "d880-9968-2ed9-5a21",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Chaos Lord with Jump Pack"
                           }
                         ]
                       }
@@ -124588,6 +125224,33 @@
                         "shared": true,
                         "includeChildSelections": true,
                         "includeChildForces": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "add",
+                    "value": "7561-4a21-64f6-a3dc",
+                    "field": "category",
+                    "scope": "root-entry",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "value": "5+",
+                    "field": "55a7-5b54-c60d-11dc",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "5f38-038e-a1e9-a457",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "childName": "Cult of the Arkifane"
                       }
                     ]
                   }
@@ -125044,6 +125707,35 @@
                         "includeChildForces": true
                       }
                     ]
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "^-$",
+                    "position": 1,
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "append",
+                    "value": "Precision",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Precision",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "constraints": [
@@ -125158,6 +125850,14 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "750a-a2ec-90d3-21fe",
+                    "scope": "model",
+                    "affects": "self.entries.profiles.Unit",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "constraints": [
@@ -126782,6 +127482,35 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "^-$",
+                    "position": 1,
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "append",
+                    "value": "Ignores Cover",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Ignores Cover",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "profiles": [
