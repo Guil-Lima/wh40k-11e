@@ -29669,7 +29669,7 @@
         "type": "upgrade",
         "import": true,
         "name": "Psyk-out Grenades",
-        "hidden": false,
+        "hidden": true,
         "id": "75ce-552a-0409-e90f",
         "constraints": [
           {
@@ -39701,7 +39701,7 @@
             "type": "upgrade",
             "import": true,
             "name": "Honoured Fallen (Aura)",
-            "hidden": false,
+            "hidden": true,
             "id": "226b-01e8-549e-00fe",
             "sortIndex": 21
           },
@@ -51199,7 +51199,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 1,
+                    "value": 3,
                     "field": "selections",
                     "scope": "roster",
                     "shared": true,
@@ -51213,6 +51213,11 @@
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
                     "value": 10
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 1
                   }
                 ],
                 "modifiers": [
@@ -51234,6 +51239,53 @@
                             "shared": true,
                             "includeChildSelections": true,
                             "includeChildForces": true
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "add",
+                    "value": "e33d-891d-33aa-e9bf",
+                    "field": "category",
+                    "scope": "parent"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "modifiers": [
+                      {
+                        "type": "divide",
+                        "value": 2,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "equalTo",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "paff-1839-a4a5-6bb0",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Psyk-out Grenades"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "divide",
+                        "value": 3,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "greaterThan",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "paff-1839-a4a5-6bb0",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Psyk-out Grenades"
                           }
                         ]
                       }

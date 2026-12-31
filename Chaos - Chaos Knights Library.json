@@ -1279,7 +1279,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Snarling Rivalry",
-                "hidden": false,
+                "hidden": true,
                 "id": "68b0-c798-79a8-28f5",
                 "constraints": [
                   {
@@ -5221,7 +5221,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Soul-spoor Auspicator",
-                "hidden": false,
+                "hidden": true,
                 "id": "86be-ae4a-d7ce-6192",
                 "constraints": [
                   {
@@ -14372,6 +14372,16 @@
             "type": "selectionEntryGroup",
             "targetId": "18da-1609-c0fb-cf69",
             "sortIndex": 3
+          },
+          {
+            "id": "c29d-d402-ae05-4883",
+            "name": "Warlord",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "targetId": "3bee-8c85-68f7-e54b",
+            "type": "selectionEntry",
+            "sortIndex": 2
           }
         ],
         "costs": [
@@ -16012,6 +16022,16 @@
             "type": "selectionEntryGroup",
             "targetId": "18da-1609-c0fb-cf69",
             "sortIndex": 3
+          },
+          {
+            "id": "1868-7959-ca8f-4aa0",
+            "name": "Warlord",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "targetId": "3bee-8c85-68f7-e54b",
+            "type": "selectionEntry",
+            "sortIndex": 2
           }
         ],
         "costs": [
@@ -33313,6 +33333,11 @@
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
                     "value": 15
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 1
                   }
                 ],
                 "modifiers": [
@@ -33346,6 +33371,49 @@
                     "scope": "root-entry",
                     "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
                     "comment": "upgrade-effect"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "modifiers": [
+                      {
+                        "type": "divide",
+                        "value": 2,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "equalTo",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "paf9-a15b-e3ee-e901",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Soul-spoor Auspicator",
+                            "includeChildForces": false
+                          }
+                        ]
+                      },
+                      {
+                        "type": "divide",
+                        "value": 3,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "paf9-a15b-e3ee-e901",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Soul-spoor Auspicator",
+                            "includeChildForces": false
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               },
@@ -33396,6 +33464,11 @@
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
                     "value": 10
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 1
                   }
                 ],
                 "modifiers": [
@@ -33479,6 +33552,49 @@
                     "scope": "root-entry",
                     "affects": "group.entries.recursive.profiles.Ranged Weapons",
                     "comment": "upgrade-effect"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "modifiers": [
+                      {
+                        "type": "divide",
+                        "value": 2,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "equalTo",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "pae2-ecb7-63bf-46f6",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Snarling Rivalry",
+                            "includeChildForces": false
+                          }
+                        ]
+                      },
+                      {
+                        "type": "divide",
+                        "value": 3,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "pae2-ecb7-63bf-46f6",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Snarling Rivalry",
+                            "includeChildForces": false
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               }

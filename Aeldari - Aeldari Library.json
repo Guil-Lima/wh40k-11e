@@ -64029,6 +64029,15 @@
             "type": "selectionEntryGroup",
             "targetId": "f05c-2b67-8cef-a91f",
             "sortIndex": 2
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "0205-06fd-561a-43af",
+            "type": "selectionEntryGroup",
+            "targetId": "paaa-8856-a358-91fb",
+            "sortIndex": 4
           }
         ],
         "modifierGroups": [
@@ -81437,6 +81446,15 @@
             "type": "selectionEntryGroup",
             "targetId": "f05c-2b67-8cef-a91f",
             "sortIndex": 2
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "acbf-2149-f606-4be9",
+            "type": "selectionEntryGroup",
+            "targetId": "paaa-8856-a358-91fb",
+            "sortIndex": 4
           }
         ],
         "modifierGroups": [
@@ -175903,7 +175921,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Camouflaged Snipers",
-                "hidden": false,
+                "hidden": true,
                 "id": "0100-1901-999e-d7be",
                 "constraints": [
                   {
@@ -176047,7 +176065,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Assassins' Eye",
-                "hidden": false,
+                "hidden": true,
                 "id": "38a3-11a3-eb1e-78a7",
                 "constraints": [
                   {
@@ -176258,7 +176276,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Shadowfall Masks",
-                "hidden": false,
+                "hidden": true,
                 "id": "6c34-6504-f458-2792",
                 "constraints": [
                   {
@@ -176464,7 +176482,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Elixir of the Corpse Courts",
-                "hidden": false,
+                "hidden": true,
                 "id": "ad7a-ddc5-ffb8-e30c",
                 "constraints": [
                   {
@@ -176748,6 +176766,11 @@
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
                     "value": 10
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 1
                   }
                 ],
                 "modifiers": [
@@ -176769,6 +176792,47 @@
                             "shared": true,
                             "includeChildSelections": true,
                             "includeChildForces": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "modifiers": [
+                      {
+                        "type": "divide",
+                        "value": 2,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "equalTo",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "pa33-2ca9-4ad6-ca9e",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Deepening Madness"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "divide",
+                        "value": 3,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "greaterThan",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "pa33-2ca9-4ad6-ca9e",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Deepening Madness"
                           }
                         ]
                       }
@@ -176823,6 +176887,11 @@
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
                     "value": 15
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 1
                   }
                 ],
                 "modifiers": [
@@ -176864,6 +176933,47 @@
                                 "includeChildForces": true
                               }
                             ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "modifiers": [
+                      {
+                        "type": "divide",
+                        "value": 2,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "equalTo",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "pab1-b208-e5b5-7fa0",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Deepening Madness"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "divide",
+                        "value": 3,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "greaterThan",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "pab1-b208-e5b5-7fa0",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Deepening Madness"
                           }
                         ]
                       }
@@ -176969,6 +177079,11 @@
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
                     "value": 15
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 1
                   }
                 ],
                 "modifiers": [
@@ -176994,6 +177109,56 @@
                         ]
                       }
                     ]
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "modifiers": [
+                      {
+                        "type": "divide",
+                        "value": 2,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "equalTo",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "paa4-673f-73ba-56eb",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Deepening Madness"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "divide",
+                        "value": 3,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "greaterThan",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "paa4-673f-73ba-56eb",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Deepening Madness"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fights First",
+                    "id": "7b08-cfbe-d4d9-4fda",
+                    "hidden": false,
+                    "type": "rule",
+                    "targetId": "24-c886-e8ba-5a89"
                   }
                 ]
               }
@@ -177095,6 +177260,11 @@
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
                     "value": 15
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 1
                   }
                 ],
                 "modifiers": [
@@ -177138,6 +177308,68 @@
                             ]
                           }
                         ]
+                      }
+                    ]
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "modifiers": [
+                      {
+                        "type": "divide",
+                        "value": 2,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "equalTo",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "pae7-e4e9-4b70-a7f6",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Deepening Madness"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "divide",
+                        "value": 3,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "greaterThan",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "pae7-e4e9-4b70-a7f6",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Deepening Madness"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Elixir of the Corpse Courts",
+                        "field": "annotation",
+                        "scope": "root-entry",
+                        "affects": "self.entries.recursive.profiles.Unit",
+                        "join": ", "
+                      },
+                      {
+                        "type": "set",
+                        "value": "5+",
+                        "field": "55a7-5b54-c60d-11dc",
+                        "scope": "root-entry",
+                        "affects": "self.entries.recursive.profiles.Unit",
+                        "join": ", "
                       }
                     ]
                   }

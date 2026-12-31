@@ -3782,6 +3782,97 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "increment",
+            "value": 1,
+            "field": "ab33-d393-96ce-ccba",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "root-entry",
+                "childId": "fa8f-f5a2-993-bdbb",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "Blood Claws",
+                "traverseAssociationGroup": true
+              }
+            ]
+          },
+          {
+            "type": "replace",
+            "arg": "^-$",
+            "position": 1,
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "root-entry",
+                "childId": "fa8f-f5a2-993-bdbb",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "Blood Claws",
+                "traverseAssociationGroup": true
+              }
+            ]
+          },
+          {
+            "type": "append",
+            "value": "Sustained Hits 1",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+            "join": ", ",
+            "skipIfPresent": "Sustained Hits 1",
+            "comment": "leader-effect",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "root-entry",
+                "childId": "fa8f-f5a2-993-bdbb",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "Blood Claws",
+                "traverseAssociationGroup": true
+              }
+            ]
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+            "comment": "leader-effect",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "root-entry",
+                "childId": "fa8f-f5a2-993-bdbb",
+                "shared": true,
+                "includeChildSelections": true,
+                "childName": "Blood Claws",
+                "traverseAssociationGroup": true
+              }
+            ]
+          }
         ]
       },
       {

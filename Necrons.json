@@ -12408,7 +12408,7 @@
                     "id": "pa33-3218-e314-35e7",
                     "conditionGroups": [
                       {
-                        "type": "and",
+                        "type": "or",
                         "conditions": [
                           {
                             "type": "notInstanceOf",
@@ -12416,6 +12416,16 @@
                             "field": "selections",
                             "scope": "ancestor",
                             "childId": "ee0-cf31-4fb5-6b26",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "includeChildForces": true
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "9cfd-1c32-585f-7d5c",
                             "shared": true,
                             "includeChildSelections": true,
                             "includeChildForces": true
