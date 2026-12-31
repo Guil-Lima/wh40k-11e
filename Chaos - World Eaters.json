@@ -30830,11 +30830,11 @@
         "constraints": [
           {
             "field": "selections",
-            "scope": "parent",
+            "scope": "force",
             "value": 3,
             "percentValue": false,
             "shared": true,
-            "includeChildSelections": false,
+            "includeChildSelections": true,
             "includeChildForces": false,
             "id": "c7fb-1fe5-6958-8464",
             "type": "max"
@@ -31457,11 +31457,11 @@
         "constraints": [
           {
             "field": "selections",
-            "scope": "parent",
+            "scope": "force",
             "value": 3,
             "percentValue": false,
             "shared": true,
-            "includeChildSelections": false,
+            "includeChildSelections": true,
             "includeChildForces": false,
             "id": "2094-1b2f-fef4-0276",
             "type": "max"
@@ -42835,7 +42835,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 10
+            "value": 15
           },
           {
             "name": "Crusade Points",
@@ -43828,6 +43828,45 @@
             "import": true,
             "name": "Butcher Lord",
             "hidden": false,
+            "associations": [
+              {
+                "name": "Leading",
+                "id": "pa33-76d4-288c-3120",
+                "action": "group",
+                "childId": "unit",
+                "childName": "unit",
+                "includeChildSelections": true,
+                "label": "Leader",
+                "max": 1,
+                "min": 0,
+                "scope": "force",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "6f81-4538-a414-251e",
+                        "childName": "Jakhals",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b399-9b66-e550-8050",
+                        "childName": "Goremongers",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "id": "3109-eff5-24d5-cf3d",
             "sortIndex": 6
           },
@@ -44235,6 +44274,63 @@
             "import": true,
             "name": "Disciple of Khorne",
             "hidden": false,
+            "associations": [
+              {
+                "name": "Leading",
+                "id": "pa18-7398-6619-1ad6",
+                "action": "group",
+                "childId": "unit",
+                "childName": "unit",
+                "includeChildSelections": true,
+                "label": "Leader",
+                "max": 1,
+                "min": 0,
+                "scope": "force",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "e65f-c7c7-1d18-1a60",
+                        "childName": "Bloodcrushers",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "2f31-9132-b703-5fd8",
+                        "childName": "Bloodcrushers",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b657-1743-6e3a-0838",
+                        "childName": "Flesh Hounds",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "fd31-64a2-b20f-f0bc",
+                        "childName": "Flesh Hounds",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "id": "6d28-ca9d-79a5-063a",
             "sortIndex": 15
           },

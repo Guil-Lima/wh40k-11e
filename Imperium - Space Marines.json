@@ -4454,6 +4454,12 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "value": 180,
+            "field": "51b2-306e-1021-d207",
+            "comment": "MFM v1.7: single Sicaran datasheet at 180 pts"
+          },
+          {
             "conditions": [
               {
                 "type": "atLeast",
@@ -4761,6 +4767,12 @@
           }
         ],
         "modifiers": [
+          {
+            "type": "set",
+            "value": 180,
+            "field": "51b2-306e-1021-d207",
+            "comment": "MFM v1.7: single Sicaran datasheet at 180 pts"
+          },
           {
             "conditions": [
               {
@@ -72292,22 +72304,6 @@
         ],
         "modifiers": [
           {
-            "type": "set",
-            "value": 145,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "instanceOf",
-                "value": 1,
-                "field": "selections",
-                "scope": "primary-catalogue",
-                "childId": "36d3-36bc-68dd-40ac",
-                "shared": true,
-                "includeChildSelections": true
-              }
-            ]
-          },
-          {
             "type": "increment",
             "value": 20,
             "field": "51b2-306e-1021-d207",
@@ -72677,7 +72673,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 10
+                    "value": 0
                   }
                 ]
               },
@@ -77585,22 +77581,6 @@
           }
         ],
         "modifiers": [
-          {
-            "type": "set",
-            "value": 265,
-            "field": "51b2-306e-1021-d207",
-            "conditions": [
-              {
-                "type": "instanceOf",
-                "value": 1,
-                "field": "selections",
-                "scope": "primary-catalogue",
-                "childId": "36d3-36bc-68dd-40ac",
-                "shared": true,
-                "includeChildSelections": true
-              }
-            ]
-          },
           {
             "type": "increment",
             "value": 20,
@@ -158074,6 +158054,45 @@
                 "import": true,
                 "name": "Wolf-Touched",
                 "hidden": false,
+                "associations": [
+                  {
+                    "name": "Leading",
+                    "id": "pa50-3680-41d2-53dc",
+                    "action": "group",
+                    "childId": "unit",
+                    "childName": "unit",
+                    "includeChildSelections": true,
+                    "label": "Leader",
+                    "max": 1,
+                    "min": 0,
+                    "scope": "force",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "d937-bd7d-618d-4e2d",
+                            "childName": "Wulfen",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "4c72-3f0c-7f94-af96",
+                            "childName": "Wulfen with Storm Shields",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
                 "id": "7dab-7280-6618-a658"
               },
               {

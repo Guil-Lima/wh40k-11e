@@ -47373,7 +47373,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 10
+            "value": 15
           },
           {
             "name": "Crusade Points",
@@ -49407,6 +49407,36 @@
             "import": true,
             "name": "Bray Lord",
             "hidden": false,
+            "associations": [
+              {
+                "name": "Leading",
+                "id": "pa8b-0b91-6872-3b61",
+                "action": "group",
+                "childId": "unit",
+                "childName": "unit",
+                "includeChildSelections": true,
+                "label": "Leader",
+                "max": 1,
+                "min": 0,
+                "scope": "force",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f5b9-50c8-5c60-d8ea",
+                        "childName": "Tzaangors",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "id": "c357-dd19-13a4-38cd",
             "sortIndex": 26
           },
@@ -50046,7 +50076,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 15
               },
               {
                 "name": "Crusade Points",

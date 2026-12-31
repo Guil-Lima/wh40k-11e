@@ -12760,7 +12760,7 @@
                 "localConditionGroups": [
                   {
                     "type": "atLeast",
-                    "value": 1,
+                    "value": 2,
                     "scope": "parent",
                     "field": "selections",
                     "includeChildSelections": true,
@@ -44554,6 +44554,36 @@
             "import": true,
             "name": "Catechism of Divine Penitence",
             "hidden": false,
+            "associations": [
+              {
+                "name": "Leading",
+                "id": "paa3-6629-2c5c-68dc",
+                "action": "group",
+                "childId": "unit",
+                "childName": "unit",
+                "includeChildSelections": true,
+                "label": "Leader",
+                "max": 1,
+                "min": 0,
+                "scope": "force",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "7d63-7b55-a632-6a10",
+                        "childName": "Repentia Squad",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "id": "ad43-4753-3b84-776a",
             "profiles": [
               {

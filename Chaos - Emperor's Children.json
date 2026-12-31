@@ -26349,7 +26349,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 10
+            "value": 15
           },
           {
             "name": "Crusade Points",
@@ -32216,6 +32216,36 @@
                 "import": true,
                 "name": "Exalted Patron",
                 "hidden": false,
+                "associations": [
+                  {
+                    "name": "Leading",
+                    "id": "pa6a-7b67-7e94-46b5",
+                    "action": "group",
+                    "childId": "unit",
+                    "childName": "unit",
+                    "includeChildSelections": true,
+                    "label": "Leader",
+                    "max": 1,
+                    "min": 0,
+                    "scope": "force",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "183e-f3bb-3ce6-7b55",
+                            "childName": "Flawless Blades",
+                            "field": "selections",
+                            "scope": "self",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
                 "id": "f432-1ac7-b753-8f9b",
                 "sortIndex": 9
               },
