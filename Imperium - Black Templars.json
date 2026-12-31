@@ -11045,7 +11045,16 @@
                     "import": true,
                     "name": "Shield Dome",
                     "hidden": false,
-                    "id": "284b-4ca3-1b81-a1a7"
+                    "id": "284b-4ca3-1b81-a1a7",
+                    "modifiers": [
+                      {
+                        "type": "set",
+                        "value": "5+",
+                        "field": "55a7-5b54-c60d-11dc",
+                        "scope": "model",
+                        "affects": "profiles.Unit"
+                      }
+                    ]
                   }
                 ],
                 "constraints": [
@@ -11566,6 +11575,24 @@
             ],
             "type": "add",
             "value": "9cfd-1c32-585f-7d5c",
+            "field": "category"
+          },
+          {
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "cf4f-5c50-4a22-6960",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true,
+                "childName": "Headhunter Task Force"
+              }
+            ],
+            "type": "add",
+            "value": "b6a1-a3f9-16eb-2d31",
             "field": "category"
           }
         ],
@@ -18618,6 +18645,12 @@
             "hidden": false,
             "targetId": "e33d-891d-33aa-e9bf",
             "primary": false
+          },
+          {
+            "targetId": "6e7-40c-58d9-e402",
+            "id": "1fbe-6616-2783-e034",
+            "primary": false,
+            "name": "Faction: Adeptus Astartes"
           }
         ],
         "profiles": [
@@ -18654,6 +18687,14 @@
             "type": "selectionEntryGroup",
             "targetId": "9a99-f13c-a667-e698",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "7aa6-9b1f-ca99-235f",
+            "type": "selectionEntryGroup",
+            "targetId": "14e6-c641-201b-6355"
           }
         ],
         "modifierGroups": [

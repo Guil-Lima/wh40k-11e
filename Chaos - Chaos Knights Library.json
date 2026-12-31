@@ -1279,7 +1279,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Snarling Rivalry",
-                "hidden": false,
+                "hidden": true,
                 "id": "68b0-c798-79a8-28f5",
                 "constraints": [
                   {
@@ -5221,7 +5221,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Soul-spoor Auspicator",
-                "hidden": false,
+                "hidden": true,
                 "id": "86be-ae4a-d7ce-6192",
                 "constraints": [
                   {
@@ -14346,6 +14346,12 @@
             "id": "ac35-e10a-d2b9-0162",
             "targetId": "9cfd-1c32-585f-7d5c",
             "primary": false
+          },
+          {
+            "targetId": "4462-be90-ddf7-c404",
+            "id": "dc88-81fa-4dcf-bfcb",
+            "primary": false,
+            "name": "Knight Character"
           }
         ],
         "entryLinks": [
@@ -14357,6 +14363,25 @@
             "type": "selectionEntryGroup",
             "targetId": "e91b-3100-3431-e2f8",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Enhancements",
+            "hidden": false,
+            "id": "b1c5-d896-3c21-2122",
+            "type": "selectionEntryGroup",
+            "targetId": "18da-1609-c0fb-cf69",
+            "sortIndex": 3
+          },
+          {
+            "id": "c29d-d402-ae05-4883",
+            "name": "Warlord",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "targetId": "3bee-8c85-68f7-e54b",
+            "type": "selectionEntry",
+            "sortIndex": 2
           }
         ],
         "costs": [
@@ -15408,6 +15433,12 @@
             "id": "1419-b92d-ae1b-49b7",
             "targetId": "9cfd-1c32-585f-7d5c",
             "primary": false
+          },
+          {
+            "targetId": "4462-be90-ddf7-c404",
+            "id": "8d36-2779-80de-2edf",
+            "primary": false,
+            "name": "Knight Character"
           }
         ],
         "selectionEntryGroups": [
@@ -15982,6 +16013,25 @@
             "type": "selectionEntryGroup",
             "targetId": "e91b-3100-3431-e2f8",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Enhancements",
+            "hidden": false,
+            "id": "a33f-fdca-2c6d-bf1b",
+            "type": "selectionEntryGroup",
+            "targetId": "18da-1609-c0fb-cf69",
+            "sortIndex": 3
+          },
+          {
+            "id": "1868-7959-ca8f-4aa0",
+            "name": "Warlord",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "targetId": "3bee-8c85-68f7-e54b",
+            "type": "selectionEntry",
+            "sortIndex": 2
           }
         ],
         "costs": [
@@ -20498,6 +20548,12 @@
             "id": "91a8-01c6-01aa-7c28",
             "targetId": "b927-8eeb-7cc3-8dec",
             "primary": false
+          },
+          {
+            "targetId": "bb67-f191-6562-acc7",
+            "id": "1341-1554-57a2-e042",
+            "primary": false,
+            "name": "Faction: Chaos Knights"
           }
         ],
         "selectionEntryGroups": [
@@ -25954,7 +26010,7 @@
                 "value": "Assault",
                 "field": "7f1b-8591-2fcf-d01c",
                 "scope": "parent",
-                "affects": "self.entries.profiles.Ranged Weapons",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
                 "join": ", "
               },
               {
@@ -25963,7 +26019,7 @@
                 "value": "",
                 "field": "7f1b-8591-2fcf-d01c",
                 "scope": "parent",
-                "affects": "self.entries.profiles.Ranged Weapons"
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
               },
               {
                 "conditions": [
@@ -26670,7 +26726,7 @@
                 "value": "Assault",
                 "field": "7f1b-8591-2fcf-d01c",
                 "scope": "parent",
-                "affects": "self.entries.profiles.Ranged Weapons",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
                 "join": ", "
               },
               {
@@ -26679,7 +26735,7 @@
                 "value": "",
                 "field": "7f1b-8591-2fcf-d01c",
                 "scope": "parent",
-                "affects": "self.entries.profiles.Ranged Weapons"
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
               }
             ],
             "profiles": [
@@ -27658,13 +27714,13 @@
                 "value": 1,
                 "field": "95d1-95f-45b4-11d6",
                 "scope": "parent",
-                "affects": "self.entries.profiles.Melee Weapons"
+                "affects": "self.entries.recursive.profiles.Melee Weapons"
               },
               {
                 "type": "floor",
                 "value": 2,
                 "field": "95d1-95f-45b4-11d6",
-                "affects": "self.entries.profiles.Melee Weapons",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
                 "scope": "parent"
               },
               {
@@ -28128,6 +28184,22 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "conditions": [
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "9cfd-1c32-585f-7d5c",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ],
                 "comment": "Iconoclast Fiefdom",
@@ -28232,6 +28304,22 @@
                             "includeChildForces": true
                           }
                         ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "conditions": [
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "9cfd-1c32-585f-7d5c",
+                        "shared": true,
+                        "includeChildSelections": true
                       }
                     ]
                   }
@@ -28345,6 +28433,22 @@
                             "includeChildForces": true
                           }
                         ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "conditions": [
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "9cfd-1c32-585f-7d5c",
+                        "shared": true,
+                        "includeChildSelections": true
                       }
                     ]
                   }
@@ -28664,6 +28768,22 @@
                             "includeChildForces": true
                           }
                         ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "conditions": [
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "9cfd-1c32-585f-7d5c",
+                        "shared": true,
+                        "includeChildSelections": true
                       }
                     ]
                   }
@@ -33213,6 +33333,11 @@
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
                     "value": 15
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 1
                   }
                 ],
                 "modifiers": [
@@ -33234,6 +33359,57 @@
                             "shared": true,
                             "includeChildSelections": true,
                             "includeChildForces": true
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "increment",
+                    "value": 6,
+                    "field": "9896-9419-16a1-92fc",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                    "comment": "upgrade-effect"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "modifiers": [
+                      {
+                        "type": "divide",
+                        "value": 2,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "equalTo",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "paf9-a15b-e3ee-e901",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Soul-spoor Auspicator",
+                            "includeChildForces": false
+                          }
+                        ]
+                      },
+                      {
+                        "type": "divide",
+                        "value": 3,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "paf9-a15b-e3ee-e901",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Soul-spoor Auspicator",
+                            "includeChildForces": false
                           }
                         ]
                       }
@@ -33288,6 +33464,11 @@
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
                     "value": 10
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 1
                   }
                 ],
                 "modifiers": [
@@ -33371,6 +33552,49 @@
                     "scope": "root-entry",
                     "affects": "group.entries.recursive.profiles.Ranged Weapons",
                     "comment": "upgrade-effect"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "modifiers": [
+                      {
+                        "type": "divide",
+                        "value": 2,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "equalTo",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "pae2-ecb7-63bf-46f6",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Snarling Rivalry",
+                            "includeChildForces": false
+                          }
+                        ]
+                      },
+                      {
+                        "type": "divide",
+                        "value": 3,
+                        "field": "f759-1bc4-cb3a-f0d2",
+                        "conditions": [
+                          {
+                            "type": "atLeast",
+                            "value": 2,
+                            "field": "selections",
+                            "scope": "roster",
+                            "childId": "pae2-ecb7-63bf-46f6",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "childName": "Snarling Rivalry",
+                            "includeChildForces": false
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               }

@@ -28577,6 +28577,35 @@
                 "type": "set",
                 "value": true,
                 "field": "hidden"
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "append",
+                "value": "Precision",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Precision",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "comment": "upgrade-effect"
               }
             ],
             "comment": "Slaanesh's Chosen",
@@ -30069,6 +30098,42 @@
                 "type": "set",
                 "value": true,
                 "field": "hidden"
+              },
+              {
+                "type": "decrement",
+                "value": 1,
+                "field": "58d2-b879-49c7-43bc",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Unit",
+                "comment": "upgrade-effect",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "cf47-a0d7-7207-29dc",
+                    "shared": true
+                  }
+                ]
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "bef7-942a-1a23-59f8",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Unit",
+                "comment": "upgrade-effect",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "cf47-a0d7-7207-29dc",
+                    "shared": true
+                  }
+                ]
               }
             ],
             "profiles": [
@@ -31479,6 +31544,35 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "^-$",
+                    "position": 1,
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "append",
+                    "value": "Ignores Cover",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Ignores Cover",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "comment": "Elegant Brutes",
@@ -31647,6 +31741,14 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ab33-d393-96ce-ccba",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "comment": "Frenzied Host",
@@ -31755,6 +31857,14 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "decrement",
+                    "value": 1,
+                    "field": "9ead-8a10-520-de15",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "comment": "Frenzied Host",
@@ -32033,6 +32143,14 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "e703-ecb6-5ce7-aec1",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "comment": "Court of the Phoenician",
@@ -32289,6 +32407,23 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ab33-d393-96ce-ccba",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "2337-daa1-6682-b110",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect",
+                    "position": -1
                   }
                 ],
                 "comment": "Court of the Phoenician",
@@ -38067,7 +38202,38 @@
             "import": true,
             "name": "Obsessive Denunciation",
             "hidden": false,
-            "id": "7f8e-a5d8-c980-88e5"
+            "id": "7f8e-a5d8-c980-88e5",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits 1",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "comment": "leader-effect"
+              }
+            ]
           },
           {
             "profiles": [
@@ -38090,7 +38256,67 @@
             "import": true,
             "name": "Perfectionists",
             "hidden": false,
-            "id": "d713-d642-a892-9d6b"
+            "id": "d713-d642-a892-9d6b",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "comment": "leader-effect"
+              }
+            ]
           },
           {
             "costs": [
@@ -41240,6 +41466,14 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "increment",
+                    "value": 2,
+                    "field": "e703-ecb6-5ce7-aec1",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "costs": [

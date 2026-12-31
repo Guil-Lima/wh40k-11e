@@ -727,6 +727,22 @@
                 "type": "set",
                 "value": true,
                 "field": "hidden"
+              },
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "conditions": [
+                  {
+                    "type": "notInstanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "b43e-b010-7d4a-3302",
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
               }
             ],
             "profiles": [
@@ -2808,6 +2824,25 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "append",
+                    "value": "Ignores Cover",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Ignores Cover",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "7f1b-8591-2fcf-d01c",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "profiles": [
@@ -3332,6 +3367,14 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "increment",
+                    "value": 6,
+                    "field": "9896-9419-16a1-92fc",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "profiles": [
@@ -3651,6 +3694,22 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "increment",
+                    "value": 2,
+                    "field": "e703-ecb6-5ce7-aec1",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "increment",
+                    "value": 2,
+                    "field": "2337-daa1-6682-b110",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "profiles": [
@@ -3754,6 +3813,14 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "increment",
+                    "value": 3,
+                    "field": "e703-ecb6-5ce7-aec1",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "profiles": [
@@ -8315,7 +8382,28 @@
                 "import": true,
                 "name": "United in Destruction",
                 "hidden": false,
-                "id": "31ff-f473-d945-6395"
+                "id": "31ff-f473-d945-6395",
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Lethal Hits",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                    "join": ", ",
+                    "skipIfPresent": "Lethal Hits",
+                    "comment": "leader-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                    "comment": "leader-effect"
+                  }
+                ]
               }
             ],
             "name": "Shared abilties",
@@ -12320,7 +12408,7 @@
                     "id": "pa33-3218-e314-35e7",
                     "conditionGroups": [
                       {
-                        "type": "and",
+                        "type": "or",
                         "conditions": [
                           {
                             "type": "notInstanceOf",
@@ -12328,6 +12416,16 @@
                             "field": "selections",
                             "scope": "ancestor",
                             "childId": "ee0-cf31-4fb5-6b26",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "includeChildForces": true
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "9cfd-1c32-585f-7d5c",
                             "shared": true,
                             "includeChildSelections": true,
                             "includeChildForces": true
@@ -14126,6 +14224,64 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "type": "ceil",
+            "value": 4,
+            "field": "55a7-5b54-c60d-11dc",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Unit",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "value": "4+",
+            "field": "55a7-5b54-c60d-11dc",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Unit",
+            "comment": "leader-effect"
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Cryptek Conclave detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "1de5-2462-f59c-db94",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Cryptek Conclave"
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -15819,7 +15975,47 @@
         "import": true,
         "name": "Illuminor Szeras",
         "hidden": false,
-        "id": "d977-6a26-bc03-4722"
+        "id": "d977-6a26-bc03-4722",
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Cryptek Conclave detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "1de5-2462-f59c-db94",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Cryptek Conclave"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -18976,6 +19172,44 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -20739,6 +20973,44 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -22503,6 +22775,44 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Cryptek Conclave detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "1de5-2462-f59c-db94",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Cryptek Conclave"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -23184,6 +23494,44 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Cryptek Conclave detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "1de5-2462-f59c-db94",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Cryptek Conclave"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -23885,6 +24233,44 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Cryptek Conclave detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "1de5-2462-f59c-db94",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Cryptek Conclave"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -24594,6 +24980,44 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Cryptek Conclave detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "1de5-2462-f59c-db94",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Cryptek Conclave"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -26375,6 +26799,44 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Hand of the Dynasty detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "ec2e-3289-5a4a-d5a6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Hand of the Dynasty"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -26964,6 +27426,44 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -31761,6 +32261,44 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -35176,6 +35714,44 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -36981,7 +37557,28 @@
                         "import": true,
                         "name": "Nebuloscope",
                         "hidden": false,
-                        "id": "b4c4-7595-37d4-7a8c"
+                        "id": "b4c4-7595-37d4-7a8c",
+                        "modifiers": [
+                          {
+                            "type": "append",
+                            "value": "Ignores Cover",
+                            "field": "7f1b-8591-2fcf-d01c",
+                            "scope": "model",
+                            "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                            "join": ", ",
+                            "skipIfPresent": "Ignores Cover",
+                            "comment": "upgrade-effect"
+                          },
+                          {
+                            "type": "replace",
+                            "arg": "-, ",
+                            "value": "",
+                            "field": "7f1b-8591-2fcf-d01c",
+                            "scope": "model",
+                            "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                            "comment": "upgrade-effect"
+                          }
+                        ]
                       }
                     ],
                     "constraints": [
@@ -37516,6 +38113,44 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -40024,6 +40659,44 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -40665,6 +41338,44 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -41508,6 +42219,44 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -42304,6 +43053,44 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -43097,6 +43884,44 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -43668,6 +44493,44 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -44282,6 +45145,44 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -44931,6 +45832,44 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -48363,7 +49302,47 @@
         "import": true,
         "name": "The Silent King",
         "hidden": false,
-        "id": "7422-7fbf-8694-364c"
+        "id": "7422-7fbf-8694-364c",
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -48674,6 +49653,46 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "includeChildForces": true
+              }
+            ]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
               }
             ]
           }
@@ -57129,6 +58148,44 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Cryptek Conclave detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "1de5-2462-f59c-db94",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Cryptek Conclave"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "profiles": [
@@ -59109,6 +60166,44 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Cryptek Conclave detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "1de5-2462-f59c-db94",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Cryptek Conclave"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "entryLinks": [
@@ -59636,6 +60731,44 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Starshatter Arsenal detachment rule",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Assault",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Assault"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e0fd-c955-4822-6dba",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Starshatter Arsenal"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "entryLinks": [

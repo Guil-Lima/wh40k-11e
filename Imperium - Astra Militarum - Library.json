@@ -31351,6 +31351,35 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "replace",
+            "arg": "^-$",
+            "position": 1,
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "append",
+            "value": "Sustained Hits 1",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+            "join": ", ",
+            "skipIfPresent": "Sustained Hits 1",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
           }
         ],
         "constraints": [
@@ -34533,7 +34562,24 @@
                     "import": true,
                     "name": "Slabshield",
                     "hidden": false,
-                    "id": "d596-7298-b9ce-a5a6"
+                    "id": "d596-7298-b9ce-a5a6",
+                    "modifiers": [
+                      {
+                        "type": "append",
+                        "value": "Slabshield",
+                        "field": "annotation",
+                        "join": ", ",
+                        "scope": "model",
+                        "affects": "profiles.Unit"
+                      },
+                      {
+                        "type": "set",
+                        "value": "7",
+                        "field": "750a-a2ec-90d3-21fe",
+                        "scope": "model",
+                        "affects": "profiles.Unit"
+                      }
+                    ]
                   }
                 ],
                 "constraints": [
@@ -48933,6 +48979,40 @@
                 "type": "set-primary",
                 "value": "e338-111e-d0c6-b687",
                 "field": "category"
+              },
+              {
+                "conditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "comment": "Scion Warlord check",
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "roster",
+                        "childId": "264d-bd86-d12-3bf1",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "roster",
+                        "childId": "7afb-a0f6-b95d-e791",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      }
+                    ],
+                    "type": "and"
+                  }
+                ],
+                "type": "increment",
+                "value": 1,
+                "field": "bef7-942a-1a23-59f8",
+                "affects": "self.entries.recursive.profiles.Unit"
               }
             ],
             "type": "and"
@@ -54237,7 +54317,7 @@
                 "type": "append",
                 "value": "Regimental Standard",
                 "field": "annotation",
-                "affects": "self.entries.recursive.profiles.Unit",
+                "affects": "self.group.entries.recursive.profiles.Unit",
                 "scope": "root-entry",
                 "join": ", "
               },
@@ -54245,7 +54325,7 @@
                 "type": "increment",
                 "value": 1,
                 "field": "bef7-942a-1a23-59f8",
-                "affects": "self.entries.recursive.profiles.Unit",
+                "affects": "self.group.entries.recursive.profiles.Unit",
                 "scope": "root-entry"
               }
             ],
@@ -107729,6 +107809,35 @@
                 "childName": "any"
               }
             ]
+          },
+          {
+            "type": "replace",
+            "arg": "^-$",
+            "position": 1,
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "append",
+            "value": "Assault",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+            "join": ", ",
+            "skipIfPresent": "Assault",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "7f1b-8591-2fcf-d01c",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+            "comment": "leader-effect"
           }
         ],
         "profiles": [
@@ -134302,6 +134411,23 @@
                     "type": "set",
                     "value": true,
                     "field": "hidden"
+                  },
+                  {
+                    "type": "append",
+                    "value": "Regimental Banner",
+                    "field": "annotation",
+                    "join": ", ",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "increment",
+                    "value": 3,
+                    "field": "bef7-942a-1a23-59f8",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "profiles": [
@@ -135891,7 +136017,7 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "force",
-                        "childId": "5ccc-76f0-d28e-672d",
+                        "childId": "f726-7b3d-7e35-e734",
                         "shared": true,
                         "includeChildSelections": true
                       }
@@ -145140,7 +145266,38 @@
             "import": true,
             "name": "Martial Zealot",
             "hidden": false,
-            "id": "38a8-a43f-5641-fded"
+            "id": "38a8-a43f-5641-fded",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits 1",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "comment": "leader-effect"
+              }
+            ]
           },
           {
             "profiles": [
@@ -145195,7 +145352,38 @@
             "import": true,
             "name": "Fire Coordinator",
             "hidden": false,
-            "id": "119f-f1dc-0b5f-3aa5"
+            "id": "119f-f1dc-0b5f-3aa5",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits 1",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "comment": "leader-effect"
+              }
+            ]
           }
         ],
         "constraints": [
@@ -145258,6 +145446,21 @@
                 "type": "set",
                 "value": true,
                 "field": "hidden"
+              },
+              {
+                "type": "append",
+                "value": "Brute Shield",
+                "field": "annotation",
+                "join": ", ",
+                "scope": "root-entry",
+                "affects": "profiles.Unit"
+              },
+              {
+                "type": "set",
+                "value": "4+",
+                "field": "55a7-5b54-c60d-11dc",
+                "scope": "root-entry",
+                "affects": "profiles.Unit"
               }
             ],
             "type": "upgrade",

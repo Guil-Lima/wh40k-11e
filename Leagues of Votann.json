@@ -5191,7 +5191,25 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "upgrade"
+        "type": "upgrade",
+        "modifiers": [
+          {
+            "type": "ceil",
+            "value": 5,
+            "field": "55a7-5b54-c60d-11dc",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Unit",
+            "comment": "leader-effect"
+          },
+          {
+            "type": "replace",
+            "value": "5+",
+            "field": "55a7-5b54-c60d-11dc",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Unit",
+            "comment": "leader-effect"
+          }
+        ]
       },
       {
         "constraints": [
@@ -7319,7 +7337,25 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "upgrade"
+        "type": "upgrade",
+        "modifiers": [
+          {
+            "type": "ceil",
+            "value": 5,
+            "field": "55a7-5b54-c60d-11dc",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Unit",
+            "comment": "upgrade-effect"
+          },
+          {
+            "type": "replace",
+            "value": "5+",
+            "field": "55a7-5b54-c60d-11dc",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Unit",
+            "comment": "upgrade-effect"
+          }
+        ]
       },
       {
         "constraints": [
@@ -19792,62 +19828,9 @@
                     "type": "decrement",
                     "value": 1,
                     "field": "0383-0802-2436-7e7e"
-                  },
-                  {
-                    "conditionGroups": [
-                      {
-                        "conditions": [
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "5b0b-c18d-1470-44bb",
-                            "childId": "712c-437b-174b-a4bf",
-                            "shared": true,
-                            "includeChildSelections": true
-                          },
-                          {
-                            "type": "atLeast",
-                            "value": 1,
-                            "field": "selections",
-                            "scope": "5b0b-c18d-1470-44bb",
-                            "childId": "231c-6a2a-f0aa-aa88",
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ],
-                        "type": "and"
-                      }
-                    ],
-                    "type": "add",
-                    "value": "All models must be equipped with the same weapon",
-                    "field": "error"
                   }
                 ],
                 "selectionEntries": [],
-                "modifierGroups": [
-                  {
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "5b0b-c18d-1470-44bb",
-                        "childId": "231c-6a2a-f0aa-aa88",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ],
-                    "modifiers": [
-                      {
-                        "type": "set",
-                        "value": 0,
-                        "field": "b7c4-9e73-8444-5218"
-                      }
-                    ],
-                    "type": "and"
-                  }
-                ],
                 "type": "model",
                 "import": true,
                 "name": "Hernkyn Yaegir",
@@ -20269,40 +20252,6 @@
                     "value": 0
                   }
                 ],
-                "modifiers": [
-                  {
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "5b0b-c18d-1470-44bb",
-                        "childId": "231c-6a2a-f0aa-aa88",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ],
-                    "type": "set",
-                    "value": 1,
-                    "field": "ddb8-2136-c225-73e5"
-                  },
-                  {
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "5b0b-c18d-1470-44bb",
-                        "childId": "712c-437b-174b-a4bf",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ],
-                    "type": "set",
-                    "value": true,
-                    "field": "hidden"
-                  }
-                ],
                 "entryLinks": [
                   {
                     "entryLinks": [
@@ -20433,40 +20382,6 @@
                     "id": "ab7c-1985-d462-78aa",
                     "type": "selectionEntryGroup",
                     "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "5b0b-c18d-1470-44bb",
-                        "childId": "712c-437b-174b-a4bf",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ],
-                    "type": "set",
-                    "value": 1,
-                    "field": "3fa2-063c-8adc-beb4"
-                  },
-                  {
-                    "conditions": [
-                      {
-                        "type": "atLeast",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "5b0b-c18d-1470-44bb",
-                        "childId": "231c-6a2a-f0aa-aa88",
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ],
-                    "type": "set",
-                    "value": true,
-                    "field": "hidden"
                   }
                 ],
                 "type": "upgrade",
@@ -30404,21 +30319,6 @@
                 "type": "set",
                 "value": true,
                 "field": "hidden"
-              },
-              {
-                "conditions": [
-                  {
-                    "type": "notInstanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "ancestor",
-                    "childId": "8f33-5601-3707-78f4",
-                    "shared": true
-                  }
-                ],
-                "type": "set",
-                "value": true,
-                "field": "hidden"
               }
             ],
             "comment": "Hearthfyre Arsenal",
@@ -30537,19 +30437,51 @@
                 "field": "hidden"
               },
               {
-                "conditions": [
+                "conditionGroups": [
                   {
-                    "type": "notInstanceOf",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "ancestor",
-                    "childId": "851c-510c-5ca3-a40a",
-                    "shared": true
+                    "conditions": [
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "851c-510c-5ca3-a40a",
+                        "shared": true
+                      },
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "8f33-5601-3707-78f4",
+                        "shared": true
+                      }
+                    ],
+                    "type": "and"
                   }
                 ],
                 "type": "set",
                 "value": true,
                 "field": "hidden"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "comment": "upgrade-effect"
               }
             ],
             "comment": "Hearthfyre Arsenal",
@@ -30694,6 +30626,14 @@
                 "type": "set",
                 "value": true,
                 "field": "hidden"
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "bef7-942a-1a23-59f8",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Unit",
+                "comment": "upgrade-effect"
               }
             ],
             "comment": "Hearthfyre Arsenal",
@@ -31838,6 +31778,14 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "increment",
+                    "value": 2,
+                    "field": "750a-a2ec-90d3-21fe",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "profiles": [
@@ -32216,6 +32164,14 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "increment",
+                    "value": 2,
+                    "field": "750a-a2ec-90d3-21fe",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "profiles": [
@@ -42284,7 +42240,47 @@
             "import": true,
             "name": "Kindred Hero",
             "hidden": false,
-            "id": "558b-d1e0-fee5-ebac"
+            "id": "558b-d1e0-fee5-ebac",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Lethal Hits",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "comment": "leader-effect"
+              }
+            ]
           },
           {
             "profiles": [
@@ -42307,7 +42303,25 @@
             "import": true,
             "name": "Rampart Crest",
             "hidden": false,
-            "id": "af7e-7466-fec3-2cd1"
+            "id": "af7e-7466-fec3-2cd1",
+            "modifiers": [
+              {
+                "type": "ceil",
+                "value": 5,
+                "field": "55a7-5b54-c60d-11dc",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Unit",
+                "comment": "leader-effect"
+              },
+              {
+                "type": "replace",
+                "value": "5+",
+                "field": "55a7-5b54-c60d-11dc",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Unit",
+                "comment": "leader-effect"
+              }
+            ]
           },
           {
             "modifiers": [
