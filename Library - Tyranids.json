@@ -1331,6 +1331,51 @@
               }
             ],
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Warrior Bioform Onslaught modifiers",
+            "modifiers": [
+              {
+                "type": "append",
+                "value": "Warrior Bioform Onslaught",
+                "field": "annotation",
+                "scope": "root-entry",
+                "affects": "self.entries.recursive.profiles.Unit",
+                "join": ", ",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "7416-b7cc-fdbf-5bf0",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "5+",
+                "field": "55a7-5b54-c60d-11dc",
+                "scope": "root-entry",
+                "affects": "self.entries.recursive.profiles.Unit",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "7416-b7cc-fdbf-5bf0",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ]
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -15194,6 +15239,14 @@
                     "type": "set",
                     "field": "hidden",
                     "value": true
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ab33-d393-96ce-ccba",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "constraints": [
@@ -15711,6 +15764,14 @@
                     "type": "set",
                     "field": "hidden",
                     "value": true
+                  },
+                  {
+                    "type": "increment",
+                    "value": 3,
+                    "field": "bef7-942a-1a23-59f8",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "constraints": [
@@ -16806,6 +16867,14 @@
                     "type": "set",
                     "field": "hidden",
                     "value": true
+                  },
+                  {
+                    "type": "increment",
+                    "value": 2,
+                    "field": "e703-ecb6-5ce7-aec1",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "constraints": [
@@ -17680,6 +17749,14 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "decrement",
+                    "value": 1,
+                    "field": "41a0-1301-112a-e2f2",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "constraints": [
@@ -17981,7 +18058,47 @@
                             "value": 1,
                             "field": "selections",
                             "scope": "ancestor",
-                            "childId": "d1d8-6ae0-1be7-e9e",
+                            "childId": "4f10-fe01-4b80-8d6b",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "includeChildForces": true
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "d5b9-2986-70fe-f755",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "includeChildForces": true
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "6646-3625-4f52-f47c",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "includeChildForces": true
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "54a9-c42f-3578-c683",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "includeChildForces": true
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "c3a7-fdae-a434-6eff",
                             "shared": true,
                             "includeChildSelections": true,
                             "includeChildForces": true
@@ -18104,6 +18221,13 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "add",
+                    "value": "4129-a453-686a-d38a",
+                    "field": "category",
+                    "scope": "root-entry",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "constraints": [
@@ -19120,7 +19244,7 @@
                             "includeChildForces": true
                           }
                         ],
-                        "type": "and"
+                        "type": "or"
                       }
                     ],
                     "type": "set",
@@ -19230,7 +19354,7 @@
                             "includeChildForces": true
                           }
                         ],
-                        "type": "and"
+                        "type": "or"
                       }
                     ],
                     "type": "set",
@@ -19340,12 +19464,28 @@
                             "includeChildForces": true
                           }
                         ],
-                        "type": "and"
+                        "type": "or"
                       }
                     ],
                     "type": "set",
                     "value": true,
                     "field": "hidden"
+                  },
+                  {
+                    "type": "decrement",
+                    "value": 1,
+                    "field": "58d2-b879-49c7-43bc",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "bef7-942a-1a23-59f8",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "profiles": [
@@ -19450,7 +19590,7 @@
                             "includeChildForces": true
                           }
                         ],
-                        "type": "and"
+                        "type": "or"
                       }
                     ],
                     "type": "set",
@@ -22958,7 +23098,7 @@
                         "value": "Contraband Munitions",
                         "field": "annotation",
                         "scope": "root-entry",
-                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                        "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
                         "join": ", "
                       },
                       {
@@ -22966,7 +23106,7 @@
                         "value": 2,
                         "field": "2229-f494-25db-c5d3",
                         "scope": "root-entry",
-                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                        "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
                         "join": ", ",
                         "position": ""
                       }
@@ -33123,7 +33263,7 @@
                 "type": "upgrade",
                 "import": true,
                 "name": "Mark of the Star Children",
-                "hidden": false,
+                "hidden": true,
                 "id": "1a3f-3ea5-9cf0-ab8f",
                 "constraints": [
                   {
@@ -34404,7 +34544,7 @@
       },
       {
         "name": "Upgrades",
-        "id": "paaa-8856-a358-91fb",
+        "id": "7e19-c3a4-52bd-e06f",
         "hidden": false,
         "collapsible": true,
         "selectionEntryGroups": [
@@ -34485,6 +34625,32 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "d29d-cf75-fc2d-34a4",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
+                  },
+                  {
+                    "type": "replace",
+                    "value": "4+",
+                    "field": "450-a17e-9d5e-29da",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect",
+                    "arg": "^[5-7]\\+$",
+                    "position": 1
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ab33-d393-96ce-ccba",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect"
                   }
                 ]
               }
@@ -35106,6 +35272,14 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "set",
+                    "value": "4+",
+                    "field": "55a7-5b54-c60d-11dc",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
                   }
                 ]
               }
@@ -35184,6 +35358,14 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "decrement",
+                    "value": 1,
+                    "field": "94d-8a98-cf90-183e",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                    "comment": "upgrade-effect"
                   }
                 ],
                 "constraints": [

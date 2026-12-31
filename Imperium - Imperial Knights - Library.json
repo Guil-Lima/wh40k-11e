@@ -11076,6 +11076,15 @@
             "type": "selectionEntryGroup",
             "targetId": "4c8f-eb91-e2f2-42e5",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Enhancements",
+            "hidden": false,
+            "id": "252d-51ca-323c-d751",
+            "type": "selectionEntryGroup",
+            "targetId": "f77c-b744-c82a-a3cd",
+            "sortIndex": 3
           }
         ],
         "modifierGroups": [
@@ -12720,6 +12729,15 @@
             "type": "selectionEntryGroup",
             "targetId": "4c8f-eb91-e2f2-42e5",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Enhancements",
+            "hidden": false,
+            "id": "0ee7-b572-d7dc-6401",
+            "type": "selectionEntryGroup",
+            "targetId": "f77c-b744-c82a-a3cd",
+            "sortIndex": 3
           }
         ],
         "modifierGroups": [
@@ -26196,6 +26214,34 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "set",
+                    "value": "5+",
+                    "field": "55a7-5b54-c60d-11dc",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect",
+                    "conditions": [
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "root-entry",
+                        "childId": "9bed-3ae9-81d7-9bb4",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "root-entry",
+                        "childId": "c470-0313-4748-4002",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ],
                 "constraints": [
@@ -32661,6 +32707,12 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "add",
+                    "value": "355c-0ee6-3cde-6c71",
+                    "field": "category",
+                    "scope": "root-entry"
                   }
                 ]
               },

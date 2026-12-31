@@ -5017,7 +5017,35 @@
                     "hidden": false,
                     "id": "6124-f53a-ce5e-c410",
                     "publicationId": "4115-3627-e608-39f6",
-                    "page": 19
+                    "page": 19,
+                    "modifiers": [
+                      {
+                        "type": "replace",
+                        "arg": "^-$",
+                        "position": 1,
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons"
+                      },
+                      {
+                        "type": "append",
+                        "value": "Ignores Cover",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Ignores Cover"
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "self.entries.recursive.profiles.Ranged Weapons"
+                      }
+                    ]
                   },
                   {
                     "profiles": [
@@ -8476,6 +8504,15 @@
                                 "typeId": "51b2-306e-1021-d207",
                                 "value": 10
                               }
+                            ],
+                            "modifiers": [
+                              {
+                                "type": "increment",
+                                "value": 1,
+                                "field": "750a-a2ec-90d3-21fe",
+                                "scope": "model",
+                                "affects": "profiles.Unit"
+                              }
                             ]
                           }
                         ],
@@ -9333,6 +9370,15 @@
                                 "name": "pts",
                                 "typeId": "51b2-306e-1021-d207",
                                 "value": 10
+                              }
+                            ],
+                            "modifiers": [
+                              {
+                                "type": "increment",
+                                "value": 1,
+                                "field": "750a-a2ec-90d3-21fe",
+                                "scope": "model",
+                                "affects": "profiles.Unit"
                               }
                             ]
                           }
@@ -19477,6 +19523,13 @@
             "type": "increment",
             "value": 2,
             "field": "d9c8-5c2f-5074-0ae4"
+          },
+          {
+            "type": "set",
+            "value": "4+",
+            "field": "55a7-5b54-c60d-11dc",
+            "scope": "model",
+            "affects": "profiles.Unit"
           }
         ],
         "type": "upgrade",
@@ -22741,7 +22794,16 @@
                     "import": true,
                     "name": "Storm Shield",
                     "hidden": false,
-                    "id": "bd9d-77fe-bb7a-5432"
+                    "id": "bd9d-77fe-bb7a-5432",
+                    "modifiers": [
+                      {
+                        "type": "set",
+                        "value": "4+",
+                        "field": "55a7-5b54-c60d-11dc",
+                        "scope": "model",
+                        "affects": "profiles.Unit"
+                      }
+                    ]
                   }
                 ],
                 "type": "upgrade",

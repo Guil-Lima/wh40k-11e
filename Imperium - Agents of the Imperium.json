@@ -8649,7 +8649,38 @@
                     "import": true,
                     "name": "Soulguilt scanner",
                     "hidden": false,
-                    "id": "967b-6221-2f2a-74fd"
+                    "id": "967b-6221-2f2a-74fd",
+                    "modifiers": [
+                      {
+                        "type": "replace",
+                        "arg": "^-$",
+                        "position": 1,
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                        "comment": "upgrade-effect"
+                      },
+                      {
+                        "type": "append",
+                        "value": "Ignores Cover",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Ignores Cover",
+                        "comment": "upgrade-effect"
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                        "comment": "upgrade-effect"
+                      }
+                    ]
                   }
                 ],
                 "type": "model",
@@ -12391,6 +12422,15 @@
             "type": "set",
             "value": true,
             "field": "hidden"
+          },
+          {
+            "type": "replace",
+            "arg": "",
+            "value": "6+",
+            "field": "55a7-5b54-c60d-11dc",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Unit",
+            "comment": "leader-effect"
           }
         ],
         "selectionEntryGroups": [
@@ -14544,7 +14584,18 @@
                     "import": true,
                     "name": "Blessed wardings",
                     "hidden": false,
-                    "id": "dae8-47ef-4f-74d7"
+                    "id": "dae8-47ef-4f-74d7",
+                    "modifiers": [
+                      {
+                        "type": "replace",
+                        "arg": "",
+                        "value": "6+",
+                        "field": "55a7-5b54-c60d-11dc",
+                        "scope": "root-entry",
+                        "affects": "self.group.entries.recursive.profiles.Unit",
+                        "comment": "leader-effect"
+                      }
+                    ]
                   },
                   {
                     "profiles": [
@@ -25130,24 +25181,6 @@
                 "$text": "4+"
               }
             ],
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "type": "atLeast",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "15c0-9294-7eb8-f3a7",
-                    "childId": "5402-e4ff-823b-1747",
-                    "shared": true,
-                    "includeChildSelections": true
-                  }
-                ],
-                "type": "increment",
-                "value": 1,
-                "field": "bef7-942a-1a23-59f8"
-              }
-            ],
             "name": "Grey Knights Terminator Squad",
             "typeId": "c547-1836-d8a-ff4f",
             "typeName": "Unit",
@@ -26291,7 +26324,26 @@
         "import": true,
         "name": "Ancient's Banner",
         "hidden": false,
-        "id": "5402-e4ff-823b-1747"
+        "id": "5402-e4ff-823b-1747",
+        "modifiers": [
+          {
+            "type": "append",
+            "value": "Ancient's Banner",
+            "field": "annotation",
+            "join": ", ",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Unit",
+            "comment": "upgrade-effect"
+          },
+          {
+            "type": "increment",
+            "value": 1,
+            "field": "bef7-942a-1a23-59f8",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Unit",
+            "comment": "upgrade-effect"
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -29403,15 +29455,15 @@
                         "value": "Simulacrum Imperialis",
                         "field": "annotation",
                         "join": ", ",
-                        "scope": "unit",
-                        "affects": "self.entries.recursive.profiles.Unit"
+                        "scope": "root-entry",
+                        "affects": "self.group.entries.recursive.profiles.Unit"
                       },
                       {
                         "type": "decrement",
                         "value": 1,
                         "field": "58d2-b879-49c7-43bc",
-                        "scope": "unit",
-                        "affects": "self.entries.recursive.profiles.Unit"
+                        "scope": "root-entry",
+                        "affects": "self.group.entries.recursive.profiles.Unit"
                       }
                     ],
                     "type": "and"
@@ -34207,7 +34259,38 @@
                     "hidden": false,
                     "id": "feb2-612b-1953-a82b",
                     "publicationId": "4115-3627-e608-39f6",
-                    "page": 19
+                    "page": 19,
+                    "modifiers": [
+                      {
+                        "type": "replace",
+                        "arg": "^-$",
+                        "position": 1,
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                        "comment": "upgrade-effect"
+                      },
+                      {
+                        "type": "append",
+                        "value": "Ignores Cover",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                        "join": ", ",
+                        "skipIfPresent": "Ignores Cover",
+                        "comment": "upgrade-effect"
+                      },
+                      {
+                        "type": "replace",
+                        "arg": "-, ",
+                        "value": "",
+                        "field": "7f1b-8591-2fcf-d01c",
+                        "scope": "root-entry",
+                        "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                        "comment": "upgrade-effect"
+                      }
+                    ]
                   },
                   {
                     "profiles": [
@@ -53376,35 +53459,6 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
-          },
-          {
-            "type": "replace",
-            "arg": "^-$",
-            "position": 1,
-            "value": "",
-            "field": "7f1b-8591-2fcf-d01c",
-            "scope": "root-entry",
-            "affects": "group.entries.recursive.profiles.Ranged Weapons",
-            "comment": "leader-effect"
-          },
-          {
-            "type": "append",
-            "value": "Assault",
-            "field": "7f1b-8591-2fcf-d01c",
-            "join": ", ",
-            "scope": "root-entry",
-            "affects": "group.entries.recursive.profiles.Ranged Weapons",
-            "skipIfPresent": "Assault",
-            "comment": "leader-effect"
-          },
-          {
-            "type": "replace",
-            "arg": "-, ",
-            "value": "",
-            "field": "7f1b-8591-2fcf-d01c",
-            "scope": "root-entry",
-            "affects": "group.entries.recursive.profiles.Ranged Weapons",
-            "comment": "leader-effect"
           }
         ],
         "entryLinks": [
@@ -57161,15 +57215,15 @@
                         "value": "Simulacrum Imperialis",
                         "field": "annotation",
                         "join": ", ",
-                        "scope": "unit",
-                        "affects": "self.entries.recursive.profiles.Unit"
+                        "scope": "root-entry",
+                        "affects": "self.group.entries.recursive.profiles.Unit"
                       },
                       {
                         "type": "decrement",
                         "value": 1,
                         "field": "58d2-b879-49c7-43bc",
-                        "scope": "unit",
-                        "affects": "self.entries.recursive.profiles.Unit"
+                        "scope": "root-entry",
+                        "affects": "self.group.entries.recursive.profiles.Unit"
                       }
                     ],
                     "type": "and"
@@ -59792,7 +59846,16 @@
                     "import": true,
                     "name": "Astartes shield",
                     "hidden": false,
-                    "id": "89c9-a8d2-7367-a7f3"
+                    "id": "89c9-a8d2-7367-a7f3",
+                    "modifiers": [
+                      {
+                        "type": "set",
+                        "value": "4+",
+                        "field": "55a7-5b54-c60d-11dc",
+                        "scope": "model",
+                        "affects": "profiles.Unit"
+                      }
+                    ]
                   }
                 ],
                 "type": "upgrade",
@@ -71370,6 +71433,73 @@
                     ]
                   }
                 ]
+              },
+              {
+                "type": "append",
+                "value": "Universal Anathema",
+                "field": "annotation",
+                "join": ", ",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "append",
+                "value": "Anti-Infantry 2+",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Anti-Infantry 2+",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "append",
+                "value": "Anti-Monster 4+",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Anti-Monster 4+",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "comment": "upgrade-effect"
               }
             ],
             "profiles": [
@@ -71475,12 +71605,108 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "ancestor",
-                        "childId": "2be4-e270-fa7f-6d44",
+                        "childId": "cc88-9467-86ac-4ca2",
                         "shared": true
                       }
                     ]
                   }
                 ]
+              },
+              {
+                "type": "append",
+                "value": "Ignis Judicium",
+                "field": "annotation",
+                "join": ", ",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "append",
+                "value": "Devastating Wounds",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Devastating Wounds",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "append",
+                "value": "Melta 1",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Melta 1",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "append",
+                "value": "Precision",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Precision",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "model",
+                "affects": "self.entries.recursive.profiles.Ranged Weapons",
+                "comment": "upgrade-effect"
               }
             ],
             "profiles": [
@@ -71586,7 +71812,7 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "ancestor",
-                        "childId": "2be4-e270-fa7f-6d44",
+                        "childId": "cc88-9467-86ac-4ca2",
                         "shared": true
                       }
                     ]
@@ -71800,7 +72026,7 @@
                         "value": 1,
                         "field": "selections",
                         "scope": "ancestor",
-                        "childId": "2be4-e270-fa7f-6d44",
+                        "childId": "cc88-9467-86ac-4ca2",
                         "shared": true
                       }
                     ]
@@ -71958,7 +72184,86 @@
             "import": true,
             "name": "Daemon Slayer",
             "hidden": false,
-            "id": "5634-206b-9773-9d39"
+            "id": "5634-206b-9773-9d39",
+            "modifierGroups": [
+              {
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Daemon Slayer",
+                    "field": "annotation",
+                    "join": ", ",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons"
+                  },
+                  {
+                    "type": "append",
+                    "value": "Anti-Daemon 3+",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "position": -1,
+                    "join": ", "
+                  },
+                  {
+                    "type": "replace",
+                    "arg": "-, ",
+                    "value": "",
+                    "field": "893f-9000-ccf7-648e",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons"
+                  },
+                  {
+                    "type": "append",
+                    "value": "+0",
+                    "field": "2337-daa1-6682-b110",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.e993-e086-6de1-12af.profiles.Melee Weapons",
+                    "arg": "+0",
+                    "join": ""
+                  },
+                  {
+                    "type": "replace",
+                    "field": "2337-daa1-6682-b110",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.6337-b83b-0d1e-5770.profiles.Melee Weapons",
+                    "arg": "+0"
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "2337-daa1-6682-b110",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "position": -1
+                  },
+                  {
+                    "type": "decrement",
+                    "value": 1,
+                    "field": "2337-daa1-6682-b110",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
+                    "position": -1
+                  },
+                  {
+                    "type": "replace",
+                    "field": "2337-daa1-6682-b110",
+                    "scope": "model",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "arg": "+0"
+                  },
+                  {
+                    "type": "add",
+                    "value": "6337-b83b-0d1e-5770",
+                    "field": "category",
+                    "scope": "model",
+                    "arg": "+0",
+                    "affects": "self.entries.recursive.e993-e086-6de1-12af"
+                  }
+                ],
+                "type": "and"
+              }
+            ]
           },
           {
             "modifiers": [
@@ -72061,7 +72366,36 @@
             "import": true,
             "name": "Formidable Resolve",
             "hidden": false,
-            "id": "cf52-07bb-5edb-7f26"
+            "id": "cf52-07bb-5edb-7f26",
+            "modifierGroups": [
+              {
+                "modifiers": [
+                  {
+                    "type": "append",
+                    "value": "Formidable Resolve",
+                    "field": "annotation",
+                    "join": ", ",
+                    "scope": "model-or-unit",
+                    "affects": "self.entries.recursive.9cfd-1c32-585f-7d5c.profiles.Unit"
+                  },
+                  {
+                    "type": "decrement",
+                    "value": 1,
+                    "field": "58d2-b879-49c7-43bc",
+                    "scope": "model-or-unit",
+                    "affects": "self.entries.recursive.9cfd-1c32-585f-7d5c.profiles.Unit"
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "750a-a2ec-90d3-21fe",
+                    "scope": "model-or-unit",
+                    "affects": "self.entries.recursive.9cfd-1c32-585f-7d5c.profiles.Unit"
+                  }
+                ],
+                "type": "and"
+              }
+            ]
           },
           {
             "modifiers": [
@@ -79134,20 +79468,33 @@
             ],
             "modifiers": [
               {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "comment": "leader-effect"
+              },
+              {
                 "type": "append",
                 "value": "Sustained Hits 1",
                 "field": "893f-9000-ccf7-648e",
-                "scope": "parent",
-                "affects": "self.entries.recursive.profiles.Melee Weapons",
-                "join": ", "
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits 1",
+                "comment": "leader-effect"
               },
               {
                 "type": "replace",
-                "arg": "-, ",
+                "arg": "-, ",
                 "value": "",
                 "field": "893f-9000-ccf7-648e",
-                "scope": "parent",
-                "affects": "self.entries.recursive.profiles.Melee Weapons"
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "comment": "leader-effect"
               }
             ],
             "type": "upgrade",
@@ -79184,20 +79531,33 @@
             ],
             "modifiers": [
               {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "comment": "leader-effect"
+              },
+              {
                 "type": "append",
                 "value": "Lethal Hits",
-                "field": "893f-9000-ccf7-648e",
-                "scope": "parent",
-                "affects": "self.entries.recursive.profiles.Ranged Weapons",
-                "join": ", "
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits",
+                "comment": "leader-effect"
               },
               {
                 "type": "replace",
-                "arg": "-, ",
+                "arg": "-, ",
                 "value": "",
-                "field": "893f-9000-ccf7-648e",
-                "scope": "parent",
-                "affects": "self.entries.recursive.profiles.Ranged Weapons"
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "comment": "leader-effect"
               }
             ],
             "type": "upgrade",

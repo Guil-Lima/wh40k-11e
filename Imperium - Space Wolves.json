@@ -10360,6 +10360,81 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Saga of the Beastslayer detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: Character/Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: Character/Monster/Vehicle"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: Character/Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: Character/Monster/Vehicle"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "98ed-f58a-3e6e-63a6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Saga of the Beastslayer"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -15413,7 +15488,16 @@
         "import": true,
         "name": "Storm shield",
         "hidden": false,
-        "id": "d576-d444-2286-9eeb"
+        "id": "d576-d444-2286-9eeb",
+        "modifiers": [
+          {
+            "type": "increment",
+            "value": 1,
+            "field": "750a-a2ec-90d3-21fe",
+            "scope": "model",
+            "affects": "profiles.Unit"
+          }
+        ]
       },
       {
         "costs": [
@@ -16914,6 +16998,81 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Saga of the Beastslayer detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: Character/Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: Character/Monster/Vehicle"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: Character/Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: Character/Monster/Vehicle"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "98ed-f58a-3e6e-63a6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Saga of the Beastslayer"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -17695,6 +17854,81 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Saga of the Beastslayer detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: Character/Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: Character/Monster/Vehicle"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: Character/Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: Character/Monster/Vehicle"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "98ed-f58a-3e6e-63a6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Saga of the Beastslayer"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "model",
@@ -17741,6 +17975,65 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "replace",
+            "arg": "^-$",
+            "position": 1,
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "self.entries.recursive.profiles.Melee Weapons",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "root-entry",
+                "childId": "521e-49ea-127-edb9",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "append",
+            "value": "Twin-linked",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "self.entries.recursive.profiles.Melee Weapons",
+            "join": ", ",
+            "skipIfPresent": "Twin-linked",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "root-entry",
+                "childId": "521e-49ea-127-edb9",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "replace",
+            "arg": "-, ",
+            "value": "",
+            "field": "893f-9000-ccf7-648e",
+            "scope": "root-entry",
+            "affects": "self.entries.recursive.profiles.Melee Weapons",
+            "conditions": [
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "root-entry",
+                "childId": "521e-49ea-127-edb9",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -18183,7 +18476,84 @@
         "import": true,
         "name": "Murderfang",
         "hidden": false,
-        "id": "6ef5-6700-d888-df3b"
+        "id": "6ef5-6700-d888-df3b",
+        "modifierGroups": [
+          {
+            "type": "and",
+            "comment": "Saga of the Beastslayer detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: Character/Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: Character/Monster/Vehicle"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: Character/Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: Character/Monster/Vehicle"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "98ed-f58a-3e6e-63a6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Saga of the Beastslayer"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "costs": [
@@ -18320,6 +18690,55 @@
                         "childName": "Thunderwolf Cavalry"
                       }
                     ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": "4+",
+            "field": "55a7-5b54-c60d-11dc",
+            "affects": "profiles.Unit",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "root-entry",
+                    "childId": "b97d-6896-c42f-f6e8",
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "root-entry",
+                    "childId": "2853-75bd-b376-1797",
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "root-entry",
+                    "childId": "6b98-d66b-51c2-bc22",
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "type": "lessThan",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "root-entry",
+                    "childId": "c6b1-2759-b06-c27c",
+                    "shared": true,
+                    "includeChildSelections": true
                   }
                 ]
               }
@@ -19166,6 +19585,81 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "and",
+            "comment": "Saga of the Beastslayer detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: Character/Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: Character/Monster/Vehicle"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: Character/Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: Character/Monster/Vehicle"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "98ed-f58a-3e6e-63a6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Saga of the Beastslayer"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -19215,7 +19709,16 @@
         "name": "Storm shield",
         "hidden": false,
         "id": "14d9-290f-100f-881c",
-        "collective": true
+        "collective": true,
+        "modifiers": [
+          {
+            "type": "set",
+            "value": "4+",
+            "field": "55a7-5b54-c60d-11dc",
+            "scope": "model",
+            "affects": "profiles.Unit"
+          }
+        ]
       },
       {
         "constraints": [
@@ -33338,7 +33841,16 @@
         "import": true,
         "name": "Blizzard shield",
         "hidden": false,
-        "id": "d837-153d-f6ae-2a87"
+        "id": "d837-153d-f6ae-2a87",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": "4+",
+            "field": "55a7-5b54-c60d-11dc",
+            "scope": "model",
+            "affects": "profiles.Unit"
+          }
+        ]
       },
       {
         "constraints": [
@@ -36170,7 +36682,39 @@
             "typeId": "c547-1836-d8a-ff4f",
             "typeName": "Unit",
             "hidden": false,
-            "id": "ae38-afc5-ccca-0e05"
+            "id": "ae38-afc5-ccca-0e05",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "4+",
+                "field": "55a7-5b54-c60d-11dc",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "root-entry",
+                        "childId": "5377-e9e5-b324-dd08",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "lessThan",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "root-entry",
+                        "childId": "d0b3-238e-1b14-0a1e",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "characteristics": [
@@ -36351,6 +36895,18 @@
             "id": "f751-495e-5cb7-9596",
             "primary": false,
             "name": "Faction: Space Wolves"
+          },
+          {
+            "targetId": "aff3-d6a3-2a95-9dc",
+            "id": "8ed9-dd1a-de59-1e42",
+            "primary": false,
+            "name": "Imperium"
+          },
+          {
+            "targetId": "5179-8ede-45e3-49a2",
+            "id": "f9df-8897-ed3d-f81a",
+            "primary": false,
+            "name": "Tacticus"
           }
         ],
         "constraints": [
@@ -37442,6 +37998,81 @@
             ],
             "comment": "Crusade modifiers",
             "type": "and"
+          },
+          {
+            "type": "and",
+            "comment": "Saga of the Beastslayer detachment rule",
+            "modifiers": [
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: Character/Monster/Vehicle",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: Character/Monster/Vehicle"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons"
+              },
+              {
+                "type": "append",
+                "value": "Lethal Hits: Character/Monster/Vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Lethal Hits: Character/Monster/Vehicle"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons"
+              }
+            ],
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "98ed-f58a-3e6e-63a6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "childName": "Saga of the Beastslayer"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "type": "unit",
@@ -37494,7 +38125,39 @@
             "typeId": "c547-1836-d8a-ff4f",
             "typeName": "Unit",
             "hidden": false,
-            "id": "cc08-9d55-3eb6-6727"
+            "id": "cc08-9d55-3eb6-6727",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "4+",
+                "field": "55a7-5b54-c60d-11dc",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "root-entry",
+                        "childId": "5377-e9e5-b324-dd08",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "lessThan",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "root-entry",
+                        "childId": "d0b3-238e-1b14-0a1e",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "characteristics": [
@@ -37610,6 +38273,18 @@
             "id": "79da-ca00-132d-3d46",
             "primary": false,
             "name": "Faction: Space Wolves"
+          },
+          {
+            "targetId": "aff3-d6a3-2a95-9dc",
+            "id": "f432-d29b-2cae-1590",
+            "primary": false,
+            "name": "Imperium"
+          },
+          {
+            "targetId": "5179-8ede-45e3-49a2",
+            "id": "240a-6808-19ef-9cea",
+            "primary": false,
+            "name": "Tacticus"
           }
         ],
         "constraints": [

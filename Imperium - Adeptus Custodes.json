@@ -1242,31 +1242,6 @@
         ],
         "profiles": [
           {
-            "modifiers": [
-              {
-                "conditionGroups": [
-                  {
-                    "conditions": [
-                      {
-                        "field": "selections",
-                        "scope": "c8a6-a4c5-703e-b717",
-                        "value": 1,
-                        "percentValue": false,
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "includeChildForces": false,
-                        "childId": "cea8-14c8-fb23-d286",
-                        "type": "equalTo"
-                      }
-                    ],
-                    "type": "or"
-                  }
-                ],
-                "type": "increment",
-                "field": "bef7-942a-1a23-59f8",
-                "value": 1
-              }
-            ],
             "characteristics": [
               {
                 "name": "M",
@@ -1532,6 +1507,16 @@
                         "id": "90b3-3c8c-51ee-879f"
                       }
                     ]
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "bef7-942a-1a23-59f8",
+                    "scope": "root-entry",
+                    "affects": "self.group.entries.recursive.profiles.Unit",
+                    "comment": "upgrade-effect"
                   }
                 ]
               }
@@ -4060,8 +4045,9 @@
                 "type": "increment",
                 "value": 1,
                 "field": "bef7-942a-1a23-59f8",
-                "scope": "unit",
-                "affects": "self.entries.recursive.profiles.Unit"
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Unit",
+                "comment": "upgrade-effect"
               }
             ],
             "costs": [
@@ -4168,26 +4154,6 @@
             "typeName": "Abilities"
           },
           {
-            "modifiers": [
-              {
-                "conditions": [
-                  {
-                    "field": "selections",
-                    "scope": "9610-b148-8433-93b8",
-                    "value": 1,
-                    "percentValue": false,
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "includeChildForces": false,
-                    "childId": "e8ad-7714-ca1f-7c88",
-                    "type": "equalTo"
-                  }
-                ],
-                "type": "increment",
-                "field": "bef7-942a-1a23-59f8",
-                "value": 1
-              }
-            ],
             "characteristics": [
               {
                 "name": "M",
@@ -4414,7 +4380,17 @@
                     "import": true,
                     "name": "Vexilla",
                     "hidden": false,
-                    "id": "e8ad-7714-ca1f-7c88"
+                    "id": "e8ad-7714-ca1f-7c88",
+                    "modifiers": [
+                      {
+                        "type": "increment",
+                        "value": 1,
+                        "field": "bef7-942a-1a23-59f8",
+                        "scope": "root-entry",
+                        "affects": "self.group.entries.recursive.profiles.Unit",
+                        "comment": "upgrade-effect"
+                      }
+                    ]
                   }
                 ],
                 "type": "model",
@@ -6089,6 +6065,14 @@
                 "childName": "1. Incursion (1000 Point limit)"
               }
             ]
+          },
+          {
+            "type": "increment",
+            "value": 2,
+            "field": "e703-ecb6-5ce7-aec1",
+            "scope": "root-entry",
+            "affects": "self.group.entries.recursive.profiles.Unit",
+            "comment": "leader-effect"
           }
         ],
         "associations": [
@@ -21721,6 +21705,15 @@
           },
           {
             "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "4917-33c6-7454-519e",
+            "type": "selectionEntryGroup",
+            "targetId": "paaa-8856-a358-91fb",
+            "sortIndex": 4
+          },
+          {
+            "import": true,
             "name": "Armoured Hull",
             "hidden": false,
             "type": "selectionEntry",
@@ -22322,6 +22315,15 @@
             "type": "selectionEntryGroup",
             "targetId": "dffe-91f2-f156-0566",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "abd8-48e5-112a-ce4d",
+            "type": "selectionEntryGroup",
+            "targetId": "paaa-8856-a358-91fb",
+            "sortIndex": 4
           },
           {
             "import": true,
@@ -23912,6 +23914,15 @@
             "type": "selectionEntryGroup",
             "targetId": "dffe-91f2-f156-0566",
             "sortIndex": 1
+          },
+          {
+            "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "379b-004f-728d-5148",
+            "type": "selectionEntryGroup",
+            "targetId": "paaa-8856-a358-91fb",
+            "sortIndex": 4
           },
           {
             "import": true,
@@ -30324,6 +30335,15 @@
           },
           {
             "import": true,
+            "name": "Upgrades",
+            "hidden": false,
+            "id": "ab4d-6732-5110-69d7",
+            "type": "selectionEntryGroup",
+            "targetId": "paaa-8856-a358-91fb",
+            "sortIndex": 4
+          },
+          {
+            "import": true,
             "name": "Armoured Hull",
             "hidden": false,
             "type": "selectionEntry",
@@ -32875,8 +32895,9 @@
                 "type": "increment",
                 "value": 1,
                 "field": "bef7-942a-1a23-59f8",
-                "scope": "unit",
-                "affects": "self.entries.recursive.profiles.Unit"
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Unit",
+                "comment": "upgrade-effect"
               }
             ],
             "costs": [
@@ -38388,6 +38409,35 @@
                 "type": "set",
                 "value": true,
                 "field": "hidden"
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "append",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "join": ", ",
+                "skipIfPresent": "Ignores Cover",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "7f1b-8591-2fcf-d01c",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "comment": "upgrade-effect"
               }
             ],
             "id": "58ef-390c-f552-7b8e",
@@ -39503,6 +39553,38 @@
                 "type": "set",
                 "value": true,
                 "field": "hidden"
+              },
+              {
+                "type": "set",
+                "value": true,
+                "field": "hidden",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "eea5-aeaf-bbf0-d5ee",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      },
+                      {
+                        "type": "notInstanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "cf47-a0d7-7207-29dc",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "costs": [
@@ -39545,28 +39627,6 @@
                 "name": "Enhancements",
                 "typeId": "f759-1bc4-cb3a-f0d2",
                 "value": 1
-              }
-            ],
-            "modifierGroups": [
-              {
-                "modifiers": [
-                  {
-                    "type": "append",
-                    "value": "Inspirational Exemplar",
-                    "field": "annotation",
-                    "join": ", ",
-                    "scope": "model-or-unit",
-                    "affects": "self.entries.profiles.Unit"
-                  },
-                  {
-                    "type": "set",
-                    "value": "5+",
-                    "field": "58d2-b879-49c7-43bc",
-                    "scope": "model-or-unit",
-                    "affects": "self.entries.recursive.9cfd-1c32-585f-7d5c.profiles.Unit"
-                  }
-                ],
-                "type": "and"
               }
             ],
             "type": "upgrade",
@@ -40813,6 +40873,14 @@
                     ]
                   }
                 ]
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "750a-a2ec-90d3-21fe",
+                "scope": "root-entry",
+                "affects": "self.entries.recursive.profiles.Unit",
+                "comment": "upgrade-effect"
               }
             ],
             "id": "b5d5-eef2-4ca1-35cf",
@@ -41229,6 +41297,44 @@
                     ]
                   }
                 ]
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "append",
+                "value": "Devastating Wounds",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Devastating Wounds",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "Devastating Wounds: Psyker",
+                "value": "Devastating Wounds",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "comment": "upgrade-effect"
               }
             ],
             "id": "7cc3-2c7d-4cf2-d218",
@@ -41849,6 +41955,15 @@
                     ]
                   }
                 ]
+              },
+              {
+                "type": "increment",
+                "value": 1,
+                "field": "3bb-c35f-f54-fb08",
+                "scope": "root-entry",
+                "affects": "self.group.entries.recursive.profiles.Ranged Weapons",
+                "comment": "upgrade-effect",
+                "position": -1
               }
             ],
             "id": "069f-95e2-c441-09f0",
@@ -42109,6 +42224,35 @@
                     ]
                   }
                 ]
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "append",
+                "value": "Sustained Hits 1",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Sustained Hits 1",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "comment": "upgrade-effect"
               }
             ],
             "id": "a155-9087-2a23-9be9",
@@ -42239,6 +42383,35 @@
                     ]
                   }
                 ]
+              },
+              {
+                "type": "replace",
+                "arg": "^-$",
+                "position": 1,
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "append",
+                "value": "Cleave 1",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "join": ", ",
+                "skipIfPresent": "Cleave 1",
+                "comment": "upgrade-effect"
+              },
+              {
+                "type": "replace",
+                "arg": "-, ",
+                "value": "",
+                "field": "893f-9000-ccf7-648e",
+                "scope": "root-entry",
+                "affects": "self.entries.recursive.profiles.Melee Weapons",
+                "comment": "upgrade-effect"
               }
             ],
             "id": "b8ad-f184-6c28-ee2f",
@@ -42776,7 +42949,41 @@
                 "import": true,
                 "name": "Lightning Descent",
                 "hidden": false,
-                "id": "ad3a-d485-cf71-14a5"
+                "id": "ad3a-d485-cf71-14a5",
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "6bfb-3b18-fd53-9ff1",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "includeChildForces": true
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "740a-892c-8958-defa",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "includeChildForces": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "profiles": [
@@ -42852,7 +43059,41 @@
                 "import": true,
                 "name": "Leonine Ferocity",
                 "hidden": false,
-                "id": "4372-cdeb-217f-9e5f"
+                "id": "4372-cdeb-217f-9e5f",
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "6bfb-3b18-fd53-9ff1",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "includeChildForces": true
+                          },
+                          {
+                            "type": "notInstanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "ancestor",
+                            "childId": "740a-892c-8958-defa",
+                            "shared": true,
+                            "includeChildSelections": true,
+                            "includeChildForces": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "modifiers": [
@@ -50782,6 +51023,33 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "2337-daa1-6682-b110",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect",
+                    "position": -1
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ab33-d393-96ce-ccba",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect",
+                    "position": -1
+                  },
+                  {
+                    "type": "increment",
+                    "value": 1,
+                    "field": "3254-9fe6-d824-513e",
+                    "scope": "root-entry",
+                    "affects": "self.entries.recursive.profiles.Melee Weapons",
+                    "comment": "upgrade-effect",
+                    "position": -1
                   }
                 ]
               },
