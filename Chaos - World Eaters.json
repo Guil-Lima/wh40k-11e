@@ -21581,7 +21581,25 @@
             "name": "Havoc launcher",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons"
+            "typeName": "Ranged Weapons",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "3+",
+                "field": "94d-8a98-cf90-183e",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "4e04-74aa-2c2f-66d0",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -28317,7 +28335,41 @@
             "name": "Twin lascannon",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons"
+            "typeName": "Ranged Weapons",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "3+",
+                "field": "94d-8a98-cf90-183e",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "4e04-74aa-2c2f-66d0",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "Twin-linked",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "4e04-74aa-2c2f-66d0",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
