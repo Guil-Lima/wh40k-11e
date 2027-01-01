@@ -5386,7 +5386,39 @@
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
-            "id": "1508-23e-fa3b-d006"
+            "id": "1508-23e-fa3b-d006",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "Hazardous",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "71b2-e955-6588-87f4",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "3bff-9fad-2d11-7866",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -10493,7 +10525,25 @@
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
-            "id": "fc03-187d-5fa8-3e05"
+            "id": "fc03-187d-5fa8-3e05",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "Close-quarters, Lethal Hits: Non-monster/vehicle",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "ffa6-66d3-dfa5-557e",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -16282,7 +16332,41 @@
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
-            "id": "2836-aa14-8c6b-da7e"
+            "id": "2836-aa14-8c6b-da7e",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "0",
+                "field": "9ead-8a10-520-de15",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "b8fe-c7af-20fd-631d",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "Blast 1, Torrent",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "b8fe-c7af-20fd-631d",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -27822,7 +27906,7 @@
                     "typeId": "3254-9fe6-d824-513e"
                   },
                   {
-                    "$text": "Sustained Hits 1",
+                    "$text": "-",
                     "name": "Keywords",
                     "typeId": "893f-9000-ccf7-648e"
                   }
@@ -27850,15 +27934,6 @@
                 "scope": "parent",
                 "shared": true,
                 "id": "f2ae-55e4-4b32-f5be"
-              }
-            ],
-            "infoLinks": [
-              {
-                "name": "Sustained Hits",
-                "hidden": false,
-                "type": "rule",
-                "id": "9b87-13a5-9844-e9d3",
-                "targetId": "1897-c22c-9597-12b1"
               }
             ],
             "type": "upgrade",
@@ -52582,12 +52657,12 @@
                       {
                         "characteristics": [
                           {
-                            "$text": "18\"",
+                            "$text": "36\"",
                             "name": "Range",
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "3",
+                            "$text": "6",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -52612,12 +52687,12 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Rapid Fire 2, Twin-linked",
+                            "$text": "Lethal Hits: Non-monster/vehicle, Rapid Fire 4",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "name": "Twin big shoota",
+                        "name": "Dual Big Shoota",
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "hidden": false,
@@ -52633,11 +52708,11 @@
                         "targetId": "c5c8-8b58-b8b6-7786"
                       },
                       {
-                        "name": "Twin-linked",
-                        "id": "3ada-aa4d-dd6c-ed08",
+                        "name": "Lethal Hits",
+                        "id": "583d-29c1-620b-44c7",
                         "hidden": false,
                         "type": "rule",
-                        "targetId": "cf93-ad4d-2f08-a79d"
+                        "targetId": "d1d1-611e-5191-1095"
                       }
                     ],
                     "entryLinks": [
@@ -52653,7 +52728,7 @@
                     "comment": "Grot Mega-Tank variant",
                     "type": "upgrade",
                     "import": true,
-                    "name": "Twin big shoota",
+                    "name": "Dual Big Shoota",
                     "hidden": false,
                     "id": "e81a-4309-ab7f-12b3",
                     "collective": true,
@@ -52713,12 +52788,12 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Blast, Ignores Cover, Twin-linked",
+                            "$text": "Blast 1, Ignores Cover, Twin-linked",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "name": "Twin grotzooka",
+                        "name": "Dual Grotzooka",
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "hidden": false,
@@ -52760,7 +52835,7 @@
                     ],
                     "type": "upgrade",
                     "import": true,
-                    "name": "Twin grotzooka",
+                    "name": "Dual Grotzooka",
                     "hidden": false,
                     "id": "e141-ac14-32c0-34f8",
                     "collective": true,
@@ -52786,7 +52861,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "2",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -52806,7 +52881,7 @@
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
-                            "$text": "D6",
+                            "$text": "3",
                             "name": "D",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
@@ -52816,7 +52891,7 @@
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "name": "Twin kustom mega-blasta",
+                        "name": "Dual Kustom Mega-blasta",
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "hidden": false,
@@ -52860,7 +52935,7 @@
                     ],
                     "type": "upgrade",
                     "import": true,
-                    "name": "Twin kustom mega-blasta",
+                    "name": "Dual Kustom Mega-blasta",
                     "hidden": false,
                     "id": "6b6d-51b9-b812-c520",
                     "collective": true
@@ -52885,17 +52960,61 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "D3",
+                            "$text": "2",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
-                            "$text": "4+",
+                            "$text": "5+",
                             "name": "BS",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "9",
+                            "$text": "4",
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "$text": "0",
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "$text": "1",
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "$text": "Blast 2, Twin-linked",
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ],
+                        "name": "➤ Dual Rokkit Launcha - Blasta",
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "hidden": false,
+                        "id": "9736-e397-f565-86f2"
+                      },
+                      {
+                        "characteristics": [
+                          {
+                            "$text": "24\"",
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "$text": "2",
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "$text": "5+",
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "$text": "10",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
@@ -52910,16 +53029,16 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Blast, Twin-linked",
+                            "$text": "Twin-linked",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "name": "Twin rokkit launcha",
+                        "name": "➤ Dual Rokkit Launcha - Busta",
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "hidden": false,
-                        "id": "9736-e397-f565-86f2"
+                        "id": "ad1f-341d-d205-4652"
                       }
                     ],
                     "infoLinks": [
@@ -52959,7 +53078,7 @@
                     ],
                     "type": "upgrade",
                     "import": true,
-                    "name": "Twin rokkit launcha",
+                    "name": "Dual Rokkit Launcha",
                     "hidden": false,
                     "id": "ef28-3822-b537-22f2",
                     "collective": true
@@ -52984,7 +53103,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "D6",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -52999,7 +53118,7 @@
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-1",
+                            "$text": "0",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -53009,12 +53128,12 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Ignores Cover, Torrent, Twin-linked",
+                            "$text": "Blast 1, Torrent, Twin-linked",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "name": "Twin skorcha",
+                        "name": "Dual Skorcha",
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "hidden": false,
@@ -53042,6 +53161,13 @@
                         "hidden": false,
                         "type": "rule",
                         "targetId": "5edf-d619-23e0-9b56"
+                      },
+                      {
+                        "name": "Blast",
+                        "id": "de6c-bab1-4979-5a7c",
+                        "hidden": false,
+                        "type": "rule",
+                        "targetId": "6c1f-1cf7-ff25-c99e"
                       }
                     ],
                     "entryLinks": [
@@ -53065,7 +53191,7 @@
                     ],
                     "type": "upgrade",
                     "import": true,
-                    "name": "Twin skorcha",
+                    "name": "Dual Skorcha",
                     "hidden": false,
                     "id": "2ff-3362-a51f-a276",
                     "collective": true
@@ -55008,6 +55134,9 @@
           {
             "selectionEntryGroups": [
               {
+                "name": "Main Weapons",
+                "hidden": false,
+                "id": "8c76-4659-3100-a614",
                 "constraints": [
                   {
                     "type": "min",
@@ -55015,7 +55144,8 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "60e8-a33-f8a3-4891"
+                    "id": "c314-5a89-1550-2ba8",
+                    "includeChildSelections": false
                   },
                   {
                     "type": "max",
@@ -55023,291 +55153,672 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "3c75-fe3e-fcfc-6bcc"
+                    "id": "a941-882b-973d-2ea3",
+                    "includeChildSelections": false
                   }
                 ],
                 "selectionEntries": [
                   {
-                    "profiles": [
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Tank Kannon and Crushin' Bulk",
+                    "hidden": false,
+                    "id": "222b-4735-45a8-85cd",
+                    "selectionEntries": [
                       {
-                        "characteristics": [
+                        "type": "upgrade",
+                        "import": true,
+                        "name": "Tank Kannon",
+                        "hidden": false,
+                        "id": "fd1a-0288-2d8a-f463",
+                        "profiles": [
                           {
-                            "$text": "36\"",
-                            "name": "Range",
-                            "typeId": "9896-9419-16a1-92fc"
+                            "characteristics": [
+                              {
+                                "$text": "48\"",
+                                "name": "Range",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "$text": "10",
+                                "name": "A",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "$text": "5+",
+                                "name": "BS",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "$text": "6",
+                                "name": "S",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "$text": "-1",
+                                "name": "AP",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "$text": "1",
+                                "name": "D",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "$text": "Blast 2",
+                                "name": "Keywords",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ],
+                            "name": "➤ Tank Kannon - Blasta",
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "hidden": false,
+                            "id": "db8e-9552-60d6-ee23"
                           },
                           {
-                            "$text": "3D6",
-                            "name": "A",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "$text": "5+",
-                            "name": "BS",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "$text": "14",
-                            "name": "S",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "$text": "-2",
-                            "name": "AP",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "$text": "3",
-                            "name": "D",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "$text": "Blast",
-                            "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c"
+                            "characteristics": [
+                              {
+                                "$text": "48\"",
+                                "name": "Range",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "$text": "2",
+                                "name": "A",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "$text": "5+",
+                                "name": "BS",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "$text": "16",
+                                "name": "S",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "$text": "-3",
+                                "name": "AP",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "$text": "D6+6",
+                                "name": "D",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "$text": "Heavy",
+                                "name": "Keywords",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ],
+                            "name": "➤ Tank Kannon - Tankhamma",
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "hidden": false,
+                            "id": "0d27-5790-7d1d-2756"
                           }
                         ],
-                        "name": "Bursta kannon",
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
+                        "infoLinks": [
+                          {
+                            "name": "Blast",
+                            "id": "0727-eb45-af9a-79b4",
+                            "hidden": false,
+                            "type": "rule",
+                            "targetId": "6c1f-1cf7-ff25-c99e"
+                          },
+                          {
+                            "name": "Heavy",
+                            "id": "1d0a-7ceb-872c-57f6",
+                            "hidden": false,
+                            "type": "rule",
+                            "targetId": "1202-10a8-78e9-4c67"
+                          }
+                        ],
+                        "constraints": [
+                          {
+                            "type": "min",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "5ea3-9859-4143-3c57",
+                            "includeChildSelections": false
+                          },
+                          {
+                            "type": "max",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "68ee-ab6a-1b77-f810",
+                            "includeChildSelections": false
+                          }
+                        ]
+                      },
+                      {
+                        "type": "upgrade",
+                        "import": true,
+                        "name": "Crushin' Bulk",
                         "hidden": false,
-                        "id": "19b3-1b0c-2d8e-7180"
+                        "id": "dcce-e55c-de76-2a0d",
+                        "profiles": [
+                          {
+                            "characteristics": [
+                              {
+                                "$text": "Melee",
+                                "name": "Range",
+                                "typeId": "914c-b413-91e3-a132"
+                              },
+                              {
+                                "$text": "6",
+                                "name": "A",
+                                "typeId": "2337-daa1-6682-b110"
+                              },
+                              {
+                                "$text": "3+",
+                                "name": "WS",
+                                "typeId": "95d1-95f-45b4-11d6"
+                              },
+                              {
+                                "$text": "8",
+                                "name": "S",
+                                "typeId": "ab33-d393-96ce-ccba"
+                              },
+                              {
+                                "$text": "-2",
+                                "name": "AP",
+                                "typeId": "41a0-1301-112a-e2f2"
+                              },
+                              {
+                                "$text": "2",
+                                "name": "D",
+                                "typeId": "3254-9fe6-d824-513e"
+                              },
+                              {
+                                "$text": "Cleave 2",
+                                "name": "Keywords",
+                                "typeId": "893f-9000-ccf7-648e"
+                              }
+                            ],
+                            "name": "Crushin' Bulk",
+                            "typeId": "8a40-4aaa-c780-9046",
+                            "typeName": "Melee Weapons",
+                            "hidden": false,
+                            "id": "1c4c-7883-a5a4-78a6"
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "name": "Cleave",
+                            "id": "70e3-5b44-9b5e-1cd2",
+                            "hidden": false,
+                            "type": "rule",
+                            "targetId": "bf16-5d16-4725-f912"
+                          }
+                        ],
+                        "constraints": [
+                          {
+                            "type": "min",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "43bc-9ed1-3b8e-dd02",
+                            "includeChildSelections": false
+                          },
+                          {
+                            "type": "max",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "7805-465f-32ce-b463",
+                            "includeChildSelections": false
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "upgrade",
+                    "import": true,
+                    "name": "Deff Rolla and three guns",
+                    "hidden": false,
+                    "id": "7227-d104-4577-4e48",
+                    "selectionEntries": [
+                      {
+                        "type": "upgrade",
+                        "import": true,
+                        "name": "Deff Rolla",
+                        "hidden": false,
+                        "id": "df0f-a9dd-a3a9-69c8",
+                        "profiles": [
+                          {
+                            "characteristics": [
+                              {
+                                "$text": "Melee",
+                                "name": "Range",
+                                "typeId": "914c-b413-91e3-a132"
+                              },
+                              {
+                                "$text": "6",
+                                "name": "A",
+                                "typeId": "2337-daa1-6682-b110"
+                              },
+                              {
+                                "$text": "3+",
+                                "name": "WS",
+                                "typeId": "95d1-95f-45b4-11d6"
+                              },
+                              {
+                                "$text": "10",
+                                "name": "S",
+                                "typeId": "ab33-d393-96ce-ccba"
+                              },
+                              {
+                                "$text": "-2",
+                                "name": "AP",
+                                "typeId": "41a0-1301-112a-e2f2"
+                              },
+                              {
+                                "$text": "3",
+                                "name": "D",
+                                "typeId": "3254-9fe6-d824-513e"
+                              },
+                              {
+                                "$text": "-",
+                                "name": "Keywords",
+                                "typeId": "893f-9000-ccf7-648e"
+                              }
+                            ],
+                            "name": "Deff Rolla",
+                            "typeId": "8a40-4aaa-c780-9046",
+                            "typeName": "Melee Weapons",
+                            "hidden": false,
+                            "id": "e824-4f4e-ce3c-fef4"
+                          }
+                        ],
+                        "constraints": [
+                          {
+                            "type": "min",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "2f17-7214-6f10-befe",
+                            "includeChildSelections": false
+                          },
+                          {
+                            "type": "max",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "c626-571e-a6d8-38e7",
+                            "includeChildSelections": false
+                          }
+                        ]
                       }
                     ],
-                    "infoLinks": [
+                    "selectionEntryGroups": [
                       {
-                        "name": "Blast",
-                        "id": "7031-ac64-e4f2-82a6",
+                        "name": "Guns",
                         "hidden": false,
-                        "type": "rule",
-                        "targetId": "6c1f-1cf7-ff25-c99e"
+                        "id": "808e-2f05-86dd-cdcc",
+                        "constraints": [
+                          {
+                            "type": "min",
+                            "value": 3,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "00bf-df6e-5c67-881a",
+                            "includeChildSelections": false
+                          },
+                          {
+                            "type": "max",
+                            "value": 3,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "1306-bf61-df01-d1b7",
+                            "includeChildSelections": false
+                          }
+                        ],
+                        "selectionEntries": [
+                          {
+                            "type": "upgrade",
+                            "import": true,
+                            "name": "Kannon",
+                            "hidden": false,
+                            "id": "a4e1-2098-4122-42f7",
+                            "profiles": [
+                              {
+                                "characteristics": [
+                                  {
+                                    "$text": "48\"",
+                                    "name": "Range",
+                                    "typeId": "9896-9419-16a1-92fc"
+                                  },
+                                  {
+                                    "$text": "2D6",
+                                    "name": "A",
+                                    "typeId": "3bb-c35f-f54-fb08"
+                                  },
+                                  {
+                                    "$text": "5+",
+                                    "name": "BS",
+                                    "typeId": "94d-8a98-cf90-183e"
+                                  },
+                                  {
+                                    "$text": "6",
+                                    "name": "S",
+                                    "typeId": "2229-f494-25db-c5d3"
+                                  },
+                                  {
+                                    "$text": "-1",
+                                    "name": "AP",
+                                    "typeId": "9ead-8a10-520-de15"
+                                  },
+                                  {
+                                    "$text": "1",
+                                    "name": "D",
+                                    "typeId": "a354-c1c8-a745-f9e3"
+                                  },
+                                  {
+                                    "$text": "Blast 2",
+                                    "name": "Keywords",
+                                    "typeId": "7f1b-8591-2fcf-d01c"
+                                  }
+                                ],
+                                "name": "➤ Kannon - Frag",
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "hidden": false,
+                                "id": "0ce8-2b59-72fd-35bc"
+                              },
+                              {
+                                "characteristics": [
+                                  {
+                                    "$text": "48\"",
+                                    "name": "Range",
+                                    "typeId": "9896-9419-16a1-92fc"
+                                  },
+                                  {
+                                    "$text": "2",
+                                    "name": "A",
+                                    "typeId": "3bb-c35f-f54-fb08"
+                                  },
+                                  {
+                                    "$text": "5+",
+                                    "name": "BS",
+                                    "typeId": "94d-8a98-cf90-183e"
+                                  },
+                                  {
+                                    "$text": "12",
+                                    "name": "S",
+                                    "typeId": "2229-f494-25db-c5d3"
+                                  },
+                                  {
+                                    "$text": "-3",
+                                    "name": "AP",
+                                    "typeId": "9ead-8a10-520-de15"
+                                  },
+                                  {
+                                    "$text": "D3+3",
+                                    "name": "D",
+                                    "typeId": "a354-c1c8-a745-f9e3"
+                                  },
+                                  {
+                                    "$text": "Heavy",
+                                    "name": "Keywords",
+                                    "typeId": "7f1b-8591-2fcf-d01c"
+                                  }
+                                ],
+                                "name": "➤ Kannon - Shell",
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "hidden": false,
+                                "id": "20df-b8ed-5d45-8b6f"
+                              }
+                            ],
+                            "infoLinks": [
+                              {
+                                "name": "Blast",
+                                "id": "36c8-c5a2-df68-00dc",
+                                "hidden": false,
+                                "type": "rule",
+                                "targetId": "6c1f-1cf7-ff25-c99e"
+                              },
+                              {
+                                "name": "Heavy",
+                                "id": "5854-8757-2304-cea8",
+                                "hidden": false,
+                                "type": "rule",
+                                "targetId": "1202-10a8-78e9-4c67"
+                              }
+                            ],
+                            "constraints": [
+                              {
+                                "type": "max",
+                                "value": 3,
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "id": "f34d-4922-6380-55a2",
+                                "includeChildSelections": false
+                              }
+                            ]
+                          },
+                          {
+                            "type": "upgrade",
+                            "import": true,
+                            "name": "Lobba",
+                            "hidden": false,
+                            "id": "a612-98a0-c4c6-dcdc",
+                            "profiles": [
+                              {
+                                "characteristics": [
+                                  {
+                                    "$text": "48\"",
+                                    "name": "Range",
+                                    "typeId": "9896-9419-16a1-92fc"
+                                  },
+                                  {
+                                    "$text": "3",
+                                    "name": "A",
+                                    "typeId": "3bb-c35f-f54-fb08"
+                                  },
+                                  {
+                                    "$text": "5+",
+                                    "name": "BS",
+                                    "typeId": "94d-8a98-cf90-183e"
+                                  },
+                                  {
+                                    "$text": "5",
+                                    "name": "S",
+                                    "typeId": "2229-f494-25db-c5d3"
+                                  },
+                                  {
+                                    "$text": "0",
+                                    "name": "AP",
+                                    "typeId": "9ead-8a10-520-de15"
+                                  },
+                                  {
+                                    "$text": "1",
+                                    "name": "D",
+                                    "typeId": "a354-c1c8-a745-f9e3"
+                                  },
+                                  {
+                                    "$text": "Blast 3, Indirect Fire",
+                                    "name": "Keywords",
+                                    "typeId": "7f1b-8591-2fcf-d01c"
+                                  }
+                                ],
+                                "name": "Lobba",
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "hidden": false,
+                                "id": "7016-9da3-3b3a-0130"
+                              }
+                            ],
+                            "infoLinks": [
+                              {
+                                "name": "Blast",
+                                "id": "fcd0-51c8-aa7c-f6a8",
+                                "hidden": false,
+                                "type": "rule",
+                                "targetId": "6c1f-1cf7-ff25-c99e"
+                              },
+                              {
+                                "name": "Indirect Fire",
+                                "id": "d8f4-5f70-ab1a-5fdb",
+                                "hidden": false,
+                                "type": "rule",
+                                "targetId": "4ddd-4e29-acdd-5e6d"
+                              }
+                            ],
+                            "constraints": [
+                              {
+                                "type": "max",
+                                "value": 3,
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "id": "c39d-fdee-3622-5e38",
+                                "includeChildSelections": false
+                              }
+                            ]
+                          },
+                          {
+                            "type": "upgrade",
+                            "import": true,
+                            "name": "Zzap Gun",
+                            "hidden": false,
+                            "id": "d132-56fb-4048-433d",
+                            "profiles": [
+                              {
+                                "characteristics": [
+                                  {
+                                    "$text": "36\"",
+                                    "name": "Range",
+                                    "typeId": "9896-9419-16a1-92fc"
+                                  },
+                                  {
+                                    "$text": "2",
+                                    "name": "A",
+                                    "typeId": "3bb-c35f-f54-fb08"
+                                  },
+                                  {
+                                    "$text": "5+",
+                                    "name": "BS",
+                                    "typeId": "94d-8a98-cf90-183e"
+                                  },
+                                  {
+                                    "$text": "8",
+                                    "name": "S",
+                                    "typeId": "2229-f494-25db-c5d3"
+                                  },
+                                  {
+                                    "$text": "-2",
+                                    "name": "AP",
+                                    "typeId": "9ead-8a10-520-de15"
+                                  },
+                                  {
+                                    "$text": "4",
+                                    "name": "D",
+                                    "typeId": "a354-c1c8-a745-f9e3"
+                                  },
+                                  {
+                                    "$text": "Anti-Monster/Vehicle 4+, Devastating Wounds: Monster/Vehicle, Rapid Fire 2, Sustained Hits 2",
+                                    "name": "Keywords",
+                                    "typeId": "7f1b-8591-2fcf-d01c"
+                                  }
+                                ],
+                                "name": "Zzap Gun",
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "hidden": false,
+                                "id": "3408-b200-8300-2a25"
+                              }
+                            ],
+                            "infoLinks": [
+                              {
+                                "name": "Anti",
+                                "id": "96b3-477c-3680-9412",
+                                "hidden": false,
+                                "type": "rule",
+                                "targetId": "4111-82e3-9444-e942"
+                              },
+                              {
+                                "name": "Devastating Wounds",
+                                "id": "6dac-9347-e28d-b7b7",
+                                "hidden": false,
+                                "type": "rule",
+                                "targetId": "be1e-ac8e-1e2c-3528"
+                              },
+                              {
+                                "name": "Rapid Fire",
+                                "id": "81fb-0f10-89e7-f0a7",
+                                "hidden": false,
+                                "type": "rule",
+                                "targetId": "c5c8-8b58-b8b6-7786"
+                              },
+                              {
+                                "name": "Sustained Hits",
+                                "id": "18e9-42b3-53b4-2286",
+                                "hidden": false,
+                                "type": "rule",
+                                "targetId": "1897-c22c-9597-12b1"
+                              }
+                            ],
+                            "constraints": [
+                              {
+                                "type": "max",
+                                "value": 3,
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "id": "19ec-7b2c-7d95-d03b",
+                                "includeChildSelections": false
+                              }
+                            ]
+                          }
+                        ]
                       }
                     ],
                     "entryLinks": [
                       {
                         "import": true,
-                        "name": "Weapon Modifications",
+                        "name": "Big Shoota",
                         "hidden": false,
-                        "id": "2a1d-9695-056e-4b0a",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "categoryLinks": [
-                      {
-                        "name": "Attacks Dx Weapon",
-                        "hidden": false,
-                        "id": "b640-d394-4b9f-16b3",
-                        "targetId": "e993-e086-6de1-12af",
-                        "primary": false
-                      }
-                    ],
-                    "type": "upgrade",
-                    "import": true,
-                    "name": "Bursta kannon",
-                    "hidden": false,
-                    "id": "5ab6-c7c2-e5c4-2c34"
-                  },
-                  {
-                    "profiles": [
-                      {
-                        "characteristics": [
+                        "id": "4c75-e7a7-569c-d188",
+                        "type": "selectionEntry",
+                        "targetId": "1fa0-d99a-154f-ffd8",
+                        "constraints": [
                           {
-                            "$text": "48\"",
-                            "name": "Range",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "$text": "30",
-                            "name": "A",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "$text": "5+",
-                            "name": "BS",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "$text": "6",
-                            "name": "S",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "$text": "-1",
-                            "name": "AP",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "$text": "1",
-                            "name": "D",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "$text": "Sustained Hits 1",
-                            "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c"
+                            "type": "max",
+                            "value": 5,
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "id": "d5c5-c889-8f8c-4ac3",
+                            "includeChildSelections": false
                           }
-                        ],
-                        "name": "Giga shoota",
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "hidden": false,
-                        "id": "cda0-d4a4-4ca6-ff68"
+                        ]
                       }
-                    ],
-                    "infoLinks": [
-                      {
-                        "name": "Sustained Hits",
-                        "id": "f47d-2ffc-33f8-801c",
-                        "hidden": false,
-                        "type": "rule",
-                        "targetId": "1897-c22c-9597-12b1"
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "import": true,
-                        "name": "Weapon Modifications",
-                        "hidden": false,
-                        "id": "82fb-962f-6a64-e76b",
-                        "type": "selectionEntryGroup",
-                        "targetId": "f9da-852a-d7f0-92e9"
-                      }
-                    ],
-                    "type": "upgrade",
-                    "import": true,
-                    "name": "Giga shoota",
-                    "hidden": false,
-                    "id": "489a-ed98-e89a-6687"
+                    ]
                   }
                 ],
-                "name": "Bursta Kannon",
-                "id": "49d8-b298-b34f-2726",
-                "hidden": false,
-                "defaultSelectionEntryId": "5ab6-c7c2-e5c4-2c34"
-              }
-            ],
-            "selectionEntries": [
-              {
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "c8e8-7008-e90f-cf87"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "ab60-5e89-198a-d9d3"
-                  }
-                ],
-                "profiles": [
-                  {
-                    "characteristics": [
-                      {
-                        "$text": "Melee",
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132"
-                      },
-                      {
-                        "$text": "8",
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110"
-                      },
-                      {
-                        "$text": "4+",
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6"
-                      },
-                      {
-                        "$text": "9",
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba"
-                      },
-                      {
-                        "$text": "-1",
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2"
-                      },
-                      {
-                        "$text": "2",
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e"
-                      },
-                      {
-                        "$text": "-",
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e"
-                      }
-                    ],
-                    "name": "Reinforced ram",
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "hidden": false,
-                    "id": "dac9-4f29-7424-e50"
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "f5d0-f5b8-494a-4779",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "type": "upgrade",
-                "import": true,
-                "name": "Reinforced ram",
-                "hidden": false,
-                "id": "c7d8-6dc9-8246-dfaf"
-              }
-            ],
-            "entryLinks": [
-              {
-                "constraints": [
-                  {
-                    "type": "min",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "ff00-ce82-f7dd-f2cd"
-                  },
-                  {
-                    "type": "max",
-                    "value": 1,
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "id": "5aeb-3d20-ea62-28eb"
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "import": true,
-                    "name": "Weapon Modifications",
-                    "hidden": false,
-                    "id": "4ec1-f430-0304-3541",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
-                  }
-                ],
-                "import": true,
-                "name": "Skorcha",
-                "hidden": false,
-                "id": "7400-78ba-9ebc-2ecc",
-                "type": "selectionEntry",
-                "targetId": "7a18-2212-5898-1149"
+                "defaultSelectionEntryId": "222b-4735-45a8-85cd"
               },
               {
+                "name": "Weapon 1",
+                "hidden": false,
+                "id": "9f1c-17af-0fc2-991b",
                 "constraints": [
                   {
                     "type": "min",
@@ -55315,7 +55826,7 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "a3f2-75e4-e2f6-93f5",
+                    "id": "f7b9-5613-c39e-d375",
                     "includeChildSelections": false
                   },
                   {
@@ -55324,26 +55835,89 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "9a1-6e9e-47cd-bebf",
+                    "id": "bdda-8acb-96d9-5c38",
                     "includeChildSelections": false
                   }
                 ],
                 "entryLinks": [
                   {
                     "import": true,
-                    "name": "Weapon Modifications",
+                    "name": "Dual Big Shoota",
                     "hidden": false,
-                    "id": "0fd9-2e31-c1e8-5a3c",
-                    "type": "selectionEntryGroup",
-                    "targetId": "f9da-852a-d7f0-92e9"
+                    "id": "b807-b265-cb00-f1d1",
+                    "type": "selectionEntry",
+                    "targetId": "8e99-adf-bad4-e07f"
+                  },
+                  {
+                    "import": true,
+                    "name": "Rokkit Launcha",
+                    "hidden": false,
+                    "id": "2e0e-37ac-9c83-1aaa",
+                    "type": "selectionEntry",
+                    "targetId": "8697-1b7e-a7fd-f382"
+                  },
+                  {
+                    "import": true,
+                    "name": "Skorcha",
+                    "hidden": false,
+                    "id": "1e9a-6d67-7848-68e2",
+                    "type": "selectionEntry",
+                    "targetId": "7a18-2212-5898-1149"
                   }
                 ],
-                "import": true,
-                "name": "Twin big shoota",
+                "defaultSelectionEntryId": "b807-b265-cb00-f1d1"
+              },
+              {
+                "name": "Weapon 2",
                 "hidden": false,
-                "id": "4706-a695-3cfa-93bf",
-                "type": "selectionEntry",
-                "targetId": "8e99-adf-bad4-e07f"
+                "id": "aaae-56d6-eb43-e62b",
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "a032-2cbb-97bb-9f97",
+                    "includeChildSelections": false
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "9ba0-9cfd-f06f-c456",
+                    "includeChildSelections": false
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Dual Big Shoota",
+                    "hidden": false,
+                    "id": "bdd9-d999-92f6-8ada",
+                    "type": "selectionEntry",
+                    "targetId": "8e99-adf-bad4-e07f"
+                  },
+                  {
+                    "import": true,
+                    "name": "Rokkit Launcha",
+                    "hidden": false,
+                    "id": "517c-ad53-d674-d86c",
+                    "type": "selectionEntry",
+                    "targetId": "8697-1b7e-a7fd-f382"
+                  },
+                  {
+                    "import": true,
+                    "name": "Skorcha",
+                    "hidden": false,
+                    "id": "49e4-0fee-2c59-c95c",
+                    "type": "selectionEntry",
+                    "targetId": "7a18-2212-5898-1149"
+                  }
+                ],
+                "defaultSelectionEntryId": "49e4-0fee-2c59-c95c"
               }
             ],
             "name": "Wargear",
@@ -61298,7 +61872,25 @@
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
             "hidden": false,
-            "id": "6087-fccb-f0b5-d3e6"
+            "id": "6087-fccb-f0b5-d3e6",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "Anti-Infantry 4+, Devastating Wounds: Infantry, Extra Attacks, Precision",
+                "field": "893f-9000-ccf7-648e",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "7d51-e2a3-aab6-f7de",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -66972,6 +67564,70 @@
                 "value": "+0",
                 "field": "a354-c1c8-a745-f9e3",
                 "join": ""
+              },
+              {
+                "type": "set",
+                "value": "1",
+                "field": "3bb-c35f-f54-fb08",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "609a-6ef1-a3e3-3baa",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "9",
+                "field": "2229-f494-25db-c5d3",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "609a-6ef1-a3e3-3baa",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "D3+3",
+                "field": "a354-c1c8-a745-f9e3",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "609a-6ef1-a3e3-3baa",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "-",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "609a-6ef1-a3e3-3baa",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
               }
             ],
             "name": "➤ Kannon - shell",
@@ -67035,6 +67691,38 @@
                 "value": "+0",
                 "field": "3bb-c35f-f54-fb08",
                 "join": ""
+              },
+              {
+                "type": "set",
+                "value": "3",
+                "field": "3bb-c35f-f54-fb08",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "609a-6ef1-a3e3-3baa",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "Blast 1",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "609a-6ef1-a3e3-3baa",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
               }
             ],
             "name": "➤ Kannon - frag",
@@ -69653,7 +70341,7 @@
                         ],
                         "import": true,
                         "name": "Deff rolla",
-                        "hidden": false,
+                        "hidden": true,
                         "id": "1746-5298-19ac-bc5a",
                         "type": "selectionEntry",
                         "targetId": "de9b-6229-5f85-bdbe"
@@ -69670,7 +70358,7 @@
                           }
                         ],
                         "import": true,
-                        "name": "Tracks and wheels",
+                        "name": "Crushin' Bulk",
                         "hidden": false,
                         "id": "cef2-1c81-b91e-6dbf",
                         "type": "selectionEntry",
@@ -69806,11 +70494,11 @@
                               }
                             ],
                             "import": true,
-                            "name": "Rokkit launcha",
+                            "name": "Rokkit Launcha",
                             "hidden": false,
                             "id": "38f9-7bfb-d8a6-5572",
                             "type": "selectionEntry",
-                            "targetId": "80bc-5c89-4125-2253"
+                            "targetId": "8697-1b7e-a7fd-f382"
                           }
                         ],
                         "type": "upgrade",
@@ -69851,11 +70539,11 @@
                               }
                             ],
                             "import": true,
-                            "name": "Rokkit launcha",
+                            "name": "Rokkit Launcha",
                             "hidden": false,
                             "id": "f5f5-9be6-25ea-974e",
                             "type": "selectionEntry",
-                            "targetId": "80bc-5c89-4125-2253"
+                            "targetId": "8697-1b7e-a7fd-f382"
                           }
                         ],
                         "type": "upgrade",
@@ -69932,11 +70620,11 @@
                               }
                             ],
                             "import": true,
-                            "name": "Rokkit launcha",
+                            "name": "Rokkit Launcha",
                             "hidden": false,
                             "id": "84a2-dea7-c25a-d8f5",
                             "type": "selectionEntry",
-                            "targetId": "80bc-5c89-4125-2253"
+                            "targetId": "8697-1b7e-a7fd-f382"
                           }
                         ],
                         "type": "upgrade",
@@ -75487,11 +76175,11 @@
                   }
                 ],
                 "import": true,
-                "name": "Rokkit launcha",
+                "name": "Rokkit Launcha",
                 "hidden": false,
                 "id": "af8b-34d1-237-bebf",
                 "type": "selectionEntry",
-                "targetId": "80bc-5c89-4125-2253"
+                "targetId": "8697-1b7e-a7fd-f382"
               }
             ],
             "constraints": [
@@ -75551,7 +76239,7 @@
               }
             ],
             "import": true,
-            "name": "Close combat weapon",
+            "name": "Gun Stock and Fists",
             "hidden": false,
             "id": "38d3-7b86-03e8-0ec2",
             "type": "selectionEntry",
@@ -75700,7 +76388,7 @@
               }
             ],
             "import": true,
-            "name": "Close combat weapon",
+            "name": "Gun Stock and Fists",
             "hidden": false,
             "id": "1b23-a4c5-9612-67ea",
             "type": "selectionEntry",
@@ -78293,7 +78981,7 @@
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
-                "$text": "-",
+                "$text": "Cleave 2",
                 "name": "Keywords",
                 "typeId": "893f-9000-ccf7-648e"
               }
@@ -78319,7 +79007,16 @@
         "import": true,
         "name": "Big choppa",
         "hidden": false,
-        "id": "614f-3d6b-88aa-9e15"
+        "id": "614f-3d6b-88aa-9e15",
+        "infoLinks": [
+          {
+            "name": "Cleave",
+            "id": "8f08-d9de-afb7-4442",
+            "hidden": false,
+            "type": "rule",
+            "targetId": "bf16-5d16-4725-f912"
+          }
+        ]
       },
       {
         "comment": "A4 WS3+",
@@ -79088,7 +79785,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Blast",
+                "$text": "Blast 2",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -79294,7 +79991,7 @@
                 "typeId": "2337-daa1-6682-b110"
               },
               {
-                "$text": "4+",
+                "$text": "3+",
                 "name": "WS",
                 "typeId": "95d1-95f-45b4-11d6"
               },
@@ -79304,22 +80001,22 @@
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
-                "$text": "0",
+                "$text": "-2",
                 "name": "AP",
                 "typeId": "41a0-1301-112a-e2f2"
               },
               {
-                "$text": "1",
+                "$text": "2",
                 "name": "D",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
-                "$text": "-",
+                "$text": "Cleave 1",
                 "name": "Keywords",
                 "typeId": "893f-9000-ccf7-648e"
               }
             ],
-            "name": "Tracks and wheels",
+            "name": "Crushin' Bulk",
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
             "hidden": false,
@@ -79328,9 +80025,18 @@
         ],
         "type": "upgrade",
         "import": true,
-        "name": "Tracks and wheels",
+        "name": "Crushin' Bulk",
         "hidden": false,
-        "id": "d02d-627c-df0b-f4fe"
+        "id": "d02d-627c-df0b-f4fe",
+        "infoLinks": [
+          {
+            "name": "Cleave",
+            "id": "1a05-f886-321b-a6df",
+            "hidden": false,
+            "type": "rule",
+            "targetId": "bf16-5d16-4725-f912"
+          }
+        ]
       },
       {
         "profiles": [
@@ -79470,7 +80176,7 @@
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
-                "$text": "4",
+                "$text": "5",
                 "name": "S",
                 "typeId": "ab33-d393-96ce-ccba"
               },
@@ -79490,7 +80196,7 @@
                 "typeId": "893f-9000-ccf7-648e"
               }
             ],
-            "name": "Close combat weapon",
+            "name": "Gun Stock and Fists",
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
             "hidden": false,
@@ -79500,7 +80206,7 @@
         "comment": "A2 S4",
         "type": "upgrade",
         "import": true,
-        "name": "Close combat weapon",
+        "name": "Gun Stock and Fists",
         "hidden": false,
         "id": "0534-7359-3392-9d1b",
         "collective": true
@@ -80866,11 +81572,11 @@
                   }
                 ],
                 "import": true,
-                "name": "Rokkit launcha",
+                "name": "Rokkit Launcha",
                 "hidden": false,
                 "id": "7707-b689-0b8d-6eff",
                 "type": "selectionEntry",
-                "targetId": "80bc-5c89-4125-2253"
+                "targetId": "8697-1b7e-a7fd-f382"
               }
             ],
             "constraints": [
@@ -80910,7 +81616,7 @@
                     "typeId": "914c-b413-91e3-a132"
                   },
                   {
-                    "$text": "3",
+                    "$text": "2",
                     "name": "A",
                     "typeId": "2337-daa1-6682-b110"
                   },
@@ -80920,7 +81626,7 @@
                     "typeId": "95d1-95f-45b4-11d6"
                   },
                   {
-                    "$text": "4",
+                    "$text": "5",
                     "name": "S",
                     "typeId": "ab33-d393-96ce-ccba"
                   },
@@ -80940,7 +81646,7 @@
                     "typeId": "893f-9000-ccf7-648e"
                   }
                 ],
-                "name": "Close combat weapon",
+                "name": "Gun Stock and Fists",
                 "typeId": "8a40-4aaa-c780-9046",
                 "typeName": "Melee Weapons",
                 "hidden": false,
@@ -80978,7 +81684,7 @@
             ],
             "type": "upgrade",
             "import": true,
-            "name": "Close combat weapon",
+            "name": "Gun Stock and Fists",
             "hidden": false,
             "id": "050a-60ad-b309-77f5",
             "collective": true

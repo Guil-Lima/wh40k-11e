@@ -52929,7 +52929,25 @@
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
             "hidden": false,
-            "id": "7e3a-2a4b-20a9-7de0"
+            "id": "7e3a-2a4b-20a9-7de0",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "4",
+                "field": "2337-daa1-6682-b110",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "421a-6683-9e78-fb7",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           }
         ],
         "comment": "A3 WS4+",
@@ -53409,7 +53427,66 @@
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
-            "id": "6bf2-96d3-b48f-f66f"
+            "id": "6bf2-96d3-b48f-f66f",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "1",
+                "field": "3bb-c35f-f54-fb08",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "bc69-45ff-789c-90bb",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "a185-ae7a-4503-8ceb",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "f706-c35a-a325-38bf",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "5e59-657b-5c85-1d92",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "a93c-9d4b-8fd9-15b4",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -53659,6 +53736,93 @@
                 "join": ", ",
                 "scope": "model",
                 "affects": "self.entries.recursive.profiles.Melee Weapons"
+              },
+              {
+                "type": "set",
+                "value": "4",
+                "field": "2337-daa1-6682-b110",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "a8d5-81f9-96a0-fd12",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "4",
+                "field": "ab33-d393-96ce-ccba",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "a8d5-81f9-96a0-fd12",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "3+",
+                "field": "95d1-95f-45b4-11d6",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "a8d5-81f9-96a0-fd12",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "1",
+                "field": "2337-daa1-6682-b110",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "3597-3243-6870-70a1",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "8a25-2a0c-87d2-3ea6",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "d4da-78a0-ef0-1e7e",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "name": "Close combat weapon",
@@ -54123,7 +54287,25 @@
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
-            "id": "c10d-5000-2f00-d719"
+            "id": "c10d-5000-2f00-d719",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "3+",
+                "field": "94d-8a98-cf90-183e",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "8a25-2a0c-87d2-3ea6",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -54498,7 +54680,57 @@
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
             "hidden": false,
-            "id": "e903-e46d-e2ee-a244"
+            "id": "e903-e46d-e2ee-a244",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "1",
+                "field": "2337-daa1-6682-b110",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "1502-bae3-93b4-c89a",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "4",
+                "field": "ab33-d393-96ce-ccba",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "1502-bae3-93b4-c89a",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "1",
+                "field": "2337-daa1-6682-b110",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "8a25-2a0c-87d2-3ea6",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           }
         ],
         "comment": "A2",
@@ -83151,6 +83383,25 @@
                 "id": "4477-6717-ba90-1ee2",
                 "type": "selectionEntry",
                 "targetId": "5ba9-b266-8524-54f5"
+              },
+              {
+                "import": true,
+                "name": "Hunter-killer missile",
+                "hidden": false,
+                "id": "941e-8f04-8a35-12d8",
+                "type": "selectionEntry",
+                "targetId": "37aa-e4f5-30bd-c59c",
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "9fee-e1b7-5500-9507",
+                    "includeChildSelections": false
+                  }
+                ]
               }
             ],
             "selectionEntries": [
