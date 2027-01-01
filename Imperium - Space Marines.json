@@ -11339,7 +11339,7 @@
                                 "typeId": "893f-9000-ccf7-648e"
                               }
                             ],
-                            "name": "Relic Fist",
+                            "name": "Relic Power Fist",
                             "hidden": false,
                             "typeId": "8a40-4aaa-c780-9046",
                             "typeName": "Melee Weapons",
@@ -11382,7 +11382,7 @@
                           }
                         ],
                         "id": "4f19-4c2c-ec70-e4f0",
-                        "name": "Relic Fist",
+                        "name": "Relic Power Fist",
                         "hidden": false,
                         "collective": false,
                         "import": true,
@@ -39711,14 +39711,14 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Rapid Fire 3, Twin-linked",
+                "$text": "Rapid Fire 6, Ignores Cover",
                 "name": "Keywords",
                 "id": "e129-d198-f00f-fead",
                 "hidden": false,
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ],
-            "name": "Twin Ironhail Heavy Stubber",
+            "name": "Ironhail Heavy Stubber Array",
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
@@ -39732,18 +39732,11 @@
             "type": "rule",
             "id": "f796-2c2c-7f87-c7f9",
             "targetId": "c5c8-8b58-b8b6-7786"
-          },
-          {
-            "name": "Twin-linked",
-            "hidden": false,
-            "type": "rule",
-            "id": "8254-8eeb-b773-1b60",
-            "targetId": "cf93-ad4d-2f08-a79d"
           }
         ],
         "type": "upgrade",
         "import": true,
-        "name": "Twin Ironhail Heavy Stubber",
+        "name": "Ironhail Heavy Stubber Array",
         "hidden": false,
         "id": "1e6c-bd54-f166-edbc"
       },
@@ -56154,7 +56147,7 @@
                 "constraints": [
                   {
                     "type": "min",
-                    "value": 2,
+                    "value": 1,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -56162,7 +56155,7 @@
                   },
                   {
                     "type": "max",
-                    "value": 2,
+                    "value": 1,
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -56180,11 +56173,11 @@
                   }
                 ],
                 "import": true,
-                "name": "Fragstorm grenade launcher",
+                "name": "Fragstorm Grenade Launchers",
                 "hidden": false,
                 "id": "38b5-bf29-faeb-f721",
                 "type": "selectionEntry",
-                "targetId": "2557-ebbd-6ea5-3785"
+                "targetId": "5c81-abe0-a630-4577"
               },
               {
                 "constraints": [
@@ -56252,7 +56245,7 @@
                   }
                 ],
                 "import": true,
-                "name": "Twin Ironhail Heavy Stubber",
+                "name": "Ironhail Heavy Stubber Array",
                 "hidden": false,
                 "id": "2688-d792-6c04-fae0",
                 "type": "selectionEntry",
@@ -87869,12 +87862,12 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "4",
+                        "$text": "5",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "0",
+                        "$text": "-1",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
@@ -87884,7 +87877,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "-",
+                        "$text": "Assault, Rapid Fire 1",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -145097,6 +145090,68 @@
         "name": "Artificer Firearm",
         "id": "63b0-8dfb-856d-77bf",
         "collective": true
+      },
+      {
+        "profiles": [
+          {
+            "characteristics": [
+              {
+                "$text": "18\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "6",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "4",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-1",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "1",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Blast 2, Ignores Cover",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "Fragstorm Grenade Launchers",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "b8b4-f80e-393a-40a8"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Blast",
+            "hidden": false,
+            "type": "rule",
+            "id": "7609-eeee-bb0a-4efc",
+            "targetId": "6c1f-1cf7-ff25-c99e"
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Fragstorm Grenade Launchers",
+        "hidden": false,
+        "id": "5c81-abe0-a630-4577"
       }
     ],
     "sharedProfiles": [
