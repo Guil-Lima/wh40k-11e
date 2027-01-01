@@ -19098,6 +19098,38 @@
                 "type": "set",
                 "value": "Ignores Cover",
                 "field": "7f1b-8591-2fcf-d01c"
+              },
+              {
+                "type": "set",
+                "value": "2",
+                "field": "3bb-c35f-f54-fb08",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "bbbf-a0fb-d032-3a61",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "Ignores Cover",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "bbbf-a0fb-d032-3a61",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
               }
             ],
             "name": "Boltgun",
@@ -26174,7 +26206,69 @@
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
-            "id": "d8ac-7e00-5466-ee6d"
+            "id": "d8ac-7e00-5466-ee6d",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "4",
+                "field": "2229-f494-25db-c5d3",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "0b74-440c-ee1d-ca50",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "4681-2af4-acf9-2bce",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "0",
+                "field": "9ead-8a10-520-de15",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "0b74-440c-ee1d-ca50",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "4681-2af4-acf9-2bce",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -45482,7 +45576,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "-",
+                        "$text": "Twin-linked",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -45500,7 +45594,16 @@
                 "hidden": false,
                 "id": "12a7-5529-2700-0ec5",
                 "publicationId": "4115-3627-e608-39f6",
-                "page": 11
+                "page": 11,
+                "infoLinks": [
+                  {
+                    "name": "Twin-linked",
+                    "id": "9070-134c-002d-d5b5",
+                    "hidden": false,
+                    "type": "rule",
+                    "targetId": "cf93-ad4d-2f08-a79d"
+                  }
+                ]
               }
             ],
             "profiles": [
@@ -46390,7 +46493,7 @@
                                         "typeId": "2337-daa1-6682-b110"
                                       },
                                       {
-                                        "$text": "4+",
+                                        "$text": "3+",
                                         "name": "WS",
                                         "typeId": "95d1-95f-45b4-11d6"
                                       },
@@ -54246,7 +54349,129 @@
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
-            "id": "cf18-d8dc-f5d5-3791"
+            "id": "cf18-d8dc-f5d5-3791",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "2",
+                "field": "3bb-c35f-f54-fb08",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "88af-6e47-7162-b1be",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "4681-2af4-acf9-2bce",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "4",
+                "field": "2229-f494-25db-c5d3",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "88af-6e47-7162-b1be",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "4681-2af4-acf9-2bce",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "0",
+                "field": "9ead-8a10-520-de15",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "88af-6e47-7162-b1be",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "4681-2af4-acf9-2bce",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "-",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "88af-6e47-7162-b1be",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "4681-2af4-acf9-2bce",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "constraints": [
@@ -54738,7 +54963,41 @@
             "hidden": false,
             "id": "0fe0-a6b1-ebdf-8f61",
             "publicationId": "4115-3627-e608-39f6",
-            "page": 29
+            "page": 29,
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "D6",
+                "field": "3bb-c35f-f54-fb08",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "4681-2af4-acf9-2bce",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "Ignores Cover, Torrent",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "4681-2af4-acf9-2bce",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           },
           {
             "characteristics": [
@@ -54795,6 +55054,38 @@
                 "value": "+0",
                 "field": "3bb-c35f-f54-fb08",
                 "join": ""
+              },
+              {
+                "type": "set",
+                "value": "4+",
+                "field": "94d-8a98-cf90-183e",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "4681-2af4-acf9-2bce",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "Heavy, Sustained Hits 1",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "4681-2af4-acf9-2bce",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
               }
             ],
             "name": "➤ Infernus Heavy Bolter - bolt",
@@ -54976,7 +55267,41 @@
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
-            "id": "a818-c18b-dc17-af9e"
+            "id": "a818-c18b-dc17-af9e",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "1",
+                "field": "a354-c1c8-a745-f9e3",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "edce-f61c-8029-897f",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "Assault, Heavy",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "edce-f61c-8029-897f",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           },
           {
             "characteristics": [
@@ -55022,7 +55347,25 @@
             "hidden": false,
             "id": "3dc3-7ced-4ca0-602a",
             "publicationId": "4115-3627-e608-39f6",
-            "page": 23
+            "page": 23,
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "Assault, Hazardous, Heavy",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "edce-f61c-8029-897f",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -55361,7 +55704,69 @@
             "hidden": false,
             "id": "8a6d-f385-f25e-fbcd",
             "publicationId": "4115-3627-e608-39f6",
-            "page": 29
+            "page": 29,
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "0",
+                "field": "9ead-8a10-520-de15",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "0b74-440c-ee1d-ca50",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "4681-2af4-acf9-2bce",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "Devastating Wounds",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "0b74-440c-ee1d-ca50",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "4681-2af4-acf9-2bce",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -55439,6 +55844,96 @@
                 "value": "+0",
                 "field": "3bb-c35f-f54-fb08",
                 "join": ""
+              },
+              {
+                "type": "set",
+                "value": "2D6",
+                "field": "3bb-c35f-f54-fb08",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "0b74-440c-ee1d-ca50",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "4681-2af4-acf9-2bce",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "0",
+                "field": "9ead-8a10-520-de15",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "0b74-440c-ee1d-ca50",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "4681-2af4-acf9-2bce",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "Blast",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "0b74-440c-ee1d-ca50",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "4681-2af4-acf9-2bce",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "name": "➤ Cyclone missile launcher - frag",
@@ -55504,6 +55999,66 @@
                 "value": "+0",
                 "field": "a354-c1c8-a745-f9e3",
                 "join": ""
+              },
+              {
+                "type": "set",
+                "value": "9",
+                "field": "2229-f494-25db-c5d3",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "0b74-440c-ee1d-ca50",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "4681-2af4-acf9-2bce",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "D6",
+                "field": "a354-c1c8-a745-f9e3",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "0b74-440c-ee1d-ca50",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "4681-2af4-acf9-2bce",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "name": "➤ Cyclone missile launcher - krak",
@@ -55806,7 +56361,41 @@
             "hidden": false,
             "id": "07fa-19d9-2d9d-b7dc",
             "publicationId": "4115-3627-e608-39f6",
-            "page": 29
+            "page": 29,
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "3+",
+                "field": "94d-8a98-cf90-183e",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "0b74-440c-ee1d-ca50",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "Blast",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "0b74-440c-ee1d-ca50",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           },
           {
             "characteristics": [
@@ -55852,7 +56441,41 @@
             "hidden": false,
             "id": "2700-1dd7-c244-467f",
             "publicationId": "4115-3627-e608-39f6",
-            "page": 29
+            "page": 29,
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "3+",
+                "field": "94d-8a98-cf90-183e",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "0b74-440c-ee1d-ca50",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "Blast, Hazardous",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "0b74-440c-ee1d-ca50",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [

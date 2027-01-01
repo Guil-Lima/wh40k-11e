@@ -14649,7 +14649,39 @@
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
-            "id": "9167-b3e7-ff4a-dd38"
+            "id": "9167-b3e7-ff4a-dd38",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "24\"",
+                "field": "9896-9419-16a1-92fc",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "de16-2476-9749-b603",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "934d-30ac-34a3-f113",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "comment": "BS4+",
@@ -57690,7 +57722,25 @@
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
-            "id": "526e-7c08-b2d3-bc44"
+            "id": "526e-7c08-b2d3-bc44",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "24\"",
+                "field": "9896-9419-16a1-92fc",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "6de0-279f-b471-65ca",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           }
         ],
         "comment": "BS3+",

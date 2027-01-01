@@ -1960,7 +1960,7 @@
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
-                            "$text": "D6+3",
+                            "$text": "D3+6",
                             "name": "D",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
@@ -1970,7 +1970,7 @@
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "name": "➤ Kratos battlecannon - AP",
+                        "name": "➤ Kratos Battle Cannon - Piercing",
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "hidden": false,
@@ -1984,7 +1984,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "D6+3",
+                            "$text": "D3+3",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -2009,12 +2009,12 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Blast",
+                            "$text": "Blast 2",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ],
-                        "name": "➤ Kratos battlecannon - HE",
+                        "name": "➤ Kratos Battle Cannon - Blast",
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
                         "hidden": false,
@@ -2087,17 +2087,17 @@
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-4",
+                            "$text": "-3",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
-                            "$text": "D6",
+                            "$text": "D3+2",
                             "name": "D",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Melta 2",
+                            "$text": "Melta 3",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -2276,12 +2276,12 @@
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "4",
+                            "$text": "5",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "0",
+                            "$text": "-1",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -2291,7 +2291,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Twin-linked",
+                            "$text": "Rapid Fire 1, Twin-linked",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -2310,6 +2310,13 @@
                         "hidden": false,
                         "targetId": "cf93-ad4d-2f08-a79d",
                         "type": "rule"
+                      },
+                      {
+                        "name": "Rapid Fire",
+                        "id": "0ed4-c509-8a59-0a7f",
+                        "hidden": false,
+                        "type": "rule",
+                        "targetId": "c5c8-8b58-b8b6-7786"
                       }
                     ],
                     "costs": [
@@ -2866,7 +2873,25 @@
             "name": "Hunter-killer missile",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons"
+            "typeName": "Ranged Weapons",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "D3+3",
+                "field": "a354-c1c8-a745-f9e3",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "78aa-3f99-5fb7-7f83",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -2936,7 +2961,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Sustained Hits 1",
+                "$text": "Rapid Fire 2, Sustained Hits 1",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -2955,6 +2980,13 @@
             "hidden": false,
             "targetId": "1897-c22c-9597-12b1",
             "type": "rule"
+          },
+          {
+            "name": "Rapid Fire",
+            "id": "94b3-bc6a-577a-9f01",
+            "hidden": false,
+            "type": "rule",
+            "targetId": "c5c8-8b58-b8b6-7786"
           }
         ],
         "costs": [
@@ -3015,7 +3047,25 @@
             "name": "Lascannon",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons"
+            "typeName": "Ranged Weapons",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "D6+1",
+                "field": "a354-c1c8-a745-f9e3",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "6844-986c-b0ea-6dd5",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           }
         ],
         "costs": [
@@ -3037,7 +3087,7 @@
           {
             "characteristics": [
               {
-                "$text": "24\"",
+                "$text": "12\"",
                 "name": "Range",
                 "typeId": "9896-9419-16a1-92fc"
               },
@@ -3048,6 +3098,50 @@
               },
               {
                 "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "9",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-3",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "D3+2",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "Melta 2",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "➤ Combi-weapon - Damnatus",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "392b-5e5e-d6b1-9b89"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "12\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "3",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "N/A",
                 "name": "BS",
                 "typeId": "94d-8a98-cf90-183e"
               },
@@ -3067,39 +3161,83 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Anti-INFANTRY 3+, Devastating Wounds, Rapid Fire 1",
+                "$text": "Blast 1, Torrent",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ],
-            "id": "95df-c45d-52a2-63aa",
-            "name": "Combi-weapon",
-            "hidden": false,
+            "name": "➤ Combi-weapon - Infernus",
             "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons"
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "794a-4fa6-1ae2-42ed"
+          },
+          {
+            "characteristics": [
+              {
+                "$text": "24\"",
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "$text": "2",
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "$text": "3+",
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "$text": "7",
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "$text": "-2",
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "$text": "2",
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "$text": "-",
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ],
+            "name": "➤ Combi-weapon - Purgatus",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "hidden": false,
+            "id": "d39b-e681-6f68-2d94"
           }
         ],
         "infoLinks": [
           {
-            "id": "5e62-8698-39ec-f475",
-            "name": "Anti",
+            "name": "Melta",
+            "id": "25e9-6c55-f429-2221",
             "hidden": false,
-            "targetId": "4111-82e3-9444-e942",
-            "type": "rule"
+            "type": "rule",
+            "targetId": "7cdb-fb99-44a9-8849"
           },
           {
-            "id": "c735-7936-b640-641f",
-            "name": "Rapid Fire",
+            "name": "Blast",
+            "id": "590c-5327-ff2e-5736",
             "hidden": false,
-            "targetId": "c5c8-8b58-b8b6-7786",
-            "type": "rule"
+            "type": "rule",
+            "targetId": "6c1f-1cf7-ff25-c99e"
           },
           {
-            "id": "c050-2eb3-4bad-60a6",
-            "name": "Devastating Wounds",
+            "name": "Torrent",
+            "id": "c12e-da17-4e24-1d7b",
             "hidden": false,
-            "targetId": "be1e-ac8e-1e2c-3528",
-            "type": "rule"
+            "type": "rule",
+            "targetId": "5edf-d619-23e0-9b56"
           }
         ],
         "costs": [
@@ -3160,7 +3298,141 @@
             "name": "Heavy flamer",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons"
+            "typeName": "Ranged Weapons",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "3",
+                "field": "3bb-c35f-f54-fb08",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "f60c-1b93-9ee8-59d2",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "4044-b458-fb4d-d05b",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "78aa-3f99-5fb7-7f83",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "e337-7f05-f1b3-d64e",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "625b-29e4-7be7-db5a",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "3d36-e9d7-54c5-deb7",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "Blast 2, Torrent",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "f60c-1b93-9ee8-59d2",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "4044-b458-fb4d-d05b",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "78aa-3f99-5fb7-7f83",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "e337-7f05-f1b3-d64e",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "625b-29e4-7be7-db5a",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "3d36-e9d7-54c5-deb7",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -3222,22 +3494,22 @@
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
-                "$text": "9",
+                "$text": "10",
                 "name": "S",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
-                "$text": "-4",
+                "$text": "-3",
                 "name": "AP",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
-                "$text": "D6",
+                "$text": "D3+2",
                 "name": "D",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Melta 2",
+                "$text": "Melta 3",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -3395,7 +3667,41 @@
             "name": "Twin heavy bolter",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons"
+            "typeName": "Ranged Weapons",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "Sustained Hits 1, Twin-linked",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "6844-986c-b0ea-6dd5",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "Rapid Fire 2, Sustained Hits 1",
+                "field": "7f1b-8591-2fcf-d01c",
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "childId": "d298-eb55-5779-f90e",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -3438,7 +3744,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "D6",
+                "$text": "3",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -3463,7 +3769,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Ignores Cover, Torrent, Twin-linked",
+                "$text": "Blast 2, Torrent, Twin-linked",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -3496,6 +3802,13 @@
             "hidden": false,
             "targetId": "cf93-ad4d-2f08-a79d",
             "type": "rule"
+          },
+          {
+            "name": "Blast",
+            "id": "7231-d979-4ed6-4f2c",
+            "hidden": false,
+            "type": "rule",
+            "targetId": "6c1f-1cf7-ff25-c99e"
           }
         ],
         "costs": [
@@ -12638,7 +12951,7 @@
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
-                        "$text": "2",
+                        "$text": "1",
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
@@ -12648,12 +12961,12 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "4",
+                        "$text": "5",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "0",
+                        "$text": "-1",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
@@ -12663,7 +12976,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "-",
+                        "$text": "Rapid Fire 1",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -12690,7 +13003,16 @@
                 "import": true,
                 "name": "Boltgun",
                 "hidden": false,
-                "id": "6c36-26c6-468d-f706"
+                "id": "6c36-26c6-468d-f706",
+                "infoLinks": [
+                  {
+                    "name": "Rapid Fire",
+                    "id": "044c-8840-21a0-e5df",
+                    "hidden": false,
+                    "type": "rule",
+                    "targetId": "c5c8-8b58-b8b6-7786"
+                  }
+                ]
               },
               {
                 "constraints": [
@@ -12806,7 +13128,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "D6",
+                            "$text": "3",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -12831,7 +13153,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Anti-Vehicle 2+, Blast, Heavy",
+                            "$text": "Anti-Vehicle 2+, Blast 2, Heavy",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -12906,12 +13228,12 @@
                       {
                         "characteristics": [
                           {
-                            "$text": "36\"",
+                            "$text": "72\"",
                             "name": "Range",
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "3",
+                            "$text": "2",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -12926,12 +13248,12 @@
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-4",
+                            "$text": "-3",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
-                            "$text": "D6+1",
+                            "$text": "D6+3",
                             "name": "D",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
@@ -13000,7 +13322,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Heavy, Twin-linked, Sustained Hits 1",
+                            "$text": "Heavy, Rapid Fire 2, Sustained Hits 1, Twin-linked",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -13033,6 +13355,13 @@
                         "hidden": false,
                         "type": "rule",
                         "targetId": "1897-c22c-9597-12b1"
+                      },
+                      {
+                        "name": "Rapid Fire",
+                        "id": "47a0-d563-8269-dd8d",
+                        "hidden": false,
+                        "type": "rule",
+                        "targetId": "c5c8-8b58-b8b6-7786"
                       }
                     ],
                     "entryLinks": [
@@ -13116,7 +13445,7 @@
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "$text": "D6+4",
+                            "$text": "D3+6",
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
@@ -13141,7 +13470,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Blast, Heavy, Indirect Fire",
+                            "$text": "Blast 1, Heavy, Indirect Fire",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -14386,7 +14715,7 @@
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
-                        "$text": "Anti-VEHICLE 3+",
+                        "$text": "-",
                         "name": "Keywords",
                         "typeId": "893f-9000-ccf7-648e"
                       }
@@ -14396,15 +14725,6 @@
                     "typeName": "Melee Weapons",
                     "hidden": false,
                     "id": "1f91-9f07-f1fa-88f2"
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "name": "Anti",
-                    "id": "3ecd-f112-f052-5c8a",
-                    "hidden": false,
-                    "type": "rule",
-                    "targetId": "4111-82e3-9444-e942"
                   }
                 ],
                 "entryLinks": [
@@ -14467,12 +14787,12 @@
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "-4",
+                        "$text": "-3",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "D6",
+                        "$text": "D3+2",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
@@ -14578,16 +14898,16 @@
                           }
                         ],
                         "import": true,
-                        "name": "Storm bolter",
+                        "name": "Combi-weapon",
                         "hidden": false,
                         "id": "d073-6a3-b60d-b916",
                         "type": "selectionEntry",
-                        "targetId": "7eb4-c21c-d0a2-39df"
+                        "targetId": "8882-6dc0-3a7b-5266"
                       }
                     ],
                     "type": "upgrade",
                     "import": true,
-                    "name": "Two storm bolters",
+                    "name": "Two combi-weapons",
                     "hidden": false,
                     "id": "5904-26c3-d1e5-db10"
                   },
@@ -16949,12 +17269,12 @@
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "D6",
+                        "$text": "D3+3",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Blast",
+                        "$text": "Blast 1",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -17448,12 +17768,12 @@
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "-4",
+                        "$text": "-3",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "D6+3",
+                        "$text": "D3+6",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
@@ -19520,7 +19840,7 @@
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "-5",
+                        "$text": "-4",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
@@ -19530,7 +19850,7 @@
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Blast, Twin-linked",
+                        "$text": "Blast 1, Twin-linked",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -19804,7 +20124,7 @@
                                 "typeId": "9ead-8a10-520-de15"
                               },
                               {
-                                "$text": "D6+1",
+                                "$text": "D3+3",
                                 "name": "D",
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
@@ -19870,12 +20190,12 @@
                           {
                             "characteristics": [
                               {
-                                "$text": "36\"",
+                                "$text": "72\"",
                                 "name": "Range",
                                 "typeId": "9896-9419-16a1-92fc"
                               },
                               {
-                                "$text": "3",
+                                "$text": "2",
                                 "name": "A",
                                 "typeId": "3bb-c35f-f54-fb08"
                               },
@@ -19890,12 +20210,12 @@
                                 "typeId": "2229-f494-25db-c5d3"
                               },
                               {
-                                "$text": "-4",
+                                "$text": "-3",
                                 "name": "AP",
                                 "typeId": "9ead-8a10-520-de15"
                               },
                               {
-                                "$text": "D6+1",
+                                "$text": "D6+3",
                                 "name": "D",
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
@@ -20260,22 +20580,22 @@
                         "typeId": "94d-8a98-cf90-183e"
                       },
                       {
-                        "$text": "9",
+                        "$text": "10",
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
-                        "$text": "-4",
+                        "$text": "-3",
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
-                        "$text": "D6",
+                        "$text": "D3+2",
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
-                        "$text": "Melta 2",
+                        "$text": "Melta 3",
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
@@ -21598,6 +21918,81 @@
                 "shared": true,
                 "id": "6f7d-4329-eded-b927"
               }
+            ],
+            "selectionEntries": [
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Armoured Hull",
+                "hidden": false,
+                "id": "67c1-1906-f01e-0b98",
+                "profiles": [
+                  {
+                    "characteristics": [
+                      {
+                        "$text": "Melee",
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132"
+                      },
+                      {
+                        "$text": "1",
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110"
+                      },
+                      {
+                        "$text": "6+",
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6"
+                      },
+                      {
+                        "$text": "3",
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba"
+                      },
+                      {
+                        "$text": "0",
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2"
+                      },
+                      {
+                        "$text": "1",
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e"
+                      },
+                      {
+                        "$text": "-",
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e"
+                      }
+                    ],
+                    "name": "Armoured Hull",
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "hidden": false,
+                    "id": "b9eb-359d-701f-67bd"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "cd82-cf95-5918-84ab",
+                    "includeChildSelections": false
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "0251-f65c-8238-7ec3",
+                    "includeChildSelections": false
+                  }
+                ]
+              }
             ]
           }
         ]
@@ -22660,6 +23055,81 @@
                     "childName": "Renegade Warband"
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "type": "upgrade",
+            "import": true,
+            "name": "Armoured feet",
+            "hidden": false,
+            "id": "8682-10a4-0f5e-0432",
+            "profiles": [
+              {
+                "characteristics": [
+                  {
+                    "$text": "Melee",
+                    "name": "Range",
+                    "typeId": "914c-b413-91e3-a132"
+                  },
+                  {
+                    "$text": "5",
+                    "name": "A",
+                    "typeId": "2337-daa1-6682-b110"
+                  },
+                  {
+                    "$text": "3+",
+                    "name": "WS",
+                    "typeId": "95d1-95f-45b4-11d6"
+                  },
+                  {
+                    "$text": "6",
+                    "name": "S",
+                    "typeId": "ab33-d393-96ce-ccba"
+                  },
+                  {
+                    "$text": "0",
+                    "name": "AP",
+                    "typeId": "41a0-1301-112a-e2f2"
+                  },
+                  {
+                    "$text": "1",
+                    "name": "D",
+                    "typeId": "3254-9fe6-d824-513e"
+                  },
+                  {
+                    "$text": "-",
+                    "name": "Keywords",
+                    "typeId": "893f-9000-ccf7-648e"
+                  }
+                ],
+                "name": "Armoured feet",
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons",
+                "hidden": false,
+                "id": "1fc9-9d22-94af-9bc3"
+              }
+            ],
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "ea31-2485-a9a1-3ac3",
+                "includeChildSelections": false
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "ec5b-e294-8af1-080f",
+                "includeChildSelections": false
               }
             ]
           }
@@ -26120,7 +26590,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "2",
+                "$text": "4",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -26145,7 +26615,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "-",
+                "$text": "Rapid Fire 2",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
@@ -26169,7 +26639,16 @@
         "hidden": false,
         "collective": false,
         "import": true,
-        "type": "upgrade"
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Rapid Fire",
+            "id": "08fb-7ca8-2cbc-3a06",
+            "hidden": false,
+            "type": "rule",
+            "targetId": "c5c8-8b58-b8b6-7786"
+          }
+        ]
       },
       {
         "profiles": [
@@ -26243,7 +26722,7 @@
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
-                "$text": "D6",
+                "$text": "3",
                 "name": "A",
                 "typeId": "3bb-c35f-f54-fb08"
               },
@@ -26258,7 +26737,7 @@
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
-                "$text": "0",
+                "$text": "-1",
                 "name": "AP",
                 "typeId": "9ead-8a10-520-de15"
               },
@@ -26268,7 +26747,7 @@
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
-                "$text": "Blast",
+                "$text": "Blast 1",
                 "name": "Keywords",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }

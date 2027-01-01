@@ -10056,7 +10056,7 @@
       {
         "import": true,
         "name": "Decimator [Legends]",
-        "hidden": false,
+        "hidden": true,
         "type": "selectionEntry",
         "id": "pa20-b3db-a044-5e2c",
         "targetId": "pa4a-a318-7aac-12b0"
@@ -10064,7 +10064,7 @@
       {
         "import": true,
         "name": "Greater Blight Drone [Legends]",
-        "hidden": false,
+        "hidden": true,
         "type": "selectionEntry",
         "id": "pa1d-e731-4b90-7670",
         "targetId": "pa37-e9b8-e7d8-61c8"
@@ -10072,7 +10072,7 @@
       {
         "import": true,
         "name": "Dreadclaw Drop Pod [Legends]",
-        "hidden": false,
+        "hidden": true,
         "type": "selectionEntry",
         "id": "pacd-e9a9-4f14-76b4",
         "targetId": "pafa-f8cc-5a95-cdd3"
@@ -10080,7 +10080,7 @@
       {
         "import": true,
         "name": "Blood Slaughterer [Legends]",
-        "hidden": false,
+        "hidden": true,
         "type": "selectionEntry",
         "id": "pa34-48f0-fe4b-5e00",
         "targetId": "pabb-38c1-1535-9609"
@@ -10088,7 +10088,7 @@
       {
         "import": true,
         "name": "Greater Brass Scorpion [Legends]",
-        "hidden": false,
+        "hidden": true,
         "type": "selectionEntry",
         "id": "paa5-e473-1960-25a1",
         "targetId": "pa68-5ba7-7f92-acd1"
@@ -10096,7 +10096,7 @@
       {
         "import": true,
         "name": "Kytan Ravager [Legends]",
-        "hidden": false,
+        "hidden": true,
         "type": "selectionEntry",
         "id": "pa81-b213-3be4-a2e1",
         "targetId": "pac7-3046-bcb2-6591"
@@ -10104,7 +10104,7 @@
       {
         "import": true,
         "name": "Kharybdis Assault Claw [Legends]",
-        "hidden": false,
+        "hidden": true,
         "type": "selectionEntry",
         "id": "paac-b724-cd5b-f4a3",
         "targetId": "pabb-3e2a-5983-261e"
@@ -10112,7 +10112,7 @@
       {
         "import": true,
         "name": "Chaos Thunderhawk [Legends]",
-        "hidden": false,
+        "hidden": true,
         "type": "selectionEntry",
         "id": "paa5-1ca3-3c9b-c47c",
         "targetId": "pad6-92fe-4dd5-b194"
@@ -25946,7 +25946,159 @@
             "name": "Combi-weapon",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons"
+            "typeName": "Ranged Weapons",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "4",
+                "field": "2229-f494-25db-c5d3",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "2dfd-2e5f-53f2-b695",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "dceb-1d2c-40be-e591",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "7456-b122-14c3-eca9",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "2af2-8812-7aa9-3db7",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "349b-6e2d-e554-f2c6",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "c8b4-e13c-1a3a-7b55",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "f3d9-883e-6ca2-e3b",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "0",
+                "field": "9ead-8a10-520-de15",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "2dfd-2e5f-53f2-b695",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "dceb-1d2c-40be-e591",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "7456-b122-14c3-eca9",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "2af2-8812-7aa9-3db7",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "349b-6e2d-e554-f2c6",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "c8b4-e13c-1a3a-7b55",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "f3d9-883e-6ca2-e3b",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -74159,17 +74311,17 @@
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
-                            "$text": "2+",
+                            "$text": "4+",
                             "name": "BS",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "5",
+                            "$text": "4",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-1",
+                            "$text": "0",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -76425,7 +76577,7 @@
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "5",
+                        "$text": "4",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
@@ -76564,7 +76716,7 @@
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
-                        "$text": "Extra Attacks",
+                        "$text": "Extra Attacks, Lethal Hits",
                         "name": "Keywords",
                         "typeId": "893f-9000-ccf7-648e"
                       }
@@ -78045,7 +78197,7 @@
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "5",
+                        "$text": "4",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
@@ -79664,7 +79816,7 @@
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "5",
+                        "$text": "4",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
@@ -81145,7 +81297,7 @@
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "5",
+                        "$text": "4",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
@@ -82105,17 +82257,6 @@
                     "type": "selectionEntry"
                   },
                   {
-                    "constraints": [
-                      {
-                        "type": "min",
-                        "value": 1,
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "id": "9aec-3e90-5a90-7e0b",
-                        "includeChildSelections": false
-                      }
-                    ],
                     "import": true,
                     "name": "Plasma pistol",
                     "hidden": false,
@@ -83235,17 +83376,17 @@
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
-                            "$text": "2+",
+                            "$text": "4+",
                             "name": "BS",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "5",
+                            "$text": "4",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-1",
+                            "$text": "0",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -87298,7 +87439,7 @@
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
-                            "$text": "Blast",
+                            "$text": "Heavy",
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
@@ -92437,17 +92578,17 @@
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
-                            "$text": "2+",
+                            "$text": "4+",
                             "name": "BS",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
-                            "$text": "5",
+                            "$text": "4",
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
-                            "$text": "-1",
+                            "$text": "0",
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15"
                           },
@@ -94112,7 +94253,7 @@
                         "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "$text": "5",
+                        "$text": "4",
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
@@ -108968,7 +109109,195 @@
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "hidden": false,
-            "id": "2ff9-d27-c553-65c2"
+            "id": "2ff9-d27-c553-65c2",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "4",
+                "field": "2229-f494-25db-c5d3",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "2dfd-2e5f-53f2-b695",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "dceb-1d2c-40be-e591",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "7456-b122-14c3-eca9",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "2af2-8812-7aa9-3db7",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "349b-6e2d-e554-f2c6",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "af6f-7c4e-ec78-858e",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "5205-d436-bedd-e3df",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "c8b4-e13c-1a3a-7b55",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "13b0-de3a-650c-d352",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "value": "0",
+                "field": "9ead-8a10-520-de15",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "2dfd-2e5f-53f2-b695",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "dceb-1d2c-40be-e591",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "7456-b122-14c3-eca9",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "2af2-8812-7aa9-3db7",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "349b-6e2d-e554-f2c6",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "af6f-7c4e-ec78-858e",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "5205-d436-bedd-e3df",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "c8b4-e13c-1a3a-7b55",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "ancestor",
+                        "childId": "13b0-de3a-650c-d352",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -139501,7 +139830,41 @@
         "name": "Combi-bolter",
         "hidden": false,
         "typeId": "f77d-b953-8fa4-b762",
-        "typeName": "Ranged Weapons"
+        "typeName": "Ranged Weapons",
+        "modifiers": [
+          {
+            "type": "set",
+            "value": "4",
+            "field": "2229-f494-25db-c5d3",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "ancestor",
+                "childId": "6add-621e-381e-4acf",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": "0",
+            "field": "9ead-8a10-520-de15",
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "selections",
+                "scope": "ancestor",
+                "childId": "6add-621e-381e-4acf",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
+          }
+        ]
       },
       {
         "characteristics": [
@@ -140140,7 +140503,7 @@
             "typeId": "3bb-c35f-f54-fb08"
           },
           {
-            "$text": "3+",
+            "$text": "2+",
             "name": "BS",
             "typeId": "94d-8a98-cf90-183e"
           },
